@@ -1,0 +1,16 @@
+% Copy to kapitel4.tex when real Kapitel 4 material is available.
+% This is an input fragment. Do not add a document preamble.
+\chapter{Formalismus}
+\src{在这里补充实际读取的课件页码、Skript 页码与 Serie 编号}
+
+\section{Lernziele}
+% 中文解释，专有名词保持德语。
+
+\section{Grundbegriffe 与公式}
+% 写出条件、符号、物理含义；与 Kapitel 2 的 Operatoren 联系。
+
+\section{Übungen 与解题方法}
+% 标注官方题目来源；自编题明确标识。
+
+\section{易错点与 Selbsttest}
+% 题目与答案分开，便于遮挡自测。

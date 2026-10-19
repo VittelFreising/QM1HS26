@@ -1,0 +1,12 @@
+# Local extraction, rendering, verification and compilation cache
+/tmp/
+
+# LaTeX build intermediates; source PDFs and the final summary PDF stay tracked
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv

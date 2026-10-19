@@ -1,0 +1,1248 @@
+% !TeX program = xelatex
+% UTF-8. Build twice with XeLaTeX. All current content is in this file.
+% Extension interface is immediately before \end{document}.
+\documentclass[UTF8,11pt,a4paper,oneside,fontset=fandol]{ctexrep}
+\usepackage[margin=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{enumitem,microtype}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta}
+\usepackage{fancyhdr,hyperref,bookmark}
+\definecolor{ink}{HTML}{213A54}
+\definecolor{accent}{HTML}{216C78}
+\definecolor{warm}{HTML}{9B512C}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=accent,
+ pdftitle={QM1 备考总结：Kapitel 1--3},pdfauthor={学习整理},bookmarksnumbered=true}
+\ctexset{chapter={name={Kapitel\space,},number=\arabic{chapter},
+ format=\LARGE\bfseries\color{ink},beforeskip=4pt,afterskip=22pt},
+ section={format=\large\bfseries\color{ink}},
+ subsection={format=\normalsize\bfseries\color{accent}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small QM1\quad 备考总结}
+\fancyhead[R]{\small Kapitel 1--3}
+\fancyfoot[C]{\small\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\linespread{1.16}
+\setlist{nosep,leftmargin=1.7em,topsep=4pt}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2.5em}
+\tcbset{enhanced,breakable,boxrule=0.4pt,arc=1mm,
+ left=9pt,right=9pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt}
+\newtcolorbox{core}[1]{colback=accent!4,colframe=accent!65,
+ coltitle=ink,colbacktitle=accent!10,fonttitle=\bfseries,title={#1}}
+\newtcolorbox{pitfall}[1]{colback=warm!3,colframe=warm!55,
+ coltitle=warm,colbacktitle=warm!8,fonttitle=\bfseries,title={#1}}
+\newtcolorbox{examplebox}[1]{colback=black!2,colframe=black!20,
+ coltitle=ink,colbacktitle=black!5,fonttitle=\bfseries,title={#1}}
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\avg}[1]{\left\langle #1\right\rangle}
+\newcommand{\op}[1]{\widehat{#1}}
+\newcommand{\src}[1]{\par{\small\color{accent}材料定位：#1。}\par}
+\newcommand{\term}[1]{\textbf{#1}}
+\newcommand{\ev}{\,\mathrm{eV}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\hyphenation{Hohl-raum-strah-lung Standard-ab-wei-chung Standard-ab-wei-chun-gen Wahr-schein-lich-keits-strom}
+\numberwithin{equation}{chapter}
+\begin{document}
+\begin{titlepage}
+\vspace*{18mm}
+{\color{accent}\large Quantenmechanik für Materialwissenschaftler*innen\par}
+\vspace{12mm}
+{\Huge\bfseries\color{ink}QM1 备考总结\par}
+\vspace{6mm}
+{\LARGE Kapitel 1--3\par}
+\vspace{9mm}
+{\large 中文解释\quad 德语专有名词\quad 公式与解题方法\par}
+\vspace{16mm}
+\begin{core}{这份总结要帮助你做到什么}
+把实验现象与理论联系起来；从一个具体问题写出 Schrödinger-Gleichung；正确使用 Normierung、Operatoren 与 Anschlussbedingungen；算出结果后解释其物理含义，并检查单位和极限。
+\end{core}
+\vfill
+\begin{tabularx}{\textwidth}{@{}lY@{}}
+依据 & HS26 的 Kapitel 1--3 课件、2026-10-09 版 Skript、Serie 0--4 Lösung 与 Formelblatt。\\[5pt]
+范围 & 从必要的 Kapitel 0 工具到 Kapitel 3.4 的 endlich tiefer Potentialtopf。Kapitel 4 以后的 Formalismus 不展开。\\[5pt]
+版本 & 2026-10-19；后续章节可通过文末接口追加。\\
+\end{tabularx}
+\end{titlepage}
+\pagenumbering{roman}
+\chapter*{阅读方法与范围}
+\addcontentsline{toc}{chapter}{阅读方法与范围}
+\term{先理解，再计算，再解释。}每章按“物理问题、基本关系、必要推导、题型、易错点”组织。中文负责解释，德语保留课程概念；HOMO、LUMO、STM 等沿用材料中的通用缩写。公式旁的条件也是公式的一部分。
+
+\begin{core}{考试准备的依据}
+Vorbesprechung 第 14 页说明：考试为书面、150 min，辅助材料为 Taschenrechner 和发放的 Formelblatt，考查 Vorlesung 与 Übungen 的内容，尤其是问题建模、求解和解释。这里仅转述文件中的安排，考试前仍应以课程正式通知为准。
+
+Skript 前言明确说明它比课堂范围更广。因此本总结以课件与 Serie 0--4 为主线，用 Skript 补足逻辑。标注“拓展”的内容用于理解或后续衔接，不据此推定必考。
+\end{core}
+
+\term{三次复习的用法。}第一次顺序阅读并自己重做灰色例题；第二次遮住推导，按各节方法独立列方程；最后使用附后的公式索引与 Selbsttest，定位仍不会解释的地方。仅能认出公式，还不足以说明会解题。
+
+\term{练习覆盖。}目前文件包含 Serie 0--4 的 Lösung，题干也在其中。它们覆盖到 Potentialstufe；Potentialwall、Tunneleffekt 和 endlich tiefer Potentialtopf 的例题按课件与 Skript 整理，额外训练题明确标为自编。
+
+\term{引用约定。}“Skript S.\,x”指页上印刷页码，PDF 阅读器页码为 $x+5$；课件用 Folie，练习用 Serie、Aufgabe 和小题编号。文末给出文件与章节对照，便于回查。
+
+\term{符号约定。}$\Psi(x,t)$ 表示完整的 zeitabhängige Wellenfunktion；$\psi(x)$ 或 $\phi(x)$ 表示其空间部分。源材料有时对两者都写 $\psi$。$\Delta x$ 与 $\Delta p$ 一律指 Standardabweichung。$E$ 是 Gesamtenergie，$E-V$ 才是局部 kinetische Energie。散射振幅 $t$ 与时间 $t$ 靠上下文区分。
+
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\setcounter{chapter}{-1}
+\chapter{必要工具：Mathematische Voraussetzungen}
+\src{Skript Kap.\,0，S.\,1--12；Serie 0，Aufg.\,1--2}
+
+\section{Komplexe Zahlen 与 Phase}
+\begin{align}
+ z&=a+\ii b=r\ee^{\ii\varphi}, &r&=\sqrt{a^2+b^2},\\
+ \ee^{\ii\varphi}&=\cos\varphi+\ii\sin\varphi,
+ &z^*&=a-\ii b=r\ee^{-\ii\varphi},\\
+ |z|^2&=z^*z=a^2+b^2,&|\ee^{\ii\varphi}|^2&=1.
+\end{align}
+乘法让 Betrag 相乘、Phase 相加。计算 $\varphi$ 时必须判断象限；单独使用 $\arctan(b/a)$ 会漏掉 $\pi$ 的差别，可写作 $\operatorname{atan2}(b,a)$。
+
+\begin{pitfall}{Betragsquadrat 不是普通平方}
+对一般复数 $z$，$z^2\ne |z|^2$。例如 $z=\ii$ 时 $z^2=-1$，但 $|z|^2=1$。同样，Wahrscheinlichkeitsdichte 应写成 $\Psi^*\Psi$，不能直接写 $\Psi^2$。
+\end{pitfall}
+
+\term{globale Phase 与 relative Phase。}整体乘常数 $\ee^{\ii\alpha}$ 不改变物理状态。但只改变 Superposition 中一个分量的 Phase，会改变 Interferenzterm。因而知道 $|\Psi|^2$ 通常不足以重建完整的 $\Psi$。
+
+\section{Ebene Welle：导数与传播方向}
+对 $\Psi=A\ee^{\ii(kx-\omega t)}$，
+\begin{equation}
+ \partial_t\Psi=-\ii\omega\Psi,\qquad
+ \partial_x\Psi=\ii k\Psi,\qquad
+ \partial_x^2\Psi=-k^2\Psi.
+\end{equation}
+固定 Phase $kx-\omega t=\text{const.}$ 得到 $x=(\omega/k)t+\text{const.}$。当 $k,\omega>0$ 时它向右传播；$\ee^{\ii(-kx-\omega t)}$ 向左传播。
+\begin{equation}
+ k=\frac{2\pi}{\lambda},\qquad \omega=2\pi f,\qquad
+ v_{\mathrm{ph}}=\frac{\omega}{k}.
+\end{equation}
+代入经典 Wellengleichung $\partial_t^2\Psi/c^2=\partial_x^2\Psi$ 得 $\omega^2=c^2k^2$。Schallwelle 的 Druck 等可测量场取实数值；Materiewelle 的复数 $\Psi$ 则直接用于量子计算，其实部一般不能独立代表同一状态。
+
+\section{Eigenwert、Orthogonalität 与积分}
+\term{Eigenwertgleichung} $\op A\phi=a\phi$ 的判断方法是：作用 Operator 后，是否得到原函数乘一个与位置无关的常数？不是看到函数长得像正弦就能判断。
+
+对于离散 Orthonormalbasis，
+\begin{equation}
+ \int\phi_m^*(x)\phi_n(x)\dd x=\delta_{mn},\qquad
+ \psi=\sum_n c_n\phi_n,\qquad c_n=\int\phi_n^*\psi\dd x.
+\end{equation}
+若 $\psi$ normiert，则 $\sum_n|c_n|^2=1$。这些式子在求时间演化和不同 Energie 的概率时会反复出现。
+
+\term{Symmetrie 可以省计算。}在对称区间上，ungerade Funktion 的积分为零；gerade Funktion 的积分可化为正半轴积分的两倍。使用前先检查整个 Integrand，而不只是检查 $\psi$。
+
+常用积分（$a>0$）：
+\begin{align}
+ \int_{-\infty}^{\infty}\ee^{-x^2/a^2}\dd x&=a\sqrt\pi, &
+ \int_{-\infty}^{\infty}x^2\ee^{-x^2/a^2}\dd x&=\frac{\sqrt\pi a^3}{2},\\
+ \int_0^L\sin^2\!\frac{n\pi x}{L}\dd x&=\frac L2,&
+ \sin\alpha&=\frac{\ee^{\ii\alpha}-\ee^{-\ii\alpha}}{2\ii}.
+\end{align}
+
+\section{Einheiten 与快速估算}
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lY@{}}
+\toprule
+关系 & 用途\\\midrule
+$1\ev=1.602\times10^{-19}\,\mathrm J$ & 把 $\mathrm{eV}$ 代入 SI 公式前转换为 J。\\
+$h=6.626\times10^{-34}\,\mathrm{J\,s}$ & $h=2\pi\hbar$，两者不能互换而漏掉 $2\pi$。\\
+$\hbar\simeq1.055\times10^{-34}\,\mathrm{J\,s}$ & 与 $k$、$\omega$ 配对。\\
+$hc\simeq1240\,\mathrm{eV\,nm}$ & $\lambda[\mathrm{nm}]=1240/E_\gamma[\mathrm{eV}]$。\\
+$\hbar^2/(2m_e)\simeq0.03810\,\mathrm{eV\,nm^2}$ & 直接估算 $E=0.03810\,k^2$，$k$ 用 $\mathrm{nm}^{-1}$。\\
+$k_BT\simeq25.9\,\mathrm{meV}$（300 K） & 与 Energieabstand 比较，判断热激发的相对大小。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\term{DGL 的三种局部解。}后面所有分段常数 Potential 都来自：
+\begin{equation}
+ \psi''=-k^2\psi\Rightarrow A\ee^{\ii kx}+B\ee^{-\ii kx};\quad
+ \psi''=\kappa^2\psi\Rightarrow C\ee^{\kappa x}+D\ee^{-\kappa x};\quad
+ \psi''=0\Rightarrow A+Bx.
+\end{equation}
+最后一种对应局部 $E=V$，不能硬套 $k\ne0$ 的结果。
+
+\chapter{Anfänge der Quantenmechanik}
+\src{Kapitel 1，Folie 1--34；Skript Kap.\,1，S.\,13--26；Serie 1}
+
+\section{为什么需要 Quantenmechanik？}
+经典模型在微观尺度上出现定性错误：带电 Elektron 在核外做 Kreisbewegung 时持续加速，应辐射并坠入核内；Gleichverteilungssatz 无法解释 Festkörper 的低温 Wärmekapazität；经典 Hohlraumstrahlung 在高频发散；Photoeffekt 存在与强度无关的阈值；原子出现离散 Spektrallinien。
+
+这与 Materialwissenschaft 直接相关：原子稳定性、chemische Bindung、optische Eigenschaften、elektrische Leitfähigkeit 和 Wärmekapazität 都取决于微观状态。Kapitel 1 的目标是解释为什么要改变理论描述，而不只是记历史人物和年份。
+
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}P{30mm}YY@{}}
+\toprule
+实验或现象 & 经典困难 & 需要的新认识\\\midrule
+Hohlraum\-strahlung & 高频 Energie 发散 & Energieaustausch 的 Quantelung\\
+Photoeffekt & 强光仍可能没有 Elektron 逸出 & 单个 Photon 的 Energie 为 $hf$\\
+Materiebeugung & 粒子轨迹无法给出 Interferenz & Materiewelle，$p=\hbar k$\\
+Spektrallinien & 连续 Kreisbahnen 无法自然给离散线 & 离散 Energie 与 Übergang\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Hohlraumstrahlung 与 Plancksches Strahlungsgesetz}
+\subsection{Modendichte 乘平均 Energie}
+\term{schwarzer Körper}吸收全部入射 Strahlung。其平衡 Strahlungsspektrum 由 Temperatur 决定；真实物体还受 Emissivität 影响。把 Hohlraum 中的场分解成 Moden，有
+\begin{equation}
+ g(f)=\frac{8\pi f^2}{c^3},\qquad
+ u_f(f,T)=g(f)\,\overline E(f,T).
+\end{equation}
+这里 $g$ 是\emph{每单位体积、每单位频率}的 Modendichte。若像 Skript 那样用 $\rho(f)=\dd N/\dd f$ 表示整个 Hohlraum 的 Modenzahl，则 $g=\rho/V$，不要漏掉体积。
+
+经典 Rayleigh-Jeans 使用 $\overline E=k_BT$，得到 $u_f\propto f^2T$。积分 $\int_0^\infty u_f\dd f$ 发散，即 \term{Ultraviolettkatastrophe}。
+
+Planck 假定 Energie 以 $hf$ 的整数倍交换，得到
+\begin{core}{Plancksches Strahlungsgesetz}
+\begin{equation}
+ \bar n=\frac{1}{\ee^{hf/(k_BT)}-1},\qquad
+ \overline E=hf\bar n,\qquad
+ u_f(f,T)=\frac{8\pi hf^3}{c^3}\frac{1}{\ee^{hf/(k_BT)}-1}.
+\end{equation}
+$\bar n$ 是 mittlere Besetzungszahl，不是只能处于 $[0,1]$ 的单一事件概率。$u_f\dd f$ 才是该 Frequenzintervall 中的 Energiedichte。
+\end{core}
+
+\subsection{用 Grenzfälle 理解公式}
+令 $x=hf/(k_BT)$。当 $x\ll1$，$\ee^x-1\simeq x$，故 $\overline E\simeq k_BT$，恢复 Rayleigh-Jeans。反之 $x\gg1$ 时，$\overline E\simeq hf\ee^{-hf/(k_BT)}$，高频贡献受到指数抑制，对应 Wiensche Näherung。
+
+对全频率积分得到总 Energiedichte $u\propto T^4$。相应的 \term{Stefan-Boltzmann-Gesetz} 为
+\begin{equation}
+ P=\varepsilon\sigma A T^4,\qquad
+ \sigma\simeq5.67\times10^{-8}\,\mathrm{W\,m^{-2}\,K^{-4}}.
+\end{equation}
+这是发射 Leistung；考虑 Umgebung 的净辐射交换时，在相应理想条件下用 $T^4-T_{\mathrm{U}}^4$。Pyrometer 依据 Strahlung 推断 Temperatur，使用时须知道相应波段的 Emissivität。
+
+\begin{pitfall}{不要把不同 Spektraldichte 直接替换变量}
+$u_f$ 按频率定义。若改写成 $u_\lambda$，必须满足 $u_\lambda\dd\lambda=u_f|\dd f|$，带上 Jacobian $|\dd f/\dd\lambda|=c/\lambda^2$。频谱峰的位置不能简单用 $f=c/\lambda$ 直接转换。
+\end{pitfall}
+
+\subsection{Spezifische Wärme：定性掌握}
+经典 Dulong-Petit 对 $N$ 个原子给 $C_V=3Nk_B$，每 mol 为 $3R$。当 $k_BT$ 远小于某一 Schwingungsquant $hf$，该 Mode 难以被激发，不能再按经典方式贡献 $k_B$。因此低温 Wärmekapazität 降低，高温逐渐恢复经典结果。Einstein-/Debye-Modell 在这里用于解释方向，不展开后续 Festkörpertheorie 的完整推导。
+\src{Skript S.\,17--22；Kapitel 1，Folie 9--13}
+
+\section{Lichtquanten 与 Photoeffekt}
+\term{Photon}满足 $E_\gamma=hf=hc/\lambda$、$p_\gamma=h/\lambda=E_\gamma/c$。Photoeffekt 中，单个 Photon 把 Energie 传给 Elektron；只有克服 Austrittsarbeit $W_A$ 后才能逸出。
+\begin{core}{Photoeffekt 的计算链}
+\begin{equation}
+ E_{\mathrm{kin,max}}=hf-W_A=eU_g,\qquad
+ f_g=\frac{W_A}{h},\qquad \lambda_g=\frac{hc}{W_A}.
+\end{equation}
+$U_g$ 表示 Gegenspannung 的大小。只有 $hf\ge W_A$ 才达到阈值；$hf>W_A$ 时有正的最大 kinetische Energie。较高强度在固定频率且高于阈值时主要增加 Photonenzahl 与 Photostrom，不增加每个 Photon 的 Energie。
+\end{core}
+已知 Intensität $\mathcal I$ 与照射面积 $A$ 时，先算 Leistung，再算数率：
+\begin{equation}
+ P=\mathcal I A,\qquad \dot N_\gamma=\frac{P}{hf},\qquad
+ I_e=e\eta\dot N_\gamma.
+\end{equation}
+$\eta$ 是有效的 Quantenausbeute。Serie 1 假设完全吸收且每个足够高能的 Photon 产生一个逸出 Elektron，即 $\eta=1$；这不是所有真实材料的通用值。
+
+\begin{examplebox}{Serie 1，Aufg.\,2：先判阈值，再算 Photostrom}
+铝电极 $r=1\,\mathrm{cm}$，$W_A=4.1\ev$，$\mathcal I=1\,\mathrm{W\,m^{-2}}$，$\lambda=250\,\mathrm{nm}$。
+\begin{align*}
+ E_\gamma&=1240/250\ev\simeq4.96\ev>W_A,\\
+ P&=\mathcal I\pi r^2=3.14\times10^{-4}\,\mathrm W,\\
+ \dot N_e&\simeq3.95\times10^{14}\,\mathrm{s^{-1}},\qquad
+ I_e\simeq63\,\mathrm{\mu A}.
+\end{align*}
+源解答约为 $64\,\mathrm{\mu A}$，这里的差别来自舍入。若波长变为 $500\,\mathrm{nm}$ 且强度加倍，$E_\gamma=2.48\ev<W_A$，理想单 Photon 模型给 $I_e=0$。阈值波长约 $302\,\mathrm{nm}$。
+
+拓展小题：完全吸收时辐射作用力 $F=P/c\simeq1.05\,\mathrm{pN}$；Strahlungsdruck 为 $p_{\mathrm{rad}}=F/A=\mathcal I/c$。力与压强须区分。
+\end{examplebox}
+
+\section{Materiewellen 与 de-Broglie-Relation}
+\begin{equation}
+ \bm p=\hbar\bm k,\qquad \lambda=\frac hp,
+ \qquad E_{\mathrm{kin}}=\frac{p^2}{2m}\quad(v\ll c).
+\end{equation}
+从静止经 Beschleunigungsspannung $U$ 加速的粒子有 $E_{\mathrm{kin}}=|q|U$，因此
+\begin{equation}
+ \lambda=\frac{h}{\sqrt{2m|q|U}},\qquad
+ \lambda_e[\mathrm{nm}]\simeq\frac{1.227}{\sqrt{U[\mathrm V]}}.
+\end{equation}
+同一 kinetische Energie 下 $\lambda\propto m^{-1/2}$，同一 Geschwindigkeit 下 $\lambda\propto m^{-1}$。这两种比较不能混为一谈。电子的非相对论估算不应直接外推到很高加速电压。
+
+\begin{examplebox}{Serie 1，Aufg.\,1：同 Energie 与同 Wellenlänge}
+$U_e=3\,\mathrm V$ 时，$\lambda_e\simeq0.708\,\mathrm{nm}$。同为 $3\ev$ 的 Proton 有
+\[
+ \lambda_p=\lambda_e\sqrt{m_e/m_p}\simeq16.5\,\mathrm{pm}.
+\]
+若要 Elektron 也具有此 $\lambda_p$，同一 $p$ 要求 $m_eE_e=m_pE_p$，故 $U_e\simeq1836\times3\,\mathrm V=5.51\,\mathrm{kV}$。
+
+同为 $3\ev$ 的 Photon 却有 $\lambda_\gamma\simeq413\,\mathrm{nm}$。原因是 Photon 满足 $E=pc$，非相对论 Materie 满足 $E_{\mathrm{kin}}=p^2/(2m)$。Tennisball（$58\,\mathrm g$、$30\,\mathrm{m/s}$）的 $\lambda\simeq3.81\times10^{-34}\,\mathrm m$，干涉尺度极难分辨。
+\end{examplebox}
+
+\section{Bohrsches Atommodell 与 Spektrallinien}
+这个模型是历史过渡：用经典 Coulomb-Kreisbahn 加上额外 Quantisierungsbedingung，能够给出 wasserstoffartige Einelektronensysteme 的 Energie，但不是后续 Wellenmechanik 中的真实轨道图像。
+\begin{align}
+ 2\pi r_n&=n\lambda \quad\Longrightarrow\quad mvr_n=n\hbar,\\
+ \frac{mv^2}{r_n}&=\frac{Ze^2}{4\pi\varepsilon_0r_n^2},\\
+ r_n&=\frac{n^2}{Z}a_B,\qquad
+ E_n=-\frac{Z^2}{n^2}\mathrm{Ry},\\
+ a_B&\simeq0.0529\,\mathrm{nm},\qquad\mathrm{Ry}\simeq13.6\ev.
+\end{align}
+以上按 Skript 使用 Elektronenmasse，忽略核运动的修正。把 Elektron 放到无穷远处的 Energie 定为零，所以 gebundene Zustände 的 Energie 为负。
+
+Emission 从 $m>n$ 跃迁到 $n$：
+\begin{equation}
+ hf=E_m-E_n=Z^2\mathrm{Ry}\left(\frac1{n^2}-\frac1{m^2}\right).
+\end{equation}
+Lyman-Serie 终态 $n=1$，Balmer-Serie $n=2$，Paschen-Serie $n=3$。Absorption 取同样的正 Energieunterschied，但跃迁方向相反。
+
+\begin{examplebox}{一个 Spektrallinie 的估算}
+对 Wasserstoff 的 $3\to2$，$\Delta E=13.6(1/4-1/9)\ev\simeq1.89\ev$，故 $\lambda\simeq656\,\mathrm{nm}$。用 $E_3$ 或 $E_2$ 的绝对值代替差值会给错结果。
+\end{examplebox}
+模型不能可靠描述 Mehrelektronenatome，也不能自行解释为什么允许的状态不会持续辐射。后续用 stationäre Zustände 取代 Kreisbahnen。
+
+\section{本章应能解释的逻辑}
+Hohlraumstrahlung 要求 Energiequantelung；Photoeffekt 直接关联单 Photon 的 Energie；Materiebeugung 表明 Materie 具有 Wellennatur；Bohr 用 stehende Welle 的条件得到离散 Energie，却缺少统一的演化方程。下一章的任务就是建立这套描述。
+
+\chapter{Wellenmechanik 与 Schrödinger-Gleichung}
+\src{Kapitel 2，Folie 1--41；Skript Kap.\,2，S.\,28--53；Serie 2}
+
+\section{Doppelspalt：相加的是 Amplituden}
+两个不可区分的相干路径对应 $\Psi=\Psi_1+\Psi_2$，所以
+\begin{equation}
+ |\Psi|^2=|\Psi_1|^2+|\Psi_2|^2+
+ 2\operatorname{Re}(\Psi_1^*\Psi_2).
+\end{equation}
+最后一项是 Interferenzterm。若两路振幅相等且 Phase 差为 $\Delta\varphi=k\Delta s$，
+\begin{equation}
+ |\Psi|^2\propto4|A|^2\cos^2\!\frac{\Delta\varphi}{2}.
+\end{equation}
+小角度、远场近似下，Spaltabstand 为 $d$、Schirmabstand 为 $D$，屏上坐标为 $x$，则
+\begin{equation}
+ \Delta s\simeq\frac{dx}{D},\qquad
+ x_n=\frac{n\lambda D}{d},\qquad \Delta x_{\mathrm{Streifen}}=\frac{\lambda D}{d}.
+\end{equation}
+Maxima 对应 $\Delta s=n\lambda$，Minima 对应 $\Delta s=(n+1/2)\lambda$。真实有限 Spaltbreite 还产生 Einzelspalt 的 Beugungshülle，上式只表示双缝因子。
+
+即使一次只有一个 Elektron 在装置中，许多次局部 Treffer 仍能积累出 Interferenzmuster。若装置留下可区分的 Weginformation，干涉会消失或减弱。关键在物理上的信息可区分性，而不是是否有人看屏幕。
+
+\begin{pitfall}{Deutung 与计算结果要区分}
+课程采用 Kopenhagener Deutung：不为自由传播中的单个 Quantenobjekt 指定经典轨迹，只预测 Messwahrscheinlichkeiten。这里沿用该解释。不同 Deutungen 的讨论不改变本总结使用的计算规则；不把“没有任何其他解释”当作额外定理。
+\end{pitfall}
+
+\section{Zeitabhängige Schrödinger-Gleichung}
+\subsection{由 Dispersionsrelation 理解其形式}
+对 freies Teilchen，
+\begin{equation}
+ E=\hbar\omega=\frac{\hbar^2k^2}{2m}
+ \quad\Longrightarrow\quad\omega(k)=\frac{\hbar k^2}{2m}.
+\end{equation}
+一阶 Zeitableitung 给 $-\ii\omega$，二阶 Ortsableitung 给 $-k^2$。对 ebene Welle，
+\begin{equation}
+ \ii\hbar\partial_t\Psi=-\frac{\hbar^2}{2m}\partial_x^2\Psi
+\end{equation}
+恰好实现这个关系。这是合理性说明；Schrödinger-Gleichung 本身作为 Postulat 引入。
+
+\begin{core}{基本方程与 Hamilton-Operator}
+\begin{equation}
+ \ii\hbar\frac{\partial\Psi(\bm r,t)}{\partial t}=\op H\Psi(\bm r,t),
+ \qquad\op H=-\frac{\hbar^2}{2m}\nabla^2+V(\bm r,t).
+\end{equation}
+适用于本课程这里讨论的非相对论、无 Spin 的单粒子标量 Potential 模型。$\nabla^2=\partial_x^2+\partial_y^2+\partial_z^2$。
+\end{core}
+
+\term{一阶时间方程。}给定 $\Psi(\bm r,0)$、Hamilton-Operator 和边界条件，即确定后续 $\Psi$。\term{linear 与 homogen。}同一 Hamilton-Operator 下，解的线性组合仍是解，但物理状态还须 Normierung。\term{Zeitumkehr。}对实数且不依赖时间的标量 $V$，若 $\Psi(\bm r,t)$ 是解，则 $\Psi^*(\bm r,-t)$ 也是解。
+
+\subsection{Bornsche Wahrscheinlichkeitsdeutung 与 Normierung}
+\begin{align}
+ \rho(\bm r,t)&=|\Psi(\bm r,t)|^2, &
+ \int_{\mathbb R^3}\rho\dd^3r&=1,\\
+ P(\bm r\in\Omega,t)&=\int_\Omega|\Psi|^2\dd^3r,&
+ P(a\le x\le b,t)&=\int_a^b|\Psi(x,t)|^2\dd x.
+\end{align}
+在 1D 中 $[\Psi]=\mathrm{m^{-1/2}}$，在 3D 中 $[\Psi]=\mathrm{m^{-3/2}}$。$\rho$ 是 Dichte，可以大于 $1$；无量纲的区间概率必须在 $[0,1]$ 内。连续分布在一个数学点的概率为零，实验测到的是有限分辨率内的事件。
+
+\begin{core}{本章五条 Postulate 的课程表述}
+\begin{enumerate}
+\item 时间演化遵守 Schrödinger-Gleichung。
+\item $|\Psi(\bm r,t)|^2$ 给出 Ortswahrscheinlichkeitsdichte，并满足 Normierung。
+\item 在本章的纯态描述中，normierte Wellenfunktion 包含状态的完整信息；仅 $|\Psi|^2$ 不够。
+\item Impulswellenfunktion 的 Betragsquadrat 给出 Impulswahrscheinlichkeitsdichte。
+\item 在 Ortsraum 中，$\op{\bm p}=-\ii\hbar\nabla$，$\op{\bm r}$ 为乘以 $\bm r$。
+\end{enumerate}
+\end{core}
+\src{Skript S.\,35--41}
+
+\section{Operatoren、Erwartungswerte 与 Kommutator}
+\begin{equation}
+ \avg{A}=\int\Psi^*\op A\Psi\dd x,\qquad
+ (\Delta A)^2=\avg{A^2}-\avg A^2.
+\end{equation}
+先让 $\op A$ 作用到右侧 $\Psi$，再乘 $\Psi^*$ 并积分。Erwartungswert 是许多同样制备状态的测量平均值，不保证是单次 Messwert。
+\begin{align}
+ \op x\Psi&=x\Psi,&\op p\Psi&=-\ii\hbar\partial_x\Psi,\\
+ \op p^2\Psi&=-\hbar^2\partial_x^2\Psi,&
+ \op H&=\frac{\op p^2}{2m}+V(x).
+\end{align}
+
+\begin{examplebox}{Serie 2，Aufg.\,1：检验 Eigenfunktion}
+$\Psi=A\ee^{\ii(\bm k\cdot\bm r-\omega t)}$，其中 $\bm k\cdot\bm r=k_xx+k_yy+k_zz$。
+\[
+ \nabla\Psi=\ii\bm k\Psi,\qquad
+ \nabla^2\Psi=-(k_x^2+k_y^2+k_z^2)\Psi.
+\]
+所以 $\op{\bm p}\Psi=\hbar\bm k\Psi$，$\op T\Psi=\hbar^2k^2\Psi/(2m)$。
+
+对 $\sin kx$，$\op p\sin kx=-\ii\hbar k\cos kx$，不是原函数的常数倍；但 $\op p^2\sin kx=\hbar^2k^2\sin kx$。Energie 确定不意味着 Impuls 确定。
+\end{examplebox}
+
+\term{Kommutator}定义为 $[\op A,\op B]=\op A\op B-\op B\op A$。用测试函数 $f(x)$ 检查顺序：
+\begin{align}
+ \op p\op x f&=-\ii\hbar(f+xf'),&
+ \op x\op p f&=-\ii\hbar xf',\\
+ [\op x,\op p]&=\ii\hbar,&[\op p,\op x]&=-\ii\hbar.
+\end{align}
+非零结果来自 Produktregel。同一坐标与其对应 Impuls 不兼容；不同坐标之间、不同 Impulskomponenten 之间的 Kommutator 为零。
+
+\begin{pitfall}{两条常见误用}
+$\avg p$ 不是 $\int(-\ii\hbar\partial_x)|\Psi|^2\dd x$。导数应作用于 $\Psi$，Phase 信息不能提前丢掉。
+
+一般的 $[\op A,\op B]\ne0$ 并不排除个别共同 Eigenfunktion；它不能保证一整套 gemeinsame Eigenbasis。对 $[\op x,\op p]=\ii\hbar$ 这个特殊情况，才不存在共同的、具有确定 $x,p$ 的物理状态。
+\end{pitfall}
+
+\subsection{Fourier-Transformation：Ortsraum 与 Impulsraum}
+用 1D、$p$ 变量的对称约定，
+\begin{align}
+ \widetilde\Psi(p,t)&=\frac1{\sqrt{2\pi\hbar}}
+ \int_{-\infty}^{\infty}\Psi(x,t)\ee^{-\ii px/\hbar}\dd x,\\
+ \Psi(x,t)&=\frac1{\sqrt{2\pi\hbar}}
+ \int_{-\infty}^{\infty}\widetilde\Psi(p,t)\ee^{\ii px/\hbar}\dd p.
+\end{align}
+于是 $\int|\widetilde\Psi|^2\dd p=1$，$|\widetilde\Psi|^2\dd p$ 是 Impulsintervall 的概率。在 Impulsraum 中，$\op p$ 变为乘法，$\op x=\ii\hbar\partial_p$。若改用 $k$ 积分，前因子变为 $1/\sqrt{2\pi}$，并且 $p=\hbar k$，不能把两种 Amplituden 与积分测度混用。
+
+\section{Stationäre Zustände 与时间演化}
+当 $V$ 不依赖时间，设 $\Psi(x,t)=\phi(x)f(t)$，分离后得
+\begin{equation}
+ \frac{\ii\hbar f'(t)}{f(t)}=
+ \frac{-\hbar^2\phi''(x)/(2m)+V(x)\phi(x)}{\phi(x)}=E.
+\end{equation}
+左右仅依赖不同变量，故等于同一个 Separationskonstante。得到
+\begin{core}{Zeitunabhängige Schrödinger-Gleichung}
+\begin{equation}
+ \op H\phi_n=E_n\phi_n,\qquad
+ \Psi_n(x,t)=\phi_n(x)\ee^{-\ii E_nt/\hbar}.
+\end{equation}
+这是 Eigenwertproblem。对单个 Energieeigenzustand，$|\Psi_n(x,t)|^2=|\phi_n(x)|^2$ 不随时间变；对没有显含时间的 Observable，其分布与 Erwartungswert 也不随时间变。
+\end{core}
+stationär 并不表示 $\Psi$ 本身无时间变化，也不表示 kinetische Energie 必为零。
+
+一般初态先展开，再分别加上各自 Zeitfaktor：
+\begin{equation}
+ \Psi(x,0)=\sum_n c_n\phi_n(x)
+ \quad\Longrightarrow\quad
+ \Psi(x,t)=\sum_n c_n\phi_n(x)\ee^{-\ii E_nt/\hbar}.
+\end{equation}
+在 Orthonormalbasis 中 $P(E_n)=|c_n|^2$、$\avg H=\sum_n|c_n|^2E_n$。对两种不同 Energie，
+\begin{align}
+ |\Psi|^2={}&|c_1\phi_1|^2+|c_2\phi_2|^2\\
+ &+2\operatorname{Re}\!\left[c_1^*c_2\phi_1^*\phi_2
+ \ee^{-\ii(E_2-E_1)t/\hbar}\right].\nonumber
+\end{align}
+Interferenzterm 通常随时间变化，其 Kreisfrequenz 为 $|E_2-E_1|/\hbar$，周期 $T=h/|E_2-E_1|$。若不同分量具有同一个 Energie（Entartung），整个 Superposition 仍属于该 Energie，也仍 stationär。
+
+\begin{examplebox}{时间演化的数量级}
+$E_2-E_1=2\ev$，则 $T\simeq2.07\,\mathrm{fs}$；同 Energie 的 Photon 对应 $\lambda=620\,\mathrm{nm}$。这是频率与 Energie 的关系，不能据此认定封闭系统自动发射 Photon。
+\end{examplebox}
+
+\section{Freie Wellenpakete、Dispersion 与 Unbestimmtheit}
+\subsection{为什么需要 Wellenpaket？}
+单个 ebene Welle 的 $|\Psi|^2=|A|^2$ 在无穷空间不衰减，不能用通常的积分 Normierung 为一个局域粒子。它仍可作为 Streuzustand 的理想化分量。连续叠加得到
+\begin{equation}
+ \Psi(x,t)=\frac1{\sqrt{2\pi}}\int c(k)
+ \ee^{\ii[kx-\omega(k)t]}\dd k.
+\end{equation}
+在满足适当条件下 $\int|c(k)|^2\dd k=1$。$c(k)$ 集中在 $k_0$ 附近时，包络中心的 Gruppengeschwindigkeit 为
+\begin{equation}
+ v_g=\left.\frac{\dd\omega}{\dd k}\right|_{k_0}
+ =\frac{\hbar k_0}{m}=\frac{p_0}{m},\qquad
+ v_{\mathrm{ph}}=\frac{\omega(k_0)}{k_0}=\frac{p_0}{2m}.
+\end{equation}
+此处 $V=0$。$v_g$ 与经典 Teilchengeschwindigkeit 对应。给 Potential 加常数会改变绝对 Phase 与 $v_{\mathrm{ph}}$，却不改变运动的 $v_g$，所以不能用 $v_{\mathrm{ph}}$ 追踪粒子。
+
+\subsection{Gaußsches Wellenpaket：统一使用\texorpdfstring{$\sigma$}{sigma}}
+先定义 $\sigma=\Delta x(0)$，避免材料中的 $a$ 具有两种含义：
+\begin{equation}
+ \Psi(x,0)=\frac{1}{(2\pi\sigma^2)^{1/4}}
+ \exp\!\left[-\frac{(x-x_0)^2}{4\sigma^2}+\ii k_0x\right].
+\end{equation}
+于是 $\avg x=x_0$、$\avg p=\hbar k_0$，并且
+\begin{equation}
+ \Delta x(0)=\sigma,\qquad \Delta k=\frac1{2\sigma},\qquad
+ \Delta p=\frac{\hbar}{2\sigma}.
+\end{equation}
+对这个初始没有额外二次 Phase 的自由 Gauß-Paket，
+\begin{align}
+ |\Psi(x,t)|^2&=\frac1{\sqrt{2\pi}\sigma(t)}
+ \exp\!\left[-\frac{(x-x_0-v_gt)^2}{2\sigma(t)^2}\right],\\
+ \sigma(t)&=\sigma\sqrt{1+\left(\frac{\hbar t}{2m\sigma^2}\right)^2}.
+\end{align}
+包络中心匀速运动，Ortsverteilung 展宽；自由演化的 Impulsverteilung 保持不变。原因是 $\omega\propto k^2$ 的 Dispersion 使分量的相对 Phase 改变。理想 1D、单向传播且 $\omega=ck$ 的波包不发生这种展宽。
+
+\begin{pitfall}{Skript 的 $a$ 与 Serie 2 的 $a$ 不相同}
+Skript S.\,47 的表达中 $a=\Delta x(0)$。Serie 2，Aufg.\,2 使用
+$\psi=N\exp[-x^2/(2a^2)]$，对应 $|\psi|^2\propto\exp[-x^2/a^2]$，故 $\Delta x=a/\sqrt2$。将 $a$ 原样代入另一份材料的宽度公式会错一个 $\sqrt2$。
+\end{pitfall}
+
+\begin{examplebox}{Serie 2，Aufg.\,2：从头算 Gauß-Paket}
+对 $\psi(x)=N\ee^{-x^2/(2a^2)}$，
+\begin{align*}
+ |N|^2a\sqrt\pi&=1\quad\Rightarrow\quad N=(\pi a^2)^{-1/4},\\
+ \avg x&=0,\quad\avg{x^2}=a^2/2,\quad\avg p=0,\\
+ \psi'&=-\frac{x}{a^2}\psi,\qquad
+ \psi''=\left(\frac{x^2}{a^4}-\frac1{a^2}\right)\psi,\\
+ \avg{p^2}&=-\hbar^2\int\psi^*\psi''\dd x=\frac{\hbar^2}{2a^2},\\
+ \Delta x&=\frac a{\sqrt2},\qquad\Delta p=\frac{\hbar}{\sqrt2a},\qquad
+ \Delta x\Delta p=\frac\hbar2.
+\end{align*}
+解题顺序：Normierung；利用 Symmetrie 求一阶矩；求二阶矩；最后做 Standardabweichung。不要用 $\avg p=0$ 代替 $\avg{p^2}$。
+\end{examplebox}
+
+\subsection{Heisenbergsche Unbestimmtheitsrelation}
+\begin{core}{应当使用的定义与不等式}
+\begin{equation}
+ \Delta x=\sqrt{\avg{x^2}-\avg x^2},\qquad
+ \Delta p=\sqrt{\avg{p^2}-\avg p^2},\qquad
+ \Delta x\Delta p\ge\frac\hbar2.
+\end{equation}
+这是同样制备的状态中 Messwerte 的散布限制，并非单纯由仪器不够精确导致。对这里的最小不确定度 Gauß-Paket，初始取等号；自由展宽后 $\Delta p$ 不变而 $\Delta x$ 增长。
+\end{core}
+更一般、在有关期望值与方差均存在的条件下，
+\begin{equation}
+ \Delta A\Delta B\ge\frac12\left|\avg{[\op A,\op B]}\right|.
+\end{equation}
+右侧是 Kommutator 的\emph{Erwartungswert}的绝对值，不是直接对 Operator 取绝对值。
+
+\begin{examplebox}{定位一个 Elektron 的代价（Serie 2，Aufg.\,2 vii）}
+若 $\Delta x=1\,\mathrm{nm}$ 且取最小不确定度，
+\[
+ \Delta p=5.27\times10^{-26}\,\mathrm{kg\,m/s},\qquad
+ \Delta v=\frac{\Delta p}{m_e}\simeq5.79\times10^4\,\mathrm{m/s}.
+\]
+若 $\avg p=0$，则 $\avg{E_{\mathrm{kin}}}=(\Delta p)^2/(2m_e)\simeq9.52\,\mathrm{meV}$，约为 300 K 下 $k_BT$ 的 $0.37$ 倍。这是该自由 Gauß-Paket 的动能，不是任意 Quantentopf 的精确 Grundzustandsenergie。
+\end{examplebox}
+
+特征时间 $\tau=2m\sigma^2/\hbar$ 对应宽度增为 $\sqrt2\sigma$；真正加倍需要 $t_{\times2}=\sqrt3\tau$。对 $\sigma=1\,\mathrm{nm}$ 的 Elektron，$\tau\simeq17.3\,\mathrm{fs}$，$t_{\times2}\simeq29.9\,\mathrm{fs}$。
+
+\subsection{Ehrenfest-Theorem 与经典极限（补充理解）}
+\begin{equation}
+ \frac{\dd\avg x}{\dd t}=\frac{\avg p}{m},\qquad
+ \frac{\dd\avg p}{\dd t}=-\avg{V'(x)}.
+\end{equation}
+只有当 Kraft 在波包范围内变化很小，才可用 $\avg{V'(x)}\simeq V'(\avg x)$，令平均运动近似经典轨迹。这描述 Erwartungswerte；不能用它预测每个 Elektron 的 Treffer。Stufe 附近 Potential 急剧变化，不能作此近似。
+\src{Skript S.\,49--51}
+
+\chapter{Einfache Potentiale}
+\src{Kapitel 3，Folie 1--88；Skript Kap.\,3，S.\,54--93；Serie 3--4}
+
+\section{通用解法：先分区，再接合}
+从 zeitunabhängige Schrödinger-Gleichung 出发：
+\begin{equation}
+ \psi''(x)=\frac{2m}{\hbar^2}[V(x)-E]\psi(x).
+\end{equation}
+对于分段常数 $V_j$，应看每个 Gebiet 的 $E-V_j$，而不是只看 Gesamtenergie 的正负。
+
+\begin{core}{分区解题的固定步骤}
+\begin{enumerate}
+\item 画出 $V(x)$，标 Energie 的零点、$E$、每个界面及 Gebiet。
+\item $E>V_j$ 时写 $A_j\ee^{\ii k_jx}+B_j\ee^{-\ii k_jx}$，其中 $k_j=\sqrt{2m(E-V_j)}/\hbar$。
+\item $E<V_j$ 时写 $C_j\ee^{\kappa_jx}+D_j\ee^{-\kappa_jx}$，其中 $\kappa_j=\sqrt{2m(V_j-E)}/\hbar$。$E=V_j$ 时写 $A_j+B_jx$。
+\item 删去无穷远处指数发散的项。Streuung 从左入射时，最右侧不保留向左的入射波；有限 Gebiet 内的增长指数通常必须保留。
+\item 在每个有限 Sprung 处令 $\psi$ 与 $\psi'$ 连续。无限高壁使用 $\psi=0$，不额外要求 $\psi'$ 连续。
+\item gebundener Zustand：求允许 Energie，再 Normierung。Streuzustand：求振幅比，再由 Strom 得到 $R,T$。
+\end{enumerate}
+\end{core}
+
+\term{Anschlussbedingungen 的来源。}对有限 Sprung 周围积分：
+\begin{equation}
+ \psi'(x_0+\epsilon)-\psi'(x_0-\epsilon)
+ =\frac{2m}{\hbar^2}\int_{x_0-\epsilon}^{x_0+\epsilon}(V-E)\psi\dd x.
+\end{equation}
+若 $V$ 有限、$\psi$ 正常，右侧在 $\epsilon\to0$ 时消失，故 $\psi'$ 连续，同时 $\psi$ 也连续。以下界面计算假定相同、恒定的 Masse。有效 Masse 在界面变化时，需要另行建立适当的 Hamilton-Operator 与连接条件。
+
+\term{拓展：}$V(x)=\alpha\delta(x-x_0)$ 时，$\psi$ 连续，但 $\psi'(x_0^+)-\psi'(x_0^-)=2m\alpha\psi(x_0)/\hbar^2$。本总结的四个主要模型均不使用这种 Sprung。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+\begin{scope}
+\draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
+\draw[thick,ink] (0.5,1.7)--(0.5,0.12)--(4.4,0.12)--(4.4,1.7);
+\node at (2.45,2.05){unendlich tiefer Topf};
+\node[below] at (0.5,0){$0$};\node[below] at (4.4,0){$L$};
+\node[left] at (0.5,1.55){$\infty$};\node[right] at (4.4,1.55){$\infty$};
+\end{scope}
+\begin{scope}[xshift=7cm]
+\draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
+\draw[thick,ink] (0,0.12)--(2.3,0.12)--(2.3,1.45)--(5,1.45);
+\node at (2.45,2.05){Potentialstufe};
+\node[below] at (2.3,0){$0$};\node[right] at (5,1.45){$V_0$};
+\end{scope}
+\begin{scope}[yshift=-3.5cm]
+\draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
+\draw[thick,ink] (0,0.12)--(1.2,0.12)--(1.2,1.45)--(3.6,1.45)--(3.6,0.12)--(5,0.12);
+\node at (2.45,2.05){Potentialwall};
+\node[below] at (1.2,0){$0$};\node[below] at (3.6,0){$L$};
+\node[above] at (2.4,1.45){$V_0$};
+\end{scope}
+\begin{scope}[xshift=7cm,yshift=-3.5cm]
+\draw[->,gray] (-0.2,1.45)--(5.3,1.45) node[right]{$x$};
+\draw[thick,ink] (0,1.45)--(1.2,1.45)--(1.2,0.12)--(3.6,0.12)--(3.6,1.45)--(5,1.45);
+\node at (2.45,2.05){endlich tiefer Topf};
+\node[above] at (1.2,1.45){$-a$};\node[above] at (3.6,1.45){$a$};
+\node[below] at (2.4,0.12){$-V_0$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{center}\small 四种模型的 Energie 零点按后文定义；示意图不按同一比例绘制。\end{center}
+
+\section{Unendlich tiefer Potentialtopf}
+\src{Kapitel 3，Folie 6--27；Skript S.\,55--64；Serie 3，Aufg.\,1}
+\subsection{从 Randbedingungen 得到 Quantisierung}
+\begin{equation}
+ V(x)=\begin{cases}0,&0<x<L,\\\infty,&\text{sonst.}\end{cases}
+\end{equation}
+壁外 $\psi=0$；壁内 $\psi''=-k^2\psi$，一般解为 $A\sin kx+B\cos kx$。$\psi(0)=0$ 给 $B=0$，$\psi(L)=0$ 给 $\sin kL=0$，因此
+\begin{equation}
+ k_n=\frac{n\pi}{L},\qquad\lambda_n=\frac{2L}{n},\qquad n=1,2,3,\ldots
+\end{equation}
+由 $\int_0^L\sin^2(n\pi x/L)\dd x=L/2$ 完成 Normierung：
+\begin{core}{1D Potentialtopf 的核心结果}
+\begin{equation}
+ \psi_n(x)=\sqrt{\frac2L}\sin\!\frac{n\pi x}{L},\qquad
+ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}=\frac{h^2n^2}{8mL^2}=n^2E_1.
+\end{equation}
+空间式仅在 $0<x<L$ 使用，外部取零。完整状态再乘 $\ee^{-\ii E_nt/\hbar}$。$n=0$ 只给出零函数，不能 Normierung；$-n$ 与 $n$ 相差整体符号，不产生新状态。
+\end{core}
+
+内部 Knoten 数为 $n-1$，位置 $x=jL/n$，$j=1,\ldots,n-1$。对 $n=2$，中心是 Knoten，Dichte 的两个 Maxima 位于 $L/4$ 与 $3L/4$。
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.47\textwidth,height=51mm,xmin=0,xmax=1,ymin=-1.15,ymax=1.15,
+ xlabel={$x/L$},ylabel={$\psi_n\sqrt{L/2}$},title={Wellenfunktion},
+ tick label style={font=\small},label style={font=\small},title style={font=\small},
+ legend style={font=\scriptsize,at={(0.5,-.35)},anchor=north,legend columns=3,column sep=3pt}]
+\addplot[ink,thick,domain=0:1,samples=150]{sin(deg(pi*x))};\addlegendentry{$n=1$}
+\addplot[accent,dashed,thick,domain=0:1,samples=150]{sin(deg(2*pi*x))};\addlegendentry{$n=2$}
+\addplot[warm,dotted,thick,domain=0:1,samples=150]{sin(deg(3*pi*x))};\addlegendentry{$n=3$}
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[width=.47\textwidth,height=51mm,xmin=0,xmax=1,ymin=0,ymax=2.2,
+ xlabel={$x/L$},ylabel={$L|\psi_n|^2$},title={Wahrscheinlichkeitsdichte},
+ tick label style={font=\small},label style={font=\small},title style={font=\small},
+ legend style={font=\scriptsize,at={(0.5,-.35)},anchor=north,legend columns=3,column sep=3pt}]
+\addplot[ink,thick,domain=0:1,samples=150]{2*sin(deg(pi*x))^2};\addlegendentry{$n=1$}
+\addplot[accent,dashed,thick,domain=0:1,samples=150]{2*sin(deg(2*pi*x))^2};\addlegendentry{$n=2$}
+\addplot[warm,dotted,thick,domain=0:1,samples=150]{2*sin(deg(3*pi*x))^2};\addlegendentry{$n=3$}
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{9mm}
+图中的坐标已无量纲化。$\psi$ 有正负，$|\psi|^2$ 非负；不同 $n$ 的状态都必须单独满足总概率为一。
+
+\subsection{Nullpunktsenergie 与 Skalierung}
+$E_1>0=V_{\min}$ 称为 Nullpunktsenergie。$\avg p=0$ 只说明平均 Impuls 消失，不能推出 $\avg{p^2}=0$。受限的 Ortsverteilung 意味着有限 $\Delta p$，因此需要 kinetische Energie。
+\begin{equation}
+ E_n\propto\frac{n^2}{mL^2},\qquad
+ E_{n+1}-E_n=(2n+1)E_1.
+\end{equation}
+固定 $n$，$L$ 加倍使 Energie 与 Energieabstand 都变成原来的 $1/4$；Masse 增大使它们按 $1/m$ 降低。固定 $L$，绝对 Energieabstand 随 $n$ 增大而增大，但相对间隔
+\begin{equation}
+ \frac{E_{n+1}-E_n}{E_n}=\frac{2n+1}{n^2}\simeq\frac2n
+\end{equation}
+逐渐变小。“大 Quantenzahl 时趋于经典”不能解释成固定 $L$ 下绝对间隔趋于零。
+
+用 $\Delta x\le L/2$ 与 $\Delta x\Delta p\ge\hbar/2$ 可估算 $E_{\mathrm{kin}}\ge\hbar^2/(2mL^2)$，得到正确 Skalierung，但没有精确解中的 $\pi^2$ 因子。
+
+\subsection{Erwartungswerte 与 Unbestimmtheit：Serie 3 的主线}
+对任意 $n\ge1$，
+\begin{align}
+ \avg x&=\frac L2,&
+ \avg{x^2}&=L^2\left(\frac13-\frac1{2n^2\pi^2}\right),\\
+ \Delta x&=L\sqrt{\frac1{12}-\frac1{2n^2\pi^2}},&
+ \avg p&=0,\\
+ \avg{p^2}&=2mE_n=\frac{n^2\pi^2\hbar^2}{L^2},&
+ \Delta p&=\frac{n\pi\hbar}{L},\\
+ \Delta x\Delta p&=\hbar\sqrt{\frac{n^2\pi^2}{12}-\frac12}.&&
+\end{align}
+计算 $\avg{x^2}$ 时应给 Serie 3 提供的积分乘上 Normierungsfaktor $2/L$。$\avg p=0$ 可由
+\begin{equation}
+ -\ii\hbar\int_0^L\psi_n\psi_n'\dd x
+ =-\frac{\ii\hbar}{2}[\psi_n^2]_0^L=0
+\end{equation}
+得到。对 $\avg{p^2}$ 直接用 Eigenwertgleichung，比重复求二阶导更简洁。
+
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$n$ & $\Delta x/L$ & $\Delta x\Delta p/\hbar$ & 判断\\\midrule
+1 & 0.181 & 0.568 & 大于 $1/2$，接近下界\\
+2 & 0.266 & 1.670 & 大于 $1/2$\\
+3 & 0.279 & 2.627 & 大于 $1/2$\\\bottomrule
+\end{tabular}
+\end{center}
+Grundzustand 的积不是恰好 $\hbar/2$，因为它不是最小不确定度 Gauß-Paket。由于 $\psi_n$ 的空间部分为实数，各 Energieeigenzustand 的净 $j=0$，但 $E_n>0$。这两件事相容。
+
+\subsection{Korrespondenzprinzip}
+经典粒子匀速往返时的 Dichte 为 $1/L$。当 $n$ 很大且测量的 Ortsauflösung 无法分辨快速振荡，$\sin^2$ 的局部平均为 $1/2$，于是 $|\psi_n|^2$ 的粗粒化平均趋于 $1/L$；并非函数逐点变成常数。
+
+相应地，$\Delta x\to L/\sqrt{12}\simeq0.289L$，与 Gleichverteilung 的结果一致。
+
+\begin{examplebox}{Serie 3 的 Energieskalen}
+对 Elektron、$L=1\,\mathrm{nm}$：
+\[
+ E_1=0.376\ev,\quad E_2-E_1=1.128\ev,\quad
+ \lambda_{1\to2}\simeq1100\,\mathrm{nm}\quad\text{（nahes Infrarot）}.
+\]
+若要求 $\lambda=550\,\mathrm{nm}$，由 $hc/\lambda=3h^2/(8m_eL^2)$ 得 $L\simeq0.707\,\mathrm{nm}$。因此不能把 $1\,\mathrm{nm}$ 的这个具体跃迁写成可见光。
+
+对 $1\,\mathrm{\mu g}=10^{-9}\,\mathrm{kg}$ 的 Staubkorn，$L=1\,\mathrm{cm}$、$v=1\,\mathrm{mm/s}$：
+\[
+ E_1\simeq5.49\times10^{-55}\,\mathrm J,\quad
+ E_{\mathrm{kin}}=5.00\times10^{-16}\,\mathrm J,\quad
+ n\simeq3.02\times10^{19}.
+\]
+相对 Energieabstand 约 $6.6\times10^{-20}$，宏观尺度上看起来连续。
+\end{examplebox}
+
+\subsection{3D Kastenpotential 与 Entartung}
+长方体内 $V=0$，外部 $V=\infty$。Produktansatz 使三个方向分离：
+\begin{align}
+ \psi_{n_xn_yn_z}(x,y,z)&=\sqrt{\frac8{L_xL_yL_z}}
+ \sin\frac{n_x\pi x}{L_x}\sin\frac{n_y\pi y}{L_y}\sin\frac{n_z\pi z}{L_z},\\
+ E_{n_xn_yn_z}&=\frac{\pi^2\hbar^2}{2m}
+ \left(\frac{n_x^2}{L_x^2}+\frac{n_y^2}{L_y^2}+\frac{n_z^2}{L_z^2}\right).
+\end{align}
+全部 $n_i\ge1$。若 $L_x=L_y=L_z=L$，Energie 只与平方和有关。例如 $(2,2,1)$、$(2,1,2)$、$(1,2,2)$ 均有 $E=9E_1$，因此此 Energie 是 dreifach entartet。任意归一化的线性组合仍有同一 Energie，但可以具有不同 Ortsverteilung。
+
+\subsection{Farbstoffe 与 Quantenpunkte}
+\term{Farbstoffe。}对离域 $\pi$-Elektronen 的简单 Kastenmodell，假设偶数 $N$ 个 Elektronen、每个 Niveau 放两个（Pauli-Prinzip 的提前应用），HOMO 有 $n=N/2$，LUMO 有 $n=N/2+1$，所以
+\begin{equation}
+ \Delta E=E_{N/2+1}-E_{N/2}=\frac{h^2}{8mL^2}(N+1),\qquad
+ \lambda=\frac{8mcL^2}{h(N+1)}.
+\end{equation}
+延长共轭链时 $N$ 也变化，不能仅说 $\Delta E\propto L^{-2}$。课程模型中 $L$ 与链长、$N$ 大致成正比，整体趋势仍是链更长、吸收向长波移动。这个模型与“一个 Elektron 的 $1\to2$ 跃迁”要分开。
+
+\term{Quantenpunkte。}尺寸越小，受限产生的 Energie 越大，通常 Emission 向短波移动。课件给出球形近似
+\begin{equation}
+ E_\gamma(R)\simeq E_g+
+ \frac{\pi^2\hbar^2}{2R^2}\left(\frac1{m_e^*}+\frac1{m_h^*}\right)
+ -\frac{1.8e^2}{4\pi\varepsilon_0\varepsilon_rR}.
+\end{equation}
+三项分别是 Bandlücke、电子与 Loch 的受限贡献、吸引的 Coulomb-Korrektur。这里只要求理解 $1/R^2$ 与 $-1/R$ 的竞争；$m^*$ 与完整 Bandstruktur 属后续内容。不能把单一 1D Niveauabstand 当作真实 Halbleiter 的完整发光 Energie。
+
+\section{Wahrscheinlichkeitsstrom 与守恒}
+\src{Kapitel 3，Folie 40--42；Skript S.\,69--71；Serie 4，Aufg.\,1 i--iv}
+\begin{core}{Dichte 与 Strom 是不同量}
+\begin{equation}
+ \rho=|\Psi|^2,\qquad
+ j=\frac{\hbar}{2m\ii}(\Psi^*\partial_x\Psi-\Psi\partial_x\Psi^*)
+ =\frac{\hbar}{m}\operatorname{Im}(\Psi^*\partial_x\Psi).
+\end{equation}
+对实数 Potential，Schrödinger-Gleichung 给出 Kontinuitätsgleichung：
+\begin{equation}
+ \partial_t\rho+\partial_xj=0.
+\end{equation}
+在 1D 的单粒子 Normierung 下 $[\rho]=\mathrm{m^{-1}}$、$[j]=\mathrm{s^{-1}}$；在 3D 中 $[\rho]=\mathrm{m^{-3}}$、$[\bm j]=\mathrm{m^{-2}s^{-1}}$。对束流解释，要乘相应粒子数密度的尺度。
+\end{core}
+
+\subsection{几类必须会算的\texorpdfstring{$j$}{j}}
+\begin{align}
+ \psi=A\ee^{\ii kx}&\quad\Rightarrow\quad j=\frac{\hbar k}{m}|A|^2,\\
+ \psi=A\ee^{\ii kx}+B\ee^{-\ii kx}&\quad\Rightarrow\quad
+ j=\frac{\hbar k}{m}(|A|^2-|B|^2),\\
+ \psi=\ee^{\ii\alpha}f(x),\quad f\in\mathbb R
+ &\quad\Rightarrow\quad j=0.
+\end{align}
+对第二式，令 $z=A^*B\ee^{-2\ii kx}$，有
+\begin{equation}
+ \psi^*\psi'=\ii k\left(|A|^2-|B|^2+z^*-z\right).
+\end{equation}
+$z^*-z$ 是纯虚数，再乘 $\ii$ 后是实数，故混合项不贡献 $\operatorname{Im}(\psi^*\psi')$。这解释了为什么 Dichte 可以随位置干涉，而净 Strom 保持常数。
+
+\begin{examplebox}{Serie 4 的拓展：指数解也能共同携带 Strom}
+若 $\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$，则
+\begin{equation}
+ j=\frac{2\hbar\kappa}{m}\operatorname{Im}(C^*D).
+\end{equation}
+单独衰减项（$D=0$）没有 Strom；两项都有且 relative Phase 满足 $\sin(\arg D-\arg C)\ne0$ 时，可有非零 Strom。仅说“Phase 不同”不够，相差 $\pi$ 时也仍为零。这个结果是理解有限 Barriere 内 Tunnelstrom 的关键。
+\end{examplebox}
+
+\subsection{Reflexionskoeffizient 与 Transmissionskoeffizient}
+最左侧 $A\ee^{\ii k_1x}+B\ee^{-\ii k_1x}$，最右侧 $F\ee^{\ii k_3x}$，同 Masse 时
+\begin{equation}
+ r=\frac BA,\quad t=\frac FA,\qquad
+ R=\frac{|j_{\mathrm{ref}}|}{j_{\mathrm{ein}}}=|r|^2,\qquad
+ T=\frac{j_{\mathrm{trans}}}{j_{\mathrm{ein}}}
+ =\frac{k_3}{k_1}|t|^2.
+\end{equation}
+对这里的实数、无吸收、stationär 模型，$R+T=1$。反射波的带符号 Strom 为负，定义非负 $R$ 时取其大小。只有 $k_3=k_1$ 时才可直接用 $T=|t|^2$。
+
+\section{Potentialstufe 与 Potentialklippe}
+\src{Kapitel 3，Folie 28--54；Skript S.\,64--75；Serie 4}
+\begin{equation}
+ V(x)=\begin{cases}0,&x<0,\\ V_0,&x\ge0.\end{cases}
+\end{equation}
+先取 $E>0$、从左入射。若 $V_0<0$，称为 Potentialklippe。这个模型适用于界面过渡长度相对 de-Broglie-Wellenlänge 很短的情况。
+
+\subsection{Fall 1：\texorpdfstring{$E>V_0$}{E > V0}，两侧均可传播}
+定义 $k_1=\sqrt{2mE}/\hbar$、$k_2=\sqrt{2m(E-V_0)}/\hbar$，写
+\begin{equation}
+ \psi_1=A\ee^{\ii k_1x}+B\ee^{-\ii k_1x},\qquad
+ \psi_2=C\ee^{\ii k_2x}.
+\end{equation}
+没有从右入射的项。在 $x=0$ 连接：
+\begin{equation}
+ A+B=C,\qquad k_1(A-B)=k_2C.
+\end{equation}
+令 $r=B/A$、$t=C/A$，得到
+\begin{align}
+ r&=\frac{k_1-k_2}{k_1+k_2},&t&=\frac{2k_1}{k_1+k_2},\\
+ R&=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2,&
+ T&=\frac{4k_1k_2}{(k_1+k_2)^2}.
+\end{align}
+直接把分子相加可检验 $R+T=1$。即使 Energie 足够，也有 Quantenreflexion。
+
+\begin{itemize}
+\item $V_0>0$：$k_1>k_2$，$r>0$，Reflexion 的振幅不发生 $\pi$ 跳变。
+\item $V_0<0$：$k_2>k_1$，$r<0$，Reflexion 多出 $\pi$ 的 Phasensprung。下坡仍然可反射。
+\item 对上升 Stufe，$E\gg V_0$ 时 $R\to0,T\to1$；$E\to V_0^+$ 时 $R\to1,T\to0$，即使 $t\to2$。
+\end{itemize}
+最后一点不矛盾：$T=(k_2/k_1)|t|^2$，$k_2\to0$。振幅大不等于 Strom 大。
+
+左侧的 Dichte 为
+\begin{equation}
+ |\psi_1|^2=|A|^2\left(1+|r|^2+2\operatorname{Re}[r\ee^{-2\ii k_1x}]\right),
+\end{equation}
+因入射与反射干涉而振荡；右侧 $|\psi_2|^2=|C|^2$ 为常数。金属表面的 stehende Elektronenwellen 可用此图像理解，实际 2D 几何与 Kohärenz 会影响图样。
+
+\begin{examplebox}{Serie 4，Aufg.\,1 vii--x：Al--Cu Kontakt 的模型}
+$E=11.7\ev$、$V_0=4.7\ev$，所以 Cu 侧 $E_{\mathrm{kin}}=7.0\ev$。用 $k[\mathrm{nm^{-1}}]\simeq5.12\sqrt{E_{\mathrm{kin}}[\mathrm{eV}]}$：
+\begin{align*}
+ k_1&\simeq17.5\,\mathrm{nm^{-1}},&k_2&\simeq13.6\,\mathrm{nm^{-1}},\\
+ v_1&\simeq2.03\times10^6\,\mathrm{m/s},&v_2&\simeq1.57\times10^6\,\mathrm{m/s},\\
+ R&\simeq0.0163,&T&\simeq0.9837.
+\end{align*}
+这些是给定 Energie 的速度，不是导线中的 Driftgeschwindigkeit。在同一 Gesamtenergie 下反向入射只交换两边的 $k$，因此 $R,T$ 不变，Reflexionsamplitude 的符号反转。若两次实验的 Gesamtenergie 不同，不能直接说 $R$ 一定相同。
+
+这里的 Kontaktpotential 和自由 Elektronen 是题设模型，不应把其数值当作任意真实 Al--Cu 界面的固定材料常数。
+\end{examplebox}
+
+\subsection{Fall 2：\texorpdfstring{$0<E<V_0$}{0 < E < V0}，右侧为 evaneszente Welle}
+定义 $k=\sqrt{2mE}/\hbar$、$\kappa=\sqrt{2m(V_0-E)}/\hbar$，
+\begin{equation}
+ \psi_1=A\ee^{\ii kx}+B\ee^{-\ii kx},\qquad
+ \psi_2=C\ee^{-\kappa x}.
+\end{equation}
+右侧增长项会在 $x\to\infty$ 发散，必须删去。连接给
+\begin{equation}
+ r=\frac{k-\ii\kappa}{k+\ii\kappa}
+ =\ee^{-2\ii\arctan(\kappa/k)},\qquad
+ \frac CA=\frac{2k}{k+\ii\kappa}.
+\end{equation}
+因此 $R=|r|^2=1$、$T=0$，但 $\psi_2\ne0$。在右侧找到粒子的概率可以非零，却没有向 $+\infty$ 的传播 Strom。单一无穷长 Stufe 的穿入不同于有限厚度 Barriere 的 Tunneln。
+
+\begin{core}{两种 Eindringtiefe}
+\begin{equation}
+ \psi_2\propto\ee^{-\kappa x}\Rightarrow\ell_\psi=\frac1\kappa,
+ \qquad |\psi_2|^2\propto\ee^{-2\kappa x}\Rightarrow\ell_\rho=\frac1{2\kappa}.
+\end{equation}
+二者分别是振幅与 Dichte 降至 $1/\mathrm e$ 的距离。写答案时说明采用哪个定义。
+\end{core}
+
+\begin{examplebox}{Serie 4，Aufg.\,1 v--vi：Metalloberfläche}
+题设 $E_M=5.5\ev$，Austrittsarbeit $\Phi=V_0-E_M=4.5\ev$，故 $V_0=10\ev$。衰减由 $\Phi$ 决定，而非单独由 $V_0$ 决定：
+\[
+ \kappa\simeq5.12\sqrt{4.5}\,\mathrm{nm^{-1}}=10.9\,\mathrm{nm^{-1}},\quad
+ \ell_\rho\simeq0.0460\,\mathrm{nm}=46.0\,\mathrm{pm}.
+\]
+拓展解释：负电荷分布可向 Vakuum 延伸（电子 spill-out），表面形成 Dipolschicht，并影响 Austrittsarbeit；平衡下仍可没有净 Strom。
+\end{examplebox}
+
+\subsection{边界情况\texorpdfstring{$E=V_0$}{E = V0}}
+此时右侧 $\psi''=0$，用 $C+Dx$。标准有界的阈值散射解取 $D=0$，右侧 $j=0$，也可由 $E\to V_0^+$ 的 $R\to1$、$T\to0$ 得到。不要在含 $1/k_2$ 的中间表达中直接代 $k_2=0$。
+
+\section{Potentialwall 与 Tunneleffekt}
+\src{Kapitel 3，Folie 55--79；Skript S.\,75--86}
+\begin{equation}
+ V(x)=\begin{cases}V_0,&0\le x\le L,\\0,&\text{sonst.}\end{cases}
+ \qquad V_0>0.
+\end{equation}
+这次高 Potential 只占有限区间，右侧重新存在传播通道。两侧为同样 Potential、同样 Masse，故 $k_3=k_1$，最终 $T=|F/A|^2$。
+
+\subsection{Fall 1：\texorpdfstring{$0<E<V_0$}{0 < E < V0} 的 Tunneltransmission}
+\begin{align}
+ \psi_1&=A\ee^{\ii kx}+B\ee^{-\ii kx},&&x<0,\\
+ \psi_2&=C\ee^{\kappa x}+D\ee^{-\kappa x},&&0\le x\le L,\\
+ \psi_3&=F\ee^{\ii kx},&&x>L,
+\end{align}
+其中 $k=\sqrt{2mE}/\hbar$，$\kappa=\sqrt{2m(V_0-E)}/\hbar$。有限区间内 $\ee^{\kappa x}$ 不会在无穷远发散，不能凭“增长”删掉。四个 Anschlussbedingungen 为
+\begin{align}
+ A+B&=C+D,&\ii k(A-B)&=\kappa(C-D),\\
+ C\ee^{\kappa L}+D\ee^{-\kappa L}&=F\ee^{\ii kL},&
+ \kappa(C\ee^{\kappa L}-D\ee^{-\kappa L})&=\ii kF\ee^{\ii kL}.
+\end{align}
+给定 $A$ 后，解其余四个振幅；不必为了记住最终式而背诵全部消元。
+
+\begin{core}{矩形 Barriere 的精确结果与 dicke Barriere Näherung}
+\begin{equation}
+ T=\left[1+\frac{V_0^2}{4E(V_0-E)}\sinh^2(\kappa L)\right]^{-1}.
+\end{equation}
+当 $\kappa L\gg1$ 时 $\sinh(\kappa L)\simeq\ee^{\kappa L}/2$，得到
+\begin{equation}
+ T\simeq\underbrace{\frac{16E(V_0-E)}{V_0^2}}_{\mathcal A}
+ \ee^{-2\kappa L}.
+\end{equation}
+精确结果始终满足 $0\le T\le1$，$R=1-T$。近似式只有在给定条件下使用；不能在 $L\to0$ 时仍套用。
+\end{core}
+
+\term{物理含义。}Tunneln 过程中 Gesamtenergie 守恒。模型给出两侧相同的 kinetische Energie；不能解释成粒子穿过后“付出 Barrierenhöhe，损失 Energie”，也不需要假设它临时借用 Energie。
+
+对 Elektron，方便的 Abklingkonstante 为
+\begin{equation}
+ \kappa\simeq5.12\,\mathrm{nm^{-1}}
+ \sqrt{\frac{V_0-E}{1\ev}}.
+\end{equation}
+固定 $E,V_0,m$，改变厚度 $\Delta L$ 时，在厚壁近似下
+\begin{equation}
+ \frac{T(L+\Delta L)}{T(L)}\simeq\ee^{-2\kappa\Delta L}.
+\end{equation}
+若把 $L$ 加倍，$T(2L)\simeq T(L)^2/\mathcal A$，不应总把它写成严格的 $T(L)^2$。
+
+\begin{examplebox}{自编训练：一层亚纳米 Barriere}
+Elektron 的 $E=1\ev$、$V_0=5\ev$、$L=0.50\,\mathrm{nm}$，则 $\kappa\simeq10.25\,\mathrm{nm^{-1}}$、$\kappa L\simeq5.12$，可用厚壁近似：
+\[
+ T\simeq\frac{16\times1\times4}{25}\ee^{-10.25}\simeq9.1\times10^{-5}.
+\]
+厚度再增 $0.10\,\mathrm{nm}$，$T$ 约乘 $\ee^{-2.05}\simeq0.129$，即降低约 $7.8$ 倍。
+\end{examplebox}
+
+\term{Masse 的作用。}$\kappa\propto\sqrt m$。同一 $E,V_0,L$ 下，Proton 的指数约为 Elektron 的 $\sqrt{1836}\simeq42.8$ 倍。准确保留相同前因子 $\mathcal A$ 时，$T_p\simeq\mathcal A(T_e/\mathcal A)^{42.8}$；“$T_p\sim T_e^{43}$”只表示指数主导的数量级关系。
+
+\subsection{Fall 2：\texorpdfstring{$E>V_0$}{E > V0}，Quantenreflexion 与 Resonanzen}
+Barriere 内变为传播解 $C\ee^{\ii qx}+D\ee^{-\ii qx}$，其中 $q=\sqrt{2m(E-V_0)}/\hbar$。连接之后
+\begin{equation}
+ T=\left[1+\frac{V_0^2}{4E(E-V_0)}\sin^2(qL)\right]^{-1}.
+\end{equation}
+反射仍可存在；但若
+\begin{equation}
+ qL=n\pi\quad\Longleftrightarrow\quad L=\frac{n\lambda_2}{2},
+ \qquad n=1,2,\ldots,
+\end{equation}
+则 $T=1$，称为 Transmissionsresonanz。来自两界面及其多次反射的 Interferenz，类似 Fabry-Pérot-Resonanz。应使用 Barriere \emph{内部}的 Wellenlänge $\lambda_2$。
+
+在阈值 $E=V_0$，两侧极限一致：
+\begin{equation}
+ T(E=V_0)=\left(1+\frac{mV_0L^2}{2\hbar^2}\right)^{-1}.
+\end{equation}
+$qL=0$ 的阈值不能当作 $n=0$ 的完全透射 Resonanz。
+
+\begin{examplebox}{为什么一个 Wellenpaket 能近乎完全透射？}
+对相同外部 Potential、从一侧入射且归一化的谱分布，长时间后的概率为
+\begin{equation}
+ T_{\mathrm{Paket}}=\int |c(k)|^2T(k)\dd k.
+\end{equation}
+单个 Resonanz-Energie 处 $T=1$，不表示整个 Paket 的所有分量都恰好共振。若其 Energiebreite 相对 Resonanz 的变化尺度很窄，谱主要落在 $T\simeq1$ 的附近，仍可几乎全部透射。空间更窄的 Paket 往往具有更宽的 Impulsspektrum，因此不能保证同样透射。
+\end{examplebox}
+
+\subsection{Anwendungen：把现象联系到 Barriere}
+\term{Rastertunnelmikroskop（STM）。}Spitze 靠近 leitfähige Probe，外加小 Spannung 打开 Energie 窗口，电子穿越间隙。近似有
+\begin{equation}
+ I\propto V_{\mathrm{bias}}\,\rho_{\mathrm{Probe}}(E_F)\ee^{-2\kappa d}.
+\end{equation}
+这里 $\rho_{\mathrm{Probe}}$ 表示局部电子 Zustandsdichte，不是前面的单粒子 $|\Psi|^2$。对 $\Phi\simeq4.5\ev$，$\kappa\simeq10.9\,\mathrm{nm^{-1}}$；距离减小 $0.1\,\mathrm{nm}$，Strom 增约 $8.8$ 倍。
+
+Konstantstrom-Modus 中反馈调节 Spitze 高度使 Strom 恒定，记录 $z(x,y)$ 成像。图像同时受几何与电子结构影响，不能自动理解为纯几何高度图。
+
+\term{Feldemission。}尖端增强局部 Feld，使表面 Barriere 变窄。三角 Barriere 的典型宽度 $d\sim\Phi/(eF)$，因此强 Feld 大幅提高 Transmission；Fowler-Nordheim 型指数随 $-\Phi^{3/2}/F$ 变化。此处真实 Potential 不再是精确矩形，不能直接照搬矩形的所有前因子。
+
+\term{Flash-Speicher。}在无写入 Spannung 时，Oxidbarriere 使电荷难以泄漏；高 Feld 改变形状与有效宽度，使 Elektronen 能进入或离开存储区域。存储电荷改变 Schwellspannung，再由读出 Strom 区分状态。长期保存与快速写入使用的是不同 Feld 下的 Barriere。
+
+\term{$\alpha$-Zerfall。}$\alpha$-Teilchen 的 Energie 低于 Coulomb-Barriere，仍可穿出；指数依赖解释 Halbwertszeit 对 Energie 的强敏感性。无需把真实核势近似成精确矩形才能理解趋势。
+
+\term{Kernfusion 与 Gamow-Fenster。}较高 Energie 有利于穿过 Coulomb-Abstoßung，但热分布中高能粒子少。Boltzmann-Faktor 与 Tunnelwahrscheinlichkeit 的乘积在一个中间 Energie 区域最大。课件中的太阳数量级为 $k_BT\sim1.3\,\mathrm{keV}$，Gamow-Fenster 约 $6\,\mathrm{keV}$。pp-Reaktion 的缓慢还受 schwache Wechselwirkung 控制，不能全部归因于 Tunneln。
+
+\section{Endlich tiefer Potentialtopf（Potentialmulde）}
+\src{Kapitel 3，Folie 80--87；Skript S.\,86--91}
+\subsection{先明确 Energie 零点}
+选择 Topf 外部的 Potential 为零：
+\begin{equation}
+ V(x)=\begin{cases}-V_0,&|x|<a,\\0,&|x|\ge a,\end{cases}
+ \qquad V_0>0,\quad L=2a.
+\end{equation}
+Gebundene Zustände 满足 $-V_0<E<0$；对应 Topfboden 之上的 Energie 为 $\epsilon=E+V_0>0$。$E>0$ 时是 Streuzustände。
+\begin{equation}
+ k=\frac{\sqrt{2m(E+V_0)}}{\hbar},\qquad
+ \kappa=\frac{\sqrt{-2mE}}{\hbar},\qquad
+ k^2+\kappa^2=\frac{2mV_0}{\hbar^2}.
+\end{equation}
+内区用 $A\cos kx+B\sin kx$，左右外区分别只保留向无穷远衰减的项。
+
+\subsection{用 Parität 简化四个 Anschlussbedingungen}
+因为 $V(x)=V(-x)$，束缚 Energieeigenfunktionen 可按 gerade 与 ungerade 分类。
+
+\term{Gerader Zustand。}内区 $\psi=A\cos kx$，右侧写成 $C\ee^{-\kappa(x-a)}$。在 $x=a$ 处
+\begin{equation}
+ A\cos ka=C,\qquad -Ak\sin ka=-\kappa C
+ \quad\Rightarrow\quad k\tan(ka)=\kappa.
+\end{equation}
+左侧由偶对称确定。\term{Ungerader Zustand。}内区 $\psi=A\sin kx$，右侧同样衰减：
+\begin{equation}
+ A\sin ka=C,\qquad Ak\cos ka=-\kappa C
+ \quad\Rightarrow\quad-k\cot(ka)=\kappa.
+\end{equation}
+这两个条件决定 Energie，一般需图解或数值求根。
+
+\begin{core}{无量纲求根形式}
+\begin{equation}
+ z=ka,\qquad z_0=\frac{a\sqrt{2mV_0}}{\hbar},\qquad
+ \kappa a=\sqrt{z_0^2-z^2},\quad 0<z<z_0.
+\end{equation}
+\begin{align}
+ z\tan z&=\sqrt{z_0^2-z^2}&&\text{（gerade）},\\
+ -z\cot z&=\sqrt{z_0^2-z^2}&&\text{（ungerade）},\\
+ E&=-V_0+\frac{\hbar^2z^2}{2ma^2}
+ =-V_0\left(1-\frac{z^2}{z_0^2}\right).&&
+\end{align}
+只在对应函数的正分支找交点，并剔除极点。得到根后，先由 $E$ 检查 $-V_0<E<0$，最后再对全空间的 $|\psi|^2$ 做 Normierung。
+\end{core}
+
+\subsection{物理结论与易错比较}
+\begin{itemize}
+\item Gebundene Zustände 的数量有限；Topf 更深、更宽或 Masse 更大时，通常可容纳更多状态。
+\item 1D 的这个非零吸引矩形 Topf 总有至少一个 gebundener Zustand，Grundzustand 为 gerade；后续 Energie 升高时 Parität 交替。该结论不能直接推广到 3D 的球形 Topf。
+\item 外区 $\psi$ 不为零，而是指数衰减。$E\to0^-$ 时 $\kappa\to0$，穿入范围增大。
+\item 两种 Topf 比较时，必须固定同样宽度、Masse 和 \emph{Topfboden}：有限壁更易向外延伸，所以同序状态相对底部的 Energie 低于无限壁的结果。
+\end{itemize}
+
+\begin{pitfall}{负 Energie 不等于负 kinetische Energie}
+Gebundener Zustand 的总 $E<0$ 是因为外部被定为零。Topf 内 $E-V=E+V_0>0$，所以仍有正的 kinetische Energie。比较无限 Topf 时应比较 $E+V_0$ 与 $\hbar^2\pi^2n^2/[2m(2a)^2]$；不要把不同零点下的原始 Energie 直接比较。
+\end{pitfall}
+
+\term{拓展：状态计数。}本 1D 矩形 Topf 的正规束缚态数为
+\begin{equation}
+ N_{\mathrm b}=\left\lceil\frac{2z_0}{\pi}\right\rceil.
+\end{equation}
+例如 $z_0=5$ 给四个状态。若参数刚好处于新态的 $E=0$ 阈值，该阈值态在无限空间不能按通常方式 Normierung，不计作 gebundener Zustand。注意 $a$ 是半宽，不能误用整个 $L$。
+
+\subsection{\texorpdfstring{$E>0$}{E > 0} 时：Streuung 也可能反射}
+外部出现连续 Energie 的传播解，Topf 内的波长更短。虽然经典图像只会暂时加速并离开，量子模型仍可发生 Reflexion。
+
+作为与 Potentialwall 的对应关系，在这个同 Masse、矩形模型中，
+\begin{equation}
+ T=\left[1+\frac{V_0^2}{4E(E+V_0)}\sin^2(2ak)\right]^{-1},
+ \qquad k=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
+\end{equation}
+Resonanzen 为 $2ak=n\pi$。这条式子用于理解课件 Streuzustände 的图像，课件对末段主要要求定性分析。通常 $E\to0^+$ 时 $T\to0$，但特殊的零 Energie Resonanz 参数会例外，不能把该极限当作无条件定理。
+
+\subsection{Anwendungen 与后续联系}
+\term{Halbleiter-Quantentopf。}不同 Bandlücke 的材料组成 Heterostruktur，Bandversatz 给出有限深度，较薄层产生更大的受限 Energie。LED 或 Laserdiode 中的 Photonenergie 需要同时考虑 Bandlücke 与 Elektron、Loch 的受限 Energie。
+
+\term{Doppeltopf 与 Energieband（拓展）。}两个 Topf 通过 Barriere 耦合时，局域状态可形成较低的对称组合和较高的反对称组合。很多 Topf 排列时，离散态分裂成密集的 Energieband。这里仅建立与后续 Festkörperphysik 的联系，不展开 Kronig-Penney-Modell。
+
+\section{四种模型的最终对照}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}P{29mm}YYY@{}}
+\toprule
+模型 & 主要条件 & 结果 & 首要检查\\\midrule
+Unendlich tiefer Topf & 两壁 $\psi=0$ & 离散 $E_n\propto n^2/(mL^2)$ & $n\ge1$；全区 Normierung\\[3pt]
+Potentialstufe & 单一有限 Sprung & $E>V_0$ 有 $R,T$；$E<V_0$ 仅穿入 & $T$ 中的 $k_2/k_1$\\[3pt]
+Potentialwall & 两个有限 Sprünge & 低能 Tunneln，高能 Resonanzen & 有限区间保留两个指数项\\[3pt]
+Endlich tiefer Topf & 对称吸引区，外部衰减 & 有限个 gebundene Zustände，另有连续谱 & Energie 零点、半宽 $a$、Parität\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\chapter*{复习路径与 Formelübersicht}
+\addcontentsline{toc}{chapter}{复习路径与 Formelübersicht}
+
+\section*{怎样用 Serie 0--4 检查自己会不会}
+\begin{longtable}{@{}P{24mm}P{61mm}P{63mm}@{}}
+\toprule
+材料 & 应能独立完成 & 做完后解释什么\\\midrule
+\endhead
+Serie 0 & 复数极坐标、共轭与 Betragsquadrat；ebene Welle 的导数；由相位判断方向 & 为什么经典可测场取实值，而 Materiewelle 使用复数 Wellenfunktion\\[5pt]
+Serie 1，Aufg.\,1 & Elektron、Proton、Photon 的 $\lambda$；固定 Energie 与固定 $\lambda$ 比较 & 为什么相同 Energie 的 Photon 与 Elektron 波长差很多\\[5pt]
+Serie 1，Aufg.\,2 & 先判 Photoeffekt 阈值，再算入射 Leistung、Photonenrate 和 Photostrom & 提高 Intensität 为什么不能弥补单 Photon Energie 不够\\[5pt]
+Serie 2，Aufg.\,1 & 把 $\op{\bm p}$ 与 $\op T$ 作用于 1D/3D ebene Welle & Eigenfunktion 与普通函数的区别；为什么动能 Eigenwert 为正\\[5pt]
+Serie 2，Aufg.\,2 & Gauß 的 Normierung、矩、导数、Unbestimmtheit 与数量级 & $a$ 与 $\Delta x$ 的区别；$\avg p=0$ 为何不等于动能为零\\[5pt]
+Serie 3 & Quantentopf 的 Energie、Spektralbereich、Knoten、所有一二阶矩 & Korrespondenzprinzip 如何体现在 Dichte、方差与相对 Energieabstand 中\\[5pt]
+Serie 4 & 传播/指数叠加的 $j$；Stufe 的 $R,T$；Metalloberfläche 的衰减长度 & 为什么 Dichte 大不代表通量大；$T=0$ 为何仍有外部尾部\\
+\bottomrule
+\end{longtable}
+带星号的小题在原练习中作为较深入的部分出现，本文保留其核心方法。星号不是本总结自行判定的考试排除标记。
+
+\section*{Formelblatt 已给什么，还要自己会什么}
+本次发放的 Formelblatt 给出了 Schrödinger-Gleichung、Hamilton-Operator 的基本形式、Impulsoperator、de-Broglie-Relation、三角函数指数形式和 Naturkonstanten。Spin、magnetisches Moment 等条目属于后续范围，在此不提前展开。
+
+本范围内，Normierung、Erwartungswert 与方差的使用、stationäre Zeitfaktoren、Quantentopf 的 Randbedingungen、$j$ 与 $R,T$、有限壁的 Anschlussbedingungen 仍需要自己熟练掌握。考试是否会在题干额外给某个模型公式，不能仅由这张 Formelblatt 推断。
+
+\begin{longtable}{@{}P{31mm}P{82mm}P{35mm}@{}}
+\toprule
+主题 & 工作公式 & 条件或提醒\\\midrule
+\endhead
+Photon & $E_\gamma=hf=hc/\lambda=pc$ & Vakuum 中\\[5pt]
+Materiewelle & $p=h/\lambda=\hbar k$，$E_{\mathrm{kin}}=p^2/(2m)$ & 非相对论\\[5pt]
+Photoeffekt & $E_{\mathrm{kin,max}}=hf-W_A$，$\dot N_e=\eta P/(hf)$ & 先检查阈值\\[5pt]
+Normierung & $\int|\Psi|^2\dd x=1$ & 概率应积分\\[5pt]
+Erwartungswert & $\avg A=\int\Psi^*\op A\Psi\dd x$ & 先作用，再积分\\[5pt]
+Standard\-abweichung & $\Delta A=\sqrt{\avg{A^2}-\avg A^2}$ & 不能漏平方根\\[5pt]
+Operatoren & $\op p=-\ii\hbar\partial_x$，$\op H=-\hbar^2\partial_x^2/(2m)+V$ & Ortsraum\\[5pt]
+Kommutator & $[\op x,\op p]=\ii\hbar$ & 顺序决定符号\\[5pt]
+Stationärer Zustand & $\op H\phi_n=E_n\phi_n$，$\Psi_n=\phi_n\ee^{-\ii E_nt/\hbar}$ & $V$ 不依赖时间\\[5pt]
+Superposition & $\Psi=\sum c_n\phi_n\ee^{-\ii E_nt/\hbar}$ & 每项用自己的 $E_n$\\[5pt]
+Unbestimmtheit & $\Delta x\Delta p\ge\hbar/2$ & Standard\-abweichungen\\[5pt]
+Freies Gauß-Paket & $\sigma(t)=\sigma\sqrt{1+[\hbar t/(2m\sigma^2)]^2}$ & $\sigma=\Delta x(0)$，无初始二次 Phase\\[5pt]
+Potentialtopf & $\psi_n=\sqrt{2/L}\sin(n\pi x/L)$，$E_n=h^2n^2/(8mL^2)$ & 壁内 $V=0$\\[5pt]
+Wahrschein\-lichkeits\-strom & $j=(\hbar/m)\operatorname{Im}(\psi^*\psi')$ & 同一 Masse\\[5pt]
+Streuung & $R=|B/A|^2$，$T=(k_3/k_1)|F/A|^2$ & 外区为传播波\\[5pt]
+Stufe，$E>V_0$ & $r=(k_1-k_2)/(k_1+k_2)$ & $R=r^2$，非 $r$\\[5pt]
+Stufe，$E<V_0$ & $\kappa=\sqrt{2m(V_0-E)}/\hbar$，$R=1$、$T=0$ & $\ell_\rho=1/(2\kappa)$\\[5pt]
+Dicke Barriere & $T\simeq[16E(V_0-E)/V_0^2]\ee^{-2\kappa L}$ & $0<E<V_0$，$\kappa L\gg1$\\[5pt]
+Resonanz & $qL=n\pi$，$T=1$ & Barriere 内的 $q$，$E>V_0$\\[5pt]
+Endlicher Topf & $k\tan ka=\kappa$ 或 $-k\cot ka=\kappa$ & $-V_0<E<0$，$L=2a$\\
+\bottomrule
+\end{longtable}
+
+\section*{交卷前的五项检查}
+\begin{enumerate}
+\item \term{Energie 零点：}使用的是总 $E$、局部 $E-V$ 还是 Energieunterschied？
+\item \term{Einheiten：}$\mathrm{eV}$ 是否已按需转成 J？指数 $kx$、$\kappa L$、$Et/\hbar$ 必须无量纲。
+\item \term{Randbedingungen：}有限 Sprung 是否连接了 $\psi,\psi'$？是否误删了有限区间中的指数项？
+\item \term{Normierung 与守恒：}区间概率是否在 $[0,1]$？$R+T$ 是否为一？是否漏掉速度比？
+\item \term{物理解释：}$\avg p=0$、$j=0$、$T=0$ 分别说的是什么？改变 $L,m,E$ 时趋势是否合理？
+\end{enumerate}
+
+\chapter*{Selbsttest：遮住答案独立完成}
+\addcontentsline{toc}{chapter}{Selbsttest：题目与答案}
+以下为依据本次材料整理的自测与自编变式，不是官方预测试题。建议先限时独立做，再核对答案。无法解释的题回到对应 Kapitel，而不是只记住数值。
+
+\section*{A. Begriffe 与判断}
+\begin{enumerate}[label=\textbf{\arabic*.}]
+\item $\Psi$ 与 $\ee^{\ii\alpha}\Psi$ 是否表示同一状态？$\Psi_1+\Psi_2$ 与 $\Psi_1-\Psi_2$ 是否总一样？
+\item 在 1D 中，$|\Psi|^2=2\,\mathrm{nm^{-1}}$ 是否违反概率不超过一？应怎样计算某区间的概率？
+\item Schrödinger-Gleichung 的演化是确定的，为什么单次测量仍不能确定？
+\item $\sin kx$ 是否是 $\op p$、$\op p^2$ 的 Eigenfunktion？在 Topf 内它为什么可以具有确定的 Energie？
+\item stationär 是否表示 Elektron 静止、$\Psi$ 不随时间变？
+\item 在 $0<E<V_0$ 的无穷长 Stufe，右侧 $\psi\ne0$ 是否意味着 $T>0$？
+\item Barriere 中一项指数解没有 Strom，两项组合为什么可以有 Strom？
+\item 有限 Topf 的 Energie 为什么为负？它的 kinetische Energie 是否为负？
+\end{enumerate}
+
+\section*{B. 计算与建模}
+\begin{enumerate}[resume,label=\textbf{\arabic*.}]
+\item $W_A=2.5\ev$ 的电极被 $400\,\mathrm{nm}$ 光照射。求 $E_{\mathrm{kin,max}}$、Gegenspannung 大小与 Grenzwellenlänge。若强度加倍，哪些量变？
+\item 对 $\psi=N\ee^{-x^2/(2a^2)}$，写出 $N$、$\Delta x$、$\Delta p$。若题目直接给 $\Delta x=2\,\mathrm{nm}$，参数 $a$ 是多少？
+\item Elektron 在 $L=2\,\mathrm{nm}$ 的无限 Topf 中。求 $E_1$、$E_2-E_1$ 与相应 $\lambda$。
+\item 处于 $n=1$ 的粒子在区间 $[L/4,3L/4]$ 被找到的概率是多少？
+\item 对 $n=2$，求 $\avg x$、中心的 Dichte 与 $\avg p$。为什么平均位置可以位于零概率密度的点？
+\item 初态为 $[\phi_1+\phi_2]/\sqrt2$。写完整时间演化，求两个 Energie 的概率、$\avg H$ 和干涉周期。
+\item Stufe 的 $k_2=k_1/2$，求 $r,t,R,T$。为什么 $t>1$ 仍物理合理？
+\item 对 $\Phi=4\ev$ 的 Elektron，求振幅与 Dichte 的 $1/\mathrm e$ Eindringtiefe。
+\item 在厚壁近似下，$\kappa=10\,\mathrm{nm^{-1}}$ 的 Barriere 增厚 $0.20\,\mathrm{nm}$。$T$ 变化几倍？
+\item $\hbar^2/(2m_e)=0.03810\,\mathrm{eV\,nm^2}$。Elektron 遇到 $V_0=1\ev$、$L=1\,\mathrm{nm}$ 的 Barriere，求第一条 $E>V_0$ Resonanz 的 Energie。
+\item 3D 立方 Topf 的 $(1,1,2)$、$(1,2,1)$、$(2,1,1)$ 的 Energie 与 Entartungsgrad 是多少？
+\item 给出半宽 $a$、深度 $V_0$ 的有限 Topf。无需解出数值根，完整写出寻找 gebundene Energien 的方程与允许区间。
+\end{enumerate}
+
+\clearpage
+\section*{答案与核对理由}
+\begin{enumerate}[label=\textbf{\arabic*.},itemsep=7pt]
+\item 对常数 $\alpha$，整体 Phase 不影响状态。后两个 Superposition 的 relative Phase 相差 $\pi$，通常干涉不同。
+\item 不违反，它是带单位的 Dichte。$P=\int_a^b|\Psi|^2\dd x$。若一段中 Dichte 近似常数，则该段概率近似为 Dichte 乘长度；还应满足全局 Normierung。
+\item 给定初态后 $\Psi(t)$ 确定；Bornsche Regel 给出各测量结果的概率，而非单个事件的必然结果。
+\item 不是 $\op p$ 的 Eigenfunktion，是 $\op p^2$ 的 Eigenfunktion，Eigenwert 为 $\hbar^2k^2$。无限 Topf 内 $\op H=\op p^2/(2m)$ 且边界限制 $k=n\pi/L$，故有确定 $E_n$。
+\item 否。$\Psi$ 有 $\ee^{-\ii Et/\hbar}$，但 Dichte 不随时间变；kinetische Energie 可以为正。
+\item 否。衰减尾部的 Dichte 非零，但单一指数解的 $j=0$，没有通向右侧无穷远的 Transmission。
+\item 两项的复系数可带 relative Phase，形成 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)$（按 $C\ee^{-\kappa x}+D\ee^{\kappa x}$ 的约定）。若该 Imaginärteil 为零，Strom 仍为零。
+\item 外部设为零，束缚总 $E<0$；Topf 内局部 $E-V=E+V_0>0$。$E$ 的正负依赖零点，kinetische Energie 的非负性不依赖它。
+\item $E_\gamma=3.10\ev$，$E_{\mathrm{kin,max}}=0.60\ev$，$U_g=0.60\,\mathrm V$，$\lambda_g=496\,\mathrm{nm}$。同一频率下增加强度主要增加 Photostrom，不改变上述最大 Energie、Gegenspannung 和阈值。
+\item $N=(\pi a^2)^{-1/4}$，$\Delta x=a/\sqrt2$，$\Delta p=\hbar/(\sqrt2a)$。此题 $a=2\sqrt2\,\mathrm{nm}$。
+\item $E_1=0.376/4\ev\simeq0.0940\ev$，$\Delta E=0.282\ev$，$\lambda\simeq4.40\,\mathrm{\mu m}$。
+\item $P=\int_{L/4}^{3L/4}(2/L)\sin^2(\pi x/L)\dd x=1/2+1/\pi\simeq0.818$。检查它大于均匀分布的 $1/2$，符合 Grundzustand 向中心集中的图像。
+\item $\avg x=L/2$，$|\psi_2(L/2)|^2=0$，$\avg p=0$。Erwartungswert 是平均值，不必等于高概率位置，也不必是某次测量实际出现的结果。
+\item $\Psi=[\phi_1\ee^{-\ii E_1t/\hbar}+\phi_2\ee^{-\ii E_2t/\hbar}]/\sqrt2$，两个概率各 $1/2$。对无限 Topf，$E_2=4E_1$，故 $\avg H=2.5E_1$，$T=h/(3E_1)$。
+\item $r=1/3$，$t=4/3$，$R=1/9$，$T=(1/2)(16/9)=8/9$。传播速度下降，Dichte 可较高而 Strom 仍守恒。
+\item $\kappa=5.12\sqrt4=10.24\,\mathrm{nm^{-1}}$，$\ell_\psi\simeq97.7\,\mathrm{pm}$，$\ell_\rho\simeq48.8\,\mathrm{pm}$。
+\item $T_{\mathrm{neu}}/T_{\mathrm{alt}}=\ee^{-4}\simeq0.0183$，降低约 $54.6$ 倍。
+\item 第一条共振 $qL=\pi$，$E=V_0+\pi^2\hbar^2/(2m_eL^2)\simeq1.376\ev$。
+\item 平方和为 $6$，故 $E=6E_1$，dreifach entartet；这里 $E_1=\pi^2\hbar^2/(2mL^2)$ 表示单方向尺度，3D Grundzustand 的 Energie 为 $3E_1$。
+\item 令 $z_0=a\sqrt{2mV_0}/\hbar$，在 $0<z<z_0$ 中分别解 $z\tan z=\sqrt{z_0^2-z^2}$ 与 $-z\cot z=\sqrt{z_0^2-z^2}$，排除极点。代入 $E=-V_0+\hbar^2z^2/(2ma^2)$，检查 $-V_0<E<0$ 后求完整空间解并 Normierung。
+\end{enumerate}
+
+\chapter*{材料索引与符号核对}
+\addcontentsline{toc}{chapter}{材料索引与符号核对}
+\section*{本地来源}
+\begin{longtable}{@{}P{73mm}P{75mm}@{}}
+\toprule
+文件 & 本总结的使用范围\\\midrule
+\endhead
+\nolinkurl{Vorlesung 1 Vorbesprechung - HS26.pdf} & Folie 2--5、8、12--15：Lernziele、学习方法、考试表述。\\[5pt]
+\nolinkurl{Kapitel 1 - HS26.pdf} & Folie 1--34：实验动机、Strahlung、Photoeffekt、Bohr、Doppelspalt。\\[5pt]
+\nolinkurl{Kapitel 2 - HS26.pdf} & Folie 1--41：Schrödinger-Gleichung、概率、Operatoren、stationäre Zustände、Wellenpakete。\\[5pt]
+\nolinkurl{Kapitel 3 - HS26.pdf} & Folie 1--88：四个 Potential、Strom、材料应用与总结。\\[5pt]
+\nolinkurl{Skript_QM_20261009.pdf} & Kap.\,0--3：印刷 S.\,1--93；PDF 页码 6--98。Kap.\,1.3 的书目没有另行作为外部来源使用。\\[5pt]
+\nolinkurl{QM_Serie_0_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：复数与 ebene Welle。\\[5pt]
+\nolinkurl{QM_Serie_1_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：de Broglie 与 Photoeffekt。\\[5pt]
+\nolinkurl{QM_Serie_2_Lösung.pdf} & Aufg.\,1--2，S.\,1--5：Operatoren 与 Gauß-Paket。\\[5pt]
+\nolinkurl{QM_Serie_3_Lösung.pdf} & Aufg.\,1，S.\,1--4：Quantentopf 的 Energieskalen、矩与方差。\\[5pt]
+\nolinkurl{QM_Serie_4_Lösung.pdf} & Aufg.\,1，S.\,1--4：Strom、衰减、Metallkontakt。\\[5pt]
+\nolinkurl{Formelblatt_HS26.pdf} & S.\,1：基本方程、Naturkonstanten、三角关系；后续 Spin 条目不纳入当前正文。\\
+\bottomrule
+\end{longtable}
+练习文件名中的“ö”在文件系统中可能由字母与组合音标组成，上表为便于阅读使用正常德语拼写。定位以 Serie 编号为准。
+
+\section*{阅读原材料时需要保留的精确性}
+\begin{itemize}[itemsep=5pt]
+\item Skript 与 Serie 2 的 Gauß 参数 $a$ 约定不同。本总结统一用 $\sigma=\Delta x(0)$ 描述自由展宽，只在对应练习中保留其 $a$。
+\item Skript S.\,48 的 $2a^2m/\hbar$ 对应宽度增至 $\sqrt2$ 倍，不是两倍；本总结分别列出这两种时间。
+\item Kapitel 3 的最后汇总页中，$\kappa$ 一栏混入了宽度 $L$，且缺少 $\hbar$ 所需的量纲。本总结始终使用 $\kappa=\sqrt{2m(V_0-E)}/\hbar$，指数为 $2\kappa L$。
+\item Serie 1 最后将 $F=\mathcal I A/c$ 称作 Strahlungsdruck。该量的单位是 N，本总结将其记为作用力；Strahlungsdruck 为 $F/A$。
+\item Serie 3 的 $L=1\,\mathrm{nm}$、$1\to2$ 的数值结果是近红外；不能由紧接的概括句把这一具体结果归为可见光。
+\item 无限壁与有限壁的 Energie 比较均使用同一 Topfboden。仅凭一边负、一边正的书写形式，不能说明物理上的降低。
+\item $j=0$ 说明没有净 Wahrscheinlichkeitsstrom，不足以推出所有 kinetische Energie 为零。一般 Kommutator 不为零，也不能无条件排除个别共同 Eigenfunktion。
+\end{itemize}
+这些处理用于避免符号混用、印刷疏漏或过度简化进入解题过程；原始材料没有被改动。本文的示意图与自编题由所列模型公式生成，不是新的实验数据。
+
+\section*{后续章节的开放接口}
+\addcontentsline{toc}{chapter}{后续章节的开放接口}
+\term{下一步接入 Kapitel 4：Formalismus。}当前已经建立 Wellenfunktion、Operator、Eigenwert、Superposition 与 Kommutator 的计算基础。后续可在此基础上增加 Hilbertraum、Dirac-Notation、Observable 与 Messprozess，并把“何时可以用 $|c_n|^2$”写成更一般的测量规则。本版不把尚未整理的章节写成已完成的复习内容。
+
+\term{后续仍需补充的材料。}新增 Serie 中关于 Potentialwall、Tunneleffekt、endlicher Topf 的官方题型；后续 Vorlesungsfolien；教师针对考试范围的更新。新增后优先更新对应例题与材料索引。
+
+\begin{core}{可直接复用的章节结构}
+\begin{enumerate}
+\item Lernziele 与材料定位。
+\item 新概念的中文解释，保留德语术语。
+\item 公式、假设、适用范围与最低限度推导。
+\item 官方 Übung 的解题方法，另标自编训练。
+\item Einheiten、Grenzfälle、常见错误与 Selbsttest。
+\item 与已有 Kapitel 的关系，以及待补问题。
+\end{enumerate}
+\end{core}
+
+\term{LaTeX 接口。}当前正文完整保存在一个主文件中，可独立编译。与主文件同目录的 \nolinkurl{kapitel4.tex.example} 是追加模板。未来将它复制为 \nolinkurl{kapitel4.tex} 并填入内容，主文件结尾会自动读取；没有该文件时，当前文档照常编译。模板内不需要添加 \verb|\documentclass| 或 \verb|\begin{document}|。
+
+\term{继续追加。}Kapitel 5 以后的接口也已预留在主文件末尾。追加真实内容时，同步补充上面的来源索引与版本日期；正文编号会从 Kapitel 4 继续，目录由两次编译自动更新。
+
+% ================================================================
+% OPEN EXTENSION INTERFACE. Keep future content before end{document}.
+% Existing unnumbered study sections leave the chapter counter at 3.
+% ================================================================
+\IfFileExists{kapitel4.tex}{\input{kapitel4.tex}}{}
+\IfFileExists{kapitel5.tex}{\input{kapitel5.tex}}{}
+\IfFileExists{kapitel6.tex}{\input{kapitel6.tex}}{}
+\end{document}
