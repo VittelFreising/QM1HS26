@@ -1,0 +1,427 @@
+% !TeX program = xelatex
+\input{qm-layout}
+\newcommand{\doctag}{Fragenkatalog\quad 题目与答案}
+\newcommand{\edition}{题目与答案}
+\newcommand{\versionnote}{Lösungen}
+\input{katalog-start}
+\vspace{3mm}\source{译注\quad 第 3 题默认频率超过阈值且光电流未饱和。第 39 题假设算符不显含时间且中途无干预。第 40 题的结论针对一般状态，特殊的共同本征态仍可能存在。}
+\clearpage\pdfbookmark[0]{A 理解题与课堂短题}{questions}
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 1\quad 量子力学起源\quad 1--4}
+\chapterhead{1}{量子力学起源}{Anfänge der Quantenmechanik}
+\begin{question}{1}光电效应（Photoeffekt）中，光电子的最大动能只随入射光频率变化，与强度无关。为什么这与经典波动图像（klassisches Wellenbild）矛盾？爱因斯坦如何解释这一现象？
+\sol{答案}{经典理论认为光波携带的能量与强度成正比。按此推断，光越强，逸出的电子就该越快，只要光够强，任何频率都应能打出电子。爱因斯坦认为，光由能量为 $hf$ 的光子（Photonen）组成。一个光子把能量交给一个电子，扣除逸出功（Austrittsarbeit）后，$E_{\mathrm{kin,max}}=hf-W_A$。增大光强只会增加光子数，因而增加逸出的电子数，电子的最大速度不变。}
+\end{question}
+\qbreak
+\begin{question}{2}举出两种经典物理无法解释的原子现象，并分别说明原因。
+\sol{答案}{第一，原子是稳定的。做圆周运动的电子有加速度，按经典电动力学应不断辐射能量，最终落入原子核。第二，原子只发射清晰分立的谱线（Spektrallinien）。经典理论允许连续取值的轨道能量，预期会得到连续谱。}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{3}保持光的频率不变，把光强加倍。会发生什么？
+\opts{电子的动能加倍。}{逸出的电子数加倍。}{两者都加倍。}{以上情况都不发生。}
+\sol{答案（b）}{在频率固定时，光强决定光子数，每个光子的能量保持不变。每个光子至多打出一个电子。}
+\end{question}
+\qbreak
+\begin{question}{4}一个网球以 $30\,\mathrm{m/s}$ 飞行。它有德布罗意波长（de-Broglie-Wellenlänge）吗？
+\opts{没有，只有微观粒子才有。}{有，而且实验可以测出。}{有，但小到无法测量。}{只有速度足够快时才有。}
+\sol{答案（c）}{$\lambda=h/(mv)$ 适用于一切物体。网球质量很大，波长比实验中任何狭缝的宽度都小许多数量级。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 2\quad 波动力学\quad 5--10}
+\chapterhead{2}{波动力学}{Wellenmechanik}
+\begin{question}{5}在双缝实验（Doppelspaltversuch）中，电子发射得很稀疏，每次只有一个电子在飞行。发射几个电子和大量电子后，屏上各能看到什么？电子在何时表现出波动性，何时表现出粒子性？
+\sol{答案}{起初只能看到随机分布的单个落点。电子数很多时，这些落点组成干涉图样（Interferenzmuster）。每个电子都能与自身干涉。通过双缝传播时表现出波动性，在屏上被探测到时表现出粒子性。}
+\end{question}
+\qbreak
+\begin{question}{6}在同一套双缝装置中，把电子换成动能相同的质子。你预期会观察到什么？请说明理由。
+\sol{答案}{质子也会干涉。同一动能下 $p=\sqrt{2mE}$，质子动量约为电子的 $\sqrt{m_p/m_e}\simeq43$ 倍，波长 $\lambda=h/p$ 相应缩短。干涉条纹变得十分密集，在同一套装置中几乎无法分辨。}
+\end{question}
+\qbreak
+\begin{question}{7}波函数（Wellenfunktion）$\psi(x,t)$ 描述什么？如何计算测量位置（Ortsmessung）时在区间 $[a,b]$ 内找到粒子的概率？
+\sol{答案}{$\psi$ 完整描述粒子的状态，本身不能直接测量。位置的概率密度（Wahrscheinlichkeitsdichte）为 $|\psi(x,t)|^2$，归一化条件为 $\int_{\mathbb R}|\psi|^2\,dx=1$。所求概率为 $P(a\le x\le b)=\int_a^b|\psi(x,t)|^2\,dx$。}
+\end{question}
+\qbreak
+\begin{question}{8}测量位置时，在区间 $[a,b]$ 内发现了粒子。对于测量前和刚刚测量完的粒子位置，你分别能作出什么判断？
+\sol{答案}{测量前粒子没有确定的位置，只能给出概率分布 $|\psi|^2$。测量使波函数坍缩（Kollaps）到区间 $[a,b]$ 内。立即重复同一位置测量，仍会在该区间内找到粒子。}
+\end{question}
+\qbreak
+\begin{question}{9}给定 $\psi(0)$，薛定谔方程（Schrödinger-Gleichung）就唯一确定了 $\psi(t)$。量子力学中的随机性出现在哪一步？方程的哪种性质使叠加原理（Superpositionsprinzip）成立？
+\sol{答案}{随机性出现在测量时。对于会得到哪个测量值，只能预言各结果的概率。方程具有线性（Linearität），因此各个解的任意线性组合仍是解。}
+\end{question}
+\qbreak
+\begin{question}{10}对两组制备方式完全相同的粒子，一组先测位置再测动量，另一组反过来测。会得到相同结果吗？不确定性关系（Unbestimmtheitsrelation）表述了什么？
+\sol{答案}{一般不同。每次理想测量都让被测量具有确定值，此时另一个量不再确定。顺序不同，第二次测量所面对的态也不同。$\Delta x\,\Delta p\ge\hbar/2$ 表明不存在位置和动量同时确定的态。$\Delta x,\Delta p$ 是在大量同样制备的系统上测得的标准差。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 2\quad 波动力学\quad 11--15}
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{11}在干涉图样的一处暗纹位置测量。现在遮住一条缝，这个位置会怎样？
+\opts{仍然是暗的。}{变亮。}{变得更暗。}{取决于遮住的是哪一条缝。}
+\sol{答案（b）}{原先两条缝的贡献在这里相消。只开一条缝后，相消干涉消失。}
+\end{question}
+\qbreak
+\begin{question}{12}平面波（ebene Welle）$\psi(x)=A e^{ikx}$ 描述什么？
+\opts{一个恰在位置 $x$、速度为 $\hbar k/m$ 的粒子。}{密度为 $|A|^2$、速度为 $v=\hbar k/m$ 的均匀粒子束，每秒有 $|A|^2v$ 个粒子通过某一点。}{出现概率在空间中以 $\lambda=2\pi/k$ 为周期起伏的波。}{一个静止粒子，因为 $|\psi|^2$ 不随时间变化。}
+\sol{答案（b）}{$|\psi|^2=|A|^2$ 处处相同，密度在空间上没有起伏。对应的流为 $j=|A|^2v$。}
+\end{question}
+\qbreak
+\begin{question}{13}为什么平面波 $\psi=Ae^{i(kx-\omega t)}$ 无法作为实际制备的单粒子波函数？
+\opts{因为 $\int_{\mathbb R}|\psi|^2\,dx$ 发散。}{因为它是复函数。}{因为它不是薛定谔方程的解。}{因为它的动量不确定。}
+\sol{答案（a）}{$|\psi|^2$ 在整个空间中为常数，波函数无法归一化（Normierung）。它的动量却是确定的。}
+\end{question}
+\qbreak
+\begin{question}{14}某处的 $|\psi(\bm r)|^2$ 特别大。是否意味着该处聚集了特别多的电子电荷？
+\opts{是，电子弥散在空间中。}{是，但仅对定态成立。}{仅当电子被束缚时成立，例如原子中的电子。}{否，它表示在那里找到整个电子的可能性。}
+\sol{答案（d）}{一次位置测量总是在一个位置找到整个电子。$|\psi|^2$ 给出在各处探测到它的概率密度。}
+\end{question}
+\qbreak
+\begin{question}{15}一个系统处于定态（stationärer Zustand）$\psi_n(\bm r)e^{-iE_nt/\hbar}$。哪一项正确？
+\opts{波函数与时间无关。}{概率密度与时间无关。}{两项都对。}{两项都不对。}
+\sol{答案（b）}{波函数含有相位因子（Phasenfaktor）$e^{-iE_nt/\hbar}$。取模平方时，这个因子与其复共轭相乘得到 1。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 3\quad 简单势能模型\quad 16--22}
+\chapterhead{3}{简单势能模型}{Einfache Potentiale}
+\begin{question}{16}无限深势阱（unendlich tiefer Potentialtopf）中的能量量子化从何而来？为什么不允许量子数 $n=0$？
+\sol{答案}{在阱内，任意波数 $k$ 的 $\sin(kx)$ 都可解相应能量的薛定谔方程。两壁处 $\psi=0$ 的边界条件（Randbedingungen）要求阱内恰好容纳整数个半波长，于是波数与能量都只能取离散值。若 $n=0$，则 $\psi\equiv0$，任何地方都找不到粒子。}
+\end{question}
+\qbreak
+\begin{question}{17}为什么势阱中的粒子不能具有零能量？
+\sol{答案}{粒子被限制在宽度 $L$ 内，故 $\Delta x\lesssim L$。按不确定性关系估算，$\Delta p$ 至少是 $\hbar/L$ 的量级，动量无法确定地等于零。即使在基态，动能也大于零，这就是零点能（Nullpunktsenergie）。}
+\end{question}
+\qbreak
+\begin{question}{18}同一种半导体做成的量子点（Quantenpunkte）会随尺寸不同发出不同颜色的光。更小的量子点发光偏红还是偏蓝？请说明理由。
+\sol{答案}{偏蓝。束缚越强，电子的动量不确定度越大，能级间隔也越大。较大的能级差对应更高的光子能量和更短的波长。}
+\end{question}
+\qbreak
+\begin{question}{19}一个能量为 $E<V_0$ 的电子遇到高度为 $V_0$ 的势阶（Potentialstufe）。能在阶后找到它吗？那里有流吗？有多少被反射？
+\sol{答案}{能。波函数进入阶后区域并指数衰减。除去一个整体相位后，波函数为实函数，因而没有概率流。入射流被全部反射。}
+\end{question}
+\qbreak
+\begin{question}{20}用文字说明概率流密度（Wahrscheinlichkeitsstromdichte）$j$ 描述什么。它源于哪个条件？若 $\psi$ 只差一个常相位就是实函数，为什么 $j=0$？请举例。
+\sol{答案}{$j$ 表示单位时间内流过某一点的概率。它源自总概率守恒。某区域内的概率发生变化，就必有概率流入或流出。若 $\psi=e^{i\alpha}f(x)$ 且 $f$ 为实函数，则 $\psi^*\psi'=ff'$ 为实数。由公式表得 $j=0$。无限深势阱的本征态，即驻波（stehende Wellen），就是一例。}
+\end{question}
+\qbreak
+\begin{question}{21}判断下列说法的正误并说明理由。“粒子在下降势阶（abfallende Potentialstufe）处不会发生反射（Reflexion），因为按经典力学它只会加速。”
+\sol{答案}{错误。势阶处波数突变就会引起反射，即使粒子在加速也一样。缺少反射波时，无法同时满足 $\psi$ 与 $\psi'$ 连续的衔接条件（Anschlussbedingungen）。}
+\end{question}
+\qbreak
+\begin{question}{22}穿过势垒（Barriere）的隧穿概率取决于哪些量？为什么扫描隧道显微镜（Rastertunnelmikroskop）由此能达到原子级分辨率？
+\sol{答案}{概率随势垒宽度指数下降。势垒高出粒子能量越多、粒子越重，下降越快。在扫描隧道显微镜中，间距只增加原子直径的一小部分，电流就会大幅降低。因此电流几乎全部经过针尖最前端的原子。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 3\quad 简单势能模型\quad 23--28}
+\begin{question}{23}画出有限深势阱（endlich tiefer Potentialtopf）的基态波函数。与等宽的无限深势阱相比，束缚态能量更高还是更低？
+\sol{答案}{阱内形状像余弦曲线，没有节点（Knoten）。波函数在两侧阱壁内指数衰减，在边界处平滑衔接。以相同阱底为基准，能量更低，因为波能进入阱壁，粒子实际活动的范围更宽。\wellsketch}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{24}为什么无限深势阱中的粒子只允许有某些能量？
+\opts{因为能量总是按 $hf$ 为一份来交换。}{因为边界条件从全部解中筛出了一组离散解。}{因为粒子只能沿某些轨道运动。}{因为薛定谔方程只有离散解。}
+\sol{答案（b）}{阱内对任意正能量都有相应的解。两壁处均须满足 $\psi=0$，这一条件才把波数限制在特定取值上。}
+\end{question}
+\qbreak
+\begin{question}{25}虽然阱内势能为零，为什么最低允许能量仍不为零？
+\opts{由于电磁辐射的零点能。}{因为粒子不断碰壁并从中吸取能量。}{因为静止的粒子可以被任意精确地定位，这与不确定性关系矛盾。}{这是一种约定，也可以平移能量标尺。}
+\sol{答案（c）}{若 $E=0$，动量就必定精确地等于零，但粒子又被限制在宽度 $L$ 内。这与不确定性关系矛盾。}
+\end{question}
+\qbreak
+\begin{question}{26}把势阱宽度 $L$ 加倍，基态能量（Grundzustandsenergie）$E_1$ 如何变化？
+\opts{降为原来的四分之一。}{保持不变。}{变为原来的两倍。}{降为原来的一半。}
+\sol{答案（a）}{动量不确定度与 $1/L$ 成正比，动能与 $p^2$ 成正比，因此 $E_1\propto1/L^2$。}
+\end{question}
+\qbreak
+\begin{question}{27}一粒质量为 $1\,\mathrm{\mu g}$ 的尘埃在宽 $1\,\mathrm{cm}$ 的盒子里运动。为什么察觉不到能量量子化？
+\opts{量子力学对宏观物体不适用。}{尘埃并不处于势阱中。}{这里的量子数 $n=0$。}{能级间距小到无法测出。}
+\sol{答案（d）}{能量按 $1/(mL^2)$ 缩放。对于这样的质量和宽度，能级密集到几乎连续。}
+\end{question}
+\qbreak
+\begin{question}{28}电子向势阶运动。它可以具有哪些能量？
+\opts{只能取离散值，因为薛定谔方程总给出离散解。}{可取任意 $E>0$，因为没有边界条件固定波数。}{只能取 $hf$ 的整数倍。}{只能取在阶前形成驻波的那些能量。}
+\sol{答案（b）}{电子未被封闭在有限区间。没有第二面墙，就没有把波数限制在离散值上的条件。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 3\quad 简单势能模型\quad 29--34}
+\begin{question}{29}一个 $E>V_0$ 的电子遇到上升势阶。阶右侧的位置概率密度比入射波的概率密度大。可以得出什么结论？
+\opts{右侧粒子较慢，流 $j=|\psi|^2v$ 仍小于入射流。}{势阶处产生了粒子。}{波函数的归一化有误。}{没有反射，全部透过。}
+\sol{答案（a）}{阶后的波数较小，粒子减速后密度增大。判断透射要看流，其中一部分入射流已被反射。}
+\end{question}
+\qbreak
+\begin{question}{30}一个 $E<V_0$ 的电子遇到势阶。哪一项正确？
+\opts{当 $x>0$ 时，波函数严格为零。}{电子可以进入阶后，还有一小部分作为流继续前进。}{电子进入阶后，在那里具有负能量。}{当 $x>0$ 时出现概率非零，但流为零，发生全反射（$R=1$）。}
+\sol{答案（d）}{波函数在阶后指数衰减。除一个常相位外它是实的，因而不携带概率流。}
+\end{question}
+\qbreak
+\begin{question}{31}为什么粒子可以穿过经典上能量不足以越过的势垒？
+\opts{因为波函数在势垒内不能突然跳到零。}{因为粒子能暂时“借用”能量。}{因为粒子能量不确定，有时会超过 $V_0$。}{隧穿只是假象，它原先就在另一侧。}
+\sol{答案（a）}{$\psi$ 与 $\psi'$ 均连续。在势垒内，波函数按指数衰减，到达有限宽势垒的另一端时仍然非零。}
+\end{question}
+\qbreak
+\begin{question}{32}哪种改变能最有效地提高透射概率（Transmissionswahrscheinlichkeit）$T$？
+\opts{把势垒高出粒子能量的部分 $V_0-E$ 降低 $10\%$。}{把势垒宽度减小 $10\%$。}{两者效果相同。}{两者都无效，$T$ 只取决于能量 $E$。}
+\sol{答案（b）}{在指数中，宽度以一次方出现，高度差则位于平方根内。宽度减少 $10\%$ 会使指数的绝对值减小 $10\%$，高度差减少 $10\%$ 只使其减小约 $5\%$。}
+\end{question}
+\qbreak
+\begin{question}{33}粒子分别从左右两侧入射到同一个不对称势垒，例如三角形势垒。两个方向的透射概率有什么关系？
+\opts{从坡度小的一侧入射，$T$ 更大。}{从坡度大的一侧入射，$T$ 更大。}{两者相同。}{取决于能量。}
+\sol{答案（c）}{在能量相同时，即使势垒不对称，两个方向的透射概率也相同。}
+\end{question}
+\qbreak
+\begin{question}{34}粒子隧穿后的能量是多少？
+\opts{无法确定。}{比原来低，因为它在势垒中损失了能量。}{比原来高，因为它吸收了势垒。}{与原来完全相同。}
+\sol{答案（d）}{能量是守恒量（Erhaltungsgrösse）。题设势垒两侧的势能相同，透射波与入射波的波数也相同。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 4\quad 形式体系\quad 35--41}
+\chapterhead{4}{形式体系}{Formalismus}
+\begin{question}{35}为什么可观测量（Observable）必须用厄米算符（hermitesche Operatoren）表示？下面两个矩阵中，哪一个能表示可观测量？\[\begin{pmatrix}1&i\\i&2\end{pmatrix}\qquad\begin{pmatrix}1&i\\-i&2\end{pmatrix}\]
+\sol{答案}{测量值是算符的本征值（Eigenwerte），必须为实数。厄米算符的本征值为实数。厄米性（Hermitezität）要求 $A_{mn}=A_{nm}^{*}$，只有第二个矩阵满足。}
+\end{question}
+\qbreak
+\begin{question}{36}系统处于归一化的态 $\ket{\psi}$。测量可观测量 $\hat A$ 能得到哪些值？怎样计算其中某个值出现的概率？测量后系统处于什么态？
+\sol{答案}{只会得到 $\hat A$ 的本征值 $a_n$。对于非简并本征值，测得 $a_n$ 的概率为 $|\braket{a_n}{\psi}|^2$。测量后系统处于对应的本征态（Eigenzustand）$\ket{a_n}$。}
+\end{question}
+\qbreak
+\begin{question}{37}判断并举例说明。“期望值（Erwartungswert）就是最有可能测得的那个值。”
+\sol{答案}{错误。期望值是对大量同样制备的系统做测量所得的平均值，甚至可能根本测不到。例如在 $(\ket{a_1}+\ket{a_2})/\sqrt2$ 中，测得不同的 $a_1,a_2$ 的概率各为 $1/2$，而平均值 $(a_1+a_2)/2$ 一次也不会出现。}
+\end{question}
+\qbreak
+\begin{question}{38}两个可观测量对易（vertauschen），即 $[\hat A,\hat B]=0$。这对它们的本征态和测量意味着什么？请举例。
+\sol{答案}{存在共同本征态，两个量可以同时具有确定值。测量 $B$ 会保留原来已经确定的 $A$ 值。例如 $\hat{\bm L}^{\,2}$ 与 $\hat L_z$。}
+\end{question}
+\qbreak
+\begin{question}{39}$[\hat A,\hat H]=0$ 对不同时刻测量 $A$ 有什么意义？请举例。
+\sol{答案}{$A$ 是守恒量（Erhaltungsgrösse），各测量值出现的概率不随时间改变。一旦测得某个值，之后再次测量仍得到该值。例如氢原子中的 $L_z$。}
+\end{question}
+\qbreak
+\begin{question}{40}若 $[\hat A,\hat B]\ne0$，可得出什么结论？请举两个例子。
+\sol{答案}{不存在共同本征基（gemeinsame Eigenbasis），两个量一般不能同时具有确定值。测量 $B$ 后，系统通常进入 $A$ 不再确定的态。例如位置与动量，以及 $S_x$ 与 $S_z$。}
+\end{question}
+\qbreak
+\begin{question}{41}在两片透光轴正交的偏振片（Polarisatoren）之间再放入一片与它们各成 $45^\circ$ 的偏振片。为什么多了一道阻挡，反而有光通过？
+\sol{答案}{每片偏振片都进行一次测量，并为通过的光子制备新态。通过中间偏振片的光子具有对角线方向的偏振，这个态又有竖直分量。如果滤片只按原有性质筛选光子，透射率就不可能增大。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 4\quad 形式体系\quad 42--47}
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{42}$\ket{\psi}\bra{\phi}$ 是什么？
+\opts{一个数。}{一个算符。}{一个态。}{与 $\braket{\phi}{\psi}$ 相同。}
+\sol{答案（b）}{它作用于 $\ket{\chi}$，得到 $\ket{\psi}\braket{\phi}{\chi}$，结果仍是一个向量。内积 $\braket{\phi}{\psi}$ 则是一个数。}
+\end{question}
+\qbreak
+\begin{question}{43}把态展开为 $\ket{\psi}=\sum_n c_n\ket{a_n}$。如何求 $c_n$？
+\opts{$c_n=\ket{a_n}\bra{\psi}$}{$c_n=\braket{a_n}{\psi}$}{$c_n=\braket{\psi}{a_n}$}{$c_n=\bra{a_n}\hat A\ket{\psi}$}
+\sol{答案（b）}{投影到 $\ket{a_n}$ 上。由于 $\braket{a_n}{a_m}=\delta_{nm}$，求和后只剩 $c_n$。}
+\end{question}
+\qbreak
+\begin{question}{44}系统处于 $\ket{\psi}=0.6\ket{a_1}+0.8\ket{a_2}$。其中 $\ket{a_1},\ket{a_2}$ 是 $\hat A$ 的本征态，本征值分别是 $a_1=2$ 和 $a_2=7$。测量一次 $A$ 会得到什么值？
+\opts{$0.6^2\cdot2+0.8^2\cdot7=5.2$。}{$2$ 与 $7$ 之间的任意值。}{平均值 $(2+7)/2=4.5$。}{要么 $2$，要么 $7$。}
+\sol{答案（d）}{单次测量总是得到一个本征值。$5.2$ 是期望值，即多次测量的平均值。}
+\end{question}
+\qbreak
+\begin{question}{45}上一题的测量结果为 $7$。测量刚结束时，系统处于什么态？
+\opts{仍是原来的 $\ket{\psi}$。}{$0.8\ket{a_2}$。}{$\ket{a_2}$。}{无法确定。}
+\sol{答案（c）}{测量把系统制备到对应于测量值的归一化本征态。}
+\end{question}
+\qbreak
+\begin{question}{46}两个物理量满足 $[\hat A,\hat B]\ne0$。依次测量 $A$、$B$，再测一次 $A$。最后一次会得到什么？
+\opts{与第一次测 $A$ 完全相同的值。}{$\hat A$ 的一个本征值，可能与第一次不同。}{什么也得不到，$A$ 已经没有定义。}{$\hat A$ 的期望值。}
+\sol{答案（b）}{测量 $B$ 后制备出了 $\hat B$ 的一个本征态，它通常是 $\hat A$ 的多个本征态的叠加。}
+\end{question}
+\qbreak
+\begin{question}{47}计算得到某粒子的 $\langle x\rangle=0$。这意味着什么？
+\opts{做一次测量就会在 $x=0$ 处找到粒子。}{粒子大多数时间都在 $x=0$ 处。}{对许多同样制备的粒子测量位置，平均值为零。}{粒子没有运动。}
+\sol{答案（c）}{期望值是多次测量的平均值。概率密度在 $x=0$ 甚至可以为零，例如分布有两个关于原点对称的峰且中心为节点时。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 5\quad 角动量\quad 48--54}
+\chapterhead{5}{角动量}{Drehimpuls}
+\begin{question}{48}为什么 $L_x$ 与 $L_z$ 无法同时精确确定，而 $\hat{\bm L}^{\,2}$ 与 $L_z$ 可以？
+\sol{答案}{$\hat L_x$ 与 $\hat L_z$ 不对易，$\hat{\bm L}^{\,2}$ 却与 $\hat L_z$ 对易。后一对算符可以选取共同的本征基。}
+\end{question}
+\qbreak
+\begin{question}{49}球谐函数（Kugelflächenfunktionen）$Y_{l,m}(\vartheta,\varphi)$ 是哪些算符的本征函数？本征值各是什么？$l,m$ 允许取哪些值？
+\sol{答案}{$\hat{\bm L}^{\,2}Y_{l,m}=\hbar^2l(l+1)Y_{l,m}$，$\hat L_zY_{l,m}=\hbar mY_{l,m}$。其中 $l=0,1,2,\ldots$，$m=-l,-l+1,\ldots,+l$。}
+\end{question}
+\qbreak
+\begin{question}{50}为什么所有球对称势（kugelsymmetrische Potentiale）的波函数都具有相同形式的角向部分？
+\sol{答案}{球对称势只依赖距离 $r$。哈密顿算符（Hamilton-Operator）的全部角度依赖都包含在 $\hat{\bm L}^{\,2}$ 中，因此可设 $\psi=R(r)Y_{l,m}(\vartheta,\varphi)$。只有径向函数（Radialfunktion）取决于势的具体形式。}
+\end{question}
+\qbreak
+\begin{question}{51}为什么圆环上的粒子（Teilchen auf dem Ring）允许 $E=0$，而箱中粒子（Teilchen im Kasten）不允许？
+\sol{答案}{圆环没有端壁。波函数只需绕行一周后回到同一值，非零常函数也满足这个条件。箱中波函数在两壁必须为零，若为常函数就只能处处为零。}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{52}当 $l=3$ 时，角动量大小 $|\bm L|$ 是多少？能测到的最大 $L_z$ 是多少？
+\opts{$3\hbar$ 和 $3\hbar$。}{$\sqrt{12}\,\hbar$ 和 $3\hbar$。}{$\sqrt{12}\,\hbar$ 和 $\sqrt{12}\,\hbar$。}{$9\hbar$ 和 $3\hbar$。}
+\sol{答案（b）}{$|\bm L|=\hbar\sqrt{l(l+1)}=\sqrt{12}\,\hbar$，而 $L_z$ 的最大值是 $l\hbar=3\hbar$。}
+\end{question}
+\qbreak
+\begin{question}{53}一个粒子相对于 $z$ 轴处于 $\ket{l=2,m=+2}$ 态。现在测量 $L_x$，可能得到什么值？
+\opts{只有 $0$，因为角动量沿 $z$ 轴。}{$-\sqrt6\,\hbar$ 到 $+\sqrt6\,\hbar$ 之间的任意值。}{$\pm\sqrt6\,\hbar$。}{从 $-2\hbar$ 到 $+2\hbar$，间隔为 $\hbar$。}
+\sol{答案（d）}{沿任意轴的测量值都是 $m\hbar$，其中 $m=-l,\ldots,l$。由于 $\hat{\bm L}^{\,2}$ 与 $\hat L_x$ 对易，$l=2$ 保持不变。}
+\end{question}
+\qbreak
+\begin{question}{54}为什么常把角动量画成位于圆锥面上的向量，而不把它画成方向固定的箭头？
+\opts{因为 $L_x$ 和 $L_y$ 不确定，但它们的平方并不都为零。}{因为角动量的大小在涨落。}{因为角动量在进动。}{因为测量扰动了状态。}
+\sol{答案（a）}{大小与 $L_z$ 已确定。$L_x,L_y$ 仍不确定，而在这里讨论的非零角动量态中，$L_x^2+L_y^2$ 的值为 $\hbar^2[l(l+1)-m^2]>0$。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 6\quad 氢原子\quad 55--60}
+\chapterhead{6}{氢原子}{Wasserstoffatom}
+\begin{question}{55}忽略自旋时，氢原子（Wasserstoffatom）的态由哪些量子数（Quantenzahlen）标记？各自取值如何，分别描述什么？
+\sol{答案}{主量子数 $n=1,2,\ldots$ 决定能量。$l=0,\ldots,n-1$ 决定轨道角动量（Bahndrehimpuls）的大小。$m=-l,\ldots,l$ 决定其 $z$ 分量。}
+\end{question}
+\qbreak
+\begin{question}{56}什么是完备对易算符组（vollständiger Satz kommutierender Operatoren）？忽略自旋时，氢原子可以选哪一组？
+\sol{答案}{这是一组两两对易的算符，它们的本征值合起来可以唯一标记每一个共同本征态。氢原子可选 $\hat H,\hat{\bm L}^{\,2},\hat L_z$。}
+\end{question}
+\qbreak
+\begin{question}{57}为什么氢原子的能量与 $m$ 无关？加上磁场后会发生什么变化？
+\sol{答案}{没有外场时，各空间方向等价。因此能量不能依赖角动量相对于任意选取的 $z$ 轴的取向。磁场选定了一个方向，能量随 $m$ 改变，产生塞曼效应（Zeeman-Effekt）。}
+\end{question}
+\qbreak
+\begin{question}{58}径向函数 $R_{1,0}(r)$ 在原点达到最大，径向概率密度（radiale Wahrscheinlichkeitsdichte）$P(r)=r^2|R_{1,0}(r)|^2$ 在原点却为零。这矛盾吗？
+\sol{答案}{不矛盾。$P(r)\,dr$ 是在厚度为 $dr$ 的球壳内找到电子的概率。球壳体积与 $r^2$ 成正比，在 $r\to0$ 时趋于零，而单位体积内的概率密度在核处最大。}
+\end{question}
+\qbreak
+\begin{question}{59}怎样从径向概率密度理解电子壳层（Elektronenschalen）这一概念？
+\sol{答案}{相同 $n$ 的各态，$P(r)$ 的主峰通常位于相近的半径处。随 $n$ 增大，这些峰明显向外移动。因此同一主量子数的电子倾向于出现在某个特定的径向范围内。}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{60}给定由本征函数叠加而成的态 $\psi=\sum_i c_i\psi_{n_i l_i m_i}$。要求某一特定 $\hat H$、$\hat{\bm L}^{\,2}$ 或 $\hat L_z$ 测量值的概率。第一步做什么？
+\opts{把哈密顿算符作用在 $\psi$ 上。}{检查 $\psi$ 是否归一化，并计算各系数的模平方。}{计算该可观测量的期望值。}{针对这个 $\psi$ 求解薛定谔方程。}
+\sol{答案（b）}{在正交归一基下，各分量的概率为系数的模平方。使用这一规则的前提是 $\psi$ 已归一化。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 6\quad 氢原子\quad 61--65}
+\begin{question}{61}给定一个由 $\psi_{nlm}$ 叠加而成的态。为确定 $L_z$ 的可能测量值，需要读出每个分量的哪个量子数？
+\opts{$n$。}{$l$。}{$m$。}{三个一起读。}
+\sol{答案（c）}{每个 $\psi_{nlm}$ 分量都对应确定的 $L_z$ 测量值 $m\hbar$。}
+\end{question}
+\qbreak
+\begin{question}{62}氢原子中的电子处于 $\psi=(\psi_{2,0,0}+\psi_{2,1,1})/\sqrt2$。测量能量可能得到哪些值？
+\opts{只有 $E_2$。}{$E_2$ 或 $E_3$。}{两个不同的值，因为 $l$ 不同。}{取决于展开系数。}
+\sol{答案（a）}{两个分量都具有 $n=2$。在这里的氢原子模型中，能量只依赖 $n$。}
+\end{question}
+\qbreak
+\begin{question}{63}为什么氢原子的能量与 $l$ 无关？
+\opts{因为 $\hat{\bm L}^{\,2}$ 与 $\hat H$ 对易。}{因为 $1/r$ 势具有特殊性质，其他一般原子的能量确实依赖 $l$。}{因为角向部分已归一化。}{因为 $l$ 不是守恒量。}
+\sol{答案（b）}{任何球对称势都满足 $[\hat{\bm L}^{\,2},\hat H]=0$，仅凭这一点无法解释能量与 $l$ 无关。这是纯库仑势（Coulomb-Potential）的特殊性质。}
+\end{question}
+\qbreak
+\begin{question}{64}已知 $\psi(0)=(\psi_1+\psi_2)/\sqrt2$，其中 $\psi_1,\psi_2$ 是 $\hat H$ 的本征态，且 $E_1\ne E_2$。$\psi(t)$ 是什么？
+\opts{$e^{-iE_1t/\hbar}\psi(0)$。}{$\big(\psi_1e^{-iE_1t/\hbar}+\psi_2e^{-iE_2t/\hbar}\big)/\sqrt2$。}{$\psi(0)$，该态是定态。}{必须重新求解薛定谔方程。}
+\sol{答案（b）}{每个能量本征态都获得由自身能量决定的相位因子。}
+\end{question}
+\qbreak
+\begin{question}{65}态 $\psi=(\psi_{2,0,0}+\psi_{2,1,0})/\sqrt2$ 的概率密度会振荡吗？
+\opts{会，角频率为 $\omega=E_2/\hbar$。}{会，但很慢。}{不会，因为两个分量的能量相同。}{不会，因为它不是本征态。}
+\sol{答案（c）}{两个分量获得同一个相位因子 $e^{-iE_2t/\hbar}$，它在模平方中消去。这个叠加态本身也是 $\hat H$ 的本征态。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 7\quad 磁场中的电子\quad 66--72}
+\chapterhead{7}{磁场中的电子}{Elektron im Magnetfeld}
+\begin{question}{66}氢原子基态没有轨道角动量。它仍然有磁矩（magnetisches Moment）吗？磁矩从哪里来？
+\sol{答案}{有。$l=0$，所以轨道磁矩为零。这里讨论的磁矩来自电子自旋（Spin）。}
+\end{question}
+\qbreak
+\begin{question}{67}斯特恩–盖拉赫实验（Stern-Gerlach-Versuch）原来预期看到什么？实际看到了什么？可以得出什么结论？
+\sol{答案}{按经典理论应得到连续展宽的分布。若只有量子化的轨道角动量，则预计有奇数条分束，即 $2l+1$ 条。实验恰好观察到两束，因此还存在一种具有半整数量子数 $s=1/2$ 的内禀角动量，即自旋。}
+\end{question}
+\qbreak
+\begin{question}{68}为什么斯特恩–盖拉赫实验需要非均匀磁场（inhomogenes Magnetfeld）？
+\sol{答案}{均匀磁场只能对磁矩施加力矩（Drehmoment），没有使束流偏转的净力。非均匀磁场使不同磁矩取向受到不同的力，从而把束流分开。}
+\end{question}
+\qbreak
+\begin{question}{69}自旋在沿 $z$ 轴的磁场中进动（Präzession）。为什么能量保持不变？
+\sol{答案}{$\hat H$ 与 $\hat S_z$ 成正比，两者对易。$\langle S_z\rangle$ 守恒，自旋期望值与磁场的夹角不变。只有垂直于磁场的分量在旋转。}
+\end{question}
+\qbreak
+\begin{question}{70}要让静磁场中的自旋发生翻转，需要什么条件？
+\sol{答案}{在垂直于静磁场的方向再施加振荡磁场，使其频率满足两个自旋能级的能量差条件 $hf=\Delta E$。这就是自旋共振（Spinresonanz）。}
+\end{question}
+\qbreak
+\begin{question}{71}在相同磁场中，为什么核自旋共振（NMR）的频率比电子自旋共振（ESR）低几个数量级？
+\sol{答案}{磁矩的尺度与粒子质量成反比。质子约为电子的 1800 倍重，磁矩小得多，塞曼分裂（Zeeman-Aufspaltung）也相应小得多。}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{72}关于自旋，哪一项是\textbf{错误}的？
+\opts{它与轨道角动量满足相同的对易关系（Vertauschungsrelationen）。}{外场能改变自旋量子数 $s$。}{它没有位置表象（Ortsdarstellung）。}{在角动量大小相同时，它的磁矩大小是轨道磁矩的两倍。}
+\sol{答案（b）}{$s=1/2$ 是电子的固有性质。外场只能改变自旋取向，即投影量子数 $m_s$。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 7\quad 磁场中的电子\quad 73--76}
+\begin{question}{73}把自旋制备在 $\ket{z,+}$ 态，随后测量 $S_x$。可能得到哪些值？
+\opts{$+\hbar/2$ 或 $-\hbar/2$，概率各为 $50\%$。}{只能为零，因为自旋沿 $z$ 轴。}{$-\hbar/2$ 与 $+\hbar/2$ 之间的任意值。}{必定是 $+\hbar/2$。}
+\sol{答案（a）}{测量值只能是本征值 $\pm\hbar/2$。$\ket{z,+}$ 是 $\ket{x,+}$ 与 $\ket{x,-}$ 的等权叠加。}
+\end{question}
+\qbreak
+\begin{question}{74}为什么磁矩 $\bm\mu$ 一般不能简单地写成总角动量（Gesamtdrehimpuls）$\bm J$ 的常数倍？
+\opts{因为 $\bm L$ 与 $\bm S$ 不对易。}{因为 $\bm J$ 不是守恒量。}{因为自旋不是真正的角动量。}{因为轨道磁矩和自旋磁矩的 $g$ 因子不同。}
+\sol{答案（d）}{轨道项的 $g=1$，自旋项的 $g\simeq2$。因此总磁矩通常不与 $\bm J=\bm L+\bm S$ 共线。朗德因子（Landé-Faktor）描述它在 $\bm J$ 方向上的投影。}
+\end{question}
+\qbreak
+\begin{question}{75}自旋处于磁场 $\bm B=B\bm e_z$ 中。哪个期望值与时间无关？为什么？
+\opts{$\langle S_x\rangle$，因为磁场没有 $x$ 分量。}{$\langle S_z\rangle$，因为 $[\hat H,\hat S_z]=0$。}{三个都是，因为系统处于定态。}{都不是，三个都振荡。}
+\sol{答案（b）}{$\hat H\propto\hat S_z$，故它与 $\hat S_z$ 对易，$S_z$ 守恒。若自旋起初不在 $\hat S_z$ 的本征态中，$\langle S_x\rangle$ 与 $\langle S_y\rangle$ 都会振荡。}
+\end{question}
+\qbreak
+\begin{question}{76}一个自旋在静磁场中以角频率 $\omega_L$ 进动。两种自旋取向之间跃迁的共振角频率是多少？
+\opts{$\omega_L$ 的一半。}{$\omega_L$ 的两倍。}{等于 $\omega_L$。}{取决于自旋与磁场轴的夹角。}
+\sol{答案（c）}{两种取向的能量为 $\pm\hbar\omega_L/2$，能量差为 $\hbar\omega_L$。进动角频率与共振角频率一致。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 8\quad 多电子体系\quad 77--82}
+\chapterhead{8}{多电子体系}{Mehrelektronensysteme}
+\begin{question}{77}为什么从氦原子开始，薛定谔方程就已经无法像氢原子那样精确求解？
+\sol{答案}{两个电子之间的排斥作用同时依赖两个电子的坐标。因此方程无法拆成两个彼此独立的单电子问题（Einelektronenprobleme）。}
+\end{question}
+\qbreak
+\begin{question}{78}电子不可区分（ununterscheidbar）是什么意思？这对双电子波函数提出了什么要求？
+\sol{答案}{无法给电子贴上可观测的永久编号。交换两电子的坐标后，任何可测物理量都必须保持不变。波函数在交换下可以对称或反对称。电子属于费米子，必须取反对称的总波函数。}
+\end{question}
+\qbreak
+\begin{question}{79}泡利不相容原理（Pauli-Prinzip）说的是什么？如何从波函数的反对称性（Antisymmetrie）得出它？
+\sol{答案}{两个电子不能占据完全相同的单粒子态。若二者同态，交换电子将使波函数保持原样，而反对称性又要求它变号。两者只有在 $\Psi=0$ 时才能同时满足，零函数无法描述一个物理态。}
+\end{question}
+\qbreak
+\begin{question}{80}原子的哈密顿算符中没有耦合两自旋的项。为什么两个电子组成单重态（Singulett）或三重态（Triplett）时，能量仍会不同？
+\sol{答案}{在三重态中，自旋部分对称，因此空间部分必须反对称。当两电子位于同一位置时，空间波函数为零。平行自旋的电子平均相隔更远，库仑排斥较弱。这就是交换相互作用（Austauschwechselwirkung）。}
+\end{question}
+\qbreak
+\begin{question}{81}铁的电子组态为 $\mathrm{[Ar]}\,4s^2 3d^6$。为什么 $\mathrm{Fe}^{2+}$ 的价电子组态是 $3d^6$ 而非 $4s^2 3d^4$？
+\sol{答案}{填充顺序与给定原子的轨道能量顺序有区别。在这里讨论的过渡金属中，$3d$ 能级低于 $4s$。电离时先移走最高已占据能级上的电子，也就是 $4s$ 电子。}
+\end{question}
+\qbreak
+{\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}
+\begin{question}{82}以斯莱特行列式（Slater-Determinante）描述两个电子。如果让它们占据同一个单电子态，会发生什么？
+\opts{波函数变为无穷大。}{能量变为无穷大。}{没有任何变化，这是允许的。}{行列式为零，不存在相应的物理波函数。}
+\sol{答案（d）}{行列式的两列或两行相同，其值就为零。这正是泡利不相容原理。}
+\end{question}
+\vskip 0pt plus 3fill
+\clearpage\markright{Teil A\enspace ·\enspace Kapitel 8\quad 多电子体系\quad 83--86}
+\begin{question}{83}哈密顿算符没有任何直接耦合自旋的项。为什么能量仍依赖自旋的相对取向？
+\opts{通过自旋轨道耦合（Spin-Bahn-Kopplung）。}{通过自旋间的磁偶极相互作用。}{自旋取向通过反对称性限制空间部分，从而影响电子间的平均距离。}{完全没有这种依赖，能量只与电子组态有关。}
+\sol{答案（c）}{自旋平行要求空间部分反对称。电子平均相隔更远，彼此排斥较弱。}
+\end{question}
+\qbreak
+\begin{question}{84}铁的电子组态为 $\mathrm{[Ar]}\,4s^2 3d^6$。$\mathrm{Fe}^{2+}$ 的组态是什么？
+\opts{$\mathrm{[Ar]}\,4s^2 3d^4$。}{$\mathrm{[Ar]}\,4s^0 3d^6$。}{$\mathrm{[Ar]}\,4s^1 3d^5$。}{由于 $4s$ 与 $3d$ 杂化，无法指定组态。}
+\sol{答案（b）}{电离（Ionisation）时先移走两个 $4s$ 电子。}
+\end{question}
+\qbreak
+\begin{question}{85}虽然填充时先填 $4s$ 再填 $3d$，为什么氧化时 $4s$ 电子反而先离开原子？
+\opts{因为 $4s$ 更靠外，更容易移走。}{因为马德隆规则（Madelung-Regel）只适用于填入，不适用于移走。}{因为在这里的中性原子中，$4s$ 能级实际上高于 $3d$ 能级。}{因为 $3d$ 半满时更稳定。}
+\sol{答案（c）}{在这里讨论的过渡金属中，$3d$ 能级低于 $4s$。填充时先占据 $4s$ 的原因要从总能量理解，其中包括紧凑的 $3d$ 轨道内电子间的排斥能。电离时先移走最高已占据能级上的电子，即 $4s$ 电子。}
+\end{question}
+\qbreak
+\begin{question}{86}碳原子的 $1s$ 电子不参与成键。为什么更换成键对象时，它的结合能（Bindungsenergie）仍会移动几个电子伏特，产生化学位移（chemischer Shift）？
+\opts{因为价电子的电荷分布改变，使屏蔽（Abschirmung）发生变化。}{因为 $1s$ 轨道与相邻原子重叠。}{因为核电荷改变。}{因为测量扰动了化学键。}
+\sol{答案（a）}{电负性较强的成键对象会吸走部分价电子电荷，减弱对原子核的屏蔽。于是 $1s$ 电子受到更强的束缚。}
+\end{question}
+\vskip 0pt plus 3fill
+\input{katalog-ende}

@@ -1,0 +1,65 @@
+\clearpage
+\section{Serie 10：从能级分裂到实际谱线}
+\src{Serie 10，Aufg.\,1--2；Skript 12 月版 S.\,169 起；Fragenkatalog，Teil B}
+\term{先画能级，再做差。}无外场时，钠的 $3p$ 态已因 Spin-Bahn-Kopplung 分成 $J=1/2,3/2$ 两组。加弱场后，每一组的 $m_J$ 简并再解除。电子的磁矩含负号，$H_Z=-\bm\mu\cdot\bm B$ 又含负号，所以取 $B>0$ 时，位移为正的 $g_J m_J$ 对应上移。
+\begin{core}{给定 $S,L,J$ 的计算顺序}
+对 $J>0$、电子 $g_s\simeq2$，写出题给的 Landé-Faktor，再以 $\mu_B B$ 为单位列表。
+\[
+ g_J=1+\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)},\qquad
+ \frac{\Delta E}{\mu_B B}=g_Jm_J .
+\]
+\begin{tabularx}{\linewidth}{@{}lccYl@{}}\toprule
+能级 & $(S,L,J)$ & $g_J$ & $m_J$ & 位移\\\midrule
+$3s$ & $(1/2,0,1/2)$ & $2$ & $\pm1/2$ & $\pm1$\\
+$3p$，D$_1$ 上态 & $(1/2,1,1/2)$ & $2/3$ & $\pm1/2$ & $\pm1/3$\\
+$3p$，D$_2$ 上态 & $(1/2,1,3/2)$ & $4/3$ & $\pm1/2,\ \pm3/2$ & $\pm2/3,\ \pm2$\\\bottomrule
+\end{tabularx}
+\end{core}
+同一电子在不同态的 $g_J$ 不同，因为轨道与自旋在总角动量方向上的投影不同，两者的磁矩系数也不同。$J=0$ 时不套分母为零的式子，该态没有线性 Zeeman 分裂。
+
+\begin{examplebox}{D$_1$ 与 D$_2$ 各有多少条线？}
+只保留 $\Delta m_J=m_{J,\mathrm{o}}-m_{J,\mathrm{u}}=0,\pm1$ 的电偶极跃迁。光子能量为上、下能级之差，对应的位移也做差。下态取 $m_{J,\mathrm{u}}=+1/2$ 时，D$_1$ 的两个上态给出 $1/3-1=-2/3$ 和 $-1/3-1=-4/3$。下态取负则镜像，故共四条线。
+
+D$_2$ 选同一正下态，能连到 $m_{J,\mathrm{o}}=3/2,1/2,-1/2$，得到 $1,-1/3,-5/3$。另一下态给相反数，共六条。被划掉的两条对应 $|\Delta m_J|=2$。若问频移，须再乘 $\mu_BB/h$。
+\end{examplebox}
+
+\term{尺度检验。}两条零场线 $589.0$ 与 $589.6\,\mathrm{nm}$ 的能量差是 $hc|1/\lambda_1-1/\lambda_2|\simeq2.14\,\mathrm{meV}$。在 $1\,\mathrm T$，$\mu_B B=0.0579\,\mathrm{meV}$。两者到约 $37\,\mathrm T$ 才同量级，此时弱场近似可能失效，这是估计值。
+
+\term{共振。}电子用 Bohrsches Magneton，质子用 Kernmagneton $\mu_N=e\hbar/(2m_p)$。在 $1\,\mathrm T$，$f_e\simeq2\mu_BB/h=28.0\,\mathrm{GHz}$，$f_p=5.586\mu_NB/h\simeq42.6\,\mathrm{MHz}$。约 $658$ 的比值主要来自质量差。先把两者化到同一频率单位再相除。
+
+\clearpage
+\section{Serie 11：在给定 Basis 建立时间演化}
+\src{Serie 11，Aufg.\,1(i--vii)；QM-Formelblatt 1、7--12；Fragenkatalog，Teil B}
+\term{场沿 $x$，仪器测 $z$。}用正数 $e$ 表示元电荷大小，电子电荷 $q=-e$。只计 Spin，近似 $g_s=2$，令 $\omega_L=eB/m_e>0$。态写在 $z$ 基中，场的方向决定使用哪一个自旋矩阵。
+\[
+ \ii\hbar\frac{\dd}{\dd t}\binom{\alpha}{\beta}
+   =\omega_L\hat S_x\binom{\alpha}{\beta}
+   =\frac{\hbar\omega_L}{2}
+   \begin{pmatrix}0&1\\1&0\end{pmatrix}\binom{\alpha}{\beta}.
+\]
+故 $\ii\dot\alpha=\omega_L\beta/2$，$\ii\dot\beta=\omega_L\alpha/2$。从 $|z,+\rangle$ 出发有 $\alpha(0)=1,\beta(0)=0$。第一式再求导并代入第二式，得到 $\ddot\alpha=-(\omega_L/2)^2\alpha$，且 $\dot\alpha(0)=0$。回代可得
+\[
+ \alpha(t)=\cos(\omega_Lt/2),\qquad
+ \beta(t)=-\ii\sin(\omega_Lt/2),\qquad
+ P(z-,t)=\sin^2(\omega_Lt/2).
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=12.7cm,height=4.45cm,xmin=0,xmax=2,ymin=0,ymax=1.1,xtick={0,0.5,1,1.5,2},xticklabels={$0$,$\pi/2$,$\pi$,$3\pi/2$,$2\pi$},ytick={0,0.5,1},xlabel={$\omega_L t$},ylabel={$P(z-)$},grid=major,grid style={gray!20},tick label style={font=\small}]
+\addplot[accent,very thick,domain=0:2,samples=81]{(sin(90*x))^2};
+\addplot[only marks,mark=*,warm] coordinates {(1,1)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+第一次完全翻转时 $\omega_Lt_\pi=\pi$，$1\,\mathrm T$ 给 $t_\pi\simeq17.9\,\mathrm{ps}$。此处静磁场本身垂直于初态极化方向。观察到的进动频率与 Serie 10 共振频率相同，都由能隙决定。前节的共振脉冲还需要交变场，脉冲长度取决于横向驱动幅度。
+
+\begin{examplebox}{场改沿 $z$，测量改沿 $x$}
+若 $\alpha=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2}$，$\beta=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}$，则
+\[
+ P(x-,t)=\tfrac12|\alpha-\beta|^2
+ =\tfrac12(1-\sin\vartheta\cos\omega_Lt).
+\]
+由 $\alpha^*\beta$ 的实部和虚部可得
+$\langle\bm S\rangle=\tfrac{\hbar}{2}(\sin\vartheta\cos\omega_Lt,\sin\vartheta\sin\omega_Lt,\cos\vartheta)$。
+长度为 $\hbar/2$，$[\hat H,\hat S_z]=0$ 保证纵向分量不变。只有 $\vartheta=\pi/2$ 时，进动半周才到初始方向的反向。
+\end{examplebox}

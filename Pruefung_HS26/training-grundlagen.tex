@@ -1,0 +1,120 @@
+\unitpage{licht}{Kurzfragen\quad 01--06, 11}{光子和物质粒子，先辨认给定量}{Serie 1，Aufgabe 1--2\quad ·\quad Recap 2--5\quad ·\quad Formelblatt 4、5、13}
+\blocktitle{同样是 3 eV，为什么波长不同？}
+三者都满足 $\lambda=h/p$。要从题给能量找到动量，先确定粒子种类。非相对论区的电子和质子用动能 $E_\mathrm{kin}=p^2/(2m)$。真空光子满足 $E=pc$。
+\begin{center}
+\begin{tabularx}{.98\linewidth}{@{}lYl@{}}\toprule
+对象 & 从题面到动量 & 波长\\\midrule
+电子，从静止加速 $3\,\mathrm V$ & $E_\mathrm{kin}=eU,\ p=\sqrt{2m_e eU}$ & $0.708\,\mathrm{nm}$\\
+质子，与电子动能相同 & $\lambda_p/\lambda_e=\sqrt{m_e/m_p}$ & $0.0165\,\mathrm{nm}$\\
+光子，能量 $3\ev$ & $\lambda=hc/E,\ hc\simeq1240\ev\,\mathrm{nm}$ & $413\,\mathrm{nm}$\\
+网球，$58\,\mathrm g,\ 30\,\mathrm{m/s}$ & $p=0.058\times30\,\mathrm{kg\,m/s}$ & $3.81\times10^{-34}\,\mathrm m$\\\bottomrule
+\end{tabularx}
+\end{center}
+\focus{反向提问}\quad 若电子和上述质子要有相同波长，两者动量必须相等。于是电子需要 $E_e=(m_p/m_e)E_p\simeq5.51\,\mathrm{keV}$，在本题近似下约需 $5.51\,\mathrm{kV}$。从 eV 代入 SI 公式前先乘 $1.602\times10^{-19}\,\mathrm{J/eV}$。
+\blocktitle{光电效应（Photoeffekt）先判阈值，再数光子}
+铝的逸出功（Austrittsarbeit）为 $4.1\ev$。半径 $1\,\mathrm{cm}$ 的圆面受到强度 $I=1\,\mathrm{W/m^2}$ 的均匀垂直照射。题设每个达标的吸收光子释放一个电子，全部入射光被吸收。
+\begin{enumerate}
+\item \textbf{能否逸出？} $\lambda_\mathrm{Grenz}=hc/W_A\simeq302\,\mathrm{nm}$。波长 $250\,\mathrm{nm}$ 对应 $4.96\ev$，最大动能 $E_{\max}=hf-W_A=0.86\ev$。
+\item \textbf{每秒几个？} 入射功率 $I\pi r^2=3.14\times10^{-4}\,\mathrm W$。除以单个光子的焦耳数，得 $\dot N\simeq3.95\times10^{14}\,\mathrm{s^{-1}}$。若全部收集，电流 $e\dot N\simeq63\,\mu\mathrm A$。
+\item \textbf{把波长改成 $500\,\mathrm{nm}$，光强加倍。} 每个光子仍只有 $2.48\ev$，单光子模型下没有光电子。若保持 $250\,\mathrm{nm}$ 而只将光强加倍，电流才加倍，最大动能不变。
+\end{enumerate}
+\blocktitle{短答题需要说到哪一步？}
+\focus{双缝实验（Doppelspaltversuch）}\quad 每次只记录一个局域落点。若没有可区分的路径记录，预测分布为 $|\psi_1+\psi_2|^2$。低发射率不消除交叉项。暗纹处两振幅相消，挡住一缝后该处反而可能变亮。同动能质子波长更短，条纹间距随 $\lambda$ 变小。
+
+\focus{原子的稳定性}\quad 经典加速电荷应辐射并失去能量，难以解释稳定原子与分立谱线。量子束缚态有最低能量，谱线满足 $hf=|E_i-E_f|$。
+\checkline{把电子的加速电压变为原来的四倍，德布罗意波长减半。光子的能量变成四倍，波长变成四分之一。两种比例来自不同的能量与动量关系。}
+
+\unitpage{welle}{Grundlagen\quad 07--15}{从波函数算概率、期望值与不确定性}{Serie 2，Aufgabe 1--2\quad ·\quad Recap 3--5、8--10\quad ·\quad Formelblatt 1、2}
+\blocktitle{先判断答案应该是什么量}
+\begin{tabularx}{\linewidth}{@{}lYl@{}}\toprule
+德语题干 & 第一步 & 答案的量纲\\\midrule
+normieren & $\int |\psi|^2\dd x=1$ & 一维 $\psi$ 为长度的 $-1/2$ 次方\\
+Aufenthaltswahrscheinlichkeit & $\int_a^b|\psi|^2\dd x$ & 无量纲，介于 0 与 1\\
+Erwartungswert & $\int\psi^*(\hat A\psi)\dd x$ & 与 $A$ 一致\\
+Unbestimmtheit & $\sqrt{\av{A^2}-\av A^2}$ & 与 $A$ 一致\\\bottomrule
+\end{tabularx}
+
+\blocktitle{例 1\quad 算符是否把原函数乘上一个常数？}
+对 $\psi=A\exp[\ii(k_xx+k_yy+k_zz-\omega t)]$，每求一次 $x$ 导数就产生因子 $\ii k_x$。故
+\[
+ \nabla\psi=\ii\bm k\psi,\quad \hat{\bm p}\psi=\hbar\bm k\psi,\quad
+ \nabla^2\psi=-k^2\psi,\quad \hat T\psi=\frac{\hbar^2k^2}{2m}\psi .
+\]
+平面波（ebene Welle）有确定动量。$\lvert\psi\rvert^2=\lvert A\rvert^2$ 在全空间恒定，非零平面波无法在无限区间归一化。实际局域粒子可用不同波数的叠加构成波包（Wellenpaket）。
+\blocktitle{例 2\quad 高斯波包（Gaußsches Wellenpaket）}
+题给 $\psi=N\exp[-x^2/(2a^2)]$，$a>0$。平方后指数变为 $-x^2/a^2$。用题给积分
+$\int_{-\infty}^\infty\exp(-x^2/a^2)\dd x=\sqrt\pi\,a$ 得 $N=(\pi a^2)^{-1/4}$，取实正值。
+\[
+ \psi'=-\frac{x}{a^2}\psi,\quad
+ \psi''=\left(\frac{x^2}{a^4}-\frac1{a^2}\right)\psi,\quad
+ \av{x^2}=\frac{a^2}{2},\quad
+ \av{p^2}=\hbar^2\left(\frac1{a^2}-\frac{\av{x^2}}{a^4}\right)=\frac{\hbar^2}{2a^2}.
+\]
+$\av{x}=\av{p}=0$ 来自奇偶性。因此 $\Delta x=a/\sqrt2$，$\Delta p=\hbar/(\sqrt2a)$，刚好满足 $\Delta x\Delta p=\hbar/2$。一阶导数中的 $x$ 会变，所以该态没有确定动量。
+\blocktitle{位置测量前后，哪些信息变了？}
+给定初态和哈密顿量，孤立系统在两次测量之间按薛定谔方程确定地演化。单次位置结果具有随机性。若理想测量只报告粒子在 $[a,b]$ 内，刚测完的态在该区间内为 $\psi/\sqrt{P_{[a,b]}}$，区间外为零。它描述的是已筛选的样本。测量前并不能据此断言粒子已有一个已知位置。
+
+能量本征态在静态势中只积累整体相位，故密度不变。反过来，密度恒定也不能推出粒子动量为零，平面波就携带概率流。
+\checkline{给高斯乘上 $\ee^{\ii k_0x}$ 后，位置密度不变。对乘积求导，多出常数动量 $\hbar k_0$，所以 $\av p$ 改变，$\Delta p$ 不变。}
+
+\unitpage{topf}{I\quad Potentialtopf}{势阱的波形、能级和区间概率}{题库 16--18、23--27\quad ·\quad Serie 3 (i--vi)\quad ·\quad Recap 6--7}
+\blocktitle{把边界条件（Randbedingungen）写在解的旁边}
+在 $0<x<L$ 内 $V=0$，外面是无限壁。$\psi(0)=\psi(L)=0$ 去掉余弦项，且 $kL=n\pi$。$n=0$ 只给零函数。归一化后
+\[
+ \psi_n(x)=\sqrt{2/L}\,\sin(n\pi x/L),\qquad
+ E_n=\frac{\hbar^2\pi^2 n^2}{2mL^2},\quad n=1,2,\ldots .
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.77cm]
+\foreach \n/\s in {1/0,2/5.25,3/10.5}{
+\begin{scope}[xshift=\s cm]
+\node[navy] at(2,1.27){$n=\n$};
+\foreach \x in {0,4}{\draw[rulegray,very thick](\x,-2.72)--(\x,.95);}
+\draw[stone,thin](0,0)--(4,0) (0,-2.46)--(4,-2.46);
+\draw[sea,very thick,samples=90,domain=0:4]plot(\x,{.77*sin(45*\n*\x)});
+\draw[rust,very thick,samples=90,domain=0:4]plot(\x,{-2.46+1.08*sin(45*\n*\x)^2});
+\node[below,stone] at (0,-2.46){\small $0$};\node[below,stone] at (4,-2.46){\small $L$};
+\end{scope}}
+\end{tikzpicture}
+\source{\textcolor{sea}{上排为波函数}\qquad\textcolor{rust}{下排为概率密度}\qquad 纵轴分别按各自峰值缩放，横轴相同。}
+\end{center}
+阱内有 $n-1$ 个节点（Knoten）。$n=2$ 的密度在 $L/4,3L/4$ 最大，中心为零。有限壁的束缚态在阱外有衰减尾部，边界振幅一般非零。相同阱底与宽度下，同序束缚能级较低。
+\blocktitle{例 1\quad 量子点（Quantenpunkt）颜色随尺寸怎样变化？}
+电子在 $L=1\,\mathrm{nm}$ 的阱中有 $E_1=0.376\ev$。跃迁 $1\to2$ 吸收的能量是 $3E_1=1.128\ev$，对应 $\lambda\simeq1100\,\mathrm{nm}$，位于近红外。因 $\lambda\propto L^2$，若想得到 $550\,\mathrm{nm}$，需 $L'=L\sqrt{550/1100}=0.707\,\mathrm{nm}$。
+\blocktitle{例 2\quad 基态在中间一半的概率有多大？}
+\[
+ P_n(a,b)=\frac{b-a}{L}-\frac{\sin(2n\pi b/L)-\sin(2n\pi a/L)}{2n\pi}.
+\]
+取 $a=L/4,b=3L/4$，得 $P_1=1/2+1/\pi\simeq0.818$，$P_2=1/2$。经典匀速往返给 $1/2$。高 $n$ 时固定区间的修正项至多 $1/(n\pi)$，单点的密度仍有起伏。
+
+用给出的积分可得 $\av{x}=L/2$、$\av{x^2}=L^2[1/3-1/(2n^2\pi^2)]$。驻波 $\av p=0$ 而 $\av{p^2}=2mE_n$，故 $\Delta x\Delta p=\hbar\sqrt{n^2\pi^2/12-1/2}$。
+\checkline{宽度加倍，能量和能隙都变为四分之一。宏观粒子的量子数极大，相对能级间距 $(2n+1)/n^2$ 极小，有限分辨率下看起来连续。}
+
+\unitpage{stufe}{I\quad Potentialstufe und Barriere}{先看右侧有多远，再决定保留哪些解}{题库 19--22、28--34\quad ·\quad Serie 4 (i--iv)、5 (i)\quad ·\quad Formelblatt 1、3}
+\blocktitle{第一步\quad 分区列式并说明入射方向}
+在常势区 $i$，$\psi_i''+2m(E-V_i)\psi_i/\hbar^2=0$。设从左入射，最右侧没有入射波。有限跳变且质量相同时，界面两边的 $\psi,\psi'$ 连续。
+\par\begin{tabularx}{\linewidth}{@{}lYl@{}}\toprule
+区域 & 试探解（Ansatz） & 选择理由\\\midrule
+左侧 $E>V_1$ & $A\ee^{\ii k_1x}+B\ee^{-\ii k_1x}$ & 入射与反射\\
+右侧 $E>V_2$ & $C\ee^{\ii k_2x}$ & 只有向右的透射波\\
+右侧延至无穷，$E<V_2$ & $C\ee^{-\kappa x}$ & 舍掉发散项\\
+有限势垒内，$E<V_0$ & $C\ee^{-\kappa x}+D\ee^{\kappa x}$ & 两端均有衔接条件\\\bottomrule
+\end{tabularx}\par
+这里 $k_i=\sqrt{2m(E-V_i)}/\hbar$，$\kappa=\sqrt{2m(V_i-E)}/\hbar$。恰好 $E=V_i$ 时局部方程为 $\psi''=0$，解是常数与一次项之和。
+\blocktitle{第二步\quad 用概率流区分密度和透射率}
+$\displaystyle j=\frac{\hbar}{m}\operatorname{Im}(\psi^*\psi')$。左区得 $j=\hbar k_1(|A|^2-|B|^2)/m$。在 $x=0$，对于可传播的右区，$A+B=C,\ k_1(A-B)=k_2C$。所以
+\[
+ R=\frac{|j_\mathrm{ref}|}{j_\mathrm{ein}}=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2,\qquad
+ T=\frac{j_\mathrm{trans}}{j_\mathrm{ein}}=\frac{k_2}{k_1}\left|\frac CA\right|^2
+ =\frac{4k_1k_2}{(k_1+k_2)^2}.
+\]
+若 $k_2=k_1/2$，则 $R=1/9,T=8/9$，但 $|C/A|^2=16/9$。右侧运动慢，密度可比入射密度大。即使下台阶也会因波数不匹配而有反射。
+
+单一衰减解有 $j=0$，故半无限势阶 $E<V_0$ 时全反射。有限势垒中两指数项的交叉项给 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)$，可以有非零流。穿过静态势垒的粒子保持总能量。实势、无耗散且无破坏时间反演的场时，按通量定义的左右透射率相同。
+\blocktitle{第三步\quad 给定宽势垒近似，算 STM 的距离灵敏度}
+电子满足 $\kappa\simeq0.512\sqrt{(V_0-E)/\mathrm{eV}}\,\text{Å}^{-1}$。取 $V_0-E=4\ev$，用 Serie 5 (i) 的简化式 $T\simeq\exp(-2\kappa d)$。
+\[
+ T(5\,\text{Å})\simeq3.57\times10^{-5},\qquad T(10\,\text{Å})\simeq1.28\times10^{-9}.
+\]
+增加 $1\,\text{Å}$，电流之比约 $\exp(-2.048)=0.129$。在同一偏压和局部态密度近似不变时，电流降至约八分之一。原子级高度差因此能产生很强的 STM 对比。
+\checkline{波函数的衰减指数是 $-\kappa d$，概率的指数是 $-2\kappa d$。若 $\kappa d$ 不大，宽势垒近似不可靠。核对单位后再取指数。}

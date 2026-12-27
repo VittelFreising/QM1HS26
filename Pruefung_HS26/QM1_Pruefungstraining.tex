@@ -1,0 +1,55 @@
+% !TeX program = xelatex
+% Build twice in this directory. All illustrations are native TikZ.
+\input{qm-layout}
+\newcommand{\doctag}{考试专项复习}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\ev}{\,\mathrm{eV}}
+\newcommand{\unitpage}[4]{\clearpage\markright{#2}\phantomsection\label{#1}\pdfbookmark[0]{#3}{b#1}\heading{#2}{#3}\source{#4}}
+\newcommand{\focus}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\checkline}[1]{\par\vfill\stripe{\textbf{自检}\quad #1}}
+\newcommand{\goto}[2]{\hyperref[#1]{#2}}
+\newcommand{\rowlink}[4]{\goto{#1}{\textbf{#2}} & #3 & #4 & \pageref{#1}\\[4pt]}
+\renewcommand{\arraystretch}{1.23}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\begin{document}
+\hypersetup{pdftitle={QM1 考试专项复习｜题库、习题与限时训练},pdfauthor={QM1 学习整理}}
+\markright{Prüfungstraining}\pdfbookmark[0]{考试结构与题号导航}{start}
+\heading{PRÜFUNGSTRAINING\quad / \quad QUANTENMECHANIK}{量子力学考试专项复习}
+\source{依据 HS26 的 Fragenkatalog、Serie 1--12 及其 Lösung、Recap 与新版 QM-Formelblatt}
+\stripe{\textbf{150 分钟笔试}\quad 短题中有一部分来自 Fragenkatalog。三道大题中有一道必考\textbf{时间演化（Zeitentwicklung）}，另两道从下表的专题 I--V 选取。每题都要解释物理意义。允许使用计算器（Taschenrechner）和随卷发放的公式表（Formelblatt）。}
+\blocktitle{按错题找练习}
+左栏与页码可点击。题号对应两份题库译本，习题号对应原始 Übungsserien。特别想练计算时，先做该页例题，遮住解答，再做浅色框内的变式。
+\par\begin{tabularx}{\linewidth}{@{}Yllr@{}}
+\toprule
+专题 & 题库编号 & Serie 与小题 & 页\\\midrule
+\rowlink{licht}{短题\quad 光子、物质波与双缝}{1--6、11}{1，题 1--2}
+\rowlink{welle}{基础\quad 波函数、算符与归一化}{7--15}{2，题 1--2}
+\rowlink{topf}{I\quad 势阱与区间概率}{16--18、23--27}{3}
+\rowlink{stufe}{I\quad 势阶、势垒与概率流}{19--22、28--34}{4 (i--iv)、5 (i)}
+\rowlink{mess}{II\quad 测量、投影与偏振片}{35--47}{6，题 1--2}
+\rowlink{sg}{II\quad 自旋投影与连续测量}{66--68、72--73}{9}
+\rowlink{ring}{III\quad 圆环、转子与角动量}{48--54}{7，题 1--2}
+\rowlink{atom}{IV\quad 氢原子的测量与简并}{55--65}{8，题 1}
+\rowlink{feld}{V\quad 塞曼分裂与共振频率}{66、69--76}{10，题 1--2}
+\rowlink{pauli}{短题\quad 多电子体系与材料光谱}{77--86}{12 (i--iii、v--vii)}
+\midrule
+\rowlink{zeit}{必考\quad 势阱与氢原子的叠加态}{15、60--65}{8，题 1 (iii)}
+\rowlink{xspin}{必考\quad 从磁场建立矩阵方程}{69--70、75--76}{11 (i--iii)}
+\rowlink{zspin}{必考\quad 由自旋态反推磁场}{69、73、75}{11 (iv--vii)}
+\bottomrule
+\end{tabularx}
+\blocktitle{最后一次整卷练习}
+\goto{form}{公式表怎么用}\quad $\longrightarrow$\quad \goto{kurz}{自编短题}\quad $\longrightarrow$\quad
+\goto{lang}{三道自编大题}\quad $\longrightarrow$\quad \goto{antwort}{参考答案与核对标准}
+
+\textbf{明确不考}\quad 第 9 章 Störungstheorie、推导（Herleitungen）、Serie 5 从 (ii) 开始、Termsymbole 和 Hundsche Regeln。仍要会根据题意列方程、求解和解释结果。
+\source{题型与范围见原题库首页及 Teil B。下文的解题步骤、自检、用时建议和模拟题为学习整理。}
+\input{training-grundlagen}
+\input{training-messung}
+\input{training-atome}
+\input{training-zeit}
+\input{training-probe}
+% Future variants go in training-zusatz.tex.
+\IfFileExists{training-zusatz.tex}{\input{training-zusatz}}{}
+\end{document}

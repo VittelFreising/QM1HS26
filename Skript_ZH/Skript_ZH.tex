@@ -1,0 +1,79 @@
+% !TeX program = xelatex
+% 在本目录用 XeLaTeX 连续编译两遍。章节正文位于 kapitel-0.tex 至 kapitel-9.tex。
+\documentclass[UTF8,11pt,a4paper,oneside,fontset=fandol]{ctexrep}
+\usepackage[margin=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,longtable,xcolor,fancyhdr,needspace,hyperref,bookmark}
+\definecolor{ink}{HTML}{20374F}
+\definecolor{teal}{HTML}{11665F}
+\definecolor{muted}{HTML}{47586D}
+\hypersetup{pdftitle={材料科学量子力学｜中文译稿},pdfauthor={原著 Sebastian Stepanow},colorlinks=true,linkcolor=ink,bookmarksnumbered=true}
+\ctexset{chapter={name={第,章},number=\arabic{chapter},format=\LARGE\bfseries\color{ink},beforeskip=0pt,afterskip=16pt},
+section={format=\Large\bfseries\color{ink}},subsection={format=\large\bfseries\color{teal}}}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt plus 1pt minus 1pt}
+\setlength\emergencystretch{4em}
+\linespread{1.17}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{muted}材料科学量子力学\quad HS 2026}
+\fancyhead[R]{\small\color{muted}\nouppercase{\leftmark}}
+\renewcommand{\chaptermark}[1]{\markboth{第 \thechapter 章\quad #1}{}}
+\renewcommand{\sectionmark}[1]{}
+\fancyfoot[C]{\thepage}
+\newcommand{\de}[1]{{\small\color{teal}（#1）}}
+\newcommand{\orig}[1]{\par\Needspace{3\baselineskip}\hypertarget{source-#1}{}{\footnotesize\color{muted}原书第 #1 页}\par\nobreak}
+\newcommand{\topic}[1]{\par\Needspace{3\baselineskip}{\bfseries\color{teal}#1}\par\nobreak}
+% 公式与插图分册存放在 mathematik 目录。
+\newcommand{\sym}[4]{\allowbreak\raisebox{#4bp}{\includegraphics[page=#2,width=#3bp]{mathematik/m#1.pdf}}\allowbreak}
+\newcommand{\plate}[2]{\par\begingroup\centering
+ \includegraphics[page=#2,width=\linewidth,height=.79\textheight,keepaspectratio]{mathematik/m#1.pdf}\par\endgroup}
+\begin{document}
+\begin{titlepage}
+\vspace*{23mm}
+{\large\color{teal}苏黎世联邦理工学院（ETH Zürich）\quad 材料科学系\par}
+\vspace{14mm}
+{\Huge\bfseries\color{ink}材料科学量子力学\par}
+\vspace{5mm}
+{\Large Quantenmechanik für Materialwissenschafter*innen\par}
+\vspace{12mm}
+{\large 2026 年秋季学期课程讲义（Vorlesungsskript）\par}
+{\large 原著\quad Dr. Sebastian Stepanow\par}
+\vfill
+{\color{teal}\rule{\linewidth}{.7pt}}\par
+\textbf{中文译稿}\quad 依据 2026 年 11 月 27 日德文版，含第 0 至第 9 章。另附 12 月 16 日版重点修订的中文补译和两版页码对照。
+
+正文以本地机器翻译为底稿，已校订重点段落及章末理解题，尚未逐句审校。重要术语在相应小节首次出现时尽量附德文。页内标记对应原书印刷页码，在原版 PDF 中查找时，请将标记的页码加 5。译文按中文重新分页。书末附可点击的德中术语索引。
+
+多数公式、图表和行内符号以图形形式取自原稿，以保留编号、字体与相位记号。图内标签及部分公式旁的短语沿用德文。遇到断句或符号疑问，可据页码查阅原版。
+\end{titlepage}
+\pagenumbering{roman}
+\chapter*{前言（Vorwort）}
+\markboth{前言}{}
+\addcontentsline{toc}{chapter}{前言}
+本讲义配合苏黎世联邦理工学院材料科学本科同名课程使用。课堂时间有限，讲义收录了更多内容和例子，计算过程也写得更详细。大家可以随时查阅，也可以借此深入学习感兴趣的主题。
+
+首先请记住，\textbf{考试范围以课堂和习题课的内容为准}。讲义在很多地方走得更远，这些部分供有兴趣的同学选读。按以往经验，不少同学第一次翻开讲义会有些望而却步。量子力学的数学要求确实较高，把推导完整写出来，篇幅自然很长。希望大家不要因此灰心。
+
+原书用不同颜色的方框提示内容的性质。译文统一使用小标题，部分公式和插图保留原框的底色。蓝框给出定义、基本假设和核心结论，这些应当掌握。绿框列举例题和应用。灰框展开推导或补充背景，初读时可以放心跳过。讲义有意把计算拆成较小的步骤，免得读者碰到一句“很容易看出”，却恰好卡在省略的那一步。预备章汇集所需的数学与物理基础。若有些工具已经生疏，可以从那里读起。
+
+本讲义会持续修订。如果发现错误、表述不清之处，或者某段计算还需要补上一步，欢迎向作者反馈，帮助改进下一版。
+
+\topic{原书的阅读提示（Farbboxen）}
+蓝色用于定义与核心内容（Definition und zentrale Inhalte），绿色用于例题与应用（Beispiele und Anwendungen），灰色用于推导与补充信息（Herleitungen und zusätzliche Informationen）。橙色框列出理解题（Verständnisfragen），读者可以结合正文和例题尝试作答。
+\tableofcontents
+\clearpage\pagenumbering{arabic}
+\setcounter{chapter}{-1}
+\input{kapitel-0}
+\input{kapitel-1}
+\input{kapitel-2}
+\input{kapitel-3}
+\input{kapitel-4}
+\input{kapitel-5}
+\input{kapitel-6}
+\input{kapitel-7}
+\input{kapitel-8}
+\input{kapitel-9}
+% 续译时，在此处添加下一章，例如 \input{kapitel-10}。
+\input{nachtrag-1216}
+\input{glossar}
+\end{document}

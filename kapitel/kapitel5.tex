@@ -1,0 +1,38 @@
+\chapter{Zentralfeld 与 Drehimpuls}
+\src{Folien 5，1--21；Skript S.\,114--137；Serie 7，Aufg.\,1--2}
+Kapitel 3 的边界指定 $x$ 方向。若势能只依赖距中心的距离 $r$，任意转动后势能相同。选择跟随这个对称性的量子数，可以先把角度问题解完，再把具体 $V(r)$ 留给径向方程。
+
+\section{用一组可同时测量的量标记状态}
+Bahndrehimpuls 定义为 $\hat{\bm L}=\bm r\times\hat{\bm p}$。三个分量满足 $[L_x,L_y]=\ii\hbar L_z$ 及其循环置换，但 $[L^2,L_i]=0$。在 Zentralfeld 中 $[H,L_i]=0$。通常选 $L^2$ 和一个投影 $L_z$，
+\[
+ L^2|l,m\rangle=\hbar^2l(l+1)|l,m\rangle,\qquad
+ L_z|l,m\rangle=m\hbar|l,m\rangle .
+\]
+对单值的轨道波函数，$l=0,1,\ldots$，$m=-l,\ldots,l$。Drehimpulsbetrag 是 $\hbar\sqrt{l(l+1)}$。固定 $l$ 有 $2l+1$ 个投影；即使投影达到 $l\hbar$，横向分量仍有量子涨落。Leiteroperator $L_\pm=L_x\pm\ii L_y$ 保持 $l$、使 $m$ 改变 $\pm1$，其系数为 $\hbar\sqrt{l(l+1)-m(m\pm1)}$。端点处系数为零。
+
+\term{Kugelflächenfunktionen。}在角坐标中 $\langle\theta,\phi|l,m\rangle=Y_l^m(\theta,\phi)$，其中 $L_z=-\ii\hbar\partial_\phi$。因此方位角因子是 $\exp(\ii m\phi)$，绕一周的单值性要求整数 $m$。用 $\dd\Omega=\sin\theta\,\dd\theta\,\dd\phi$ 定义内积。$Y_0^0=1/\sqrt{4\pi}$ 各方向等权；$Y_1^0\propto\cos\theta$ 在赤道有 Knoten。复指数的模为一，故单个 $Y_l^m$ 的 Dichte 与 $\phi$ 无关；$+m,-m$ 的线性组合可产生有方向的实函数。
+
+\section{Ring、starrer Rotor 与 Kugeltopf}
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lYY@{}}\toprule
+模型 & 可变坐标和条件 & 可观察的谱\\\midrule
+Ring & 固定 $R$，只剩 $\phi$ 且必须周期 & $E_m=\hbar^2m^2/(2I)$，$I=MR^2$\\
+Starrer Rotor & 固定键长，两角自由，$I=\mu R^2$ & $E_l=\hbar^2l(l+1)/(2I)$\\
+Kugeltopf & 三个坐标都可变，球壁 $\psi(R)=0$ & $E_{nl}=\hbar^2 z_{nl}^2/(2MR^2)$\\\bottomrule
+\end{tabularx}
+\end{center}
+这里 $M$ 为粒子质量，$\mu$ 为双原子的 reduzierte Masse。$z_{nl}$ 是 sphärische Besselfunktion $j_l$ 的第 $n$ 个正零点。球内解规则性选取 $j_l(kr)$，球壁定出 $k=z_{nl}/R$。对 $l=0$，$j_0(x)=\sin x/x$，故 $k=n\pi/R$。线性刚性分子的允许电偶极 Rotationsübergang 有 $\Delta l=\pm1$，还要求永久 Dipolmoment；$E_{l+1}-E_l=\hbar^2(l+1)/I$，转动惯量越大谱线间距越小。
+
+\begin{examplebox}{Serie 7，Aufg.\,2：相同 Energie 如何产生相反的 Strom}
+Ring 上取 $\int_0^{2\pi}|\psi|^2\dd\phi=1$，得到 $\psi_m=\ee^{\ii m\phi}/\sqrt{2\pi}$。$R=0.1\,\mathrm{nm}$ 的电子最低三个不同能级为 $0,\;3.81,\;15.24\ev$，对应 $m=0,\;\pm1,\;\pm2$。所有这些态的角度 Dichte 都相同。沿环坐标 $s=R\phi$，以每单位弧长归一化的波函数为 $\psi_m/\sqrt R$，穿过一点的概率流为 $J=\hbar m/(2\pi M R^2)$，正负由相位梯度决定。若沿用题解的角度归一波函数直接代入空间流表达式，切向分量是 $RJ$，两种量的密度约定不同。
+
+同一 $|m|>0$ 的两支可叠加为 $\cos(m\phi)/\sqrt\pi$ 或 $\sin(m\phi)/\sqrt\pi$。它们有固定的 Knoten，能量仍确定。测 $L_z$ 得 $\pm |m|\hbar$ 各半，因此 $\langle L_z\rangle=0$，净概率流也为零。
+\end{examplebox}
+
+\section{Serie 7 的 symmetrischer Kreisel}
+从题设里把 $L_x^2+L_y^2$ 换成 $L^2-L_z^2$。尽管两个 Trägheitsmomente $I_1,I_2$ 可以不同，所得 Hamilton-Operator 仍由对易的两项构成，在题设的 $|l,m\rangle$ 中已对角：
+\[
+ E_{lm}=\frac{\hbar^2l(l+1)}{2I_1}
+     +\frac{\hbar^2m^2}{2}\left(\frac1{I_2}-\frac1{I_1}\right).
+\]
+若 $I_1=I_2$，同一 $l$ 的全部 $m$ 简并。两者不同时，在同一 $l$ 内保留 $+m,-m$ 的成对简并，$m=0$ 单独。即使括号为负，原式仍是正的平方项之和，因此 Grundzustand 为 $l=m=0$。若制备 $l=2,m_z=2$ 后改测 $L_x$，可能出现 $-2\hbar,-\hbar,0,\hbar,2\hbar$。$L_x$ 保持 $l$；再次测 $L_z$ 的各分支依赖中途选中的 $m_x$，原来的 $m_z$ 已不确定。

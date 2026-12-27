@@ -1,0 +1,30 @@
+\chapter*{Skript 预习：Kapitel 8--9}
+\addcontentsline{toc}{chapter}{Skript 预习：Kapitel 8--9}
+\src{Skript，Stand 27.11.2026，Kap.\,8，S.\,190--214；Kap.\,9，S.\,215--224}
+截至 12 月 1 日，Moodle 的独立课件到 Kapitel 7。本节按新版 Skript 预习后两章。它们回答同一个问题：从单电子 Wasserstoffatom 出发，加入电子间排斥与 Spin-Bahn-Kopplung 后，哪些能级和量子数仍然有用？
+
+\section*{Kapitel 8：Mehrelektronensysteme}
+多个电子的 Hamilton-Operator 除各自的动能、核吸引外，还有
+$\sum_{i<j} e^2/(4\pi\varepsilon_0|\bm r_i-\bm r_j|)$。电子间距离同时涉及两个坐标，原方程无法拆成独立的单电子方程。Zentralfeldnäherung 把其他电子的作用平均成有效势。轨道近核穿透能力不同、受到的 Abschirmung 不同，于是同一 $n$ 的各 $l$ 能量可以分开。
+
+\term{Pauli-Prinzip 从哪里来？}令 $x=(\bm r,s_z)$ 包含位置与 Spin。两个电子为 Fermionen，在交换两个完整坐标后总波函数反号。两个正交 Spinorbitale $a,b$ 的归一化态是
+\[
+ \Psi(x_1,x_2)=\tfrac{1}{\sqrt2}
+ [a(x_1)b(x_2)-b(x_1)a(x_2)] .
+\]
+若 $a=b$，两项相消。推广到 $N$ 个正交 Spinorbitale 就是 Slater-Determinante。相同空间轨道可容纳相反 Spin 的两个电子。两个电子的 Singulett 具有反对称 Spinanteil，须配对称 Ortsanteil；Triplett 的 Spinanteil 对称，须配反对称 Ortsanteil。后者在两粒子同一位置时为零，改变了 Coulomb-Abstoßung 的期望值。
+
+\term{Austausch、Aufbauprinzip 与 Hundsche Regeln。}对两个不同的固定正交空间轨道，排斥作用的期望为直接项 $J_\mathrm C$ 加或减交换项 $K$；对称空间组合取 $+$，反对称取 $-$。同一组轨道可因交换对称性具有不同能量。在适合 $LS$-Kopplung 的自由原子，先在给定组态中最大化总 Spin $S$，再在该 $S$ 下最大化总轨道量子数 $L$。低于半满的 Unterschale 取最小 $J=|L-S|$ 为基态，高于半满取最大 $J=L+S$。例如 $p^2$ 中两个电子可平行占不同 $m_l$，先取 $S=1$；兼容的最大 $L=1$，低于半满故 $J=0$，Termsymbol 为 \({}^3P_0\)。大写 $L,S,J$ 表示总量。
+
+\term{材料中的物理含义。}Austauschwechselwirkung 可使邻近磁矩的相对取向影响能量。交换作用的有效符号与材料有关，可支持平行或反平行有序。单个 Slater-Determinante 已包含反对称性，但真实电子还有随瞬时位置相互躲避的 Korrelation。用简单填轨道图解释平均占据时，要留意它对多体激发和精细谱线的局限。
+
+\section*{Kapitel 9：Korrekturen zu den Atomorbitalen}
+令 $H=H_0+V'$，其中 $H_0$ 已解，$V'$ 相对相关能级间距较小。非简并态的一阶 Störungstheorie 给出
+\[
+ E_n^{(1)}=\langle n|V'|n\rangle,\qquad
+ |n^{(1)}\rangle=\sum_{k\ne n}
+ \frac{\langle k|V'|n\rangle}{E_n^{(0)}-E_k^{(0)}}|k\rangle .
+\]
+近简并时分母很小，单态展开可能失效。遇到严格简并，先在同一 $E^{(0)}$ 的子空间建立 $W_{ij}=\langle i|V'|j\rangle$ 并对角化。例如，若矩阵对角元均为零、两个非对角元均为实数 $v$，对称与反对称组合的修正为 $+v,-v$，分裂大小为 $2|v|$。
+
+对 $H_\mathrm{SO}=\xi(r)\bm L\cdot\bm S$，利用 $2\bm L\cdot\bm S=J^2-L^2-S^2$，在 $|n,l,s,j,m_j\rangle$ 基中读出角度部分。$s=1/2$ 时，$j=l+1/2$ 给 $+\hbar^2l/2$，$j=l-1/2$ 给 $-\hbar^2(l+1)/2$。例如 $p$ 分成 $p_{1/2}$ 和 $p_{3/2}$，$s$ 因 $l=0$ 没有这一项的分裂。氢样 Coulomb 模型在 $l>0$ 时，相同 $n,l$ 两支的分裂尺度随 $Z^4/[n^3l(l+1)]$ 变化。$Z$ 增大会强化这一效应；对外场诱导的 Zeeman-Aufspaltung 则应看 $B_0$。比较两种能标可判断该选哪组 Basis。

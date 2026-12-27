@@ -1,0 +1,8 @@
+% Als kapitel8.tex im Projektstamm speichern. Mit main.tex und XeLaTeX bauen.
+\chapter{Mehrelektronensysteme}
+\src{在此补入新版 Folien、Skript 印刷页码与已公布的 Serie}
+% 从 skript_ausblick.tex 的 Kapitel 8 预习衔接，删除已并入的重复预习段落。
+\section{Zwei Elektronen 与 Pauli-Prinzip}
+% 从题目要求或实验现象开始，说明符号、模型与适用条件。
+\section{Übungen 与 Selbsttest}
+% 官方例题给出 Serie 与 Aufgabe，自编训练另标。

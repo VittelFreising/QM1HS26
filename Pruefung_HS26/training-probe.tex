@@ -1,0 +1,174 @@
+\unitpage{form}{Formelblatt\quad 01--13}{考场公式表怎么用}{按本地最新版 QM\_Formelblatt\_HS26.pdf 的原编号排列。下列用途和检查为复习建议。}
+\blocktitle{公式表给出什么，还要自己做哪一步？}
+{\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\linewidth}{@{}clYY@{}}
+\toprule
+项 & 公式表中的内容 & 题目中的使用方法 & 常见错误\\\midrule
+1 & Schrödinger-Gleichung & 先选势或磁场，再把 $\hat H$ 写到所选基中。 & 写成定态方程而漏掉含时系数。\\
+2 & Impulsoperator & 对整个波函数求导。 & 算 $\hat p^2$ 时漏掉负号。\\
+3 & Stromdichte & 代入 $\psi^*\psi'$，取虚部，按方向分流。 & 直接把振幅平方当透射率。\\
+4 & de Broglie & 给动能先求 $p=\sqrt{2mE}$。 & 把 $h/p$ 写成 $\hbar/p$。\\
+5 & Licht、Photon & 用能级差求 $f$，再求 $\lambda$。 & 把单个能级代成光子能量。\\
+6 & Wasserstoff & 先按 $n$ 汇总权重，再乘负的 $E_n$。 & 把束缚能的正数值当作能级。\\
+7 & Magnetisches Moment & 从电子的 $q=-e$ 和 $\hat H=-\hat{\bm\mu}\cdot\bm B$ 判断符号。 & 把磁场方向与展开基混为一谈。\\
+8 & Bohrsches Magneton & 按 J 或 eV 的能标统一使用。 & 质子也用 $\mu_B$ 而漏掉质量比。\\
+9 & Spin-Matrizen & 用 $\hat S_i=\hbar\sigma_i/2$ 乘列向量。 & 直接把 $\sigma_i$ 的本征值当自旋。\\
+10 & Spin-Eigenfunktionen & 取共轭转置得到测量 Bra，投影再取模方。 & 漏掉 $y$ 基的复共轭。\\
+11 & Winkelfunktionen & 把两个共轭相位的和差化为三角函数。 & 相位差中误留下整体相位。\\
+12 & Additionstheoreme & 把半角振幅换为整角概率或期望值。 & 振幅与概率用同一周期。\\
+13 & Naturkonstanten & 先检查长度、质量、能量单位。 & 把 nm、Å、eV 直接混入 SI。\\\bottomrule
+\end{tabularx}}
+\blocktitle{离开公式表也要会写的三行}
+\[
+ \begin{aligned}
+ p(a)&=\|P_a\psi\|^2,\qquad \ket{\psi_a}=P_a\ket\psi/\sqrt{p(a)},\\
+ \av A&=\sum_a a\,p(a),\qquad (\Delta A)^2=\av{A^2}-\av A^2,\\
+ \ket{\psi(t)}&=\sum_n c_n\ee^{-\ii E_nt/\hbar}\ket{E_n}\qquad(\hat H\text{ 不显含时间}).
+ \end{aligned}
+\]
+\stripe{题纲另说明，宽势垒近似和 Landé-Faktor 公式会在对应题中给出。仍要判断近似是否合适，并能用 $m_J$ 画出各能级的分裂。}
+\source{\hyperlink{start.0}{返回专题索引}\hfill 下一页开始限时练习。建议另备空白纸和课程公式表。}
+
+\unitpage{kurz}{Probeklausur\quad Teil A}{自编模拟卷 · 理解短题}{题型按 Fragenkatalog 组织。题目与时间分配均为练习设计，不代表教师公布的题量或评分。}
+\stripe{\textbf{建议限时 150 分钟}\quad 这页 30 分钟，下一页三题各 35 分钟，最后 15 分钟检查。计算只用 Taschenrechner 和课程提供的 QM-Formelblatt。答案从第 \pageref{antwort} 页开始。}
+\blocktitle{每题用一至三句话说明理由}
+\begin{enumerate}[label=\textcolor{sea}{\bfseries\arabic*.},itemsep=7pt]
+\item 金属的逸出功为 $3.0\ev$。入射光的波长为 $500\,\mathrm{nm}$。在单光子模型下，把光强增到十倍能否产生光电流？写出一个足以产生光电流的调整办法。
+\item 一次只让一个电子穿过双缝装置，积累后出现条纹。若记录每个电子经过哪一条缝，理想情况下哪一项会消失？
+\item 对自由粒子 $\psi=A\ee^{-\ii kx}$，$k>0$。密度、动量和概率流分别怎样？能否在全实轴上归一化？
+\item 描述同宽、同阱底的有限深势阱与无限深势阱的基态差别，至少包括界面波函数和能量。
+\item 若 $\hat H$ 不显含时间，一个态含有两个不同能量的非零分量，是否一定能从能量测量概率中看到振荡？给出理由。
+\item 已知 $[\hat A,\hat B]\ne0$。在同一系统上先测 $A$，再测 $B$，最后测 $A$。能否保证第三次和第一次相同？能否断定它们一定不同？
+\item 圆环上的 $m=0$ 态和一维无限深势阱的 $n=0$ 解有什么本质差别？
+\item $l=3$ 时给出角动量大小和沿 $z$ 轴的最大投影。二者为什么不同？
+\item 氢原子 $1s$ 波函数在核处最大。半径分布为什么在那里反而为零？
+\item 在均匀静磁场中能观察到自旋进动，为什么理想的 Stern--Gerlach 分束却需要非均匀磁场？
+\item $M_S=0$ 能否确定两个电子处于单重态？写出一个反例。
+\item 更换碳原子的成键对象后，碳 $1s$ 的 XPS 结合能升高。用屏蔽变化给出一种解释。若光子能量不变，测到的动能如何改变？
+\end{enumerate}
+\blocktitle{单项选择，每题选一项并写一句理由}
+\begin{enumerate}[start=13,label=\textcolor{sea}{\bfseries\arabic*.},itemsep=7pt]
+\item 一电子遇到上升势阶，$k_2=k_1/3$。透射率 $T$ 为多少？\par
+(a) $1/4$\qquad (b) $3/4$\qquad (c) $9/4$\qquad (d) $1$
+\item $|z,+\rangle$ 先经过 $x-$ 选择器，再经过 $z+$ 选择器。相对原始束的通过率为多少？\par
+(a) $0$\qquad (b) $1/2$\qquad (c) $1/4$\qquad (d) $1$
+\item 给定 $S=1/2,L=1,J=3/2,g_J=4/3$，最高子能级相对零场的位移为多少？\par
+(a) $2\mu_BB$\qquad (b) $3\mu_BB/2$\qquad (c) $4\mu_BB/3$\qquad (d) $0$
+\item 哪个组态对应题中铁原子 $[\mathrm{Ar}]\,4s^23d^6$ 失去两个电子后的离子？\par
+(a) $4s^23d^4$\qquad (b) $4s^13d^5$\qquad (c) $4s^03d^7$\qquad (d) $4s^03d^6$
+\end{enumerate}
+
+\unitpage{lang}{Probeklausur\quad Teil B}{自编模拟卷 · 三道大题}{每题说明模型和适用条件。可引用给定积分及公式，计算结果标单位。解答从第 \pageref{absol} 页开始。}
+\blocktitle{A\quad 量子点的光谱与波函数（Potentialtopf）}
+一个电子被限制在 $0<x<L$ 的一维无限深势阱中，$L=1.50\,\mathrm{nm}$，阱内 $V=0$。
+\begin{enumerate}[label=(\roman*),itemsep=4pt]
+\item 写出阱内定态方程、两端条件、归一化本征函数与允许能量。解释为何基态不能为零能量，并画出 $n=2$ 的 $\psi$ 和 $|\psi|^2$。
+\item 求 $1\to2$ 跃迁吸收的光子能量与波长。如果要把此波长缩到原来的四分之一，宽度应改为多少？
+\item 分别计算 $n=1,2$ 时粒子落在 $[0,L/4]$ 内的概率，并与经典匀速粒子比较。可用 $\sin^2u=(1-\cos2u)/2$。
+\item 将右壁改成宽为 $d$ 的有限势垒，外侧允许传播。若 $V_0-E=2.25\ev$，写出势垒内试探解、衔接条件与 $\kappa$。用给定近似 $T\simeq\ee^{-2\kappa d}$ 估算从 $1.0\,\mathrm{nm}$ 加宽至 $1.2\,\mathrm{nm}$ 后的透射率之比。入射能量固定。
+\end{enumerate}
+\blocktitle{B\quad 氢原子的简并测量（Wasserstoffatom）}
+忽略自旋、外场与精细结构。记 $\ket{nlm}=\psi_{nlm}$，样本均制备在
+\[
+ \ket\psi=N\big(2\ket{100}+\ii\ket{200}-\sqrt2\ket{211}+\ket{31{-1}}\big).
+\]
+\begin{enumerate}[label=(\roman*),itemsep=4pt]
+\item 求 $N>0$，列出能量测量的全部可能读数与概率，求 $\av H$。解释三个能级的简并度与题给非零项个数为何不同。
+\item 在新制备的样本上分别测 $\bm L^2,L_z$，列出概率表并计算期望值。
+\item 若先测到 $E_2$，给出归一化末态。随即测得 $L_z=+\hbar$ 的条件概率是多少？相对全部入射样本，这两个结果的联合概率又是多少？
+\item 假如第一次只测得 $L_z=0$，能否断定能量？写出这一分支的归一化态。
+\end{enumerate}
+\blocktitle{C\quad 把静磁场转向另一个轴（Zeitentwicklung）}
+只计电子自旋，取 $g_s=2$，初态为 $\ket{z,+}$。先施加 $B\bm e_y$，$B=0.50\,\mathrm T$，令 $\omega=2\mu_B B/\hbar$。
+\begin{enumerate}[label=(\roman*),itemsep=4pt]
+\item 在 $z$ 基中列出 $\hat H$、含时矩阵方程和两条标量方程。求满足初始条件的旋量。
+\item 求 $P(z-,t)$、$\av{S_x}(t)$，以及第一次完全翻转的时间。用对易关系指出哪个分量守恒。
+\item 在 $t_1=\pi/(2\omega)$ 瞬间把场方向改为 $+z$，大小不变，期间没有测量。求此刻的态，再求经过 $\tau$ 后测得 $y+$ 的概率。第一次必得 $y+$ 时，总共经过多少时间？
+\end{enumerate}
+
+\unitpage{antwort}{Lösungen\quad Teil A}{自编模拟卷 · 短题答案}{先核对结论，再检查自己有没有写出起决定作用的物理条件。链接可回到相关专题。}
+\begin{enumerate}[label=\textcolor{sea}{\bfseries\arabic*.},itemsep=7pt]
+\item \goto{licht}{光电阈值}\quad $E_\gamma=1240/500\ev=2.48\ev<3.0\ev$，不能。提高频率，使波长小于约 $413\,\mathrm{nm}$，例如改用 $400\,\mathrm{nm}$。
+\item \goto{licht}{双缝}\quad 路径信息可完全区分时，概率密度中的 $2\operatorname{Re}(\psi_1^*\psi_2)$ 消失。即使不去读已存的记录，路径仍可能是可区分的。
+\item \goto{welle}{平面波}\quad 密度为 $|A|^2$，动量为 $-\hbar k$，$j=-\hbar k|A|^2/m$。非零常密度在全实轴上积分发散。
+\item \goto{topf}{势阱}\quad 无限壁上 $\psi=0$。有限壁基态在界面通常非零，向外指数衰减。同一势阱底为参照时，有限壁的基态能量较低。
+\item \goto{zeit}{时间演化}\quad 能量本征分量只积累相位，$|c_n|^2$ 不变。换到能混合这两个能量的测量基时才可能看到振荡。
+\item \goto{mess}{不对易}\quad 两个保证都不能给。中间测量一般会改变状态，最后的分布可能展宽，也仍可能测回原读数。非对易并不排除个别共同本征矢。
+\item \goto{ring}{边界条件}\quad 环允许归一化的非零常数函数。势阱的 $n=0$ 给零函数，不可归一化。
+\item \goto{ring}{角动量}\quad $\sqrt{l(l+1)}\hbar=\sqrt{12}\hbar$，最大投影 $3\hbar$。两者之差反映横向分量仍有涨落，最大投影态也有 $\av{L_x^2+L_y^2}=3\hbar^2$。
+\item \goto{atom}{球壳概率}\quad 径向密度为 $r^2|R_{10}|^2$，在核处有限的波函数乘以 $r^2$ 后给零。
+\item \goto{sg}{分束}\quad 非均匀场给不同的平移力 $F_z\simeq\mu_z\partial_z B_z$。均匀场的梯度为零，力矩仍可引起进动。
+\item \goto{pauli}{总自旋}\quad 不能。$(\ket{\uparrow\downarrow}+\ket{\downarrow\uparrow})/\sqrt2$ 的 $S=1,M_S=0$。
+\item \goto{pauli}{化学位移}\quad 成键对象吸走部分价电荷，屏蔽减弱，内层电子受到更强束缚。固定光子能量和功函数时，结合能增加多少，动能就下降多少。
+\end{enumerate}
+\blocktitle{选择题核对}
+\begin{tabularx}{\linewidth}{@{}llY@{}}\toprule
+题号 & 选项 & 可写在卷面上的计算或理由\\\midrule
+13 & (b) & $T=4k_1k_2/(k_1+k_2)^2=3/4$。$9/4$ 是密度比。\\[3pt]
+14 & (c) & 两次均为正交轴之间的投影，$(1/2)(1/2)=1/4$。\\[3pt]
+15 & (a) & $g_Jm_J=(4/3)(3/2)=2$，再乘 $\mu_BB$。\\[3pt]
+16 & (d) & 先失去束缚较弱的两个 $4s$ 电子，保留 $3d^6$。\\\bottomrule
+\end{tabularx}
+
+\unitpage{absol}{Lösungen\quad A und B}{自编模拟卷 · 势阱和氢原子解答}{检查自己能否从题给信息得到每一步，并区分概率、条件概率和对应该分支的末态。}
+\blocktitle{A\quad 量子点的光谱与波函数}
+\focus{(i) 边界}\quad $-\hbar^2\psi''/(2m_e)=E\psi$，$\psi(0)=\psi(L)=0$。允许解为 $\sqrt{2/L}\sin(n\pi x/L)$，$E_n=h^2n^2/(8m_eL^2)$，$n=1,2,\ldots$。$E=0$ 时线性函数在两端都为零只能恒零。第二态在中心换号，密度有两个正峰，参见第 \pageref{topf} 页。
+
+\focus{(ii) 能量和波长}\quad $E_1\simeq0.376\ev/1.50^2=0.167\ev$。$\Delta E=3E_1\simeq0.501\ev$，$\lambda=hc/\Delta E\simeq2.47\,\mu\mathrm m$。波长正比于宽度平方，应改为 $0.750\,\mathrm{nm}$。
+
+\focus{(iii) 区间}\quad 把积分上限 $L/4$ 代入，得到
+\[
+ \frac2L\int_0^{L/4}\sin^2(n\pi x/L)\dd x=\frac14-\frac{\sin(n\pi/2)}{2n\pi}.
+\]
+$P_1=1/4-1/(2\pi)\simeq0.0908$，$P_2=1/4$。经典粒子给 $1/4$。第二态在该区间刚好给相同的积分值，密度仍然不均匀。
+
+\focus{(iv) 势垒}\quad 以势垒左端为局部坐标原点，$\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$，两端 $\psi,\psi'$ 均连续。$\kappa=\sqrt{2m_e(V_0-E)}/\hbar\simeq7.68\,\mathrm{nm^{-1}}$。所以 $T_2/T_1\simeq\exp[-2(7.68)(0.2)]\simeq0.0463$。两次 $\kappa d$ 都足够大，宽势垒近似合理。
+\blocktitle{B\quad 氢原子的简并测量}
+\focus{(i) 能量}\quad 模方和为 $4+1+2+1=8$，$N=1/\sqrt8$。$E_1,E_2,E_3$ 各自有 $1,4,9$ 个空间态，但题给态只占其中 $1,2,1$ 个方向对应的基矢。未占据方向的概率为零。
+\[
+ p(E_1,E_2,E_3)=\tfrac18(4,3,1),\qquad
+ \av H=\frac{E_1}{8}\left(4+\frac34+\frac19\right)
+ =\frac{175}{288}E_1\simeq-8.26\ev.
+\]
+\focus{(ii) 角动量}\quad $l=0,1$ 的权重分别为 $5/8,3/8$，故 $\bm L^2$ 取 $0,2\hbar^2$，平均为 $3\hbar^2/4$。$m=-1,0,+1$ 的概率为 $(1,5,2)/8$，$\av{L_z}=\hbar/8$。
+
+\focus{(iii) 已知 $E_2$}\quad 末态为 $(\ii\ket{200}-\sqrt2\ket{211})/\sqrt3$。条件概率 $2/3$，联合概率 $(3/8)(2/3)=1/4$。用原态中 $\ket{211}$ 的权重检查，结果一致。
+
+\focus{(iv) 已知 $m=0$}\quad 末态为 $(2\ket{100}+\ii\ket{200})/\sqrt5$，测能量得 $E_1,E_2$ 的概率为 $4/5,1/5$，故不能确定能量。
+\checkline{在这两次投影中，原来的 $\ii$ 都不能随意删掉。只有乘在整个态上的共同相位可以一起略去。}
+
+\unitpage{csol}{Lösungen\quad C}{自编模拟卷 · 磁场换向的分段演化}{这道题把 Serie 11 的两种场方向串在一起。关键是切换时的旋量必须成为下一段的初态。}
+\blocktitle{C (i)\quad 场沿 y，初态沿 z}
+$\hat H=\omega\hat S_y$，$z$ 基中有
+\[
+ \ii\hbar\binom{\dot\alpha}{\dot\beta}=
+ \frac{\hbar\omega}{2}\begin{pmatrix}0&-\ii\\ \ii&0\end{pmatrix}
+ \binom{\alpha}{\beta},\qquad
+ \dot\alpha=-\tfrac\omega2\beta,\quad
+ \dot\beta=\tfrac\omega2\alpha .
+\]
+于是 $\ddot\alpha=-(\omega/2)^2\alpha$，$\alpha(0)=1,\dot\alpha(0)=0$。代回第一式，
+\[
+ \ket{\chi(t)}=\binom{\cos(\omega t/2)}{\sin(\omega t/2)}.
+\]
+两个分量都是实数。与原练习的 $x$ 场比较，差别来自 $\hat S_y$ 的非对角元是纯虚数。检查 $\dot\beta(0)=+\omega/2$ 可排除旋转方向错误。
+\blocktitle{C (ii)\quad 什么时候能完全翻转？}
+$P(z-,t)=\sin^2(\omega t/2)$，$\av{S_x}=\hbar\operatorname{Re}(\alpha^*\beta)=(\hbar/2)\sin\omega t$。因 $[\hat H,\hat S_y]=0$，$\av{S_y}$ 始终为零。若不换向，第一回完全翻转在
+\[
+ t_\pi=\frac\pi\omega=\frac h{4\mu_BB}\simeq35.7\,\mathrm{ps},\qquad
+ f=\frac{2\mu_BB}{h}\simeq14.0\,\mathrm{GHz}.
+\]
+\blocktitle{C (iii)\quad 磁场突然改沿 z，期间没有测量}
+$t_1=t_\pi/2$ 时，旋量为 $(1,1)^T/\sqrt2=\ket{x,+}$。切换外场使哈密顿量改变，态在切换瞬间连续。第二段令时间从零重新计数，$\hat H'=\omega\hat S_z$，故
+\[
+ \ket{\chi(t_1+\tau)}=\tfrac1{\sqrt2}
+ \binom{\ee^{-\ii\omega\tau/2}}{\ee^{+\ii\omega\tau/2}},\qquad
+ P(y+)=\left|\frac{\ee^{-\ii\omega\tau/2}-\ii\ee^{+\ii\omega\tau/2}}2\right|^2
+ =\frac{1+\sin\omega\tau}{2}.
+\]
+第一次必得 $y+$ 需要 $\omega\tau=\pi/2$。总时间 $t_1+\tau=\pi/\omega\simeq35.7\,\mathrm{ps}$。前半段从 $+z$ 转到 $+x$，后半段从 $+x$ 转到 $+y$。总时间虽恰好等于上一问的 $t_\pi$，末态却不同。
+\stripe{\textbf{做完按错误类型回查}\quad
+\goto{mess}{分支筛选和归一化}\quad ·\quad \goto{sg}{复共轭和投影}\quad ·\quad \goto{zeit}{整体与相对相位}\par
+\goto{xspin}{矩阵方程与初始导数}\quad ·\quad \goto{zspin}{旋转方向和守恒量}\quad ·\quad \goto{form}{量纲与常数}}
+\vfill
+\source{\hyperlink{start.0}{返回题号导航}\hfill \goto{kurz}{重做短题}\quad ·\quad \goto{lang}{重做三道大题}}

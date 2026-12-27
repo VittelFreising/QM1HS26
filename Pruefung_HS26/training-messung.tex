@@ -1,0 +1,104 @@
+\unitpage{mess}{II\quad Messprozess}{测量的三步，求概率、选分支、归一化}{题库 35--47\quad ·\quad Serie 6，Aufgabe 1--2\quad ·\quad Recap 8--10}
+\blocktitle{用同一个公式处理非简并和简并}
+若 $\hat A$ 的本征值 $a$ 对应多条正交归一的本征矢 $\ket{a,j}$，把它们的投影算符相加。对归一化初态，理想投影测量给
+\[
+ P_a=\sum_j\ket{a,j}\bra{a,j},\qquad
+ p(a)=\bra\psi P_a\ket\psi,\qquad
+ \ket{\psi_a}=\frac{P_a\ket\psi}{\sqrt{p(a)}}\quad(p(a)>0).
+\]
+\focus{看清乘法次序}\quad $\braket{\phi}{\psi}$ 是一个复数，$\ket\psi\bra\phi$ 是算符。后者作用于 $\ket v$ 时，先算出 $\braket\phi v$，再把 $\ket\psi$ 乘以这个数。若仪器只区分能量，不能擅自选取简并子空间中的一个分量。
+
+若本征值为 $2,7$，相应振幅为 $0.6,0.8$，则概率为 $0.36,0.64$，平均值 $\av A=5.2$。一次测量只会得到 2 或 7。若测得 7，立即重测同一量仍得 7，前提是期间没有其他演化或测量。
+\blocktitle{偏振片（Polarisatoren）为什么能让光重新通过？}
+以水平和竖直为基，$\ket\theta=(\cos\theta,\sin\theta)^T$。令 $\ket D=(1,1)^T/\sqrt2$、$\ket A=(1,-1)^T/\sqrt2$，则
+\[
+ P_D=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad
+ P_A=\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad P_D^2=P_D,\quad P_D+P_A=I.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\foreach \x/\angle/\name/\weight in {0/0/H/1,5/45/D/{1/2},10/90/V/{1/4}}{
+\draw[rulegray,very thick] (\x,0) circle(.56);
+\draw[sea,line width=1.7pt](\x,0)++(\angle:-.45)--++(\angle:.9);
+\node[navy,below] at(\x,-.58){$\ket{\name}\quad I/I_H=\weight$};}
+\draw[->,stone,thick](.9,0)--(4.1,0) node[midway,above]{$\cos^245^\circ$};
+\draw[->,stone,thick](5.9,0)--(9.1,0) node[midway,above]{$\cos^245^\circ$};
+\end{tikzpicture}
+\end{center}
+入射已是 $H$ 偏振，直接测 $V$ 得零。插入 $D$ 后，透过者处于 $\ket D$，故末端对原始 $H$ 束的比例为 $|\braket D H|^2|\braket V D|^2=1/4$。若题设起点为非偏振光且先通过 $H$，还要计入第一片的 $1/2$，相对总入射是 $1/8$。
+\blocktitle{如何检查 Hermitezität 与 Vertauschbarkeit？}
+先转置再复共轭。若 $M^\dagger=M$，其本征值为实数；不同本征值对应的本征矢正交。再实际相乘算 $[M,N]=MN-NM$。例如 $P_H=\mathrm{diag}(1,0)$ 有
+$[P_H,P_D]=\tfrac12\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$，先后次序会影响结果。
+\blocktitle{换一道矩阵题试试}
+考虑 $M=\left(\begin{smallmatrix}2&\ii\\-\ii&2\end{smallmatrix}\right)$。上下非对角元互为复共轭，故 $M^\dagger=M$。解 $(2-\lambda)^2-1=0$ 得 $\lambda=1,3$。比较 $MP_H$ 和 $P_HM$，一个只保留第一列，一个只保留第一行，两者不同。因此 $M$ 与水平投影没有共同本征基。
+
+若问题改成守恒，需检查的是 $[\hat A,\hat H]$。若它为零且 $\hat A$ 无显式时间依赖，孤立演化下各结果出现的概率不变。
+\checkline{把中间偏振片转到 $30^\circ$，透过率 $\cos^230^\circ\cos^260^\circ=3/16$。换成角度 $\theta$，结果为 $\sin^2(2\theta)/4$，所以 $45^\circ$ 的透过率最大。}
+
+\unitpage{sg}{II\quad Stern--Gerlach}{自旋测量，先写仪器方向的 Bra}{题库 35--46、66--68、72--73\quad ·\quad Serie 9\quad ·\quad Formelblatt 9、10}
+\blocktitle{分束靠场梯度，读数由投影决定}
+非均匀磁场给 $F_z\simeq\mu_z\partial B_z/\partial z$。两种投影受力不同，出现两束。均匀磁场可以让磁矩进动，却不能靠这一项把束流分开。即使氢原子基态 $l=0$，电子仍有自旋磁矩。
+
+在 $z$ 基中，已归一化的 $\ket\chi=(a,b)^T$ 满足
+\[
+ p(z+)=|a|^2,\qquad p(x+)=\tfrac12|a+b|^2,\qquad
+ p(y+)=\tfrac12|a-\ii b|^2 .
+\]
+$y+$ 的 Ket 第二分量为 $+\ii/\sqrt2$，Bra 变为 $-\ii/\sqrt2$。这个负号决定你把概率分给哪一支。
+\blocktitle{Serie 9\quad 同一个初态，三种仪器}
+$\ket\chi=(1,1-\ii)^T/\sqrt3$。范数平方 $[1+|1-\ii|^2]/3=1$。例如 $\braket{y,+}{\chi}=[1-\ii(1-\ii)]/\sqrt6=-\ii/\sqrt6$。用 $\av{S_i}=\tfrac\hbar2[p(i+)-p(i-)]$ 逐行算。
+\begin{center}\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{.96\linewidth}{@{}lYccc@{}}\toprule
+方向 & 正支振幅 & $p(+)$ & $p(-)$ & $\av{S_i}$\\\midrule
+$x$ & $(2-\ii)/\sqrt6$ & $5/6$ & $1/6$ & $\hbar/3$\\
+$y$ & $-\ii/\sqrt6$ & $1/6$ & $5/6$ & $-\hbar/3$\\
+$z$ & $1/\sqrt3$ & $1/3$ & $2/3$ & $-\hbar/6$\\\bottomrule
+\end{tabularx}
+\end{center}
+把期望值乘 $2/\hbar$ 得单位向量 $\bm n=(2,-2,-1)/3$。若仪器正好沿 $\bm n$，一定测得 $+\hbar/2$。纯态的 $|\av{\bm S}|=\hbar/2$，而 $\sqrt{\av{\bm S^2}}=\sqrt3\hbar/2$。后者包含量子涨落。
+\blocktitle{连续测量（Messfolge）题最容易漏掉哪个条件？}
+另取初态 $\ket{z,+}$，先沿 $y$ 分束，再沿 $z$ 测量。判断中间装置做了什么。
+\begin{itemize}[itemsep=4pt]
+\item \textbf{只保留 $y+$。} 条件概率 $p(z+\mid y+)=1/2$，相对入射束的联合概率 $p(y+,z+)=1/2\times1/2=1/4$。
+\item \textbf{两支都有记录，再忽略记录。} 两条互斥路径的概率相加，$p(z+)=1/4+1/4=1/2$。
+\item \textbf{两支相干复合，恢复原相位和空间模式。} 振幅相加，$(P_{y+}+P_{y-})\ket{z,+}=\ket{z,+}$，故 $p(z+)=1$。
+\end{itemize}
+\blocktitle{能否用未知的输入束制备等强的两束？}
+若初始自旋未知，直接沿 $y$ 分束无法保证等强。先测 $z$，择取一支有粒子的输出，再沿 $y$ 分束。无论保留 $z+$ 或 $z-$，由于 $|\braket{y,\pm}{z,\pm}|^2=1/2$，第二级在两个方向上的强度相同。这里的各半是相对于已选出的那支而言。
+\checkline{相干复合前若给 $y-$ 支加相位 $\varphi$，末态投到 $z+$ 的振幅为 $(1+\ee^{\ii\varphi})/2$，故概率为 $\cos^2(\varphi/2)$。只有相对相位被保留时才能看到这种变化。}
+
+\unitpage{ring}{III\quad Drehimpuls}{圆环、转子与对称陀螺，能量依赖谁？}{题库 48--54\quad ·\quad Serie 7，Aufgabe 1--2\quad ·\quad Recap 11}
+\blocktitle{看到 $\hat L_x^2+\hat L_y^2$ 就用 $\hat{\bm L}^2-\hat L_z^2$}
+球谐函数（Kugelflächenfunktionen）$Y_{lm}$ 同时满足 $\hat{\bm L}^2Y_{lm}=\hbar^2l(l+1)Y_{lm}$ 和 $\hat L_zY_{lm}=\hbar mY_{lm}$。$l=0,1,\ldots$，$m=-l,\ldots,l$。把算符改写为二者的函数即可读出能谱，无需求微分方程。
+\[
+ \hat H_\mathrm{Kreisel}=\frac{\hat{\bm L}^2-\hat L_z^2}{2I_1}+\frac{\hat L_z^2}{2I_2},
+ \qquad E_{lm}=\frac{\hbar^2[l(l+1)-m^2]}{2I_1}+\frac{\hbar^2m^2}{2I_2}.
+\]
+\begin{itemize}[itemsep=3pt]
+\item 球形转子（Rotor）$I_1=I_2=I$。$E_l=\hbar^2l(l+1)/(2I)$，忽略自旋时每层简并度 $2l+1$。
+\item 对称陀螺（symmetrischer Kreisel）$I_1\ne I_2$。固定 $l$，$m=0$ 单态，$\pm m$ 成对。若不同 $l$ 的能量碰巧相等，另加相应简并度。
+\item $I_1,I_2>0$ 且 $l(l+1)-m^2\ge l$，最低态必为 $l=m=0$，与两惯量的大小顺序无关。
+\end{itemize}
+\blocktitle{圆环上的电子（Teilchen auf einem Ring）}
+单值条件 $\psi(\phi+2\pi)=\psi(\phi)$ 给 $m\in\mathbb Z$。按 $\dd\phi$ 归一化后，$\psi_m=\ee^{\ii m\phi}/\sqrt{2\pi}$，$\hat H=\hat L_z^2/(2I)$，$I=m_eR^2$。常数解也满足周期条件，故允许 $m=0$。
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \y/\m/\energy/\num in {0/0/0/2,.78/1/3.81/4,3.12/2/15.24/4}{
+\node[navy,anchor=east] at(0,\y){$\energy\,\mathrm{eV}$};
+\ifnum\m=0
+\draw[sea,very thick](2,\y)--(5,\y) node[midway,above,navy]{\small $m=0$};
+\else
+\draw[sea,very thick](.3,\y)--(3.1,\y) node[midway,above,navy]{\small $m=-\m$};
+\draw[sea,very thick](3.9,\y)--(6.7,\y) node[midway,above,navy]{\small $m=+\m$};
+\fi
+\node[stone,anchor=west] at(7,\y){\small 最多 $\num$ 个电子};}
+\draw[stone,->](-2.55,-.15)--(-2.55,3.62) node[above]{$E$};
+\end{tikzpicture}
+\source{$R=0.1\,\mathrm{nm}$。每个空间态容纳两种自旋。六个独立电子恰好填满前两层。}
+\end{center}
+对 $m\ne0$，$\pm m$ 等幅相加得到实驻波 $\cos(m\phi)/\sqrt\pi$。能量仍确定、净流为零，测 $L_z$ 时 $\pm m\hbar$ 各半。环和球的量子数范围不能混用。
+\blocktitle{变式\quad 增大轴向转动惯量，哪些态会下降？}
+取 $l=2$、$I_2=2I_1$。以 $\hbar^2/(2I_1)$ 为单位，能量为 $6-m^2/2$。所以 $m=0$ 对应 $6$，$m=\pm1$ 对应 $5.5$，$m=\pm2$ 对应 $4$。增大 $I_2$ 会降低给定非零 $z$ 投影的转动能。只改变 $I_2$ 时，$m=0$ 的能量不变。
+
+若换成 $I_2=I_1/2$，同一组态的能量变成 $6+m^2$。各层的简并度仍然是 $1,2,2$，它们由低到高的排列却颠倒了。
+\checkline{在 $\ket{2,2}_z$ 中测 $L_x$，可能得到 $-2,-1,0,1,2$ 倍 $\hbar$。因 $[\hat{\bm L}^2,\hat L_x]=0$，$l$ 不变。因 $[\hat L_z,\hat L_x]=\ii\hbar\hat L_y$，再测 $L_z$ 不保证回到 $2\hbar$。}

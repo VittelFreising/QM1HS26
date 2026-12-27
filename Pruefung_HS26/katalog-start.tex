@@ -1,0 +1,45 @@
+\newcommand{\wellsketch}{\par\centerline{\begin{tikzpicture}[x=1.05cm,y=1.07cm]
+\draw[stone,thick](-3,1.10)--(-1.4,1.10)--(-1.4,0)--(1.4,0)--(1.4,1.10)--(3,1.10) node[right]{$V(x)$};
+\draw[sea,very thick,domain=-1.4:1.4,samples=46]plot(\x,{.93*cos(45*\x)});
+\foreach \s in {-1,1}{\draw[sea,very thick,domain=1.4:3.45,samples=45]plot({\s*\x},{.42221*exp(-1.5414*(\x-1.4))});}
+\node[sea,above] at(0,.94){$\psi_1(x)$};
+\draw[stone,->] (-3.6,-.12)--(3.6,-.12) node[right]{$x$};
+\end{tikzpicture}}}
+\newcommand{\parthead}[3]{\clearpage\markright{#2}\pdfbookmark[0]{#2}{part#1}\heading{#1}{#3}}
+\newcommand{\chapterhead}[3]{\par\hypertarget{ch#1}{}\pdfbookmark[1]{#1 #2}{kap#1}
+{\Large\bfseries\color{navy}#1\quad #2}\quad{\color{sea}\sffamily #3}\par\vspace{1mm}}
+\newcommand{\opts}[4]{\par\vspace{1pt}\begingroup\small
+\begin{enumerate}[label=\textcolor{stone}{(\alph*)},leftmargin=2.1em,labelsep=.65em,topsep=0pt,itemsep=1pt]
+\item #1\item #2\item #3\item #4
+\end{enumerate}\endgroup}
+\newcommand{\sol}[2]{\par\vspace{3pt}{\small\color{sea}\bfseries #1\enspace}{\small #2\par}}
+\newsavebox{\questionbox}
+\newenvironment{question}[1]{\par\begingroup\def\qnum{#1}\begin{lrbox}{\questionbox}\begin{minipage}{\linewidth}
+\setlength{\parskip}{0pt}\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+\noindent\makebox[9mm][l]{\color{sea}\sffamily\bfseries #1.}\begin{minipage}[t]{\dimexpr\linewidth-9mm\relax}\setlength{\parskip}{0pt}\ignorespaces}
+{\end{minipage}\end{minipage}\end{lrbox}\typeout{QHEIGHT-\qnum=\the\dimexpr\ht\questionbox+\dp\questionbox\relax}\noindent\usebox{\questionbox}\par\endgroup}
+\newcommand{\qbreak}{\vskip 4pt plus 1fill{\color{rulegray}\hrule height .35pt}\vskip 4pt plus 1fill}
+\newcommand{\qlink}[3]{\hyperlink{ch#1}{\textbf{#1\enspace #2}}\par{\footnotesize\color{stone}#3}}
+\begin{document}
+\hypersetup{pdftitle={QM1 考试题库 · \edition},pdfauthor={Sebastian Stepanow（原著）}}
+\markright{Prüfungsvorbereitung}\pdfbookmark[0]{考试说明与章节导航}{start}
+\heading{FRAGENKATALOG ZUR PRÜFUNGSVORBEREITUNG}{量子力学考试题库\quad\edition}
+\source{Dr. Sebastian Stepanow\quad ·\quad 2026 年 12 月\quad ·\quad 材料科学量子力学\quad ·\quad 中文译本}
+本题库说明考试涉及哪些主题、要求掌握到什么程度。考试范围为课堂（Vorlesung）与习题（Übungen）。A 部分收录理解题（Verständnisfragen）和课堂短题（Kurzfragen），考试中有一部分短题取自这里。B 部分介绍大题类型及对应习题。也请阅读讲义（Skript）每章开头与结尾的蓝框。
+\stripe{\textbf{考试安排（Die Prüfung）}\quad 笔试 150 分钟，可用计算器（Taschenrechner）及随卷提供的公式表（Formelblatt）。第一部分为理解性短题。第二部分为三道大题，其中一道考时间演化（Zeitentwicklung）。每道大题均有理解题，其余主要为计算。\par
+稳固的理解足以支持通过考试。要取得良好到优秀的成绩，还需能应用所学知识，并能建立和求解含时薛定谔方程。\par
+\textbf{\color{rust}明确不考}\quad 第 9 章（Störungstheorie）、推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、光谱项符号（Termsymbole）和洪特规则（Hundsche Regeln）。}
+\blocktitle{主题总览（Themenübersicht）}
+{\renewcommand{\arraystretch}{1.28}\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{33mm}YY@{}}
+\toprule
+章节与题号 & 理解与解释（Verstehen und erklären）& 计算（Rechnen）\\\midrule
+\qlink{1}{量子力学起源}{1--4} & 光电效应、经典原子模型失效的原因 & 光子能量、德布罗意波长\\[3pt]
+\qlink{2}{波动力学}{5--15} & 双缝实验、波粒二象性、薛定谔方程、$\psi$ 的意义与诠释、位置测量、不确定性、定态 & 归一化、区间概率、算符的作用、平面波\\[3pt]
+\qlink{3}{简单势能模型}{16--34} & 量子化的起源、零点能、势阶反射、概率流、隧穿效应、有限深势阱的定性分析 & 势阱能量、波函数与概率。势阶和势垒的试探解、衔接条件与隧穿概率\\[3pt]
+\qlink{4}{形式体系}{35--47} & 厄米性、测量与坍缩、期望值、对易性、守恒量 & 狄拉克记号、矩阵、测量概率、期望值与连续测量\\[3pt]
+\qlink{5}{角动量}{48--54} & 角动量分量的对易关系与测量、$\hat{\bm L}^{\,2}$ 和 $\hat L_z$ 的本征值、球谐函数 & 用 $\hat{\bm L}^{\,2},\hat L_z$ 求圆环、转子和陀螺的能谱及简并度\\[3pt]
+\qlink{6}{氢原子}{55--65} & 量子数、简并、轨道、径向密度、壳层模型 & 叠加态的概率、期望值和时间演化\\[3pt]
+\qlink{7}{磁场中的电子}{66--76} & 磁矩、斯特恩–盖拉赫实验、自旋、塞曼效应、进动、共振 & 自旋测量、场中演化、朗德因子与塞曼分裂、共振频率、自旋轨道耦合、总角动量\\[3pt]
+\qlink{8}{多电子体系}{77--86} & 不可区分性、从总波函数反对称化理解泡利原理、单重态、三重态、交换 & 原表未列独立计算项\\\bottomrule
+\end{tabularx}}
+\source{点击左栏进入 A 部分的相应章节。\quad\hyperlink{partB}{转到 B 部分的大题范围与习题索引}}

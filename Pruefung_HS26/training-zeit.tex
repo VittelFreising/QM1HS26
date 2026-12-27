@@ -1,0 +1,99 @@
+\unitpage{zeit}{Zeitentwicklung\quad 1 / 3}{定态叠加，什么时候概率会随时间变化？}{必考题型\quad ·\quad 题库 15、60--65\quad ·\quad Serie 8，Aufgabe 1 (iii)\quad ·\quad Serie 3 的势阱变式}
+\stripe{\textbf{起手式}\quad 静态 $\hat H$ 下，先把初态写到能量本征基。每个本征分量乘自己的 $\ee^{-\ii E_nt/\hbar}$。最后按题目要求换到测量基。不同能量间的相对相位决定干涉项。}
+\blocktitle{氢原子原题\quad 五个分量需要几个时间因子？}
+沿用第 \pageref{atom} 页的态。定义 $\Phi_2=-\psi_{210}+\sqrt2\psi_{211}+\sqrt3\psi_{21{-1}}$。在无外场的氢模型中，$\hat H$ 对三项给出相同的 $E_2$，可把它们提在一起。
+\[
+ \psi(t)=\frac1{\sqrt{12}}\left(
+ 2\psi_{100}\ee^{-\ii E_1t/\hbar}+\Phi_2\ee^{-\ii E_2t/\hbar}
+ +\sqrt2\psi_{321}\ee^{-\ii E_3t/\hbar}\right).
+\]
+$E_n$ 本身为负，不要把负号再抹掉。任意时刻测得 $E_2$ 的概率都是 $1/2$。若在 $t_0$ 测得 $E_2$，之后只剩 $\Phi_2/\sqrt6$ 乘整体相位。此时位置密度也不再变化。
+
+\focus{更一般的判据}\quad 若 $\hat A$ 不显含时间，
+\[
+ \av A_t=\sum_{m,n}c_m^*c_n\,\ee^{\ii(E_m-E_n)t/\hbar}\bra m\hat A\ket n .
+\]
+只有两个不同能量的振幅都存在、测量矩阵元又能连接它们时，才可能出现时间振荡。若 $[\hat H,\hat A]=0$，不同能量间的这类矩阵元全为零。
+\blocktitle{势阱变式\quad 为什么明明各能量概率不变，粒子却时左时右？}
+取 $0<x<L$ 的无限深势阱，$\psi(0)=(\psi_1+\psi_2)/\sqrt2$。用实的正弦本征函数，写 $\Omega=(E_2-E_1)/\hbar$，得
+\[
+ |\psi(x,t)|^2=\tfrac12(\psi_1^2+\psi_2^2)+\psi_1\psi_2\cos\Omega t .
+\]
+在全阱积分，交叉项因正交性而消失。但只在左半阱积分时，
+\[
+ \int_0^{L/2}\psi_1\psi_2\,\dd x
+ =\frac1L\int_0^{L/2}\left[\cos\frac{\pi x}L-\cos\frac{3\pi x}L\right]\dd x
+ =\frac4{3\pi}.
+\]
+故 $\displaystyle P_\mathrm{links}(t)=\frac12+\frac4{3\pi}\cos\Omega t$，右侧为 $1-P_\mathrm{links}$。在 $t=0$ 左侧概率约 $0.924$，半个周期后约 $0.076$。测能量仍是 $E_1,E_2$ 各半。
+\checkline{若初态改为 $(\psi_1+\ii\psi_2)/\sqrt2$，交叉项变成 $\psi_1\psi_2\sin\Omega t$。初始时左右相等，随后仍会振荡。若两分量能量相同，相对相位恒定。}
+
+\unitpage{xspin}{Zeitentwicklung\quad 2 / 3}{场沿 x，怎样从矩阵解出自旋翻转？}{Serie 11，Aufgabe 1 (i--iii)\quad ·\quad 题库 69--70、75--76\quad ·\quad Formelblatt 1、7--10}
+\blocktitle{1\quad 用电荷符号和场的方向确定哈密顿量}
+电子 $q=-e$，取 $e>0$。仅考虑自旋，$\hat{\bm\mu}=-g_s\mu_B\hat{\bm S}/\hbar$。因此 $\bm B=B\bm e_x$ 时
+\[
+ \hat H=-\hat{\bm\mu}\cdot\bm B=\omega_L\hat S_x
+ =\frac{\hbar\omega_L}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \omega_L=\frac{g_s\mu_BB}{\hbar}\simeq\frac{eB}{m_e}.
+\]
+仪器用 $z$ 基，故 $\ket{\chi(t)}=\alpha(t)\ket{z,+}+\beta(t)\ket{z,-}$。使用 $z$ 基不改变哈密顿量中的场方向。
+\blocktitle{2\quad 展开含时薛定谔方程，初值也写成向量}
+\[
+ \ii\hbar\binom{\dot\alpha}{\dot\beta}
+ =\frac{\hbar\omega_L}{2}\binom{\beta}{\alpha},\qquad
+ \binom{\alpha(0)}{\beta(0)}=\binom10 .
+\]
+第一行给 $\dot\alpha=-\ii\omega_L\beta/2$，第二行给 $\dot\beta=-\ii\omega_L\alpha/2$。再对第一行求导，得 $\ddot\alpha+(\omega_L/2)^2\alpha=0$。余弦系数由 $\alpha(0)=1$ 确定，正弦系数因 $\dot\alpha(0)=0$ 为零。用第一行求回 $\beta$。
+\[
+ \boxed{\ket{\chi(t)}=\binom{\cos(\omega_Lt/2)}{-\ii\sin(\omega_Lt/2)}}\qquad
+ p(z-,t)=|\beta(t)|^2=\sin^2(\omega_Lt/2).
+\]
+\blocktitle{3\quad 把振幅、测量概率和转过的角分开}
+\begin{center}\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\linewidth}{@{}lYcc@{}}\toprule
+$\omega_L t$ & $z$ 基中的态 & $p(z-)$ & $\av{S_z}$\\\midrule
+$0$ & $(1,0)^T$ & $0$ & $\hbar/2$\\
+$\pi/2$ & $(1,-\ii)^T/\sqrt2=\ket{y,-}$ & $1/2$ & $0$\\
+$\pi$ & $(0,-\ii)^T$ & $1$ & $-\hbar/2$\\
+$2\pi$ & $(-1,0)^T$ & $0$ & $\hbar/2$\\\bottomrule
+\end{tabularx}
+\end{center}
+$2\pi$ 后旋量多一个整体负号，测量概率与初态相同。第一次全翻转在 $t_\pi=\pi/\omega_L=1/(2f_L)$。代 $B=1\,\mathrm T$ 得 $\omega_L\simeq1.76\times10^{11}\,\mathrm{rad/s}$，$f_L\simeq28.0\,\mathrm{GHz}$，$t_\pi\simeq17.9\,\mathrm{ps}$。
+
+\focus{与 Serie 10 的联系}\quad 静态横场使初始极化方向绕场进动。共振实验用额外横向交变场驱动跃迁，两者都涉及同一静场能隙 $\Delta E=\hbar\omega_L$。共振脉冲所需时间还取决于驱动幅度。
+\checkline{把 $\beta$ 的 $-\ii$ 写成 $+\ii$ 会通过归一化检查，却不能满足初始导数 $\dot\beta(0)=-\ii\omega_L/2$。代回一阶方程可以发现该错误。}
+
+\unitpage{zspin}{Zeitentwicklung\quad 3 / 3}{由给定旋量反推磁场、概率和守恒量}{Serie 11，Aufgabe 1 (iv--vii)\quad ·\quad Formelblatt 9--12\quad ·\quad 题库 69、73、75}
+题给 $\ket\chi=(\alpha,\beta)^T$，其中 $\alpha=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2}$，$\beta=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}$。两个分量的模各自不变。在 $z$ 基中比较 $\ii\hbar\dot\chi$ 与 $\chi$，可读出题设的自旋哈密顿量 $\hat H=(\hbar\omega_L/2)\,\mathrm{diag}(1,-1)=\omega_L\hat S_z$，即场沿 $+z$。
+\blocktitle{1\quad 测量选哪个方向，决定能不能看到相对相位}
+\[
+ \braket{x,-}{\chi}=\frac{\alpha-\beta}{\sqrt2},\quad
+ \alpha^*\beta=\tfrac12\sin\vartheta\,\ee^{\ii\omega_Lt},\quad
+ P(x-,t)=\frac{1-\sin\vartheta\cos\omega_Lt}{2}.
+\]
+若改测 $z-$，$P(z-,t)=\sin^2(\vartheta/2)$。测量轴与场轴重合时，两个能量振幅不会在同一个结果里相加；改测 $x$ 时同一结果接收两个振幅，因而会看到干涉。
+\blocktitle{2\quad 用同一个复数的实部和虚部算横向分量}
+\[
+ \begin{aligned}
+ \av{S_x}&=\hbar\operatorname{Re}(\alpha^*\beta)=\tfrac\hbar2\sin\vartheta\cos\omega_Lt,\\
+ \av{S_y}&=\hbar\operatorname{Im}(\alpha^*\beta)=\tfrac\hbar2\sin\vartheta\sin\omega_Lt,\\
+ \av{S_z}&=\tfrac\hbar2(|\alpha|^2-|\beta|^2)=\tfrac\hbar2\cos\vartheta.
+ \end{aligned}
+\]
+\begin{center}
+\begin{tikzpicture}[x=1.67cm,y=2.5cm,>=Stealth]
+\draw[stone,->](0,0)--(6.65,0) node[right]{$\omega_L t$};
+\draw[stone,->](0,0)--(0,1.22) node[above]{$P(x-)$};
+\draw[rulegray](0,1)--(6.28,1);
+\foreach \x/\s in {0/0,1.571/{\pi/2},3.142/{\pi},4.712/{3\pi/2},6.283/{2\pi}}{
+\draw[stone](\x,0)--(\x,-.035)node[below]{\small $\s$};}
+\node[stone,left] at(0,.5){\small $1/2$}; \node[stone,left] at(0,1){\small $1$};
+\draw[sea,very thick,domain=0:6.283,samples=99]plot(\x,{.5-.5*cos(deg(\x))});
+\draw[rust,thick,dashed,domain=0:6.283,samples=99]plot(\x,{.5-.25*cos(deg(\x))});
+\draw[stone,densely dotted,very thick](0,.5)--(6.283,.5);
+\end{tikzpicture}
+\source{初始倾角 \textcolor{sea}{实线 $\vartheta=\pi/2$}\qquad\textcolor{rust}{虚线 $\vartheta=\pi/6$}\qquad 点线 $\vartheta=0$。振幅由初态决定，周期由场强决定。}
+\end{center}
+\blocktitle{3\quad 解释为什么一般不能完全反向}
+$[\hat H,\hat S_z]=0$，所以 $\av{S_z}$ 守恒。$\av{\bm S}$ 长度为 $\hbar/2$，以固定夹角 $\vartheta$ 绕 $z$ 轴进动。除非初始纵向分量为零，旋转半圈后仍保留同一个纵向分量，无法与初始矢量完全反向。若初态沿场，则只有整体相位变化。
+\checkline{$\vartheta=\pi/6$ 时 $P(x-)$ 介于 $1/4$ 和 $3/4$。$\vartheta=\pi/2$、$\omega_Lt=\pi/2$ 时 $\av{S_y}=+\hbar/2$，注意与上一页绕 $x$ 轴的情形区分。}

@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $taskRoot = $PSScriptRoot
-$taskName = 'QM1_Kapitel1-3_Zusammenfassung'
+$taskName = 'QM1_Zusammenfassung'
 $taskBuild = Join-Path $taskRoot 'tmp\latex'
 New-Item -ItemType Directory -Force -Path $taskBuild | Out-Null
 Push-Location -LiteralPath $taskRoot

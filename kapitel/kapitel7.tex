@@ -1,0 +1,54 @@
+\chapter{Elektron im Magnetfeld}
+\src{Folien 7，1--41；Skript S.\,157--189；Serie 9，Aufg.\,1}
+磁场题先看几何条件。均匀的 $B_0$ 使不同磁矩取向具有不同能量；场梯度使束流发生空间分离；再加横向交变场，可驱动两个能级间的跃迁。这三个装置分别对应 Zeeman-Effekt、Stern-Gerlach-Versuch 和 Spinresonanz。
+
+\section{从 Ringstrom 到 Spin}
+带电粒子绕圈产生 Ringstrom，磁矩等于电流乘面积。用 $\bm L=\bm r\times\bm p$ 消去角速度，可得 $\bm\mu_L=(q/2m)\bm L$。电子带负电，取 $e>0$、$\mu_B=e\hbar/(2m_e)>0$（Bohrsches Magneton），
+\[
+ \bm\mu_L=-\mu_B\bm L/\hbar,\qquad
+ \bm\mu_S=-g_s\mu_B\bm S/\hbar,\quad g_s\simeq2,\qquad H_Z=-\bm\mu\cdot\bm B .
+\]
+在 $B_0\bm e_z$ 中，只考虑 Bahnmoment 时 $\Delta E=\mu_B B_0m_l$。电偶极跃迁的 $\Delta m=0,\pm1$ 可产生正常 Zeeman 三组线。电子 Spin 是内禀 Drehimpuls，$s=1/2$、$S^2=3\hbar^2/4$。沿任意轴测得的分量只有 $\pm\hbar/2$。在非均匀场中 $F_z\simeq\mu_z\partial_z B_z$；取向的离散性产生两束。连续取向的经典偶极模型会给出连续分布。
+
+\term{耦合后选哪个量子数？}若 Spin-Bahn-Kopplung 相对外场更强，取 $\bm J=\bm L+\bm S$，有 $j=|l-s|,\ldots,l+s$。弱场下
+\[
+ \Delta E=g_J\mu_B B_0m_j,\qquad
+ g_J\simeq1+\frac{j(j+1)+s(s+1)-l(l+1)}{2j(j+1)}
+ \quad(j>0).
+\]
+这个 Landé-Faktor 近似采用 $g_s=2$。取 $l=1,s=1/2$，$j=1/2,3/2$ 两组分别有 $g_J=2/3,4/3$；上下能级若有不同 $g_J$，可见 anomaler Zeeman-Effekt。在固体中，晶体环境可削弱自由 Bahnmoment，Spin 对 Magnetisierung 往往尤其重要。Diamagnetismus 的感生磁矩反抗外场；Paramagnetismus 来自磁矩在场中的部分定向；Ferromagnetismus 涉及磁矩间能支持自发有序的相互作用。
+
+\section{Spinor、Pauli-Matrizen 与连续 Stern-Gerlach}
+在 $S_z$ 的 Basis 中，$|\chi\rangle=(a,b)^T$、$|a|^2+|b|^2=1$。一般的 Orts-Spin-Wellenfunktion 是两分量 $(\psi_+(\bm r),\psi_-(\bm r))^T$，忽略 Spin 的位置概率密度是两分量模方之和。Spinoperator 为 $\hat S_i=\hbar\sigma_i/2$，
+\[
+ \sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ \sigma_y=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix},\quad
+ \sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+$|x,\pm\rangle=(1,\pm1)^T/\sqrt2$，$|y,\pm\rangle=(1,\pm\ii)^T/\sqrt2$。选哪一组投影由仪器方向决定，写在哪个 Basis 只是计算选择。
+\begin{examplebox}{Serie 9，Aufg.\,1(i--iv)：Bra 的共轭改变概率}
+题给 $|\chi\rangle=(1,1-\ii)^T/\sqrt3$，范数平方为 $(1+2)/3=1$。
+$\langle y,+|\chi\rangle=[1-\ii(1-\ii)]/\sqrt6=-\ii/\sqrt6$，故
+$p(y+)=1/6$、$p(y-)=5/6$。用 $\langle S_x\rangle=\hbar\operatorname{Re}(a^*b)$ 得 $\hbar/3$。同理 $\langle S_y\rangle=-\hbar/3$，$\langle S_z\rangle=-\hbar/6$。构成单位 Bloch-Vektor $\bm n=2\langle\bm S\rangle/\hbar=(2,-2,-1)/3$，沿 $\bm n$ 测必得 $+\hbar/2$。题面 (iv) 最后一项重复写了 $S_y$，由矩阵可辨认其指 $S_z$。
+\end{examplebox}
+从 $|z,+\rangle$ 出发，先用 $y$-SG 分束，两支各 $1/2$。若分别在两支测 $z$，各支的条件概率又是 $1/2$，四个末端的联合概率各 $1/4$。若未取得路径信息，并将两路径空间模式与相对相位理想地恢复，振幅重新相加为原始 $|z,+\rangle$，最后只出现 $z+$。若路径留下可区分记录，或两臂多出相对 Phase，上述恢复条件即改变。对未知入射 Spin，先沿 $z$ 选一支，再用 $y$-SG，即能获得等强的 $y+$、$y-$ 两束。
+
+\section{Larmorpräzession 与 Spinresonanz}
+对于电子只看 Spin，定义正的频率系数 $\gamma=g_s\mu_B/\hbar$。$H_Z=\gamma B_0 S_z$，能级差为 $\hbar\omega_0=g_s\mu_B B_0$。初态若是 $|x,+\rangle$，两能量分量积累相反 Phase，
+\[
+ |\chi(t)\rangle=\tfrac1{\sqrt2}
+ \begin{pmatrix}\ee^{-\ii\omega_0t/2}\\\ee^{+\ii\omega_0t/2}\end{pmatrix},\qquad
+ \langle\bm S(t)\rangle=\tfrac{\hbar}{2}(\cos\omega_0t,\sin\omega_0t,0).
+\]
+$\langle S_z\rangle$ 保持不变。在 $S_z$ 的 Eigenzustand 中只有整体 Phase，不出现横向旋转信号。上述 $\omega_0$ 是角频率，仪器常给 $f_0=\omega_0/(2\pi)$。电子在 $1\,\mathrm T$ 约为 $28\,\mathrm{GHz}$，质子约为 $42.6\,\mathrm{MHz}$。
+
+若再施加以角频率 $\omega$ 旋转的横场，其共旋幅值为 $B_1$，令 $\omega_1=\gamma B_1$、$\delta=\omega-\omega_0$。理想双能级系统从一个 Zeeman-Eigenzustand 出发，
+\[
+ \Omega=\sqrt{\delta^2+\omega_1^2},\qquad
+ P_{\mathrm{flip}}(t)=\frac{\omega_1^2}{\Omega^2}\sin^2(\Omega t/2).
+\]
+在 Resonanz 上，长度 $t_\pi=\pi/\omega_1$ 的脉冲可完全翻转；失谐时，即使等到最佳时刻，最大概率也小于一。使用线偏振交流场时，要取其共旋分量，场幅约定会带来因子二。
+
+\section{实验读谱时看什么}
+ESR（也称 EPR）探测未配对电子，NMR 探测有磁矩的原子核。Boltzmann-Besetzung 在室温常只有很小的净差，因此测到的是微小过量。脉冲之后，纵向磁化恢复到热平衡的时间尺度为 $T_1$（Spin-Gitter-Relaxation）；横向相干衰减的尺度为 $T_2$。MRI 用空间梯度编码位置，同时利用组织间 Relaxationszeiten 的差异产生对比。
+邻近 Spin 改变局部场，因而改变共振频率。等价的 $N$ 个相互独立的邻近 Spin-$1/2$ 在简单一阶耦合模型下给出 $N+1$ 条线，强度取二项式权重。课件的 EPR 例子中，一个 $I=1$ 的氮使谱分成三条，每条再被一个 $I=1/2$ 的氢分成两条。读图时先辨认仪器给的是吸收曲线还是其导数，再数分裂与强度。
