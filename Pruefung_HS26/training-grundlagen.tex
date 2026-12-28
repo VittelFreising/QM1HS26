@@ -1,40 +1,40 @@
 \unitpage{licht}{Kurzfragen\quad 01--06, 11}{光子和实物粒子：算波长先分清能量公式}{Serie 1，Aufgabe 1--2\quad ·\quad Recap 2--5\quad ·\quad Formelblatt 4、5、13}
 \blocktitle{同样给 3 eV 能量，为什么算出来的波长差几万倍？}
-所有粒子都共用德布罗意公式 $\lambda=h/p$，但\textbf{从能量换算动量 $p$ 的公式完全不同}：动笔第一步先看粒子有没有静质量！非相对论电子和质子用动能 $E_\mathrm{kin}=p^2/(2m)$，而真空光子没有静质量，必须用 $E=pc$。
+所有粒子都共用德布罗意公式 $\lambda=h/p$，但\textbf{从能量换算动量 $p$ 的公式完全不同}：计算前应先看粒子是否有静质量。非相对论电子和质子用动能 $E_\mathrm{kin}=p^2/(2m)$，而真空光子没有静质量，须用 $E=pc$。
 \begin{center}
 \begin{tabularx}{.98\linewidth}{@{}lYl@{}}\toprule
 研究对象 & 从题给条件换算动量 $p$ & 对应波长 $\lambda$\\\midrule
 电子（从静止经 $3\,\mathrm V$ 加速） & $E_\mathrm{kin}=eU,\ p=\sqrt{2m_e eU}$ & $0.708\,\mathrm{nm}$\\
 质子（动能同样为 $3\ev$） & $p=\sqrt{2m_pE_\mathrm{kin}}\implies \lambda_p/\lambda_e=\sqrt{m_e/m_p}$ & $0.0165\,\mathrm{nm}$\\
-光子（光子能量 $3\ev$） & $\lambda=hc/E$（记住速算常数 $hc\simeq1240\ev\,\mathrm{nm}$） & $413\,\mathrm{nm}$\\
+光子（光子能量 $3\ev$） & $\lambda=hc/E$（常用常数 $hc\simeq1240\ev\,\mathrm{nm}$） & $413\,\mathrm{nm}$\\
 网球（$58\,\mathrm g$，速度 $30\,\mathrm{m/s}$） & 直接算 $p=mv=0.058\times30\,\mathrm{kg\,m/s}$ & $3.81\times10^{-34}\,\mathrm m$\\\bottomrule
 \end{tabularx}
 \end{center}
-\focus{反过来考你}\quad 要想让电子拥有上面那颗质子的波长（$0.0165\,\mathrm{nm}$），两者动量 $p$ 必须相等。由 $p^2=2mE$ 知动能与质量成反比，电子动能得升到 $E_e=(m_p/m_e)E_p\simeq5.51\,\mathrm{keV}$（约 $5.51\,\mathrm{kV}$）。切记：把 $\mathrm{eV}$ 代进 SI 公式开根号前，必须先乘 $1.602\times10^{-19}\,\mathrm{J/eV}$！
-\blocktitle{光电效应（Photoeffekt）：先卡单光子阈值，再按总功率数光子}
+\focus{逆向换算}\quad 要想让电子拥有上面那颗质子的波长（$0.0165\,\mathrm{nm}$），两者动量 $p$ 必须相等。由 $p^2=2mE$ 知动能与质量成反比，电子动能需升至 $E_e=(m_p/m_e)E_p\simeq5.51\,\mathrm{keV}$（约 $5.51\,\mathrm{kV}$）。注意：把 $\mathrm{eV}$ 代入 SI 公式开根号前，须先乘 $1.602\times10^{-19}\,\mathrm{J/eV}$。
+\blocktitle{光电效应（Photoeffekt）：单光子阈值与光电流计算}
 例：铝的逸出功（Austrittsarbeit）$W_A=4.1\ev$。用光强 $I=1\,\mathrm{W/m^2}$ 的光垂直均匀照射半径 $1\,\mathrm{cm}$ 的圆片，假设入射光全部被吸收，且每个达标光子都能打出一颗电子。
 \begin{enumerate}
-\item \textbf{能不能打出电子？} 先算阈值波长 $\lambda_\mathrm{Grenz}=hc/W_A\simeq302\,\mathrm{nm}$。入射波长 $250\,\mathrm{nm}$ 对应单光子能量 $4.96\ev>4.1\ev$，能打出！电子最大动能 $E_{\max}=hf-W_A=0.86\ev$。
+\item \textbf{能不能打出电子？} 先算阈值波长 $\lambda_\mathrm{Grenz}=hc/W_A\simeq302\,\mathrm{nm}$。入射波长 $250\,\mathrm{nm}$ 对应单光子能量 $4.96\ev>4.1\ev$，可以打出电子，最大动能 $E_{\max}=hf-W_A=0.86\ev$。
 \item \textbf{每秒打出多少颗？} 圆片接收总功率 $P=I\pi r^2=3.14\times10^{-4}\,\mathrm W$。拿总功率除以单个光子的焦耳能量，得光子流率 $\dot N\simeq3.95\times10^{14}\,\mathrm{s^{-1}}$，全部收集对应光电流 $e\dot N\simeq63\,\mu\mathrm A$。
 \item \textbf{换成 $500\,\mathrm{nm}$ 并把光强翻倍呢？} 单光子能量掉到 $2.48\ev<4.1\ev$，不够逸出功，光再强也一颗电子都打不出来；只有保持 $250\,\mathrm{nm}$ 不变再把光强翻倍，才会让光电流翻倍（而 $E_{\max}$ 仍不变）。
 \end{enumerate}
-\blocktitle{简答题踩分点：双缝与原子稳定性怎么答到点子上？}
-\focus{双缝实验（Doppelspaltversuch）}\quad 屏上每次只亮起一个局域落点（粒子性）；只要没装探测器去区分电子走哪条缝，大批电子累积出的分布就是 $|\psi_1+\psi_2|^2$（波动性）。哪怕调到每次只飞一颗电子，干涉交叉项照样在——因为每颗电子是和自己干涉！暗纹处两缝概率幅反相抵消，堵死一条缝没人抵消它了，暗纹处反而变亮。换同动能质子则波长缩为 $1/43$，条纹密得挤在一起。
+\blocktitle{概念题要点：双缝干涉与原子稳定性}
+\focus{双缝实验（Doppelspaltversuch）}\quad 屏上每次只亮起一个局域落点（粒子性）；只要没装探测器去区分电子走哪条缝，大批电子累积出的分布就是 $|\psi_1+\psi_2|^2$（波动性）。即使每次只通过一颗电子，干涉交叉项依然存在，因为每颗电子是与自身干涉。暗纹处两缝概率幅反相抵消，堵死一条缝后失去相消，暗纹处反而变亮。换同动能质子则波长缩为 $1/43$，条纹密得多。
 
-\focus{原子的稳定性}\quad 经典绕核电子有向心加速度，必然辐射失能坠核且给出连续谱；量子束缚态有最低基态能级保底，只在分立能级间跃迁时才收发 $hf=|E_i-E_f|$ 的线状光谱。
-\checkline{电子加速电压翻 $4$ 倍，动能翻 $4$ 倍而动量翻 $2$ 倍，波长减半；光子能量翻 $4$ 倍，动量直接翻 $4$ 倍，波长缩为四分之一。别把两套比例混了！}
+\focus{原子的稳定性}\quad 经典绕核电子有向心加速度，必然辐射失能坠核且给出连续谱；量子束缚态有最低基态能级，只在分立能级间跃迁时才收发 $hf=|E_i-E_f|$ 的线状光谱。
+\checkline{电子加速电压翻 $4$ 倍，动能翻 $4$ 倍而动量翻 $2$ 倍，波长减半；光子能量翻 $4$ 倍，动量直接翻 $4$ 倍，波长缩为四分之一。两者缩放规律不同，计算时应加以区分。}
 
 \unitpage{welle}{Grundlagen\quad 07--15}{波函数基本功：概率、期望值与不确定度}{Serie 2，Aufgabe 1--2\quad ·\quad Recap 3--5、8--10\quad ·\quad Formelblatt 1、2}
 \blocktitle{看到德语提问，先对齐公式和量纲}
 \begin{tabularx}{\linewidth}{@{}lYl@{}}\toprule
-考卷德语词 & 动笔第一步列什么式子 & 算完必查量纲\\\midrule
+考卷德语词 & 对应公式 & 量纲核对\\\midrule
 normieren（归一化） & 令全空间积分 $\int |\psi|^2\dd x=1$ 求系数 $N$ & 一维 $\psi$ 量纲是 $\mathrm m^{-1/2}$\\
-Aufenthaltswahrscheinlichkeit & 算指定区间积分 $\int_a^b|\psi|^2\dd x$ & 无量纲，必须落在 $[0,1]$ 内\\
-Erwartungswert（期望值） & $\int\psi^*(\hat A\psi)\dd x$（算符夹在中间作用到右边！） & 和物理量 $A$ 量纲一致\\
+Aufenthaltswahrscheinlichkeit & 算指定区间积分 $\int_a^b|\psi|^2\dd x$ & 无量纲，须落在 $[0,1]$ 内\\
+Erwartungswert（期望值） & $\int\psi^*(\hat A\psi)\dd x$（算符居中，作用于右侧函数） & 和物理量 $A$ 量纲一致\\
 Unbestimmtheit（不确定度） & 标准差 $\Delta A=\sqrt{\av{A^2}-\av A^2}$ & 和物理量 $A$ 量纲一致\\\bottomrule
 \end{tabularx}
 
-\blocktitle{例 1\quad 怎么一眼看出本征态？看算符作用后是不是“原函数乘常数”}
+\blocktitle{例 1\quad 本征态的判别：算符作用后是否为“常数乘原函数”}
 对三维平面波（ebene Welle）$\psi=A\exp[\ii(k_xx+k_yy+k_zz-\omega t)]$，对 $x$ 每求一次导就掉下常数因子 $\ii k_x$：
 \[
  \nabla\psi=\ii\bm k\psi,\quad \hat{\bm p}\psi=\hbar\bm k\psi,\quad
@@ -51,14 +51,14 @@ Unbestimmtheit（不确定度） & 标准差 $\Delta A=\sqrt{\av{A^2}-\av A^2}$ 
 \]
 由奇偶性直接写 $\av{x}=\av{p}=0$，得 $\Delta x=a/\sqrt2$，$\Delta p=\hbar/(\sqrt2a)$，恰好踩在最小不确定度极限 $\Delta x\Delta p=\hbar/2$ 上。一阶导数 $\psi'$ 比 $\psi$ 多乘了变量 $x$（非常数），故该态没有确定动量。
 \blocktitle{概念辨析：位置测量前后什么变了？定态一定静止吗？}
-不受测量打扰时，波函数严格按薛定谔方程确定演化；随机性只发生在测量那一刻。若理想位置测量报出“粒子在 $[a,b]$ 内”，波函数当场截断坍缩为该区间内的 $\psi/\sqrt{P_{[a,b]}}$（区间外清零）——这代表测量筛出的新态，绝不能倒推说“没测前粒子早就停在 $[a,b]$ 里”。
+不受测量打扰时，波函数严格按薛定谔方程确定演化；随机性只发生在测量那一刻。若理想位置测量给出“粒子在 $[a,b]$ 内”，波函数即截断坍缩为该区间内的 $\psi/\sqrt{P_{[a,b]}}$（区间外归零），这表示测量后的新态，不能倒推为“未测前粒子早已停在 $[a,b]$ 内”。
 
-静态势中的能量本征态只转整体相位 $\ee^{-\ii Et/\hbar}$，故 $|\psi|^2$ 不随时间变；但\textbf{概率密度不变绝不等于粒子静止}——平面波 $A\ee^{\ii kx}$ 密度处处恒定，却照样携带确定动量 $\hbar k$ 和概率流！
+静态势中的能量本征态只转整体相位 $\ee^{-\ii Et/\hbar}$，故 $|\psi|^2$ 不随时间变；但\textbf{概率密度不变并不等于粒子静止}，平面波 $A\ee^{\ii kx}$ 的密度处处恒定，却携带确定动量 $\hbar k$ 和非零概率流。
 \checkline{给高斯波包乘上行波因子 $\ee^{\ii k_0x}$：取模平方时相位消掉，位置密度和 $\Delta x$ 不变；但求导多出常数动量平移 $\hbar k_0$，故 $\av p=\hbar k_0$，而展宽 $\Delta p$ 仍不变。}
 
 \unitpage{topf}{I\quad Potentialtopf}{无限深势阱：波形节点、能级缩放与区间概率}{题库 16--18、23--27\quad ·\quad Serie 3 (i--vi)\quad ·\quad Recap 6--7}
-\blocktitle{先把两端硬壁边界条件（Randbedingungen）摆出来筛解}
-阱内 $0<x<L$ 势能 $V=0$，壁外无穷高。$\psi(0)=0$ 砍掉余弦项，$\psi(L)=0$ 迫使 $kL=n\pi$。因 $n=0$ 给出恒零函数（无粒子），故从 $n=1$ 起步，归一化后：
+\blocktitle{由两端硬壁边界条件（Randbedingungen）确定本征解}
+阱内 $0<x<L$ 势能 $V=0$，壁外无穷高。$\psi(0)=0$ 消去余弦项，$\psi(L)=0$ 迫使 $kL=n\pi$。因 $n=0$ 给出恒零函数（无粒子），故从 $n=1$ 起步，归一化后：
 \[
  \psi_n(x)=\sqrt{2/L}\,\sin(n\pi x/L),\qquad
  E_n=\frac{\hbar^2\pi^2 n^2}{2mL^2},\quad n=1,2,\ldots .
@@ -86,34 +86,34 @@ Unbestimmtheit（不确定度） & 标准差 $\Delta A=\sqrt{\av{A^2}-\av A^2}$ 
 \]
 问落在中间一半 $[L/4,3L/4]$ 的概率：基态 $P_1=1/2+1/\pi\simeq0.818$（远超经典匀速往返的 $0.5$），而 $n=2$ 恰好给出 $P_2=1/2$。当 $n\gg1$ 时修正项至多 $1/(n\pi)$，有限宽区间的积分概率趋近经典值。
 
-顺记：由对称性 $\av{x}=L/2$，驻波 $\av p=0$；配合 $\av{x^2}=L^2[1/3-1/(2n^2\pi^2)]$ 与 $\av{p^2}=2mE_n$，算得 $\Delta x\Delta p=\hbar\sqrt{n^2\pi^2/12-1/2}$。
+另：由对称性 $\av{x}=L/2$，驻波 $\av p=0$；配合 $\av{x^2}=L^2[1/3-1/(2n^2\pi^2)]$ 与 $\av{p^2}=2mE_n$，算得 $\Delta x\Delta p=\hbar\sqrt{n^2\pi^2/12-1/2}$。
 \checkline{阱宽 $L$ 翻倍，所有能级与能级差都降为 $1/4$。宏观粒子的量子数 $n$ 极大，相对能级间距 $(2n+1)/n^2$ 极小，有限仪器分辨率下看起来就是连续谱。}
 
 \unitpage{stufe}{I\quad Potentialstufe und Barriere}{势阶与势垒：先看右边界到哪，再写试探解}{题库 19--22、28--34\quad ·\quad Serie 4 (i--iv)、5 (i)\quad ·\quad Formelblatt 1、3}
 \blocktitle{第一步\quad 分区列试探解（Ansatz），每舍掉一项都要写一句理由}
 在常势区 $i$ 内，$\psi_i''+2m(E-V_i)\psi_i/\hbar^2=0$。设粒子从左入射（最右侧外无左行入射波）。势跳变有限且质量相同时，每个交界面都列两条衔接条件：$\psi$ 与 $\psi'$ 连续。
 \par\begin{tabularx}{\linewidth}{@{}llY@{}}\toprule
-区域与能量 & 标准试探解（Ansatz） & 考卷必写的取舍理由（begründen）\\\midrule
+区域与能量 & 标准试探解（Ansatz） & 取舍理由（begründen）\\\midrule
 左入射区 $E>V_1$ & $A\ee^{\ii k_1x}+B\ee^{-\ii k_1x}$ & $A$ 为右行入射波，$B$ 为界面反射的左行波\\
 最右透射区 $E>V_2$ & $C\ee^{\ii k_2x}$ & 从左射入，最右侧无左行入射波（舍 $\ee^{-\ii k_2x}$）\\
 右延无穷 $E<V_2$ & $C\ee^{-\kappa x}$ & $x\to+\infty$ 波函数须有界，舍发散项 $\ee^{+\kappa x}$\\
 有限宽势垒 $E<V_0$ & $C\ee^{-\kappa x}+D\ee^{\kappa x}$ & 区间有限不发散，左右两界面都要靠两项凑衔接\\\bottomrule
 \end{tabularx}\par
 其中 $k_i=\sqrt{2m(E-V_i)}/\hbar$，$\kappa=\sqrt{2m(V_i-E)}/\hbar$（若恰有 $E=V_i$，则 $\psi''=0$，解改写为 $C+Dx$）。
-\blocktitle{第二步\quad 算反射率和透射率必须看概率流 $j$，绝不能拿振幅平方比！}
+\blocktitle{第二步\quad 反射率与透射率须由概率流 $j$ 计算，不能直接取振幅平方比}
 由 $j=(\hbar/m)\operatorname{Im}(\psi^*\psi')$，左区净流为 $\hbar k_1(|A|^2-|B|^2)/m$。对两侧均可传播（$E>V_2$）的势阶（$x=0$），衔接条件 $A+B=C,\ k_1(A-B)=k_2C$ 给出：
 \[
  R=\frac{|j_\mathrm{ref}|}{j_\mathrm{ein}}=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2,\qquad
  T=\frac{j_\mathrm{trans}}{j_\mathrm{ein}}=\frac{k_2}{k_1}\left|\frac CA\right|^2
  =\frac{4k_1k_2}{(k_1+k_2)^2}.
 \]
-若爬阶减速使 $k_2=k_1/2$，则 $R=1/9,T=8/9$，但振幅模方比 $|C/A|^2=16/9>1$！这是因为右边减速引起局部“车流变密”，乘上速度比 $k_2/k_1$ 才是透射率。且只要 $k_1\ne k_2$，下台阶照样有反射。
+若爬阶减速使 $k_2=k_1/2$，则 $R=1/9,T=8/9$，但振幅模方比 $|C/A|^2=16/9>1$。这是因为右边减速引起局部密度增大，乘上速度比 $k_2/k_1$ 才是透射率。且只要 $k_1\ne k_2$，下台阶同样有反射。
 
-半无限高阶（$E<V_0$）只有单一实衰减项，$j=0$，故 $100\%$ 全反射。但\textbf{有限宽势垒}内两指数交叉项给出 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)\ne0$，实现隧穿！穿静态势垒后粒子能量 $E$ 不变；且对任意不对称静态实势垒，左右两向入射的透射率严格相等。
-\blocktitle{第三步\quad 套宽势垒近似算 STM 隧道电流有多敏感}
+半无限高阶（$E<V_0$）只有单一实衰减项，$j=0$，故 $100\%$ 全反射。但\textbf{有限宽势垒}内两指数交叉项给出 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)\ne0$，从而产生隧穿。穿静态势垒后粒子能量 $E$ 不变；且对任意不对称静态实势垒，左右两向入射的透射率严格相等。
+\blocktitle{第三步\quad 宽势垒近似与 STM 隧道电流的灵敏度}
 电子满足 $\kappa\simeq0.512\sqrt{(V_0-E)/\mathrm{eV}}\,\text{Å}^{-1}$。取 $V_0-E=4\ev$，套 Serie 5 (i) 近似 $T\simeq\exp(-2\kappa d)$：
 \[
  T(5\,\text{Å})\simeq3.57\times10^{-5},\qquad T(10\,\text{Å})\simeq1.28\times10^{-9}.
 \]
-间距每增加 $1\,\text{Å}$，透射率（及固定偏压下的隧道电流）就暴跌至原来的 $\exp(-2.048)\simeq0.129$（约八分之一）——原子级高度起伏因此能在 STM 中产生极强对比度。
-\checkline{波函数振幅衰减指数是 $-\kappa d$，概率指数必须乘 $2$ 变 $-2\kappa d$！只有 $\kappa d\gg1$ 时宽势垒近似才可靠，统一单位后再取指数。}
+间距每增加 $1\,\text{Å}$，透射率（及固定偏压下的隧道电流）就降至原来的 $\exp(-2.048)\simeq0.129$（约八分之一），原子级高度起伏因此能在 STM 中产生显著对比度。
+\checkline{波函数振幅的衰减指数是 $-\kappa d$，透射概率需取模方，指数变为 $-2\kappa d$。只有 $\kappa d\gg1$ 时宽势垒近似才可靠，统一单位后再取指数。}

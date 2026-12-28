@@ -98,7 +98,7 @@
 \sol{答案}{能测到：波函数会渗进阶后按 $e^{-\kappa x}$ 指数衰减，在界面附近仍有非零出现概率。但除掉整体常相位后它是实函数，概率流 $j=0$，没法把粒子送到无穷远，入射流 $100\%$ 被全反射。}
 \end{question}
 \qbreak
-\begin{question}{20}用白话说明概率流密度（Wahrscheinlichkeitsstromdichte）$j$ 描述什么、源自哪条守恒律。若 $\psi$ 只差一个常相位就是实函数，为什么必有 $j=0$？举一例。
+\begin{question}{20}简要说明概率流密度（Wahrscheinlichkeitsstromdichte）$j$ 描述什么、源自哪条守恒律。若 $\psi$ 只差一个常相位就是实函数，为什么必有 $j=0$？举一例。
 \sol{答案}{$j$ 描述单位时间内净流过某一点的概率，源自总概率守恒（某区间概率减少必从边界流出）。若 $\psi=e^{i\alpha}f(x)$（$f$ 为实函数），则 $\psi^*\psi'=ff'$ 为纯实数，代入公式表 $j=(\hbar/m)\operatorname{Im}(\psi^*\psi')=0$。典型例子就是无限深势阱里的本征驻波（stehende Wellen）。}
 \end{question}
 \qbreak
@@ -142,9 +142,9 @@
 \end{question}
 \vskip 0pt plus 3fill
 \clearpage\markright{Teil A\enspace ·\enspace Kapitel 3\quad 简单势能模型\quad 29--34}
-\begin{question}{29}能量 $E>V_0$ 的电子遇到上升势阶，算出来阶后的位置概率密度反而比入射波更大！这说明什么？
+\begin{question}{29}能量 $E>V_0$ 的电子遇到上升势阶，算出来阶后的位置概率密度反而比入射波更大。这说明什么？
 \opts{阶后电子减速导致密度变高，但算上速度的概率流 $j=|\psi|^2v$ 仍小于入射流。}{势阶处凭空产生了新粒子。}{波函数归一化算错了。}{没有发生反射，全部透射。}
-\sol{答案（a）}{爬上势阶动能减小、流速变慢，就像慢车道车距变密一样密度可以变大；算透射率必须看概率流比 $(k_2/k_1)|C/A|^2<1$，绝不能直接拿振幅平方比。}
+\sol{答案（a）}{爬上势阶动能减小、流速变慢，就像慢车道车距变密一样密度可以变大；算透射率必须看概率流比 $(k_2/k_1)|C/A|^2<1$，不能直接取振幅平方比。}
 \end{question}
 \qbreak
 \begin{question}{30}能量 $E<V_0$ 的电子撞上半无限宽势阶（位于 $x=0$）。哪一项正确？
@@ -183,7 +183,7 @@
 \end{question}
 \qbreak
 \begin{question}{37}判断正误并举例说明：“期望值（Erwartungswert）就是单次测量最容易测到的那个值。”
-\sol{答案}{错误！期望值是对大量全同制备系统分别测量算出的统计平均值，单次测量甚至可能根本测不到它。例如在 $(\ket{a_1}+\ket{a_2})/\sqrt2$（$a_1\ne a_2$）中，单次测出 $a_1,a_2$ 的概率各占 $50\%$，而期望值 $(a_1+a_2)/2$ 一次也不会出现。}
+\sol{答案}{错误。期望值是对大量全同制备系统分别测量算出的统计平均值，单次测量甚至可能根本测不到它。例如在 $(\ket{a_1}+\ket{a_2})/\sqrt2$（$a_1\ne a_2$）中，单次测出 $a_1,a_2$ 的概率各占 $50\%$，而期望值 $(a_1+a_2)/2$ 一次也不会出现。}
 \end{question}
 \qbreak
 \begin{question}{38}两个可观测量对易（vertauschen），即 $[\hat A,\hat B]=0$。这对它们的本征态和连续测量意味着什么？请举例。
@@ -199,7 +199,7 @@
 \end{question}
 \qbreak
 \begin{question}{41}在两片透光轴正交的偏振片（Polarisatoren）中间再插一片 $45^\circ$ 偏振片，为什么多挡了一道，反而有光透过去了？
-\sol{答案}{偏振片不是只按原有属性筛粒子的被动滤网，而是投影测量并把透过光子改写成新态！过第一片水平片的光处于 $\ket H$，直接撞竖直片全被挡死；中间插 $45^\circ$ 片后，有一半光子穿过并坍缩成对角态 $\ket D=(\ket H+\ket V)/\sqrt2$，重新长出了竖直分量，再过竖直片就又有一半能透过去。}
+\sol{答案}{偏振片不是只按原有属性筛粒子的被动滤网，而是投影测量，会将透过的光子制备到新态。过第一片水平片的光处于 $\ket H$，直接撞竖直片全被挡住；中间插 $45^\circ$ 片后，有一半光子穿过并坍缩成对角态 $\ket D=(\ket H+\ket V)/\sqrt2$，重新具有了竖直分量，再过竖直片就又有一半能透过去。}
 \end{question}
 \vskip 0pt plus 3fill
 \clearpage\markright{Teil A\enspace ·\enspace Kapitel 4\quad 形式体系\quad 42--47}
@@ -283,7 +283,7 @@
 \end{question}
 \qbreak
 \begin{question}{58}氢基态径向波函数 $R_{1,0}(r)$ 在核中心（$r=0$）最大，而径向概率密度（radiale Wahrscheinlichkeitsdichte）$P(r)=r^2|R_{1,0}(r)|^2$ 在 $r=0$ 却为零。这矛盾吗？
-\sol{答案}{不矛盾！单位小体积的概率密度确实在核中心 $r=0$ 最大；但 $P(r)\,dr$ 算的是半径为 $r$、厚为 $dr$ 的整层薄球壳内的概率，必须乘球壳表面积因子 $r^2$，往原点缩小时球壳面积按 $r^2\to0$ 归零，整层概率自然为零。}
+\sol{答案}{不矛盾。单位小体积的概率密度确实在核中心 $r=0$ 最大；但 $P(r)\,dr$ 算的是半径为 $r$、厚为 $dr$ 的整层薄球壳内的概率，必须乘球壳表面积因子 $r^2$，往原点缩小时球壳面积按 $r^2\to0$ 归零，整层概率自然为零。}
 \end{question}
 \qbreak
 \begin{question}{59}怎样从径向概率密度 $P(r)$ 的分布理解电子壳层（Elektronenschalen）这一概念？
@@ -309,12 +309,12 @@
 \qbreak
 \begin{question}{63}为什么氢原子的能级连角量子数 $l$ 都不依赖？
 \opts{因为只要满足 $[\hat{\bm L}^{\,2},\hat H]=0$，能量就必然与 $l$ 无关。}{这是纯 $1/r$ 库仑势的特殊对称性，一般多电子原子的能级确实依赖 $l$。}{因为角度部分球谐函数已归一化。}{因为在库仑场中 $l$ 不是守恒量。}
-\sol{答案（b）}{防坑重点：任何球对称势都有 $[\hat{\bm L}^{\,2},\hat H]=0$，那只保证能量与 $m$ 无关；不同 $l$ 离心势垒不同，一般原子（如钠、铁）能级都依赖 $l$，唯独纯 $-1/r$ 库仑势才巧合地让不同 $l$ 简并。}
+\sol{答案（b）}{注意：任何球对称势都有 $[\hat{\bm L}^{\,2},\hat H]=0$，那只保证能量与 $m$ 无关；不同 $l$ 离心势垒不同，一般原子（如钠、铁）能级都依赖 $l$，唯独纯 $-1/r$ 库仑势才让不同 $l$ 简并。}
 \end{question}
 \qbreak
 \begin{question}{64}已知 $\psi(0)=(\psi_1+\psi_2)/\sqrt2$，其中 $\psi_1,\psi_2$ 是静态 $\hat H$ 的本征态且 $E_1\ne E_2$。$t$ 时刻的 $\psi(t)$ 怎么写？
 \opts{$e^{-iE_1t/\hbar}\psi(0)$。}{$\big(\psi_1e^{-iE_1t/\hbar}+\psi_2e^{-iE_2t/\hbar}\big)/\sqrt2$。}{永远等于 $\psi(0)$，因为它是定态。}{必须重新去解偏微分方程。}
-\sol{答案（b）}{静态 $\hat H$ 下含时演化口诀：拆成能量本征态后，每一项各自乘上自己的能量相位因子 $e^{-iE_nt/\hbar}$。}
+\sol{答案（b）}{静态 $\hat H$ 下的时间演化规律：将初态展开成能量本征态后，每一项各自乘上对应的能量相位因子 $e^{-iE_nt/\hbar}$。}
 \end{question}
 \qbreak
 \begin{question}{65}氢原子叠加态 $\psi(0)=(\psi_{2,0,0}+\psi_{2,1,0})/\sqrt2$ 的位置概率密度会随时间振荡吗？
@@ -325,7 +325,7 @@
 \clearpage\markright{Teil A\enspace ·\enspace Kapitel 7\quad 磁场中的电子\quad 66--72}
 \chapterhead{7}{磁场中的电子}{Elektron im Magnetfeld}
 \begin{question}{66}氢原子基态没有轨道角动量（$l=0$），它还有磁矩（magnetisches Moment）吗？从哪儿来？
-\sol{答案}{有！$l=0$ 只说明轨道磁矩为零，但电子还自带 $s=1/2$ 的内禀角动量——电子自旋（Spin），贡献了约一个玻尔磁子 $\mu_B$ 的自旋磁矩。}
+\sol{答案}{有。$l=0$ 只说明轨道磁矩为零，但电子还自带 $s=1/2$ 的内禀角动量——电子自旋（Spin），贡献了约一个玻尔磁子 $\mu_B$ 的自旋磁矩。}
 \end{question}
 \qbreak
 \begin{question}{67}斯特恩–盖拉赫实验（Stern-Gerlach-Versuch）原本预期看到什么？实际看到了什么？由此证明了什么？
@@ -394,7 +394,7 @@
 \end{question}
 \qbreak
 \begin{question}{81}中性铁原子组态为 $\mathrm{[Ar]}\,4s^2 3d^6$。为什么失去两颗电子变成 $\mathrm{Fe}^{2+}$ 时，价电子组态是 $3d^6$ 而不是 $4s^2 3d^4$？
-\sol{答案}{不能把按周期表填电子的顺序倒过来当拔电子顺序！在铁这类过渡金属里，核电荷已使紧凑的 $3d$ 轨道能级下沉到 $4s$ 之下（中性铁填 $4s$ 是为了减轻 $3d$ 壳层内的双电子排斥）。电离拔电子优先移走能量最高、束缚最弱的 $4s$ 电子，留下 $3d^6$。}
+\sol{答案}{不能将按周期表填充电子的顺序直接倒过来当作电离顺序。在铁这类过渡金属里，核电荷已使紧凑的 $3d$ 轨道能级下沉到 $4s$ 之下（中性铁填 $4s$ 是为了减轻 $3d$ 壳层内的双电子排斥）。电离优先移走能量最高、束缚最弱的 $4s$ 电子，留下 $3d^6$。}
 \end{question}
 \qbreak
 {\small\bfseries\color{rust}课堂短题\quad Kurzfragen aus der Vorlesung\par}

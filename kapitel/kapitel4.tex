@@ -14,7 +14,7 @@
 \[
  U_{mn}=\langle b_m|a_n\rangle,\qquad c_b=U c_a,\qquad A_b=U A_a U^\dagger .
 \]
-幺正性 $U^\dagger U=\mathbf 1$ 保证内积与总概率不变。若题面给的是“把新基矢按列拼成的矩阵”，它等于这里的 $U^\dagger$；做题时用期望值不变量 $c_b^\dagger A_b c_b=c_a^\dagger A_a c_a$ 即可一键验算矩阵有没有放反。
+幺正性 $U^\dagger U=\mathbf 1$ 保证内积与总概率不变。若题面给的是“把新基矢按列拼成的矩阵”，它等于这里的 $U^\dagger$；做题时用期望值不变量 $c_b^\dagger A_b c_b=c_a^\dagger A_a c_a$ 即可验算矩阵方向是否正确。
 
 \section{单次投影测量与连续测量（Projektive Messung）}
 分立谱算符可按谱分解写作 $\hat A=\sum_a aP_a$。非简并时投影算符（Projektor）为 $P_a=|a\rangle\langle a|$；简并时把该本征值下全部正交归一基矢的外积相加。
@@ -24,7 +24,14 @@
 因 $P_a^2=P_a$，中间无演化时立即重测同一量必 $100\%$ 仍得 $a$。期望值 $\langle A\rangle=\sum_a a\,p(a)$ 是大批全同制备态的统计均值，单次读数只能取谱中的某个本征值。
 
 \begin{examplebox}{Serie 6，Aufg.\,1--2：三片偏振片与马吕斯定律（Gesetz von Malus）}
-取水平 $|H\rangle=(1,0)^T$、竖直 $|V\rangle=(0,1)^T$ 作基，透光角 $\theta$ 对应 $|\theta\rangle=(\cos\theta,\sin\theta)^T$，从 $\alpha$ 到 $\theta$ 的透过概率为 $\cos^2(\theta-\alpha)$。$|H\rangle$ 后直接放正交的 $V$ 片，透过率为 $0$；若在中间插入 $45^\circ$ 的 $D$ 片，第一关有 $1/2$ 光子穿过并被投影刷新为 $|D\rangle$，第二关又有 $1/2$ 穿过 $V$，总透过率反而变成 $(1/2)(1/2)=1/4$。若把 $90^\circ$ 分成 $N$ 次等角小转动，总存活率 $\cos^{2N}(\pi/2N)$ 在 $N\to\infty$ 时趋于 $1$。
+\textbf{已知与公式：}取水平 $|H\rangle=(1,0)^T$、竖直 $|V\rangle=(0,1)^T$ 作基，透光角 $\theta$ 对应本征态 $|\theta\rangle=(\cos\theta,\sin\theta)^T$。偏振态 $|\alpha\rangle$ 通过透光角为 $\theta$ 的理想偏振片时，透过概率为 $p=|\langle\theta|\alpha\rangle|^2=\cos^2(\theta-\alpha)$，出射态坍缩为 $|\theta\rangle$。
+
+\textbf{代入计算：}若在 $|H\rangle$（$\alpha=0^\circ$）后直接放置正交的 $V$ 片（$\theta=90^\circ$），透过率为 $\cos^2 90^\circ=0$。若在两者中间插入 $45^\circ$ 的 $D$ 片，则分两步投影：
+\begin{itemize}
+\item 第一步（$|H\rangle\to|D\rangle$）：透过概率 $p_1=\cos^2 45^\circ=1/2$，透过后的光子态更新为 $|D\rangle$；
+\item 第二步（$|D\rangle\to|V\rangle$）：透过概率 $p_2=\cos^2(90^\circ-45^\circ)=1/2$。
+\end{itemize}
+\textbf{结论：}总透过率为 $p_1p_2=(1/2)(1/2)=1/4>0$。若将 $90^\circ$ 等分为 $N$ 次小角度转动，总透过率 $\cos^{2N}(\pi/2N)$ 在 $N\to\infty$ 时趋于 $1$。
 \end{examplebox}
 单路投影 $P_H$ 的本征值为 $1,0$，期望值即透过率；双路差分算符 $\hat A=P_H-P_V$（对应偏振分束器两个出口分别记 $+1,-1$）本征值为 $\pm1$，期望值为 $\cos^2\theta-\sin^2\theta$。
 

@@ -1,24 +1,24 @@
-\unitpage{form}{Formelblatt\quad 01--13}{考场公式表逐条拆解：它给什么，你还得补哪一步？}{按考场 QM\_Formelblatt\_HS26.pdf 原编号 1--13 排列，提前标出每条公式的落地用法与高频失分坑。}
-\blocktitle{公式表给了什么，动笔还要自己补哪一步？}
+\unitpage{form}{Formelblatt\quad 01--13}{考场公式表说明：已给内容与解题补充}{按考场 QM\_Formelblatt\_HS26.pdf 原编号 1--13 排列，列出每条公式的常见用法与易错点。}
+\blocktitle{各条公式的用法与注意事项}
 {\small\renewcommand{\arraystretch}{1.2}
 \begin{tabularx}{\linewidth}{@{}clYY@{}}
 \toprule
-项 & 公式表原栏标题 & 做题落地用法 & 考场高频失分坑\\\midrule
+项 & 公式表原栏标题 & 常见用法 & 易错点\\\midrule
 1 & Schrödinger-Gleichung & 先定势能或外磁场，把 $\hat H$ 写进所选表象。 & 求演化却抄成定态方程，漏掉含时项 $\ii\hbar\partial_t$。\\
-2 & Impulsoperator & 一维代 $-\ii\hbar\partial_x$ 对整个波函数求导。 & 算 $\hat p^2=-\hbar^2\partial_x^2$ 时漏掉 $\ii^2=-1$ 的负号！\\
-3 & Stromdichte & 先算 $\psi^*\psi'$ 取虚部，按传播方向分拆流。 & 势阶题直接拿振幅平方 $|C/A|^2$ 当透射率！\\
+2 & Impulsoperator & 一维代 $-\ii\hbar\partial_x$ 对整个波函数求导。 & 算 $\hat p^2=-\hbar^2\partial_x^2$ 时漏掉 $\ii^2=-1$ 的负号。\\
+3 & Stromdichte & 先算 $\psi^*\psi'$ 取虚部，按传播方向分拆流。 & 势阶题直接拿振幅平方 $|C/A|^2$ 当透射率。\\
 4 & de Broglie & 实物粒子先算 $p=\sqrt{2mE_\mathrm{kin}}$ 再代 $h/p$。 & 把 $\lambda=h/p$ 误写成 $\hbar/p$（差 $2\pi$ 倍）。\\
 5 & Licht、Photon & 跃迁用能级差 $\Delta E=|E_i-E_f|$ 求 $f$ 和 $\lambda$。 & 把单条能级 $E_n$ 直接当成光子能量代进去。\\
-6 & Wasserstoff & 先按主量子数 $n$ 归并权重，再乘负值 $E_n$。 & 把正的电离能 $+13.6\ev$ 当成负束缚能级！\\
+6 & Wasserstoff & 先按主量子数 $n$ 归并权重，再乘负值 $E_n$。 & 把正的电离能 $+13.6\ev$ 当成负束缚能级。\\
 7 & Magnetisches Moment & 由电子 $q=-e$ 与 $-\hat{\bm\mu}\cdot\bm B$ 定出正号 $+\omega_L\hat S_B$。 & 把磁场指向的物理轴和展开基混为一谈。\\
-8 & Bohrsches Magneton & 全式统一用 $\mathrm J$ 或统一用 $\mathrm{eV}$ 计能。 & 质子 NMR 照抄 $\mu_B$，漏除以质量比 $m_p/m_e$！\\
+8 & Bohrsches Magneton & 全式统一用 $\mathrm J$ 或统一用 $\mathrm{eV}$ 计能。 & 质子 NMR 照抄 $\mu_B$，漏除以质量比 $m_p/m_e$。\\
 9 & Spin-Matrizen & 用 $\hat S_i=\hbar\sigma_i/2$ 乘列向量，别漏 $\hbar/2$。 & 直接拿 $\sigma_i$ 的本征值 $\pm1$ 当自旋读数。\\
-10 & Spin-Eigenfunktionen & 先取共轭转置变测量左矢（Bra），再内积取模方。 & 测 $y$ 轴时漏把 $\ket{y,+}$ 的 $+\ii$ 共轭变 $-\ii$！\\
+10 & Spin-Eigenfunktionen & 先取共轭转置变测量左矢（Bra），再内积取模方。 & 测 $y$ 轴时漏把 $\ket{y,+}$ 的 $+\ii$ 共轭变为 $-\ii$。\\
 11 & Winkelfunktionen & 欧拉公式把共轭相位和差化为正弦或余弦。 & 提公共相位漏提一半，导致三角函数里留虚数。\\
 12 & Additionstheoreme & 倍角公式把半角振幅平方化成整角概率或期望值。 & 把旋量半角周期误当成测量概率的振荡周期。\\
-13 & Naturkonstanten & 按计算器前先核对长度、质量、能量单位。 & 把 $\mathrm{nm}$、$\text{Å}$、$\mathrm{eV}$ 不换算直接混进 SI 公式！\\\bottomrule
+13 & Naturkonstanten & 按计算器前先核对长度、质量、能量单位。 & 把 $\mathrm{nm}$、$\text{Å}$、$\mathrm{eV}$ 不换算直接代入 SI 公式。\\\bottomrule
 \end{tabularx}}
-\blocktitle{公式表上没印全、必须刻在脑子里的三行核心式}
+\blocktitle{公式表未直接列出的三条常用关系}
 \[
  \begin{aligned}
  p(a)&=\|P_a\ket\psi\|^2,\qquad \ket{\psi_a}=P_a\ket\psi/\sqrt{p(a)},\\
@@ -27,11 +27,11 @@
  \end{aligned}
 \]
 \stripe{考纲说明：宽势垒近似与朗德因子 $g_J$ 公式若考到会在题面直接给出；但仍要自己判断 $\kappa d$ 近似是否合理，并按选择定则画出 $m_J$ 能级分裂与跃迁。}
-\source{\hyperlink{start.0}{返回专题索引}\hfill 下一页开始 150 分钟全真限时模考（备好空白纸、计算器与课程公式表）。}
+\source{\hyperlink{start.0}{返回专题索引}\hfill 下一页为 150 分钟模拟练习（备好空白纸、计算器与课程公式表）。}
 
-\unitpage{kurz}{Probeklausur\quad Teil A}{全真模拟卷 · 第一部分：概念与短题}{完全对标 Fragenkatalog 题型组织。配时与题量供考前实战自测。}
+\unitpage{kurz}{Probeklausur\quad Teil A}{模拟练习 · 第一部分：概念与短题}{按 Fragenkatalog 题型组织，配时与题量供考前自测。}
 \stripe{\textbf{建议限时 150 分钟}\quad 本页短题 30 分钟，下页三道大题各 35 分钟，最后 15 分钟查单位与符号。全程只用计算器（Taschenrechner）和课程公式表（QM-Formelblatt）。答案见第 \pageref{antwort} 页。}
-\blocktitle{简答题（每题用一至三句大白话答清因果）}
+\blocktitle{简答题（每题用一至三句话说明物理原因）}
 \begin{enumerate}[label=\textcolor{sea}{\bfseries\arabic*.},itemsep=6pt]
 \item 金属逸出功为 $3.0\ev$，用波长 $500\,\mathrm{nm}$ 的光照射。单光子机制下，把光强增至十倍能打出光电流吗？写出一个能产生光电流的改法。
 \item 双缝实验中每次只放一颗电子通过，累积后出现干涉条纹。若装探测器记录每颗电子过哪条缝，概率分布中的哪一项会消失？
@@ -58,7 +58,7 @@
 (a) $4s^23d^4$\qquad (b) $4s^13d^5$\qquad (c) $4s^03d^7$\qquad (d) $4s^03d^6$
 \end{enumerate}
 
-\unitpage{lang}{Probeklausur\quad Teil B}{全真模拟卷 · 第二部分：三道综合大题}{写清建模依据与适用条件，可引用题给积分与近似式，数值结果标明单位。解答见第 \pageref{absol}--\pageref{csol} 页。}
+\unitpage{lang}{Probeklausur\quad Teil B}{模拟练习 · 第二部分：三道综合大题}{写清建模依据与适用条件，可引用题给积分与近似式，数值结果标明单位。解答见第 \pageref{absol}--\pageref{csol} 页。}
 \blocktitle{大题 A\quad 半导体量子点的光谱、区间概率与隧穿（Potentialtopf \& Barriere）}
 一颗电子被关在 $0<x<L$ 的一维无限深势阱中，$L=1.50\,\mathrm{nm}$，阱内 $V=0$。
 \begin{enumerate}[label=(\roman*),itemsep=4pt]
@@ -86,31 +86,31 @@
 \item 在 $t_1=\pi/(2\omega)$ 瞬间把外场方向突改为 $+z$（大小不变，中途不做测量）。求切换瞬间的态，以及再经过时间 $\tau$ 后测得 $y+$ 的概率。从 $t=0$ 起算，第一次 $100\%$ 必测得 $y+$ 共需多少时间？
 \end{enumerate}
 
-\unitpage{antwort}{Lösungen\quad Teil A}{全真模拟卷 · 第一部分短题答案与踩分点}{先对结论，再核对自己是否写出了决定性的物理条件。点击绿字可跳回对应专题页。}
+\unitpage{antwort}{Lösungen\quad Teil A}{模拟练习 · 第一部分短题参考答案}{先对结论，再核对自己是否写出了关键的物理条件。点击绿字可跳回对应专题页。}
 \begin{enumerate}[label=\textcolor{sea}{\bfseries\arabic*.},itemsep=6pt]
 \item \goto{licht}{光电阈值}\quad $E_\gamma=1240/500\ev=2.48\ev<3.0\ev$，不够逸出功，光强增十倍也无光电流。改法：提高频率使波长短于 $413\,\mathrm{nm}$（如改用 $400\,\mathrm{nm}$）。
 \item \goto{licht}{双缝干涉}\quad 路径可完全区分时，交叉干涉项 $2\operatorname{Re}(\psi_1^*\psi_2)$ 消失（哪怕记录存着不去看，干涉也照样消失）。
 \item \goto{welle}{平面波}\quad 密度为 $|A|^2$，动量为 $-\hbar k$（左行），流 $j=-\hbar k|A|^2/m$。非零常密度在全实轴积分发散，不可归一化。
 \item \goto{topf}{势阱对比}\quad 无限壁处 $\psi=0$；有限壁基态在界面非零并向壁内指数衰减。同一阱底基准下，有限壁活动空间更宽，基态能量更低。
-\item \goto{zeit}{含时演化}\quad 看不到振荡！能量本征分量只积累各自相位，模方 $|c_n|^2$ 恒定；只有换到能混合这两能级的测量基（如测位置）才看得到振荡。
+\item \goto{zeit}{含时演化}\quad 看不到振荡。能量本征分量只积累各自相位，模方 $|c_n|^2$ 恒定；只有换到能混合这两能级的测量基（如测位置）才看得到振荡。
 \item \goto{mess}{不对易测量}\quad 两个保证都不成立。中间测 $B$ 通常把态投成多个 $A$ 本征态的叠加，末次测 $A$ 可能跳到别的值，也仍可能测回原值。
 \item \goto{ring}{边界条件}\quad 圆环允许归一化的非零常函数 $1/\sqrt{2\pi}$；势阱的 $n=0$ 给出恒零函数 $\psi\equiv0$，无粒子不可归一化。
 \item \goto{ring}{角动量涨落}\quad 总大小 $\sqrt{l(l+1)}\hbar=\sqrt{12}\hbar$，最大投影 $3\hbar$。差值源于横向分量必有量子涨落，最大投影态仍有 $\av{L_x^2+L_y^2}=3\hbar^2$。
 \item \goto{atom}{球壳面积}\quad 径向概率密度为薄球壳概率 $r^2|R_{10}|^2$，核处有限波函数乘上球壳面积因子 $r^2\to0$ 后必为零。
 \item \goto{sg}{磁力梯度}\quad 均匀场梯度为零，只给力矩引起原地进动；非均匀场才有梯度平移力 $F_z\simeq\mu_z\partial_z B_z$ 把不同投影拉开分束。
-\item \goto{pauli}{三重态反例}\quad 不能！三重态中 $(\ket{\uparrow\downarrow}+\ket{\downarrow\uparrow})/\sqrt2$ 同样有 $M_S=0$（但 $S=1$）。
+\item \goto{pauli}{三重态反例}\quad 不能。三重态中 $(\ket{\uparrow\downarrow}+\ket{\downarrow\uparrow})/\sqrt2$ 同样有 $M_S=0$（但 $S=1$）。
 \item \goto{pauli}{化学位移}\quad 强电负性邻原子抽走部分价电子，减弱核屏蔽，内层碳 $1s$ 束缚变紧、结合能升高。光子能量不变时，结合能升多少，光电子动能就降多少。
 \end{enumerate}
 \blocktitle{单项选择题核对表}
 \begin{tabularx}{\linewidth}{@{}llY@{}}\toprule
-题号 & 答案 & 卷面必写计算或理由\\\midrule
+题号 & 答案 & 简要计算或理由\\\midrule
 13 & (b) & 代概率流比 $T=4k_1k_2/(k_1+k_2)^2=3/4$（$9/4$ 是误算成振幅密度比了）。\\[2pt]
 14 & (c) & 连续两次正交轴投影且中间只留一支：$(1/2)\times(1/2)=1/4$。\\[2pt]
 15 & (a) & 最高子能级 $m_J=+3/2$，位移 $g_Jm_J\mu_BB=(4/3)(3/2)\mu_BB=2\mu_BB$。\\[2pt]
 16 & (d) & 过渡金属电离优先移走能量更高、束缚较弱的两个 $4s$ 电子，留下 $3d^6$。\\\bottomrule
 \end{tabularx}
 
-\unitpage{absol}{Lösungen\quad A und B}{全真模拟卷 · 大题 A 与大题 B 分步详解}{核对重点：试探解取舍理由、简并坍缩保留相对相位 $\ii$，以及条件概率与联合概率的区分。}
+\unitpage{absol}{Lösungen\quad A und B}{模拟练习 · 大题 A 与大题 B 参考解答}{核对重点：试探解取舍理由、简并坍缩保留相对相位 $\ii$，以及条件概率与联合概率的区分。}
 \blocktitle{大题 A\quad 半导体量子点的光谱、区间概率与隧穿}
 \focus{(i) 定态解与零点能}\quad $-\hbar^2\psi''/(2m_e)=E\psi$，边界 $\psi(0)=\psi(L)=0$，得 $\psi_n=\sqrt{2/L}\sin(n\pi x/L)$，$E_n=h^2n^2/(8m_eL^2)$（$n=1,2,\ldots$）。$E=0$ 的线性解在两端归零只能恒为零（也违背不确定性原理）。$n=2$ 的 $\psi_2$ 在中心变号穿过节点，$|\psi_2|^2$ 在 $L/4,3L/4$ 有双正峰（见第 \pageref{topf} 页）。
 
@@ -135,9 +135,9 @@
 \focus{(iii) 先测得 $E_2$}\quad 截留全部 $n=2$ 项重归一得末态 $(\ii\ket{200}-\sqrt2\ket{211})/\sqrt3$。接着测得 $L_z=+\hbar$ 的条件概率为 $2/3$，相对全部样本的联合概率为 $(3/8)(2/3)=1/4$（与初态中 $\ket{211}$ 权重 $2/8$ 一致）。
 
 \focus{(iv) 先测得 $L_z=0$}\quad 末态为 $(2\ket{100}+\ii\ket{200})/\sqrt5$，测能量得 $E_1,E_2$ 的概率各占 $4/5,1/5$，故无法确定能量。
-\checkline{上面两次投影坍缩中，$\ket{200}$ 前面的相对相位 $\ii$ 绝不能删！只有提在整串态最外面的共同整体相位才允许略去。}
+\checkline{上面两次投影坍缩中，$\ket{200}$ 前面的相对相位 $\ii$ 不能略去。只有提在整串态最外面的共同整体相位才允许略去。}
 
-\unitpage{csol}{Lösungen\quad C}{全真模拟卷 · 大题 C：磁场换向的连续旋量演化}{本题把 Serie 11 两种磁场方向串在一起。关键：外场瞬时切换且中途无测量时，切换瞬间的旋量直接成为下一段的初态！}
+\unitpage{csol}{Lösungen\quad C}{模拟练习 · 大题 C 参考解答：磁场换向的自旋演化}{本题将 Serie 11 的两种磁场方向结合起来。要点：外场瞬时切换且中途无测量时，切换瞬间的旋量直接作为下一段的初态。}
 \blocktitle{C (i)\quad 第一阶段：磁场沿 $+y$，初态为 $\ket{z,+}$}
 电子自旋 $\hat H=\omega\hat S_y$，在标准 $z$ 基下代入 $\sigma_y$ 列含时方程：
 \[
@@ -167,8 +167,8 @@ $P(z-,t)=\sin^2(\omega t/2)$，$\av{S_x}=\hbar\operatorname{Re}(\alpha^*\beta)=\
  =\frac{1+\sin(\omega\tau)}{2}.
 \]
 第一次必得 $y+$ 需 $\sin(\omega\tau)=1\implies\omega\tau=\pi/2$，总耗时 $t_1+\tau=\pi/\omega\simeq35.7\,\mathrm{ps}$：前半段绕 $+y$ 从 $+z$ 转 $90^\circ$ 到 $+x$，后半段绕 $+z$ 从 $+x$ 再转 $90^\circ$ 到 $+y$（总时间虽恰等于 $t_\pi$，抵达的末态却不同）。
-\stripe{\textbf{做完按错误类型精准回查}\quad
+\stripe{\textbf{按知识点回查}\quad
 \goto{mess}{简并投影与重归一}\quad ·\quad \goto{sg}{$y$ 基左矢共轭负号}\quad ·\quad \goto{zeit}{整体与相对相位}\par
 \goto{xspin}{矩阵方程与初始导数}\quad ·\quad \goto{zspin}{进动转向与守恒量}\quad ·\quad \goto{form}{量纲换算与公式表}}
 \vfill
-\source{\hyperlink{start.0}{返回题号导航}\hfill \goto{kurz}{重刷模拟短题}\quad ·\quad \goto{lang}{重刷三道大题}}
+\source{\hyperlink{start.0}{返回题号导航}\hfill \goto{kurz}{回到模拟短题}\quad ·\quad \goto{lang}{回到三道大题}}

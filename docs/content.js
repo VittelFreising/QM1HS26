@@ -167,7 +167,7 @@ const COURSE = {
     {
       "id": 20,
       "chapter": 3,
-      "prompt": "用白话说明概率流密度（Wahrscheinlichkeitsstromdichte）$j$ 描述什么、源自哪条守恒律。若 $\\psi$ 只差一个常相位就是实函数，为什么必有 $j=0$？举一例。",
+      "prompt": "简要说明概率流密度（Wahrscheinlichkeitsstromdichte）$j$ 描述什么、源自哪条守恒律。若 $\\psi$ 只差一个常相位就是实函数，为什么必有 $j=0$？举一例。",
       "answer": "$j$ 描述单位时间内净流过某一点的概率，源自总概率守恒（某区间概率减少必从边界流出）。若 $\\psi=e^{i\\alpha}f(x)$（$f$ 为实函数），则 $\\psi^*\\psi'=ff'$ 为纯实数，代入公式表 $j=(\\hbar/m)\\operatorname{Im}(\\psi^*\\psi')=0$。典型例子就是无限深势阱里的本征驻波（stehende Wellen）。"
     },
     {
@@ -263,8 +263,8 @@ const COURSE = {
         "没有发生反射，全部透射。"
       ],
       "key": 0,
-      "prompt": "能量 $E>V_0$ 的电子遇到上升势阶，算出来阶后的位置概率密度反而比入射波更大！这说明什么？",
-      "answer": "爬上势阶动能减小、流速变慢，就像慢车道车距变密一样密度可以变大；算透射率必须看概率流比 $(k_2/k_1)|C/A|^2<1$，绝不能直接拿振幅平方比。"
+      "prompt": "能量 $E>V_0$ 的电子遇到上升势阶，算出来阶后的位置概率密度反而比入射波更大。这说明什么？",
+      "answer": "爬上势阶动能减小、流速变慢，就像慢车道车距变密一样密度可以变大；算透射率必须看概率流比 $(k_2/k_1)|C/A|^2<1$，不能直接取振幅平方比。"
     },
     {
       "id": 30,
@@ -347,7 +347,7 @@ const COURSE = {
       "id": 37,
       "chapter": 4,
       "prompt": "判断正误并举例说明：“期望值（Erwartungswert）就是单次测量最容易测到的那个值。”",
-      "answer": "错误！期望值是对大量全同制备系统分别测量算出的统计平均值，单次测量甚至可能根本测不到它。例如在 $(\\ket{a_1}+\\ket{a_2})/\\sqrt2$（$a_1\\ne a_2$）中，单次测出 $a_1,a_2$ 的概率各占 $50\\%$，而期望值 $(a_1+a_2)/2$ 一次也不会出现。"
+      "answer": "错误。期望值是对大量全同制备系统分别测量算出的统计平均值，单次测量甚至可能根本测不到它。例如在 $(\\ket{a_1}+\\ket{a_2})/\\sqrt2$（$a_1\\ne a_2$）中，单次测出 $a_1,a_2$ 的概率各占 $50\\%$，而期望值 $(a_1+a_2)/2$ 一次也不会出现。"
     },
     {
       "id": 38,
@@ -371,7 +371,7 @@ const COURSE = {
       "id": 41,
       "chapter": 4,
       "prompt": "在两片透光轴正交的偏振片（Polarisatoren）中间再插一片 $45^\\circ$ 偏振片，为什么多挡了一道，反而有光透过去了？",
-      "answer": "偏振片不是只按原有属性筛粒子的被动滤网，而是投影测量并把透过光子改写成新态！过第一片水平片的光处于 $\\ket H$，直接撞竖直片全被挡死；中间插 $45^\\circ$ 片后，有一半光子穿过并坍缩成对角态 $\\ket D=(\\ket H+\\ket V)/\\sqrt2$，重新长出了竖直分量，再过竖直片就又有一半能透过去。"
+      "answer": "偏振片不是只按原有属性筛粒子的被动滤网，而是投影测量，会将透过的光子制备到新态。过第一片水平片的光处于 $\\ket H$，直接撞竖直片全被挡住；中间插 $45^\\circ$ 片后，有一半光子穿过并坍缩成对角态 $\\ket D=(\\ket H+\\ket V)/\\sqrt2$，重新具有了竖直分量，再过竖直片就又有一半能透过去。"
     },
     {
       "id": 42,
@@ -536,7 +536,7 @@ const COURSE = {
       "id": 58,
       "chapter": 6,
       "prompt": "氢基态径向波函数 $R_{1,0}(r)$ 在核中心（$r=0$）最大，而径向概率密度（radiale Wahrscheinlichkeitsdichte）$P(r)=r^2|R_{1,0}(r)|^2$ 在 $r=0$ 却为零。这矛盾吗？",
-      "answer": "不矛盾！单位小体积的概率密度确实在核中心 $r=0$ 最大；但 $P(r)\\,dr$ 算的是半径为 $r$、厚为 $dr$ 的整层薄球壳内的概率，必须乘球壳表面积因子 $r^2$，往原点缩小时球壳面积按 $r^2\\to0$ 归零，整层概率自然为零。"
+      "answer": "不矛盾。单位小体积的概率密度确实在核中心 $r=0$ 最大；但 $P(r)\\,dr$ 算的是半径为 $r$、厚为 $dr$ 的整层薄球壳内的概率，必须乘球壳表面积因子 $r^2$，往原点缩小时球壳面积按 $r^2\\to0$ 归零，整层概率自然为零。"
     },
     {
       "id": 59,
@@ -594,7 +594,7 @@ const COURSE = {
       ],
       "key": 1,
       "prompt": "为什么氢原子的能级连角量子数 $l$ 都不依赖？",
-      "answer": "防坑重点：任何球对称势都有 $[\\hat{\\bm L}^{\\,2},\\hat H]=0$，那只保证能量与 $m$ 无关；不同 $l$ 离心势垒不同，一般原子（如钠、铁）能级都依赖 $l$，唯独纯 $-1/r$ 库仑势才巧合地让不同 $l$ 简并。"
+      "answer": "注意：任何球对称势都有 $[\\hat{\\bm L}^{\\,2},\\hat H]=0$，那只保证能量与 $m$ 无关；不同 $l$ 离心势垒不同，一般原子（如钠、铁）能级都依赖 $l$，唯独纯 $-1/r$ 库仑势才让不同 $l$ 简并。"
     },
     {
       "id": 64,
@@ -607,7 +607,7 @@ const COURSE = {
       ],
       "key": 1,
       "prompt": "已知 $\\psi(0)=(\\psi_1+\\psi_2)/\\sqrt2$，其中 $\\psi_1,\\psi_2$ 是静态 $\\hat H$ 的本征态且 $E_1\\ne E_2$。$t$ 时刻的 $\\psi(t)$ 怎么写？",
-      "answer": "静态 $\\hat H$ 下含时演化口诀：拆成能量本征态后，每一项各自乘上自己的能量相位因子 $e^{-iE_nt/\\hbar}$。"
+      "answer": "静态 $\\hat H$ 下的时间演化规律：将初态展开成能量本征态后，每一项各自乘上对应的能量相位因子 $e^{-iE_nt/\\hbar}$。"
     },
     {
       "id": 65,
@@ -626,7 +626,7 @@ const COURSE = {
       "id": 66,
       "chapter": 7,
       "prompt": "氢原子基态没有轨道角动量（$l=0$），它还有磁矩（magnetisches Moment）吗？从哪儿来？",
-      "answer": "有！$l=0$ 只说明轨道磁矩为零，但电子还自带 $s=1/2$ 的内禀角动量——电子自旋（Spin），贡献了约一个玻尔磁子 $\\mu_B$ 的自旋磁矩。"
+      "answer": "有。$l=0$ 只说明轨道磁矩为零，但电子还自带 $s=1/2$ 的内禀角动量——电子自旋（Spin），贡献了约一个玻尔磁子 $\\mu_B$ 的自旋磁矩。"
     },
     {
       "id": 67,
@@ -751,7 +751,7 @@ const COURSE = {
       "id": 81,
       "chapter": 8,
       "prompt": "中性铁原子组态为 $\\mathrm{[Ar]}\\,4s^2 3d^6$。为什么失去两颗电子变成 $\\mathrm{Fe}^{2+}$ 时，价电子组态是 $3d^6$ 而不是 $4s^2 3d^4$？",
-      "answer": "不能把按周期表填电子的顺序倒过来当拔电子顺序！在铁这类过渡金属里，核电荷已使紧凑的 $3d$ 轨道能级下沉到 $4s$ 之下（中性铁填 $4s$ 是为了减轻 $3d$ 壳层内的双电子排斥）。电离拔电子优先移走能量最高、束缚最弱的 $4s$ 电子，留下 $3d^6$。"
+      "answer": "不能将按周期表填充电子的顺序直接倒过来当作电离顺序。在铁这类过渡金属里，核电荷已使紧凑的 $3d$ 轨道能级下沉到 $4s$ 之下（中性铁填 $4s$ 是为了减轻 $3d$ 壳层内的双电子排斥）。电离优先移走能量最高、束缚最弱的 $4s$ 电子，留下 $3d^6$。"
     },
     {
       "id": 82,
@@ -2322,7 +2322,7 @@ const COURSE = {
                 "令 $\\psi=A\\ee^{\\ii kx}+B\\ee^{-\\ii kx}$，计算净概率流 $j$。展开相乘时的交叉干涉项去了哪里？"
               ],
               "solution": [
-                "把 $\\psi^*$ 和 $\\psi'=\\ii k(A\\ee^{\\ii kx}-B\\ee^{-\\ii kx})$ 乘开，将带空间相位的交叉项记作 $z=B^*A\\ee^{2\\ii kx}$，整理得 \\[ \\psi^*\\psi'=\\ii k\\big(|A|^2-|B|^2+z-z^*\\big). \\] 关键在于：$z-z^*=2\\ii\\operatorname{Im}z$ 本身是纯虚数，再乘外面的 $\\ii k$ 就变成了纯实数！算概率流只取 $\\psi^*\\psi'$ 的虚部，所以交叉项对流毫无贡献，直接只剩 \\[ j=\\frac{\\hbar k}{m}(|A|^2-|B|^2)=j_{\\rm in}-|j_{\\rm ref}|. \\] 总净流就是向右的入射流减去向左的反射流。概率密度 $|\\psi|^2$ 里虽然照样有干涉条纹，但只要入射与反射等强（$|A|=|B|$），来回流量相抵，净流就处处为零。"
+                "把 $\\psi^*$ 和 $\\psi'=\\ii k(A\\ee^{\\ii kx}-B\\ee^{-\\ii kx})$ 乘开，将带空间相位的交叉项记作 $z=B^*A\\ee^{2\\ii kx}$，整理得 \\[ \\psi^*\\psi'=\\ii k\\big(|A|^2-|B|^2+z-z^*\\big). \\] 这里 $z-z^*=2\\ii\\operatorname{Im}z$ 是纯虚数，乘上外面的 $\\ii k$ 后变成纯实数。算概率流只取 $\\psi^*\\psi'$ 的虚部，所以交叉项对流没有贡献，只剩下 \\[ j=\\frac{\\hbar k}{m}(|A|^2-|B|^2)=j_{\\rm in}-|j_{\\rm ref}|. \\] 总净流就是向右的入射流减去向左的反射流。概率密度 $|\\psi|^2$ 里虽然照样有干涉条纹，但只要入射与反射等强（$|A|=|B|$），来回流量相抵，净流就处处为零。"
               ],
               "page": 12
             },
@@ -2344,7 +2344,7 @@ const COURSE = {
                 "令禁区波函数为 $\\psi=C\\ee^{-\\kappa x}+D\\ee^{\\kappa x}$（系数 $C,D$ 允许为复数）。计算 $j$ 并给出产生非零概率流的条件。"
               ],
               "solution": [
-                "求导时衰减项与增长项差一个负号：$\\psi'=-\\kappa C\\ee^{-\\kappa x}+\\kappa D\\ee^{\\kappa x}$。同共轭 $\\psi^*$ 乘开得 \\[ \\psi^*\\psi'=-\\kappa|C|^2\\ee^{-2\\kappa x} +\\kappa|D|^2\\ee^{2\\kappa x} +\\kappa(C^*D-D^*C). \\] 前两项全为实数，取虚部自动归零；只有最后那组与 $x$ 无关的交叉项能留下虚部。把 $C,D$ 写成极坐标 $C=|C|\\ee^{\\ii\\varphi_C}$、$D=|D|\\ee^{\\ii\\varphi_D}$，利用 $C^*D-D^*C=2\\ii\\operatorname{Im}(C^*D)$ 得 \\[ j=\\frac{2\\hbar\\kappa}{m}\\operatorname{Im}(C^*D) =\\frac{2\\hbar\\kappa}{m}|C||D|\\sin(\\varphi_D-\\varphi_C). \\] 要想在禁区里传出非零流，衰减项 $C$ 和增长项 $D$ 必须同时存在，而且两者的相位差不能是 $\\pi$ 的整数倍。单个半无限长势阶的右区一直延伸到 $+\\infty$，为防发散必须令 $D=0$，因此绝无透射流；但**有限宽势垒**的禁区只占中间一段，右端还要衔接透射波，通常 $C,D$ 两项都在且带有复相位差，电子就能穿过禁区形成隧穿流。"
+                "求导时衰减项与增长项差一个负号：$\\psi'=-\\kappa C\\ee^{-\\kappa x}+\\kappa D\\ee^{\\kappa x}$。同共轭 $\\psi^*$ 乘开得 \\[ \\psi^*\\psi'=-\\kappa|C|^2\\ee^{-2\\kappa x} +\\kappa|D|^2\\ee^{2\\kappa x} +\\kappa(C^*D-D^*C). \\] 前两项全为实数，取虚部自动归零；只有最后那组与 $x$ 无关的交叉项能留下虚部。把 $C,D$ 写成极坐标 $C=|C|\\ee^{\\ii\\varphi_C}$、$D=|D|\\ee^{\\ii\\varphi_D}$，利用 $C^*D-D^*C=2\\ii\\operatorname{Im}(C^*D)$ 得 \\[ j=\\frac{2\\hbar\\kappa}{m}\\operatorname{Im}(C^*D) =\\frac{2\\hbar\\kappa}{m}|C||D|\\sin(\\varphi_D-\\varphi_C). \\] 要想在禁区里传出非零流，衰减项 $C$ 和增长项 $D$ 必须同时存在，而且两者的相位差不能是 $\\pi$ 的整数倍。单个半无限长势阶的右区延伸到 $+\\infty$，为了不发散必须令 $D=0$，因此没有透射流；但\\textbf{有限宽势垒}的禁区只占中间一段，右端还要衔接透射波，通常 $C,D$ 两项都在且带有复相位差，电子就能穿过禁区形成隧穿流。"
               ],
               "page": 13
             },
@@ -2356,7 +2356,7 @@ const COURSE = {
                 "往真空外走出多远后，电子的概率密度会降到界面处（$x=0$）的 $1/\\ee$？"
               ],
               "solution": [
-                "势阶总高度为 $V_0=E_M+\\Phi=10.0\\ev$，能量缺口正是 $V_0-E_M=4.5\\ev$。真空侧只留衰减项 $C\\ee^{-\\kappa x}$，套速算系数得 \\[ \\kappa=5.12\\sqrt{4.5}\\,\\mathrm{nm^{-1}}=10.86\\,\\mathrm{nm^{-1}},\\qquad \\frac{|\\psi(x)|^2}{|\\psi(0)|^2}=\\ee^{-2\\kappa x}. \\] 注意概率密度带平方，指数上是 $2\\kappa x$！令 $2\\kappa x=1$，解得 $x=1/(2\\kappa)=0.0460\\nm=46.0\\,\\mathrm{pm}$。要是题目改问波函数振幅 $|\\psi|$ 降为界面值的 $1/\\ee$，距离才是 $1/\\kappa$。"
+                "势阶总高度为 $V_0=E_M+\\Phi=10.0\\ev$，能量缺口正是 $V_0-E_M=4.5\\ev$。真空侧只留衰减项 $C\\ee^{-\\kappa x}$，套速算系数得 \\[ \\kappa=5.12\\sqrt{4.5}\\,\\mathrm{nm^{-1}}=10.86\\,\\mathrm{nm^{-1}},\\qquad \\frac{|\\psi(x)|^2}{|\\psi(0)|^2}=\\ee^{-2\\kappa x}. \\] 注意概率密度带平方，指数上是 $2\\kappa x$。令 $2\\kappa x=1$，解得 $x=1/(2\\kappa)=0.0460\\nm=46.0\\,\\mathrm{pm}$。要是题目改问波函数振幅 $|\\psi|$ 降为界面值的 $1/\\ee$，距离才是 $1/\\kappa$。"
               ],
               "page": 13
             },
@@ -2410,7 +2410,7 @@ const COURSE = {
                 "计算反射率 $R$ 与透射率 $T$，并验证概率流守恒。"
               ],
               "solution": [
-                "反射波仍在铝侧（速率同为 $v_1$），直接取 $|B/A|^2$；透射波进了铜侧，流速慢成了 $v_2$，算透射流占比 $T=j_{\\rm trans}/j_{\\rm in}$ 时千万别漏乘速度比 $v_2/v_1=k_2/k_1$： \\[ R=\\left|\\frac BA\\right|^2=\\frac{(k_1-k_2)^2}{(k_1+k_2)^2}\\simeq0.0163,\\qquad T=\\frac{k_2}{k_1}\\left|\\frac CA\\right|^2=\\frac{4k_1k_2}{(k_1+k_2)^2}\\simeq0.984. \\] 两项分子相加 $(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$ 恰等于分母，严格满足 $R+T=1$。界面处约有 $1.6\\%$ 的电子流被弹回。"
+                "反射波仍在铝侧（速率同为 $v_1$），直接取 $|B/A|^2$；透射波进了铜侧，速率变为 $v_2$，算透射流占比 $T=j_{\\rm trans}/j_{\\rm in}$ 时必须乘上速度比 $v_2/v_1=k_2/k_1$： \\[ R=\\left|\\frac BA\\right|^2=\\frac{(k_1-k_2)^2}{(k_1+k_2)^2}\\simeq0.0163,\\qquad T=\\frac{k_2}{k_1}\\left|\\frac CA\\right|^2=\\frac{4k_1k_2}{(k_1+k_2)^2}\\simeq0.984. \\] 两项分子相加 $(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$ 恰等于分母，严格满足 $R+T=1$。界面处约有 $1.6\\%$ 的电子流被弹回。"
               ],
               "page": 14
             },
@@ -2452,7 +2452,7 @@ const COURSE = {
                 "把电子衰减常数写成以 $\\mathrm{eV}$ 和埃（$1\\,\\text{Å}=0.1\\nm$）为单位的速算公式。对 $V_0-E=4\\ev$，求 $d=0.5\\nm$ 与 $1\\nm$ 时的透射率 $T$；间距再拉开 $1\\,\\text{Å}$ 时 $T$ 怎样变化？说明它与扫描隧道显微镜的联系。"
               ],
               "solution": [
-                "记无量纲能量差数值 $u=(V_0-E)/(1\\ev)$，结合 $1\\,\\text{Å}=10^{-10}\\,\\mathrm m$ 代入电子质量换算得 \\[ \\kappa=\\frac{\\sqrt{2(9.109\\times10^{-31})(1.602\\times10^{-19})}}{1.055\\times10^{-34}} \\sqrt u\\,\\mathrm{m}^{-1}\\simeq0.512\\sqrt u\\,\\text{Å}^{-1}. \\] 代入 $u=4$ 得 $\\kappa\\simeq1.024\\,\\text{Å}^{-1}$。把宽度统一换成埃（$5\\,\\text{Å}$ 与 $10\\,\\text{Å}$）代入 $T\\simeq\\ee^{-2\\kappa d}$： \\[ \\begin{array}{c|cc} d& 5\\,\\text{Å}&10\\,\\text{Å}\\\\\\hline 2\\kappa d&10.24&20.48\\\\ T&3.57\\times10^{-5}&1.28\\times10^{-9} \\end{array} \\qquad \\frac{T(d+1\\,\\text{Å})}{T(d)}=\\ee^{-2.048}\\simeq0.129. \\] 针尖往后退 $1\\,\\text{Å}$，隧穿电流就跌到原来的约 $1/7.8$（往前靠 $1\\,\\text{Å}$ 则暴涨约 $7.8$ 倍）。因此隧穿电流几乎全由针尖最前端那颗原子贡献，扫描隧道显微镜（Rastertunnelmikroskop）借此获得了分辨单颗原子的空间灵敏度。"
+                "记无量纲能量差数值 $u=(V_0-E)/(1\\ev)$，结合 $1\\,\\text{Å}=10^{-10}\\,\\mathrm m$ 代入电子质量换算得 \\[ \\kappa=\\frac{\\sqrt{2(9.109\\times10^{-31})(1.602\\times10^{-19})}}{1.055\\times10^{-34}} \\sqrt u\\,\\mathrm{m}^{-1}\\simeq0.512\\sqrt u\\,\\text{Å}^{-1}. \\] 代入 $u=4$ 得 $\\kappa\\simeq1.024\\,\\text{Å}^{-1}$。把宽度统一换成埃（$5\\,\\text{Å}$ 与 $10\\,\\text{Å}$）代入 $T\\simeq\\ee^{-2\\kappa d}$： \\[ \\begin{array}{c|cc} d& 5\\,\\text{Å}&10\\,\\text{Å}\\\\\\hline 2\\kappa d&10.24&20.48\\\\ T&3.57\\times10^{-5}&1.28\\times10^{-9} \\end{array} \\qquad \\frac{T(d+1\\,\\text{Å})}{T(d)}=\\ee^{-2.048}\\simeq0.129. \\] 针尖往后退 $1\\,\\text{Å}$，隧穿电流就降到原来的约 $1/7.8$（靠近 $1\\,\\text{Å}$ 则增大约 $7.8$ 倍）。因此隧穿电流几乎全由针尖最前端那颗原子贡献，扫描隧道显微镜（Rastertunnelmikroskop）借此获得了原子级空间分辨率。"
               ],
               "page": 15
             },
@@ -2487,7 +2487,7 @@ const COURSE = {
                   "name": "field",
                   "text": "强电场拉斜后的三角形势垒：虚线是无外场时的真空势能 $\\phi$，蓝色阴影区满足 $V>E_F$。"
                 },
-                "令 $u=\\phi-eFx$ 做换元，则 $\\dd x=-\\dd u/(eF)$，负号正好把积分限从 $(\\phi,0)$ 翻回 $(0,\\phi)$： \\[ G=\\frac{2\\sqrt{2m}}{\\hbar eF}\\int_0^\\phi u^{1/2}\\dd u =\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF},\\qquad T\\simeq\\exp\\left[-\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF}\\right]. \\] 代国际单位时要把 $\\phi$ 换成焦耳；若 $\\phi$ 直接填 $\\mathrm{eV}$ 数值、$F$ 填 $\\mathrm{GV/m}$ 数值，可用速算式 $G\\simeq6.831\\,\\phi^{3/2}/F$。结合 $1\\,\\mathrm{GV/m}=1\\,\\mathrm{V/nm}$ 算得： \\[ \\begin{array}{c|ccc} F\\ (\\mathrm{GV/m})&2&3&5\\\\\\hline x_1\\ (\\mathrm{nm})&2.25&1.50&0.90\\\\ G&32.6&21.7&13.0\\\\ T&6.93\\times10^{-15}&3.63\\times10^{-10}&2.17\\times10^{-6} \\end{array} \\] 场强只增大到原来的 $2.5$ 倍，因为 $F$ 在指数分母上，透射率竟暴涨了三亿多倍，所以实验上冷场发射电流随电压的开启极其陡峭。"
+                "令 $u=\\phi-eFx$ 做换元，则 $\\dd x=-\\dd u/(eF)$，负号正好把积分限从 $(\\phi,0)$ 翻回 $(0,\\phi)$： \\[ G=\\frac{2\\sqrt{2m}}{\\hbar eF}\\int_0^\\phi u^{1/2}\\dd u =\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF},\\qquad T\\simeq\\exp\\left[-\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF}\\right]. \\] 代国际单位时要把 $\\phi$ 换成焦耳；若 $\\phi$ 直接填 $\\mathrm{eV}$ 数值、$F$ 填 $\\mathrm{GV/m}$ 数值，可用速算式 $G\\simeq6.831\\,\\phi^{3/2}/F$。结合 $1\\,\\mathrm{GV/m}=1\\,\\mathrm{V/nm}$ 算得： \\[ \\begin{array}{c|ccc} F\\ (\\mathrm{GV/m})&2&3&5\\\\\\hline x_1\\ (\\mathrm{nm})&2.25&1.50&0.90\\\\ G&32.6&21.7&13.0\\\\ T&6.93\\times10^{-15}&3.63\\times10^{-10}&2.17\\times10^{-6} \\end{array} \\] 场强只增大到原来的 $2.5$ 倍，因为 $F$ 在指数分母上，透射率就增大了三亿多倍，所以实验上冷场发射电流随电压的开启非常陡峭。"
               ],
               "page": 16
             },
@@ -2502,7 +2502,7 @@ const COURSE = {
               ],
               "page": 16
             },
-            "设 $\\alpha$ 粒子（氦核）携带能量 $E>0$，在核内受恒定强吸引势，越过接触半径 $R$ 后受子核的库仑排斥势 $V_C(r)=\\gamma/r$，其中 $\\gamma=2Ze^2/(4\\pi\\varepsilon_0)$，$Z,A$ 为衰变后**子核**的质子数与质量数，接触半径取 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\\,\\mathrm{fm}$。",
+            "设 $\\alpha$ 粒子（氦核）携带能量 $E>0$，在核内受恒定强吸引势，越过接触半径 $R$ 后受子核的库仑排斥势 $V_C(r)=\\gamma/r$，其中 $\\gamma=2Ze^2/(4\\pi\\varepsilon_0)$，$Z,A$ 为衰变后\\textbf{子核}的质子数与质量数，接触半径取 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\\,\\mathrm{fm}$。",
             {
               "no": "v*",
               "title": "求库仑外转折点并做小量展开",
@@ -2531,7 +2531,7 @@ const COURSE = {
                 "设核内 $\\alpha$ 粒子以速率 $v=\\sqrt{2E/m_\\alpha}$ 往返，每隔 $t_{\\rm Kern}=2R/v$ 撞击势垒尝试隧穿一次，平均寿命 $\\tau\\simeq t_{\\rm Kern}/T$。计算 $^{238}\\mathrm U$ 与 $^{212}\\mathrm{Po}$（子核 $Z=82,A=208$，$E=8.78\\,\\mathrm{MeV}$）的半衰期 $t_{1/2}=\\tau\\ln2$（实验值分别为 $4.5\\times10^9$ 年和 $0.3\\,\\mu\\mathrm s$），并导出 Geiger–Nuttall 定律。"
               ],
               "solution": [
-                "每次撞墙逃出的概率为 $T$，连撞 $N$ 次仍未逃出的留存概率为 $(1-T)^N$。当 $T\\ll1$ 且 $N\\simeq t/t_{\\rm Kern}$ 时，留存概率近似为 $\\ee^{-tT/t_{\\rm Kern}}$；令其降到 $1/2$ 即得半衰期公式： \\[ t_{1/2}\\simeq(\\ln2)\\frac{2R}{v}\\,\\ee^G . \\] 代值时采用核物理常数 $m_\\alpha c^2=3727.38\\,\\mathrm{MeV}$、$\\hbar c=197.327\\,\\mathrm{MeV\\,fm}$、$g=2.880\\,\\mathrm{MeV\\,fm}$，速率按 $v/c=\\sqrt{2E/(m_\\alpha c^2)}$ 算，$G$ 用上一问未展开的精确积分式： \\[ \\begin{array}{l|cc} &{}^{238}\\mathrm U&{}^{212}\\mathrm{Po}\\\\\\hline R\\ (\\mathrm{fm})&9.30&9.01\\\\ r_c\\ (\\mathrm{fm})&60.70&26.90\\\\ v\\ (\\mathrm{m/s})&1.43\\times10^7&2.06\\times10^7\\\\ t_{\\rm Kern}\\ (\\mathrm s)&1.30\\times10^{-21}&8.76\\times10^{-22}\\\\ G&88.74&33.57\\\\ T&2.89\\times10^{-39}&2.64\\times10^{-15}\\\\ t_{1/2}\\ (\\mathrm s)&3.11\\times10^{17}&2.30\\times10^{-7} \\end{array} \\] 换算后 $^{238}\\mathrm U$ 约 $9.86\\times10^9$ 年，$^{212}\\mathrm{Po}$ 约 $0.230\\,\\mu\\mathrm s$！两种核里撞墙周期 $t_{\\rm Kern}$ 其实差不多，能量 $E$ 也只差两倍出头，但能量决定了库仑外转折点的宽窄，放到指数 $\\ee^G$ 上立刻把寿命拉开了二十四个数量级。该简化模型未计入核内细致结构与 $\\alpha$ 粒子预形成概率，用来把握数量级已经非常出色。",
+                "每次撞墙逃出的概率为 $T$，连撞 $N$ 次仍未逃出的留存概率为 $(1-T)^N$。当 $T\\ll1$ 且 $N\\simeq t/t_{\\rm Kern}$ 时，留存概率近似为 $\\ee^{-tT/t_{\\rm Kern}}$；令其降到 $1/2$ 即得半衰期公式： \\[ t_{1/2}\\simeq(\\ln2)\\frac{2R}{v}\\,\\ee^G . \\] 代值时采用核物理常数 $m_\\alpha c^2=3727.38\\,\\mathrm{MeV}$、$\\hbar c=197.327\\,\\mathrm{MeV\\,fm}$、$g=2.880\\,\\mathrm{MeV\\,fm}$，速率按 $v/c=\\sqrt{2E/(m_\\alpha c^2)}$ 算，$G$ 用上一问未展开的精确积分式： \\[ \\begin{array}{l|cc} &{}^{238}\\mathrm U&{}^{212}\\mathrm{Po}\\\\\\hline R\\ (\\mathrm{fm})&9.30&9.01\\\\ r_c\\ (\\mathrm{fm})&60.70&26.90\\\\ v\\ (\\mathrm{m/s})&1.43\\times10^7&2.06\\times10^7\\\\ t_{\\rm Kern}\\ (\\mathrm s)&1.30\\times10^{-21}&8.76\\times10^{-22}\\\\ G&88.74&33.57\\\\ T&2.89\\times10^{-39}&2.64\\times10^{-15}\\\\ t_{1/2}\\ (\\mathrm s)&3.11\\times10^{17}&2.30\\times10^{-7} \\end{array} \\] 换算后 $^{238}\\mathrm U$ 约 $9.86\\times10^9$ 年，$^{212}\\mathrm{Po}$ 约 $0.230\\,\\mu\\mathrm s$。两种核的撞墙周期 $t_{\\rm Kern}$ 相近，能量 $E$ 也只差两倍多，但能量决定了库仑势垒的宽窄，放进指数 $\\ee^G$ 里就把半衰期拉开了二十四个数量级。该模型忽略了核内结构与 $\\alpha$ 粒子预形成概率，用于把握数量级已经足够。",
                 "\\textbf{两边取对数拉直成经验定律。} 把半衰期以秒为单位取常用对数，代入上问的展开式： \\[ \\log_{10}\\frac{t_{1/2}}{\\mathrm s}= \\log_{10}\\frac{(\\ln2)t_{\\rm Kern}}{\\mathrm s}+\\frac{G}{\\ln10} \\simeq a\\frac{Z}{\\sqrt E}+b,\\qquad a=\\frac{c_1}{\\ln10}\\simeq1.72 . \\] 在相近重核区里，把变化平缓的撞墙周期项与 $G$ 的第二项一并归入常数截距 $b$，就得到 1911 年实验发现、1928 年由量子隧穿成功解释的 Geiger–Nuttall 线性定律。",
                 {
                   "type": "anmerkung",
@@ -2551,7 +2551,7 @@ const COURSE = {
       "title": "偏振、测量与换基",
       "de": "Polarisation und Messprozess",
       "date": "28.10.2026",
-      "note": "对应题库 35–47 · 大题重点为题 1、2。计算振幅时取内积，计算概率时取模平方。",
+      "note": "对应题库 35–47 · 考试大题重点为题 1 和题 2。求投影振幅做内积，求测量概率取模平方。",
       "page": 19,
       "tasks": [
         {
@@ -2560,28 +2560,28 @@ const COURSE = {
           "de": "Rechnen mit Polarisationszuständen",
           "page": 19,
           "items": [
-            "沿 $z$ 方向传播的光子用水平和竖直线偏振态作基。沿水平方向逆时针旋转 $\\theta$ 的线偏振态为",
+            "沿 $z$ 方向传播的光子，用水平偏振态 $\\ket H$ 和竖直偏振态 $\\ket V$ 作为基底。偏振方向与水平成 $\\theta$ 角的线偏振态写作",
             "\\[ \\ket H=\\colv10,\\quad \\ket V=\\colv01,\\quad \\ket\\theta=\\cos\\theta\\ket H+\\sin\\theta\\ket V. \\]",
-            "记 $\\ket D=\\ket{45^\\circ}$，$\\ket A=\\ket{-45^\\circ}$。本题练习狄拉克记号（Dirac-Notation）中的内积、外积以及投影。",
+            "记对角偏振态 $\\ket D=\\ket{45^\\circ}$，反对角偏振态 $\\ket A=\\ket{-45^\\circ}$。本题练习狄拉克记号（Dirac-Notation）中的内积、外积和投影。",
             {
               "no": "i",
-              "title": "写成列向量",
+              "title": "把偏振态写成列向量",
               "prompt": [
-                "把 $\\theta=30^\\circ$ 的态写成列向量并检查归一化。"
+                "写出 $\\theta=30^\\circ$ 的列向量并检验是否已归一化。"
               ],
               "solution": [
-                "在有序基 $(H,V)$ 下，第一行是水平分量，第二行是竖直分量。 \\[ \\ket{30^\\circ}=\\colv{\\cos30^\\circ}{\\sin30^\\circ} =\\tfrac12\\colv{\\sqrt3}{1},\\qquad \\|\\ket{30^\\circ}\\|^2=\\tfrac34+\\tfrac14=1. \\]"
+                "在基底 $(\\ket H,\\ket V)$ 下，列向量的第一行是水平分量，第二行是竖直分量： \\[ \\ket{30^\\circ}=\\colv{\\cos30^\\circ}{\\sin30^\\circ} =\\tfrac12\\colv{\\sqrt3}{1},\\qquad \\|\\ket{30^\\circ}\\|^2=\\tfrac34+\\tfrac14=1. \\]"
               ],
               "page": 19
             },
             {
               "no": "ii",
-              "title": "从 Ket 得到 Bra",
+              "title": "从右矢（Ket）得到左矢（Bra）",
               "prompt": [
-                "求 $\\braket H\\theta$ 和 $\\braket V\\theta$。列向量表示中，$\\bra H$ 表示怎样的运算？"
+                "计算 $\\braket H\\theta$ 和 $\\braket V\\theta$。在列向量表示中，$\\bra H$ 对应什么操作？"
               ],
               "solution": [
-                "将 Ket 取共轭转置得 Bra。若 $\\ket u=(a,b)^T$，则 $\\bra u=(a^*,b^*)$。这里两基向量全实， \\[ \\braket H\\theta=(1,0)\\colv{\\cos\\theta}{\\sin\\theta}=\\cos\\theta,\\qquad \\braket V\\theta=(0,1)\\colv{\\cos\\theta}{\\sin\\theta}=\\sin\\theta . \\] 它们分别抽出两项的复振幅。在 (i) 的角度下为 $\\sqrt3/2$ 与 $1/2$。"
+                "把列向量（Ket）转置再取复共轭，就得到行向量（Bra）：若 $\\ket u=(a,b)^T$，则 $\\bra u=(a^*,b^*)$。这里两基矢全为实数，因此 \\[ \\braket H\\theta=(1,0)\\colv{\\cos\\theta}{\\sin\\theta}=\\cos\\theta,\\qquad \\braket V\\theta=(0,1)\\colv{\\cos\\theta}{\\sin\\theta}=\\sin\\theta . \\] 它们分别取出水平和竖直方向的振幅。代入 $\\theta=30^\\circ$ 得到 $\\sqrt3/2$ 和 $1/2$。"
               ],
               "page": 19
             },
@@ -2589,43 +2589,43 @@ const COURSE = {
               "no": "iii",
               "title": "对角偏振基",
               "prompt": [
-                "写出 $\\ket D,\\ket A$ 并证明二者构成正交归一系。"
+                "写出 $\\ket D,\\ket A$ 的列向量，证明它们构成一组正交归一基。"
               ],
               "solution": [
-                "利用 $\\cos(\\pm45^\\circ)=1/\\sqrt2$，$\\sin(\\pm45^\\circ)=\\pm1/\\sqrt2$， \\[ \\ket D=\\frac1{\\sqrt2}\\colv11,\\qquad \\ket A=\\frac1{\\sqrt2}\\colv1{-1}. \\] 两者模平方都是 $(1+1)/2=1$，且 $\\braket DA=(1-1)/2=0$。两个正交非零向量已经张成整个二维偏振空间。"
+                "代入 $\\cos(\\pm45^\\circ)=1/\\sqrt2$ 和 $\\sin(\\pm45^\\circ)=\\pm1/\\sqrt2$： \\[ \\ket D=\\frac1{\\sqrt2}\\colv11,\\qquad \\ket A=\\frac1{\\sqrt2}\\colv1{-1}. \\] 两者的模平方都是 $(1+1)/2=1$，内积 $\\braket DA=(1-1)/2=0$，说明它们正交且归一化，张成整个二维偏振空间。"
               ],
               "page": 19
             },
             {
               "no": "iv",
-              "title": "把水平态展开到新基",
+              "title": "把水平态展开到对角基",
               "prompt": [
-                "求 $\\ket H=c_D\\ket D+c_A\\ket A$ 中的两个系数。提示：向新基作投影。"
+                "求 $\\ket H=c_D\\ket D+c_A\\ket A$ 中的系数 $c_D,c_A$。提示：向新基矢做投影。"
               ],
               "solution": [
-                "左乘 $\\bra D$，利用正交归一性消去 $\\ket A$ 项，得到 $c_D=\\braket DH=1/\\sqrt2$。同理 $c_A=\\braket AH=1/\\sqrt2$。故 $\\ket H=(\\ket D+\\ket A)/\\sqrt2$。两列向量相加后竖直分量正好抵消。"
+                "等式两边左乘 $\\bra D$，因为 $\\braket DD=1$、$\\braket DA=0$，直接读出 $c_D=\\braket DH=1/\\sqrt2$。同理 $c_A=\\braket AH=1/\\sqrt2$。所以 $\\ket H=(\\ket D+\\ket A)/\\sqrt2$，两列向量相加后竖直分量正好抵消。"
               ],
               "page": 19
             },
             {
               "no": "v",
-              "title": "计算外积",
+              "title": "求外积矩阵",
               "prompt": [
-                "求 $\\hat P_D=\\ket D\\bra D$ 的矩阵，证明 $\\hat P_D^2=\\hat P_D$ 并计算 $\\hat P_D+\\hat P_A$。直观解释两条等式。"
+                "写出 $\\hat P_D=\\ket D\\bra D$ 的矩阵，验证 $\\hat P_D^2=\\hat P_D$ 并计算 $\\hat P_D+\\hat P_A$，说明这两条等式的物理含义。"
               ],
               "solution": [
-                "列乘行得到矩阵。将 $\\ket D$ 的每一分量分别乘上整行 $\\bra D$， \\[ \\hat P_D=\\frac12\\colv11(1,1)=\\frac12\\mat1111,\\qquad \\hat P_A=\\frac12\\mat1{-1}{-1}1. \\] 两次投影给 $\\hat P_D^2=\\ket D\\braket DD\\bra D=\\hat P_D$，称为幂等性（Idempotenz）。已经在 $D$ 方向的态不再改变。两矩阵相加得单位阵 $I$，表示完备性（Vollständigkeit），即任意态都恰好由两个正交分量构成。"
+                "外积是列向量乘行向量，得到 $2\\times2$ 矩阵： \\[ \\hat P_D=\\frac12\\colv11(1,1)=\\frac12\\mat1111,\\qquad \\hat P_A=\\frac12\\mat1{-1}{-1}1. \\] 连做两次投影得到 $\\hat P_D^2=\\ket D\\braket DD\\bra D=\\hat P_D$（幂等性，Idempotenz），意思是已经在 $D$ 方向的态再投影一次不变。两矩阵相加等于单位矩阵 $I$（完备性，Vollständigkeit），表示任何态都可以分解成这两个正交方向之和。"
               ],
               "page": 20
             },
             {
               "no": "vi",
-              "title": "测量值为正负一的算符",
+              "title": "本征值为 $+1,-1$ 的算符",
               "prompt": [
-                "写出 $\\hat P_{HV}=\\ket H\\bra H-\\ket V\\bra V$ 的矩阵。分别作用在 $\\ket H,\\ket V$ 上，验证本征值为 $+1,-1$。"
+                "写出 $\\hat P_{HV}=\\ket H\\bra H-\\ket V\\bra V$ 的矩阵，分别作用在 $\\ket H,\\ket V$ 上验证本征值为 $+1,-1$。"
               ],
               "solution": [
-                "\\[ \\hat P_{HV}=\\mat1000-\\mat0001=\\mat100{-1},\\qquad \\hat P_{HV}\\colv10=\\colv10,\\quad \\hat P_{HV}\\colv01=-\\colv01. \\] 它记录两个偏振方向的差。$\\hat P_{HV}^2=I$，而单通道投影算符的本征值为 1 和 0。"
+                "\\[ \\hat P_{HV}=\\mat1000-\\mat0001=\\mat100{-1},\\qquad \\hat P_{HV}\\colv10=\\colv10,\\quad \\hat P_{HV}\\colv01=-\\colv01. \\] 它给水平偏振赋读数 $+1$、竖直偏振赋读数 $-1$。注意 $\\hat P_{HV}^2=I$，而单个投影算符的本征值是 $1$ 和 $0$。"
               ],
               "page": 20
             }
@@ -2637,54 +2637,54 @@ const COURSE = {
           "de": "Der Messprozess am Polarisator",
           "page": 20,
           "items": [
-            "理想线偏振片的通过方向为 $\\theta$，投影算符 $\\hat P_\\theta=\\ket\\theta\\bra\\theta$。单个光子或通过，或被吸收；已经通过的光子处于该偏振片所选的态。",
+            "理想线偏振片的透振方向为 $\\theta$，对应投影算符 $\\hat P_\\theta=\\ket\\theta\\bra\\theta$。单个光子要么通过，要么被吸收；通过后的光子一定处于该偏振片所选的态。",
             {
               "no": "i",
-              "title": "同一概率的两条算法",
+              "title": "用两种方法算通过概率",
               "prompt": [
-                "让 $\\ket\\theta$ 入射水平偏振片，分别用振幅模平方和 $\\hat P_H$ 的期望值求通过概率。通过后光子处于什么态？"
+                "态 $\\ket\\theta$ 入射水平偏振片，分别用内积模平方和 $\\hat P_H$ 的期望值求通过概率，并写出通过后的态。"
               ],
               "solution": [
-                "\\[ p(H)=|\\braket H\\theta|^2=\\cos^2\\theta,\\qquad \\bra\\theta\\hat P_H\\ket\\theta=\\braket\\theta H\\braket H\\theta=\\cos^2\\theta . \\] 若通过，末态为 $\\hat P_H\\ket\\theta/\\sqrt{p(H)}$，即 $\\ket H$ 乘一个无关的整体相位。若 $p(H)=0$，不存在这个通过分支。对简并测量值，投影算符可把整个相应子空间保留下来。"
+                "\\[ p(H)=|\\braket H\\theta|^2=\\cos^2\\theta,\\qquad \\bra\\theta\\hat P_H\\ket\\theta=\\braket\\theta H\\braket H\\theta=\\cos^2\\theta . \\] 如果光子通过，测后态为 $\\hat P_H\\ket\\theta/\\sqrt{p(H)}$，也就是 $\\ket H$（差一个无关整体相位）。如果 $p(H)=0$，则不存在通过分支。对简并本征值，用对应的总投影算符可保留整个子空间。"
               ],
               "page": 20
             },
             {
               "no": "ii",
-              "title": "两片正交偏振片",
+              "title": "两片互相垂直的偏振片",
               "prompt": [
-                "水平片后紧接竖直片。通过两片的概率是多少？用内积解释。"
+                "水平偏振片后紧接竖直偏振片，求光子通过两片的概率并用内积解释。"
               ],
               "solution": [
-                "通过第一片后，光子处于 $\\ket H$。因两方向正交，第二步概率 $|\\braket VH|^2=0$。故通过两片的联合概率为 $\\cos^2\\theta\\,|\\braket VH|^2=0$，与入射角无关。"
+                "通过第一片后，光子的态变为 $\\ket H$。由于水平与竖直正交，通过第二片的概率是 $|\\braket VH|^2=0$。因此两步联合概率为 $\\cos^2\\theta\\cdot|\\braket VH|^2=0$，无论入射角 $\\theta$ 是多少都没有光通过。"
               ],
               "page": 20
             },
             {
               "no": "iii",
-              "title": "多放一片反而透光",
+              "title": "中间多放一片反而透光",
               "prompt": [
-                "在水平片与竖直片之间插入一片 $45^\\circ$ 偏振片。若入射已经是 $\\ket H$，求通过三片的概率。只筛选粒子原有性质的经典模型能解释吗？"
+                "在水平片和竖直片之间插入一片 $45^\\circ$ 偏振片。设入射态已经是 $\\ket H$，求通过三片的概率。只做筛选的经典模型能解释吗？"
               ],
               "solution": [
-                "第一步概率为 1。中间片把通过的光子制备为 $\\ket D$，最后一片收到的态有非零竖直分量， \\[ p=1\\cdot|\\braket DH|^2|\\braket VD|^2=1\\cdot\\frac12\\cdot\\frac12=\\frac14. \\]",
+                "入射态已是 $\\ket H$，通过第一片概率为 $1$。中间片把通过的光子重置为 $\\ket D$，它对竖直方向有非零分量，所以最终总概率为 \\[ p=1\\cdot|\\braket DH|^2|\\braket VD|^2=1\\cdot\\frac12\\cdot\\frac12=\\frac14. \\]",
                 {
                   "type": "figure",
                   "name": "polar",
-                  "text": "各箭头下标出通过该片后的累计比例。输入为水平偏振光。"
+                  "text": "箭头下标出通过该片后剩余光子的比例。入射光已处于水平偏振态。"
                 },
-                "若装置只能剔除带有固定标签的粒子，增加筛选步骤无法增加幸存数。关键是测量改变了后续输入态。经典电磁波的偏振投影同样能预言这里的平均光强。"
+                "如果装置只是筛掉不符合条件的经典粒子、不改变粒子状态，多加一道筛子不可能让通过的粒子变多。这里透光是因为中间的测量改变了光子的偏振态。经典电磁波的偏振投影也能给出同样的平均光强。"
               ],
               "page": 21
             },
             {
               "no": "iv",
-              "title": "期望值和马吕斯定律",
+              "title": "期望值与马吕斯定律",
               "prompt": [
-                "求 $\\bra\\theta\\hat P_{HV}\\ket\\theta$，与马吕斯定律（Gesetz von Malus）给出的透射光强比较。"
+                "求 $\\bra\\theta\\hat P_{HV}\\ket\\theta$，并与马吕斯定律（Gesetz von Malus）给出的透射光强比较。"
               ],
               "solution": [
-                "测量值 $+1,-1$ 的概率分别为 $\\cos^2\\theta,\\sin^2\\theta$，所以 \\[ \\av{\\hat P_{HV}}=\\cos^2\\theta-\\sin^2\\theta=\\cos2\\theta,\\qquad I/I_0=\\cos^2\\theta=\\frac{1+\\av{\\hat P_{HV}}}{2}. \\] 前者是两个通道概率之差，后者只统计水平通道。$\\theta=45^\\circ$ 时平均读数为零，透射光强却仍为入射的一半。"
+                "读数 $+1$ 和 $-1$ 的概率分别是 $\\cos^2\\theta$ 和 $\\sin^2\\theta$，所以 \\[ \\av{\\hat P_{HV}}=\\cos^2\\theta-\\sin^2\\theta=\\cos2\\theta,\\qquad I/I_0=\\cos^2\\theta=\\frac{1+\\av{\\hat P_{HV}}}{2}. \\] 前者是两个出口概率之差，后者只看水平出口的透过比例。例如 $\\theta=45^\\circ$ 时 $\\av{\\hat P_{HV}}=0$，而透射光强仍是入射光强的一半。"
               ],
               "page": 21
             },
@@ -2692,28 +2692,28 @@ const COURSE = {
               "no": "v*",
               "title": "换成偏振分束器",
               "prompt": [
-                "无吸收的偏振分束器把 $H,V$ 送到不同路径，各放一台探测器。上述哪些结果改变？为何称它为 $\\hat P_{HV}$ 的完整测量？"
+                "无吸收的偏振分束器把 $H$ 和 $V$ 分到两条光路并分别放探测器。上面的哪些结果会变？为什么称它是 $\\hat P_{HV}$ 的完整测量？"
               ],
               "solution": [
-                "两个通道的概率仍为 $\\cos^2\\theta,\\sin^2\\theta$，各自的条件态仍为 $\\ket H,\\ket V$，分配给它们的读数仍是 $+1,-1$。分束器保留两条路径，可在末端分别记录，探测前还能对任一分支继续操作。吸收型偏振片只保留通过光子，另一结果只能从缺失的光子推断，无法再使用被吸收的那一支。",
+                "两个结果的概率仍是 $\\cos^2\\theta$ 和 $\\sin^2\\theta$，各自得到的末态仍是 $\\ket H$ 和 $\\ket V$，读数仍是 $+1$ 和 $-1$。区别在于分束器把两条光路都保留下来，两路都能直接计数，探测前还能继续操控任一支；而吸收型偏振片把另一支直接吸收掉了，只能从“没收到光子”间接推断。",
                 {
                   "type": "pruefen",
-                  "text": "如果入射光没有偏振而第一片是水平片，首次通过率还要乘 $1/2$，三片的累计通过率就成了 $1/8$。原题给定水平输入，所以答案是 $1/4$。"
+                  "text": "如果入射的是非偏振自然光，过第一片水平偏振片还要先乘 $1/2$，三片总透射率变为 $1/8$。本题给定入射已经是 $\\ket H$，所以是 $1/4$。"
                 }
               ],
               "page": 21
             },
             {
               "no": "vi*",
-              "title": "把直角分为许多小步",
+              "title": "把 $90^\\circ$ 分成很多小步",
               "prompt": [
-                "将中间的 $45^\\circ$ 偏振片换成逐步转向的偏振片组，相邻方向相差 $90^\\circ/N$。证明 $p(N)=\\cos^{2N}(90^\\circ/N)$，算 $N=10,90$ 和极限，并解释。"
+                "把中间的 $45^\\circ$ 偏振片换成一系列逐步旋转的偏振片，相邻两片夹角为 $90^\\circ/N$。证明总通过概率 $p(N)=\\cos^{2N}(90^\\circ/N)$，计算 $N=10,90$ 和 $N\\to\\infty$ 的极限并解释。"
               ],
               "solution": [
-                "按原题公式，$N$ 表示从水平转到竖直的步数，最后一步是竖直片。每片把通过态重置到自己的方向。令 $\\alpha=\\pi/(2N)$，每一步的条件概率都是 $\\cos^2\\alpha$，因此 \\[ p(N)=(\\cos^2\\alpha)^N,\\qquad p(10)\\simeq0.78055,\\quad p(90)\\simeq0.97296. \\] 小角度时 $\\ln(\\cos\\alpha)=-\\alpha^2/2+O(\\alpha^4)$，所以 \\[ \\ln p(N)=2N\\ln(\\cos\\alpha)=-\\frac{\\pi^2}{4N}+O(N^{-3})\\longrightarrow0. \\] 总概率趋于 1。步骤越细，每步的损失按角度平方减小，累计损失也趋于零。频繁投影可使状态沿缓慢变化的方向移动，这与量子芝诺效应（Quanten-Zeno-Effekt）有关。",
+                "按题给公式，从水平转到竖直一共转 $N$ 步（最后一片是竖直片），每片把通过的光子重置到自己的方向。令 $\\alpha=\\pi/(2N)$，每步条件概率都是 $\\cos^2\\alpha$，因此 \\[ p(N)=(\\cos^2\\alpha)^N,\\qquad p(10)\\simeq0.78055,\\quad p(90)\\simeq0.97296. \\] 当 $\\alpha$ 很小时，$\\ln(\\cos\\alpha)=-\\alpha^2/2+O(\\alpha^4)$，于是 \\[ \\ln p(N)=2N\\ln(\\cos\\alpha)=-\\frac{\\pi^2}{4N}+O(N^{-3})\\longrightarrow0. \\] 所以 $N\\to\\infty$ 时 $p(N)\\to1$。步子分得越细，每步损失按角度平方 $\\alpha^2\\propto 1/N^2$ 缩小，乘以 $N$ 步后总损失仍趋于零。通过频繁投影可以引导量子态缓慢转向，这与量子芝诺效应（Quanten-Zeno-Effekt）相关。",
                 {
                   "type": "anmerkung",
-                  "text": "若严格把 $N$ 定义为两端之间额外插入的片数，角度间隔就有 $N+1$ 个。此时应把公式里的步数换成 $N+1$。"
+                  "text": "如果把 $N$ 严格理解为两端之间额外插入的片数，则步数为 $N+1$，把公式里的 $N$ 换成 $N+1$ 即可。"
                 }
               ],
               "page": 22
@@ -2722,30 +2722,30 @@ const COURSE = {
         },
         {
           "id": 3,
-          "title": "换基与不相容的观测量",
+          "title": "换基与不相容的可观测量",
           "de": "Basiswechsel und unverträgliche Messgrössen",
           "page": 22,
           "items": [
-            "取圆偏振（zirkulare Polarisation）基 $\\ket{\\pm}=(\\ket H\\pm\\ii\\ket V)/\\sqrt2$，旧基 $\\{\\ket{a_n}\\}=\\{\\ket H,\\ket V\\}$，新基 $\\{\\ket{b_m}\\}=\\{\\ket+,\\ket-\\}$。",
+            "取圆偏振（zirkulare Polarisation）基 $\\ket{\\pm}=(\\ket H\\pm\\ii\\ket V)/\\sqrt2$。旧基为 $\\{\\ket{a_n}\\}=\\{\\ket H,\\ket V\\}$，新基为 $\\{\\ket{b_m}\\}=\\{\\ket+,\\ket-\\}$。",
             {
               "no": "i",
-              "title": "构造酉矩阵",
+              "title": "构造换基酉矩阵",
               "prompt": [
-                "按 $U_{mn}=\\braket{b_m}{a_n}$ 构造 $U$，证明它是酉矩阵并求行列式。"
+                "按 $U_{mn}=\\braket{b_m}{a_n}$ 写出矩阵 $U$，验证它是酉矩阵并求行列式。"
               ],
               "solution": [
-                "新基的 Bra 排成行，故 $\\bra+=(1,-\\ii)/\\sqrt2$，$\\bra-=(1,\\ii)/\\sqrt2$。于是 \\[ U=\\frac1{\\sqrt2}\\mat1{-\\ii}1\\ii,\\qquad U^\\dagger=\\frac1{\\sqrt2}\\mat11\\ii{-\\ii}, \\qquad U^\\dagger U=\\frac12\\mat2002=I. \\] $\\det U=(\\ii+\\ii)/2=\\ii$，模为一。酉性只要求行列式具有单位模。若把新基的 Ket 排成列，则得到这里的 $U^\\dagger$。"
+                "按定义，把新基的左矢 $\\bra+=(1,-\\ii)/\\sqrt2$ 和 $\\bra-=(1,\\ii)/\\sqrt2$ 作为矩阵的两行： \\[ U=\\frac1{\\sqrt2}\\mat1{-\\ii}1\\ii,\\qquad U^\\dagger=\\frac1{\\sqrt2}\\mat11\\ii{-\\ii}, \\qquad U^\\dagger U=\\frac12\\mat2002=I. \\] 行列式 $\\det U=(\\ii+\\ii)/2=\\ii$，模长为 $1$（酉矩阵只要求 $|\\det U|=1$）。注意如果习惯把新基列向量按列排成矩阵，得到的是这里的 $U^\\dagger$。"
               ],
               "page": 22
             },
             {
               "no": "ii",
-              "title": "同一算符的新矩阵",
+              "title": "把算符换到新基",
               "prompt": [
-                "求 $\\hat P_{HV}$ 在圆偏振基的矩阵元，与线偏振基比较。怎样理解“算符是对角的”？"
+                "求 $\\hat P_{HV}$ 在圆偏振基下的矩阵，与线偏振基比较，说明“算符是否对角”意味着什么。"
               ],
               "solution": [
-                "$\\hat P_{HV}$ 使竖直分量变号，因此 $\\hat P_{HV}\\ket+=\\ket-$、$\\hat P_{HV}\\ket-=\\ket+$。在新基中这两列组成 $U\\,\\mathrm{diag}(1,-1)U^\\dagger=\\mat0110$。对角性依赖于所选基底，本征值保持不变。"
+                "$\\hat P_{HV}$ 把 $\\ket V$ 变号，所以 $\\hat P_{HV}\\ket+=\\ket-$、$\\hat P_{HV}\\ket-=\\ket+$。在新基下矩阵为 $U\\,\\mathrm{diag}(1,-1)U^\\dagger=\\mat0110$。矩阵是不是对角阵取决于所选的基底（选它自己的本征基时才对角），但本征值 $\\pm1$ 不会随换基改变。"
               ],
               "page": 22
             },
@@ -2753,36 +2753,36 @@ const COURSE = {
               "no": "iii",
               "title": "两种偏振测量是否相容",
               "prompt": [
-                "在线偏振基中计算 $[\\hat P_{HV},\\hat P_{DA}]$，其中 $\\hat P_{DA}=\\ket D\\bra D-\\ket A\\bra A$。"
+                "在线偏振基下计算 $[\\hat P_{HV},\\hat P_{DA}]$，其中 $\\hat P_{DA}=\\ket D\\bra D-\\ket A\\bra A$。"
               ],
               "solution": [
-                "记 $A=\\hat P_{HV}$，$B=\\hat P_{DA}$。用题 1(v) 的两个投影相减得 \\[ A=\\mat100{-1},\\qquad B=\\mat0110,\\qquad AB=\\mat01{-1}0,\\quad BA=\\mat0{-1}10 . \\] 由定义 $[A,B]=AB-BA=\\mat02{-2}0\\ne0$。先测哪个量会影响后续测量的统计，三片偏振片实验正体现了这一点。"
+                "简记 $A=\\hat P_{HV}$，$B=\\hat P_{DA}$。用题 1(v) 的矩阵相减得 $B$： \\[ A=\\mat100{-1},\\qquad B=\\mat0110,\\qquad AB=\\mat01{-1}0,\\quad BA=\\mat0{-1}10 . \\] 所以对易子 $[A,B]=AB-BA=\\mat02{-2}0\\ne0$。两者不对易，说明先测哪一个会影响后续测量的概率分布，三片偏振片实验正是例子。"
               ],
               "page": 23
             },
             {
               "no": "iv",
-              "title": "为什么同一对算符给出不同下界",
+              "title": "为什么同一对算符在不同态里下界不同",
               "prompt": [
-                "一般不确定性关系是 $\\Delta A\\,\\Delta B\\ge\\tfrac12|\\bra\\psi[A,B]\\ket\\psi|$。分别在 $\\ket\\theta$ 与 $\\ket+$ 中求右边并解释差异。"
+                "一般不确定性关系为 $\\Delta A\\,\\Delta B\\ge\\tfrac12|\\bra\\psi[A,B]\\ket\\psi|$。分别在 $\\ket\\theta$ 和 $\\ket+$ 中算出右边并解释差别。"
               ],
               "solution": [
-                "令 $c=\\cos\\theta$，$s=\\sin\\theta$。线偏振态给出 \\[ \\bra\\theta[A,B]\\ket\\theta=(c,s)\\colv{2s}{-2c}=2cs-2sc=0. \\] 下界为零，只表明这条不等式在当前态没有给出正的约束。例如 $\\theta=0$ 时 $A$ 确定而 $B$ 仍不确定。两算符的对易子依然非零。",
-                "在圆偏振态中，Bra 对虚数分量取共轭， \\[ \\bra+[A,B]\\ket+=\\tfrac12(1,-\\ii)\\colv{2\\ii}{-2}=2\\ii,\\qquad \\tfrac12|2\\ii|=1. \\] 线偏振的两分量之间没有虚部交叉项，圆偏振则有相对相位 $\\pi/2$，因此对同一算符的平均值不同。这里下界非零，两个测量的结果不可能都无散布。"
+                "记 $c=\\cos\\theta$，$s=\\sin\\theta$。在线偏振态 $\\ket\\theta$ 中： \\[ \\bra\\theta[A,B]\\ket\\theta=(c,s)\\colv{2s}{-2c}=2cs-2sc=0. \\] 右边等于 $0$ 只是说明在这个态里不等式没给出大于零的下界（比如 $\\theta=0$ 时 $\\Delta A=0$，而 $\\Delta B=1$），并不代表两算符对易。",
+                "在圆偏振态 $\\ket+$ 中，左矢要对虚数取共轭： \\[ \\bra+[A,B]\\ket+=\\tfrac12(1,-\\ii)\\colv{2\\ii}{-2}=2\\ii,\\qquad \\tfrac12|2\\ii|=1. \\] 线偏振两分量没有虚部相位差，而圆偏振带有 $\\pi/2$ 的相对相位，因此对同一个反对易算符的期望值不同。下界为 $1$ 说明在 $\\ket+$ 中，$A$ 和 $B$ 的测量结果都不可能没有涨落。"
               ],
               "page": 23
             },
             {
               "no": "v*",
-              "title": "直接求标准差",
+              "title": "直接算标准差验证",
               "prompt": [
-                "在 $\\ket+$ 中分别计算 $\\Delta A,\\Delta B$，与 (iv) 比较。提示：$A^2=B^2=I$。"
+                "在 $\\ket+$ 中直接求 $\\Delta A$ 和 $\\Delta B$，与 (iv) 的下界对比。提示：$A^2=B^2=I$。"
               ],
               "solution": [
-                "$A\\ket+=\\ket-$，$B\\ket+=\\ii\\ket-$，而 $\\braket+-=0$，故 $\\av A=\\av B=0$。运用平方等于单位阵的性质， \\[ \\Delta A=\\sqrt{\\av{A^2}-\\av A^2}=\\sqrt{1-0}=1,\\quad \\Delta B=\\sqrt{\\av{B^2}-\\av B^2}=1 . \\] 两者乘积为 1，恰好达到下界。对于只取 $\\pm1$ 的测量，各占一半时标准差最大。",
+                "因为 $A\\ket+=\\ket-$、$B\\ket+=\\ii\\ket-$ 且 $\\braket+-=0$，所以 $\\av A=\\av B=0$。利用 $A^2=B^2=I$，得 \\[ \\Delta A=\\sqrt{\\av{A^2}-\\av A^2}=\\sqrt{1-0}=1,\\quad \\Delta B=\\sqrt{\\av{B^2}-\\av B^2}=1 . \\] 乘积 $\\Delta A\\,\\Delta B=1$，正好取到下界。对于只取 $+1,-1$ 两个值的测量，各占一半概率时标准差最大，等于 $1$。",
                 {
                   "type": "pruefen",
-                  "text": "把状态和算符一起换基，$c_b=Uc_a$，$A_b=UA_aU^\\dagger$，于是 $c_b^\\dagger A_b c_b=c_a^\\dagger A_a c_a$。这个等式可以发现把 $U$ 和 $U^\\dagger$ 写反的错误。"
+                  "text": "换基公式 $c_b=Uc_a$、$A_b=UA_aU^\\dagger$ 满足 $c_b^\\dagger A_b c_b=c_a^\\dagger A_a c_a$。做题时可以用这一条检查有没有把 $U$ 和 $U^\\dagger$ 写反。"
                 },
                 "% --- Serie 7 -----------------------------------------------------------"
               ],
@@ -2798,7 +2798,7 @@ const COURSE = {
       "title": "对称陀螺与圆环上的电子",
       "de": "Drehimpuls",
       "date": "11.11.2026",
-      "note": "对应题库 48–54 · 用共同本征态读出能谱，比较投影量子数与角动量大小。",
+      "note": "对应题库 48–54 · 用 $\\hat{\\bm L}^2$ 和 $\\hat L_z$ 的共同本征态直接读出能级，分清角动量大小与分量投影。",
       "page": 24,
       "tasks": [
         {
@@ -2807,90 +2807,90 @@ const COURSE = {
           "de": "Der symmetrische Kreisel",
           "page": 24,
           "items": [
-            "刚性分子绕质心旋转。在题给模型中，绕 $x,y$ 轴的转动惯量都是 $I_1$，绕 $z$ 轴的是 $I_2$，两者均为正。已知旋转动能算符如下，目标是不另解微分方程而求得能谱。",
+            "刚性分子绕质心转动。设绕 $x,y$ 轴的转动惯量都是 $I_1$，绕对称轴 $z$ 的转动惯量是 $I_2$（均为正）。已知转动哈密顿算符如下，要求不用重新解微分方程，直接求出能谱。",
             "\\[\\hat H=\\frac{\\hat L_x^2+\\hat L_y^2}{2I_1}+\\frac{\\hat L_z^2}{2I_2}.\\]",
             {
               "no": "i",
-              "title": "消去横向分量",
+              "title": "消去 $L_x^2+L_y^2$",
               "prompt": [
-                "把 $\\hat H$ 写成只含 $\\hat{\\bm L}^{\\,2}$ 与 $\\hat L_z$ 的形式。"
+                "把 $\\hat H$ 改写成只含 $\\hat{\\bm L}^{\\,2}$ 和 $\\hat L_z$ 的形式。"
               ],
               "solution": [
-                "由 $\\hat L_x^2+\\hat L_y^2=\\hat{\\bm L}^{\\,2}-\\hat L_z^2$，代入后合并两个 $\\hat L_z^2$ 项， \\[ \\hat H=\\frac{\\hat{\\bm L}^{\\,2}}{2I_1} +\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right)\\hat L_z^2 . \\] 第二项衡量轴向转动惯量与横向转动惯量不同时带来的能量修正。"
+                "把 $\\hat L_x^2+\\hat L_y^2=\\hat{\\bm L}^{\\,2}-\\hat L_z^2$ 代入原式，再合并两项 $\\hat L_z^2$： \\[ \\hat H=\\frac{\\hat{\\bm L}^{\\,2}}{2I_1} +\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right)\\hat L_z^2 . \\] 第二项反映了对称轴转动惯量 $I_2$ 与横向转动惯量 $I_1$ 不同带来的能量修正。"
               ],
               "page": 24
             },
             {
               "no": "ii",
-              "title": "为什么仍能用球谐函数",
+              "title": "为什么球谐函数仍然是本征函数",
               "prompt": [
-                "哈密顿量一般不具备完整球对称性。为什么 $Y_{lm}(\\vartheta,\\varphi)$ 仍然是它的本征函数？"
+                "当 $I_1\\ne I_2$ 时，哈密顿量不再具有完整的球对称性，为什么 $Y_{lm}(\\vartheta,\\varphi)$ 依然是它的本征函数？"
               ],
               "solution": [
-                "球谐函数（Kugelflächenfunktionen）同时满足 \\[ \\hat{\\bm L}^{\\,2}Y_{lm}=\\hbar^2l(l+1)Y_{lm},\\qquad \\hat L_zY_{lm}=m\\hbar Y_{lm}. \\] 上问的哈密顿量只由这两个对易算符构成。逐项作用时都只给出一个数乘原函数。保留绕 $z$ 轴的旋转对称性足以保证 $L_z$ 守恒，无需假定所有轴等价。"
+                "球谐函数（Kugelflächenfunktionen）同时是 $\\hat{\\bm L}^{\\,2}$ 和 $\\hat L_z$ 的本征函数： \\[ \\hat{\\bm L}^{\\,2}Y_{lm}=\\hbar^2l(l+1)Y_{lm},\\qquad \\hat L_zY_{lm}=m\\hbar Y_{lm}. \\] (i) 中的 $\\hat H$ 完全由这两个互相对易的算符组成，作用在 $Y_{lm}$ 上每一项都只乘一个常数，所以 $Y_{lm}$ 仍是 $\\hat H$ 的本征函数。体系保留了绕 $z$ 轴的旋转对称性，足以保证 $L_z$ 守恒。"
               ],
               "page": 24
             },
             {
               "no": "iii",
-              "title": "读出能谱",
+              "title": "写出能谱",
               "prompt": [
-                "求 $E_{lm}$ 并列出允许的 $l,m$。"
+                "求出能量本征值 $E_{lm}$ 并写出 $l,m$ 的允许取值。"
               ],
               "solution": [
-                "对 $\\hat L_z$ 作用两次，故第二项进入的是 $m^2$。能量为 \\[ E_{lm}=\\frac{\\hbar^2 l(l+1)}{2I_1} +\\hbar^2m^2\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right),\\qquad l=0,1,\\ldots,\\quad m=-l,-l+1,\\ldots,l . \\]"
+                "把 $\\hat{\\bm L}^{\\,2}\\to\\hbar^2l(l+1)$ 和 $\\hat L_z^2\\to\\hbar^2m^2$ 代入 $\\hat H$： \\[ E_{lm}=\\frac{\\hbar^2 l(l+1)}{2I_1} +\\hbar^2m^2\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right),\\qquad l=0,1,\\ldots,\\quad m=-l,-l+1,\\ldots,l . \\]"
               ],
               "page": 24
             },
             {
               "no": "iv",
-              "title": "讨论简并度",
+              "title": "比较两种情况的简并度",
               "prompt": [
-                "比较 $I_1=I_2$ 与 $I_1\\ne I_2$。每个能量值有多少个态？"
+                "分别讨论 $I_1=I_2$ 和 $I_1\\ne I_2$ 时，每个能级有多少个简并态？"
               ],
               "solution": [
-                "当 $I_1=I_2=I$，剩下 $E_l=\\hbar^2l(l+1)/(2I)$，对固定 $l$ 有 $2l+1$ 个不同的 $m$，故简并度（Entartung）是 $2l+1$。当 $I_1\\ne I_2$ 时，固定 $l$ 的能量按 $|m|$ 分成 $l+1$ 组。$m=0$ 单独一态，每对 $\\pm m$ 二重简并。这里按题给模型计数，未计不同 $l$ 之间参数恰巧导致的重合。"
+                "当 $I_1=I_2=I$ 时，第二项为零，能量 $E_l=\\hbar^2l(l+1)/(2I)$ 只看 $l$，每个能级对应 $m=-l,\\ldots,l$ 共 $2l+1$ 重简并（Entartung）。当 $I_1\\ne I_2$ 时，固定 $l$ 的能级按 $|m|$ 裂成 $l+1$ 层：$m=0$ 单独一层（非简并），其余每对 $\\pm m$ 二重简并（不计参数碰巧引起的不同 $l$ 重合）。"
               ],
               "page": 24
             },
             {
               "no": "v",
-              "title": "找出基态",
+              "title": "证明基态与惯量大小无关",
               "prompt": [
-                "证明基态与 $I_2$ 比 $I_1$ 大还是小无关。"
+                "证明无论 $I_2>I_1$ 还是 $I_2<I_1$，基态都是 $l=0,m=0$。"
               ],
               "solution": [
-                "取 $l=0$ 时只能有 $m=0$，能量为零。对 $l>0$，将能量重排为两项非负的形式， \\[ E_{lm}=\\frac{\\hbar^2[l(l+1)-m^2]}{2I_1}+\\frac{\\hbar^2m^2}{2I_2} \\ge\\frac{\\hbar^2l}{2I_1}>0. \\] 这里用了 $m^2\\le l^2$。因此即使 $I_2>I_1$，前面式中的负修正也不能把激发态能量降至零。",
+                "当 $l=0$ 时只能取 $m=0$，能量为 $0$。对任意 $l>0$，把能量改写成两项之和： \\[ E_{lm}=\\frac{\\hbar^2[l(l+1)-m^2]}{2I_1}+\\frac{\\hbar^2m^2}{2I_2} \\ge\\frac{\\hbar^2l}{2I_1}>0. \\] 因为 $m^2\\le l^2$，第一项分子至少为 $l>0$，两项都非负。所以即使 $I_2>I_1$ 使 $(1/I_2-1/I_1)<0$，所有激发态能量依然严格大于 $0$，基态不变。",
                 {
                   "type": "figure",
                   "name": "rotor",
-                  "text": "固定 $l=2$。横线旁为 $m$ 值。两侧的惯量比只作示意，纵轴为能量。"
+                  "text": "固定 $l=2$ 时的能级分裂示意，横线旁标出 $m$，纵轴为能量。"
                 }
               ],
               "page": 25
             },
             {
               "no": "vi",
-              "title": "把测量轴转到 x 方向",
+              "title": "先测 $L_z$，再改测 $L_x$",
               "prompt": [
-                "对 $l=2$ 的态先测得 $L_z=+2\\hbar$，接着测 $L_x$。可能得到哪些值？为什么 $l$ 不变，$m$ 却可能改变？"
+                "对 $l=2$ 的态先测得 $L_z=+2\\hbar$，接着测 $L_x$，可能读出哪些值？为什么 $l$ 不变而 $m$ 会变？"
               ],
               "solution": [
-                "任意方向的角动量分量都有相同的本征值集合。由 $[\\hat{\\bm L}^{\\,2},\\hat L_x]=0$，测量仍在 $l=2$ 子空间内进行，因此 \\[ L_x\\in\\{-2\\hbar,-\\hbar,0,\\hbar,2\\hbar\\}. \\] 但 $[\\hat L_z,\\hat L_x]=\\ii\\hbar\\hat L_y$。第一次确定的是 $m_z=2$，第二次选的是 $m_x$。分别写出下标可以避免把关于不同轴的两个量子数当成同一个读数。"
+                "角动量在任意轴上的本征值集合相同。因为 $[\\hat{\\bm L}^{\\,2},\\hat L_x]=0$，测 $L_x$ 不改变总角动量量子数 $l=2$，所以可能读出 \\[ L_x\\in\\{-2\\hbar,-\\hbar,0,\\hbar,2\\hbar\\}. \\] 但 $[\\hat L_z,\\hat L_x]=\\ii\\hbar\\hat L_y\\ne0$，第一次确定的是沿 $z$ 轴的 $m_z=2$，第二次测的是沿 $x$ 轴的 $m_x$，两者对应不同的方向，互不锁定。"
               ],
               "page": 25
             },
             {
               "no": "vii",
-              "title": "再测一次原来的分量",
+              "title": "测完 $L_x$ 再测回 $L_z$",
               "prompt": [
-                "测完 $L_x$ 后再测 $L_z$，一定还会得到 $+2\\hbar$ 吗？和三片偏振片比较。"
+                "接着再测一次 $L_z$，一定还能得到 $+2\\hbar$ 吗？和三片偏振片做个类比。"
               ],
               "solution": [
-                "不保证。中间测量把粒子制备为某个 $L_x$ 本征态，它通常含有多个 $m_z$ 分量。给定中间结果后，回到原结果的条件概率是 $|\\braket{2,2_z}{2,m_x}|^2$。若不区分中间结果，就要对各条测量路径的联合概率求和。类似地，$\\ket H$ 经 $45^\\circ$ 偏振片后变成 $\\ket D$，再测 $H/V$ 得到两种结果各半。",
+                "不一定。中间测 $L_x$ 使状态坍缩到了某个 $L_x$ 本征态，而它本身是多个不同 $m_z$ 态的叠加。已知中间测得 $m_x$ 时，再测得 $m_z=2$ 的条件概率是 $|\\braket{2,2_z}{2,m_x}|^2$；若不挑中间结果，则需对各条路径的联合概率求和。这和三片偏振片同理：$\\ket H$ 经 $45^\\circ$ 片变成 $\\ket D$ 后，再测 $H/V$ 就不再必得 $H$ 了。",
                 {
                   "type": "pruefen",
-                  "text": "非对易意味着一般没有共同本征基。$l=0$ 时所有分量同时为零，不能把结论扩大到每个态。"
+                  "text": "两算符不对易只说明一般没有共同本征基。$l=0$ 是特例，此时 $L_x,L_y,L_z$ 同时确定为零。"
                 }
               ],
               "page": 25
@@ -2903,73 +2903,73 @@ const COURSE = {
           "de": "Elektron auf einem Ring atomarer Grösse",
           "page": 26,
           "items": [
-            "电子被限制在半径 $R=0.1\\nm$ 的圆环上，只有方位角 $\\varphi$ 一个自由度。质量记作 $m_e$，整数 $m$ 是角量子数。令 $\\psi(\\varphi+2\\pi)=\\psi(\\varphi)$，并按 $\\int_0^{2\\pi}|\\psi|^2\\dd\\varphi=1$ 归一化。",
+            "电子限制在半径 $R=0.1\\nm$ 的圆环上，只用方位角 $\\varphi$ 描述位置，质量为 $m_e$。要求绕环一周回到原值 $\\psi(\\varphi+2\\pi)=\\psi(\\varphi)$，并按角度归一化 $\\int_0^{2\\pi}|\\psi|^2\\dd\\varphi=1$。",
             {
               "no": "i",
-              "title": "最低三个不同能级",
+              "title": "求最低三个不同能级",
               "prompt": [
-                "计算前三个不同能级，单位为 eV。相邻能量差与典型原子电子能量相比如何？"
+                "计算前三个不同能级（单位 $\\mathrm{eV}$），与典型原子电子能量比较。"
               ],
               "solution": [
-                "圆环无端壁，常函数也允许。$\\hat H=\\hat L_z^2/(2m_eR^2)$，其中 $\\hat L_z=-\\ii\\hbar\\partial_\\varphi$。单值条件使 $\\psi_m=\\ee^{\\ii m\\varphi}/\\sqrt{2\\pi}$ 中的 $m$ 必须为整数。于是 \\[ E_m=\\frac{\\hbar^2m^2}{2m_eR^2},\\qquad \\frac{\\hbar^2}{2m_eR^2}=6.10\\times10^{-19}\\,\\mathrm J=3.81\\ev . \\] 三个能级 $|m|=0,1,2$ 分别为 $0,3.81,15.24\\ev$，相邻差约 $3.81,11.43\\ev$，与原子外层电子的能量尺度相近。忽略自旋时，基态无简并，其余各级二重简并。"
+                "圆环没有墙，哈密顿量 $\\hat H=\\hat L_z^2/(2m_eR^2)$，其中 $\\hat L_z=-\\ii\\hbar\\partial_\\varphi$。周期条件要求 $\\psi_m=\\ee^{\\ii m\\varphi}/\\sqrt{2\\pi}$ 中的 $m$ 为整数（包括 $m=0$）： \\[ E_m=\\frac{\\hbar^2m^2}{2m_eR^2},\\qquad \\frac{\\hbar^2}{2m_eR^2}=6.10\\times10^{-19}\\,\\mathrm J=3.81\\ev . \\] 对应 $|m|=0,1,2$，最低三个能级是 $0,\\,3.81,\\,15.24\\ev$，能级间隔分别为 $3.81\\ev$ 和 $11.43\\ev$，和原子外层电子的能量尺度相当。忽略自旋时，基态 $m=0$ 非简并，其余各级二重简并。"
               ],
               "page": 26
             },
             {
               "no": "ii",
-              "title": "按角度展开图像",
+              "title": "画出波函数和概率密度",
               "prompt": [
-                "取 $m=+1,-1,0$，以 $\\varphi$ 为横轴，画出波函数实部、虚部及概率密度。"
+                "以 $\\varphi$ 为横轴，画出 $m=+1,-1,0$ 的波函数实部、虚部和概率密度。"
               ],
               "solution": [
-                "\\[ \\psi_{\\pm1}=\\frac{\\cos\\varphi\\pm\\ii\\sin\\varphi}{\\sqrt{2\\pi}},\\qquad \\psi_0=\\frac1{\\sqrt{2\\pi}},\\qquad |\\psi_m|^2=\\frac1{2\\pi}. \\] 正负角量子数的实部相同，虚部恰好反号。取模平方后方向信息消失，三者沿整圈都是均匀的。",
+                "\\[ \\psi_{\\pm1}=\\frac{\\cos\\varphi\\pm\\ii\\sin\\varphi}{\\sqrt{2\\pi}},\\qquad \\psi_0=\\frac1{\\sqrt{2\\pi}},\\qquad |\\psi_m|^2=\\frac1{2\\pi}. \\] $m=+1$ 和 $m=-1$ 的实部相同、虚部相反；取模平方后方向信息消掉，三个态沿整圈的概率密度都是均匀常数 $1/(2\\pi)$。",
                 {
                   "type": "figure",
                   "name": "ring",
-                  "text": "左列为实部（实线）与虚部（虚线），以 $1/\\sqrt{2\\pi}$ 为单位。右列为密度，以 $1/(2\\pi)$ 为单位。"
+                  "text": "左列为实部（实线）和虚部（虚线），单位 $1/\\sqrt{2\\pi}$；右列为概率密度，单位 $1/(2\\pi)$。"
                 },
                 {
                   "type": "pruefen",
-                  "text": "圆环问题在区间首尾相接，$m=0$ 的非零常数解符合条件。无限深势阱两端各要求波函数为零，常数解只能是无法归一化的零函数。"
+                  "text": "圆环首尾相接，非零常函数 $m=0$ 满足周期条件且能归一化；无限深势阱两壁要求 $\\psi=0$，常函数只能为零，所以势阱不允许 $n=0$。"
                 }
               ],
               "page": 26
             },
             {
               "no": "iii",
-              "title": "顺时针和逆时针的概率流",
+              "title": "顺时针与逆时针的概率流",
               "prompt": [
-                "求 $|m|\\ne0$ 和 $m=0$ 时的切向流，比较 $m$ 的正负。提示：沿圆环用 $\\nabla_\\varphi=R^{-1}\\partial_\\varphi$。"
+                "求 $|m|\\ne0$ 和 $m=0$ 时的切向概率流，比较正负 $m$ 的区别。提示：沿圆环用 $\\nabla_\\varphi=R^{-1}\\partial_\\varphi$。"
               ],
               "solution": [
-                "沿弧长的导数多一个 $1/R$。因此 $\\nabla_\\varphi\\psi_m=(\\ii m/R)\\psi_m$。沿用原解对角度归一化的波函数记号， \\[ j_\\varphi=\\frac{\\hbar}{m_e}\\operatorname{Im}(\\psi_m^*\\nabla_\\varphi\\psi_m) =\\frac1{2\\pi}\\frac{\\hbar m}{m_eR}=\\frac{v_m}{2\\pi}. \\] $m>0$ 沿 $\\varphi$ 增大方向，$m<0$ 沿相反方向，基态 $m=0$ 没有流。定态密度可以不随时间变化，同时存在稳定环流。",
+                "沿弧长求导多出 $1/R$，即 $\\nabla_\\varphi\\psi_m=(\\ii m/R)\\psi_m$。沿用原解的角度归一化波函数代入概率流公式： \\[ j_\\varphi=\\frac{\\hbar}{m_e}\\operatorname{Im}(\\psi_m^*\\nabla_\\varphi\\psi_m) =\\frac1{2\\pi}\\frac{\\hbar m}{m_eR}=\\frac{v_m}{2\\pi}. \\] $m>0$ 沿 $\\varphi$ 增大方向流动，$m<0$ 反向流动，基态 $m=0$ 概率流为零。可见定态的概率密度虽然不随时间变，仍可以存在稳定的环流。",
                 {
                   "type": "anmerkung",
-                  "text": "若要求每秒通过圆环上固定一点的概率，须按弧长 $s=R\\varphi$ 归一化。用 $\\psi_m/\\sqrt R$ 得 $j_s=j_\\varphi/R=\\hbar m/(2\\pi m_eR^2)$，单位为 $\\mathrm{s^{-1}}$。"
+                  "text": "若要算每秒穿过环上固定一点的概率，须按弧长 $s=R\\varphi$ 归一化（波函数除以 $\\sqrt R$），得 $j_s=j_\\varphi/R=\\hbar m/(2\\pi m_eR^2)$，单位 $\\mathrm{s^{-1}}$。"
                 }
               ],
               "page": 27
             },
             {
               "no": "iv",
-              "title": "简并态的线性组合",
+              "title": "为什么简并态的线性组合仍是能量本征态",
               "prompt": [
-                "为什么 $+|m|$ 与 $-|m|$ 的线性组合仍是哈密顿量的本征函数？"
+                "说明 $+|m|$ 和 $-|m|$ 的任意线性组合为何仍是 $\\hat H$ 的本征函数。"
               ],
               "solution": [
-                "二者对应同一个 $E_m$。利用线性性可把公共因子提出， \\[ \\hat H(a\\psi_m+b\\psi_{-m})=aE_m\\psi_m+bE_m\\psi_{-m} =E_m(a\\psi_m+b\\psi_{-m}). \\] 只要组合非零就仍是本征函数。任意两个能量不同的定态也可以组合成含时方程的解，但一般不能再提出同一个能量。"
+                "因为 $\\psi_m$ 和 $\\psi_{-m}$ 能量相同（都等于 $E_m$），利用算符线性性可以把公共能量 $E_m$ 提出来： \\[ \\hat H(a\\psi_m+b\\psi_{-m})=aE_m\\psi_m+bE_m\\psi_{-m} =E_m(a\\psi_m+b\\psi_{-m}). \\] 只要组合非零，它就是能量为 $E_m$ 的本征函数。若两态能量不同，则不能提出同一个数。"
               ],
               "page": 27
             },
             {
               "no": "v",
-              "title": "实驻波的角动量",
+              "title": "实驻波的角动量与概率流",
               "prompt": [
-                "取 $m>0$。对下列两个实组合分别求 $L_z$ 的单次结果、概率、期望值和概率流。",
+                "取 $m>0$。对下面两个实数叠加态，分别求测 $L_z$ 的可能值、概率、期望值和概率流。",
                 "\\[ \\begin{aligned} \\psi_{c,m}&=\\frac{\\psi_m+\\psi_{-m}}{\\sqrt2}=\\frac{\\cos(m\\varphi)}{\\sqrt\\pi},\\\\ \\psi_{s,m}&=\\frac{\\psi_m-\\psi_{-m}}{\\ii\\sqrt2}=\\frac{\\sin(m\\varphi)}{\\sqrt\\pi}. \\end{aligned} \\]"
               ],
               "solution": [
-                "每种组合中两项的系数模平方都是 $1/2$。因此只会得到 $+m\\hbar$ 或 $-m\\hbar$，概率各半，平均值 $\\av{L_z}=0$。两种波函数都为实函数，所以 $j_\\varphi=0$。相反的环流在等权叠加中相消。 \\[ |\\psi_{c,m}|^2=\\frac{\\cos^2(m\\varphi)}{\\pi},\\qquad |\\psi_{s,m}|^2=\\frac{\\sin^2(m\\varphi)}{\\pi}. \\] 它们的角分布出现节点。$m=1$ 时两图互转 $90^\\circ$，与 $p_x,p_y$ 轨道的方位角分布对应。相同的能量可以对应不同的空间密度和环流。 % --- Serie 8 -----------------------------------------------------------"
+                "两项系数模平方都是 $1/2$，所以测 $L_z$ 只会得到 $+m\\hbar$ 或 $-m\\hbar$，概率各为 $1/2$，期望值 $\\av{L_z}=0$。两个波函数都是实函数，虚部为零，所以净概率流 $j_\\varphi=0$（相反方向的两股环流正好抵消）： \\[ |\\psi_{c,m}|^2=\\frac{\\cos^2(m\\varphi)}{\\pi},\\qquad |\\psi_{s,m}|^2=\\frac{\\sin^2(m\\varphi)}{\\pi}. \\] 它们的密度不再均匀，而是出现固定节点。$m=1$ 时两者相差 $90^\\circ$，对应 $p_x,p_y$ 轨道的角度分布。 % --- Serie 8 -----------------------------------------------------------"
               ],
               "page": 27
             }
@@ -2983,7 +2983,7 @@ const COURSE = {
       "title": "氢原子的叠加态与轨道",
       "de": "Wasserstoffatom und Orbitale",
       "date": "18.11.2026",
-      "note": "对应题库 55–65 · 题 1(iii) 是题纲点名的时间演化练习。先标注每个分量的量子数。",
+      "note": "对应题库 55–65 · 题 1(iii) 是题纲点名的时间演化练习。做题前先把每个分量的 $(n,l,m)$ 标出来。",
       "page": 28,
       "tasks": [
         {
@@ -2992,59 +2992,59 @@ const COURSE = {
           "de": "Zustände im Wasserstoffatom",
           "page": 28,
           "items": [
-            "忽略自旋和外场。$\\psi_{nlm}$ 是 $\\hat H,\\hat{\\bm L}^{\\,2},\\hat L_z$ 的正交归一共同本征态。取基态能量 $E_1=-13.6\\ev$，其余 $E_n=E_1/n^2$。给定初态",
+            "忽略自旋和外场。$\\psi_{nlm}$ 是 $\\hat H,\\hat{\\bm L}^{\\,2},\\hat L_z$ 的正交归一共同本征态，能级 $E_n=E_1/n^2$（$E_1=-13.6\\ev$）。给定初态",
             "\\[ \\psi(0)=\\frac1{\\sqrt{12}}\\left(2\\psi_{100}-\\psi_{210} +\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}}+\\sqrt2\\,\\psi_{321}\\right). \\]",
             {
               "no": "i",
-              "title": "读出测量值和简并度",
+              "title": "列出测量值、概率与简并度",
               "prompt": [
-                "测量能量和角动量大小，可能得到哪些结果？各能量简并几重？只测能量时 $l$ 有哪些可能？再测角动量大小后 $m$ 还剩哪些可能？"
+                "测能量和角动量大小，可能读出哪些值？各能级简并几重？只测能量后 $l$ 有哪些可能？再测角动量大小后 $m$ 还剩哪些可能？"
               ],
               "solution": [
-                "每个正交分量的权重就是系数的模平方。把公共分母 12 提出，整数权重之和为 $4+1+2+3+2=12$。先列分量，再按所测物理量合并。 \\[ \\begin{array}{c|ccccc} &\\psi_{100}&\\psi_{210}&\\psi_{211}&\\psi_{21{-1}}&\\psi_{321}\\\\\\hline 12|c|^2&4&1&2&3&2\\\\ E/E_1&1&1/4&1/4&1/4&1/9\\\\ L^2/\\hbar^2&0&2&2&2&6\\\\ L_z/\\hbar&0&0&1&-1&1 \\end{array} \\] 能量的可能值 $-13.6,-3.4,-1.51\\ev$ 分别以 $1/3,1/2,1/6$ 出现。角动量大小 $|\\bm L|=\\hbar\\sqrt{l(l+1)}$ 的可能值为 $0,\\sqrt2\\,\\hbar,\\sqrt6\\,\\hbar$，在本题中恰好也有这三项概率。测 $L_z$ 时，$0,+\\hbar,-\\hbar$ 的概率依次为 $5/12,4/12,3/12$。",
-                "\\textbf{整个氢原子能级。} 固定 $n$ 时，$l$ 可取 $0,\\ldots,n-1$。固定 $n,l$ 后，$m=-l,\\ldots,l$ 共 $2l+1$ 种。因此忽略自旋的能量简并度为 \\[ d_n=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\qquad d_1=1,\\quad d_2=4,\\quad d_3=9 . \\] \\textbf{这一次制备的状态。} 测量只能保留初态已有的分量。若测得 $E_2$，初态里没有 $\\psi_{200}$，所以这里 $l=1$ 已确定，可能的 $m$ 是 $0,+1,-1$，条件概率为 $1/6,2/6,3/6$。若测得 $E_3$，只剩 $\\psi_{321}$，已知 $l=2,m=1$。这和整个 $n=3$ 能级九重简并并不冲突。",
+                "先算 5 个正交分量的系数模平方：分子依次是 $4,1,2,3,2$，分母都是 $12$，加起来正好等于 $1$（已归一化）。列表后按被测物理量合并相同本征值的项： \\[ \\begin{array}{c|ccccc} &\\psi_{100}&\\psi_{210}&\\psi_{211}&\\psi_{21{-1}}&\\psi_{321}\\\\\\hline 12|c|^2&4&1&2&3&2\\\\ E/E_1&1&1/4&1/4&1/4&1/9\\\\ L^2/\\hbar^2&0&2&2&2&6\\\\ L_z/\\hbar&0&0&1&-1&1 \\end{array} \\] 测能量（按 $n$ 合并）：可能值 $-13.6,-3.4,-1.51\\ev$，概率依次为 $4/12=1/3$、$(1+2+3)/12=1/2$、$2/12=1/6$。测角动量大小 $|\\bm L|=\\hbar\\sqrt{l(l+1)}$（按 $l$ 合并）：可能值 $0,\\sqrt2\\,\\hbar,\\sqrt6\\,\\hbar$，概率恰好也是 $1/3,1/2,1/6$。测 $L_z$（按 $m$ 合并）：$0,+\\hbar,-\\hbar$ 的概率依次为 $5/12,4/12,3/12$。",
+                "\\textbf{氢原子能级本身的简并度：}固定 $n$ 时 $l=0,\\ldots,n-1$，每个 $l$ 有 $2l+1$ 个 $m$，忽略自旋时 \\[ d_n=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\qquad d_1=1,\\quad d_2=4,\\quad d_3=9 . \\] \\textbf{本题特定初态测后的可能值：}测量只能留下初态里原本就有的项。若测得 $E_2$，初态里没有 $\\psi_{200}$，所以 $l=1$ 已确定，可能的 $m$ 为 $0,+1,-1$（条件概率 $1/6,2/6,3/6$）。若测得 $E_3$，只剩 $\\psi_{321}$，此时 $l=2,m=1$ 都已确定。",
                 {
                   "type": "pruefen",
-                  "text": "若测得 $E_2$，测后态是 $(-\\psi_{210}+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}})/\\sqrt6$。理想简并测量保留子空间中原有的相对相位，不能随意只留其中一项。"
+                  "text": "若测得 $E_2$，测后态为 $(-\\psi_{210}+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}})/\\sqrt6$。简并测量会保留该子空间里原有的三项及其相对符号，再重新归一化。"
                 }
               ],
               "page": 28
             },
             {
               "no": "ii",
-              "title": "三个期望值",
+              "title": "计算三个期望值",
               "prompt": [
-                "求 $\\av{\\hat H}$（以 $E_1$ 为单位）、$\\av{\\hat{\\bm L}^{\\,2}}$ 和 $\\av{\\hat L_z}$。"
+                "求 $\\av{\\hat H}$（以 $E_1$ 表示）、$\\av{\\hat{\\bm L}^{\\,2}}$ 和 $\\av{\\hat L_z}$。"
               ],
               "solution": [
-                "在相应算符的正交归一本征基下，$\\bra i\\hat A\\ket j=a_j\\delta_{ij}$，双重求和只留下 $\\sum_j|c_j|^2a_j$。依次利用前面各行， \\[ \\begin{aligned} \\av{\\hat H}&=\\frac{E_1}{12}\\left(4+\\frac64+\\frac29\\right) =\\frac{103}{216}E_1\\simeq-6.485\\ev,\\\\ \\av{\\hat{\\bm L}^{\\,2}}&=\\frac{\\hbar^2}{12}(4\\cdot0+6\\cdot2+2\\cdot6)=2\\hbar^2,\\\\ \\av{\\hat L_z}&=\\frac{\\hbar}{12}(0+0+2-3+2)=\\frac{\\hbar}{12}. \\end{aligned} \\]",
+                "在正交归一本征基下，期望值直接等于各项“概率 $\\times$ 本征值”之和。代入前面表格： \\[ \\begin{aligned} \\av{\\hat H}&=\\frac{E_1}{12}\\left(4+\\frac64+\\frac29\\right) =\\frac{103}{216}E_1\\simeq-6.485\\ev,\\\\ \\av{\\hat{\\bm L}^{\\,2}}&=\\frac{\\hbar^2}{12}(4\\cdot0+6\\cdot2+2\\cdot6)=2\\hbar^2,\\\\ \\av{\\hat L_z}&=\\frac{\\hbar}{12}(0+0+2-3+2)=\\frac{\\hbar}{12}. \\end{aligned} \\]",
                 {
                   "type": "anmerkung",
-                  "text": "德文解答第 2 页末行将能量印成 $103/206$ 乘正的 $13.6\\ev$。前一行通分得 $(72+27+4)/(18\\cdot12)=103/216$，并且三个束缚能量都为负，平均值也应为负。"
+                  "text": "德文原解第 2 页末行把分数印成了 $103/206$ 且漏了负号。按前一行通分应为 $(72+27+4)/(18\\cdot12)=103/216$，且三个能级都为负，平均值必为负。"
                 }
               ],
               "page": 29
             },
             {
               "no": "iii",
-              "title": "五个分量的时间演化",
+              "title": "写出五个分量的时间演化",
               "prompt": [
-                "由 $t=0$ 的给定波函数求 $t>0$ 的状态。"
+                "已知 $t=0$ 的初态，求任意时刻 $t>0$ 的波函数。"
               ],
               "solution": [
-                "在静态哈密顿量下，每个能量本征分量独立积累 $\\ee^{-\\ii E_nt/\\hbar}$。将三个 $n=2$ 的分量先组合成 $\\Phi_2=-\\psi_{210}+\\sqrt2\\psi_{211}+\\sqrt3\\psi_{21{-1}}$，得到 \\[ \\psi(t)=\\frac1{\\sqrt{12}}\\left( 2\\psi_{100}\\ee^{-\\ii E_1t/\\hbar}+\\Phi_2\\ee^{-\\ii E_2t/\\hbar} +\\sqrt2\\,\\psi_{321}\\ee^{-\\ii E_3t/\\hbar}\\right). \\] 五项只需要三个不同的相位。各项权重不变，能量测量的概率不变；不同能量之间的相位差却可使位置密度变化。令 $t=0$ 应能还原原式。"
+                "哈密顿量不含时间时，每个能量本征态只需乘上相位因子 $\\ee^{-\\ii E_nt/\\hbar}$。把同属 $n=2$ 的三项合写为 $\\Phi_2=-\\psi_{210}+\\sqrt2\\psi_{211}+\\sqrt3\\psi_{21{-1}}$，得到 \\[ \\psi(t)=\\frac1{\\sqrt{12}}\\left( 2\\psi_{100}\\ee^{-\\ii E_1t/\\hbar}+\\Phi_2\\ee^{-\\ii E_2t/\\hbar} +\\sqrt2\\,\\psi_{321}\\ee^{-\\ii E_3t/\\hbar}\\right). \\] 五个分量只需要三个不同的时间因子。各项模平方不变，所以测能量的概率不随时间变；但不同能级之间产生了随时间变化的相对相位，位置密度会随时间变化。代入 $t=0$ 可检验是否还原初态。"
               ],
               "page": 29
             },
             {
               "no": "iv",
-              "title": "杂化态的归一化与联合测量",
+              "title": "$sp^2$ 杂化态的归一化与联合测量",
               "prompt": [
-                "乙烯等分子中可用一个 $s$ 和两个 $p$ 轨道的组合描述 $sp^2$ 杂化。对题给的 $\\Psi$ 检查归一化并按需归一化，再求同时测得 $L^2=2\\hbar^2$ 和 $L_z=\\hbar$ 的概率。",
+                "对下面给出的 $sp^2$ 杂化态 $\\Psi$，先归一化，再求同时测得 $L^2=2\\hbar^2$ 和 $L_z=\\hbar$ 的概率。",
                 "\\[ \\Psi=\\psi_{200}+\\frac{\\sqrt3-1}{\\sqrt2}\\psi_{211} -\\frac{\\sqrt3+1}{\\sqrt2}\\psi_{21{-1}} . \\]"
               ],
               "solution": [
-                "三项正交，故 $\\|\\Psi\\|^2=1+[(\\sqrt3-1)^2+(\\sqrt3+1)^2]/2=5$，归一化态为 $\\Psi/\\sqrt5$。两个结果共同要求 $l=1,m=1$，只保留 $\\psi_{211}$。因此 \\[ P=\\left|\\frac{\\sqrt3-1}{\\sqrt{10}}\\right|^2 =\\frac{2-\\sqrt3}{5}\\simeq0.05359=5.36\\%. \\]"
+                "三项两两正交，模平方和为 $\\|\\Psi\\|^2=1+[(\\sqrt3-1)^2+(\\sqrt3+1)^2]/2=1+4=5$，所以归一化态是 $\\Psi/\\sqrt5$。要求同时测得 $L^2=2\\hbar^2$（即 $l=1$）和 $L_z=\\hbar$（即 $m=1$），只对应 $\\psi_{211}$ 这一项，因此 \\[ P=\\left|\\frac{\\sqrt3-1}{\\sqrt{10}}\\right|^2 =\\frac{2-\\sqrt3}{5}\\simeq0.05359=5.36\\%. \\]"
               ],
               "page": 29
             }
@@ -3056,21 +3056,21 @@ const COURSE = {
           "de": "Orbitale am Rechner erkunden",
           "page": 30,
           "items": [
-            "配套程序 orbitale.py 左侧显示 $P(r)=r^2|R_{nl}(r)|^2$，可用 $r_1,r_2$ 选取积分区间。右侧显示两个同种轨道相隔 $D$ 时的重叠积分（Überlappintegral）。长度以 $a_B\\simeq52.9\\,\\mathrm{pm}$ 为单位，滑块范围随 $n,Z$ 调整。每小问需要同时写出数值和理由。若 Spyder 不支持拖动，在控制台输入 \\texttt{\\%matplotlib qt} 后重启脚本，或把图形后端改成 Automatic。",
+            "配套脚本 orbitale.py 左侧画径向概率密度 $P(r)=r^2|R_{nl}(r)|^2$，可用 $r_1,r_2$ 选积分区间；右侧画两个同种轨道相距 $D$ 时的重叠积分（Überlappintegral）。长度以 $a_B\\simeq52.9\\,\\mathrm{pm}$ 为单位。每问都要同时给数值和解释。若 Spyder 无法拖动滑块，在控制台输入 \\texttt{\\%matplotlib qt} 后重启，或把后端改为 Automatic。",
             {
               "no": "i",
               "title": "六个轨道的平均半径",
               "prompt": [
-                "设 $Z=1$，读取 $n\\le3$ 的六个轨道的 $\\av r$ 并标在数轴上。比较同壳层内部与不同壳层之间的差别。"
+                "取 $Z=1$，读出 $n\\le3$ 六个轨道的平均半径 $\\av r$ 并画在数轴上，比较同壳层和跨壳层的差异。"
               ],
               "solution": [
-                "程序采用类氢原子公式 $\\av r/a_B=[3n^2-l(l+1)]/(2Z)$。按由小到大排列， \\[ \\begin{array}{c|rrrrrr} &1s&2p&2s&3d&3p&3s\\\\\\hline \\av r/a_B&1.5&5&6&10.5&12.5&13.5 \\end{array} \\]",
+                "类氢原子平均半径公式为 $\\av r/a_B=[3n^2-l(l+1)]/(2Z)$。从小到大排列： \\[ \\begin{array}{c|rrrrrr} &1s&2p&2s&3d&3p&3s\\\\\\hline \\av r/a_B&1.5&5&6&10.5&12.5&13.5 \\end{array} \\]",
                 {
                   "type": "figure",
                   "name": "shells",
-                  "text": "三组点对应 $n=1,2,3$。同一壳层内的均值聚集在相近的半径范围。"
+                  "text": "三组点分别对应 $n=1,2,3$。同一壳层内的平均半径集中在相近区间。"
                 },
-                "主量子数决定轨道大小的主要尺度。同一 $n$ 内平均半径随 $l$ 增大略减小。不同壳层的分布仍可彼此穿插，壳层没有硬边界。"
+                "主量子数 $n$ 决定轨道尺寸的主要量级。同一 $n$ 内，$l$ 越大平均半径略小。不同壳层的径向分布互相重叠，并没有截然分开的硬边界。"
               ],
               "page": 30
             },
@@ -3078,10 +3078,10 @@ const COURSE = {
               "no": "ii",
               "title": "最概然半径是否平分概率",
               "prompt": [
-                "读取 $1s$ 的 $r_{\\max}$ 和 $\\av r$，再求 $0\\le r\\le a_B$ 的概率。为什么它不足一半？"
+                "读出 $1s$ 的峰值半径 $r_{\\max}$ 和平均半径 $\\av r$，再算 $0\\le r\\le a_B$ 的概率，说明为什么不到一半。"
               ],
               "solution": [
-                "令 $u=r/a_B$，则 $P(r)\\dd r=4u^2\\ee^{-2u}\\dd u$。对密度求导得到正半轴上的峰在 $u=1$。因此 $r_{\\max}=a_B$，而 $\\av r=1.5a_B$。 \\[ P(r\\le a_B)=\\int_0^1 4u^2\\ee^{-2u}\\dd u=1-5\\ee^{-2}\\simeq0.3233 . \\] 右侧有长尾，峰的位置是众数。平分概率的是中位数，两者通常不同。注意体密度 $|\\psi_{100}|^2$ 在核处最大，而球壳的体积因子使径向密度在原点为零。"
+                "设 $u=r/a_B$，则 $P(r)\\dd r=4u^2\\ee^{-2u}\\dd u$。对 $u$ 求导令导数为零，得峰在 $u=1$，即 $r_{\\max}=a_B$，而 $\\av r=1.5a_B$。对 $[0,1]$ 积分： \\[ P(r\\le a_B)=\\int_0^1 4u^2\\ee^{-2u}\\dd u=1-5\\ee^{-2}\\simeq0.3233 . \\] 曲线向右拖着长尾，不对称：峰值 $r_{\\max}$ 是众数，把面积平分成 $50\\%$ 的是中位数，两者不同。另注意体密度 $|\\psi_{100}|^2$ 在 $r=0$ 最大，乘上球壳面积因子 $r^2$ 后径向密度在原点才变为零。"
               ],
               "page": 30
             },
@@ -3089,73 +3089,73 @@ const COURSE = {
               "no": "iii",
               "title": "比较无径向节点的轨道",
               "prompt": [
-                "比较 $1s,2p,3d,4f$ 的 $\\av r/r_{\\max}$，解释该比值随 $n$ 的变化。"
+                "比较 $1s,2p,3d,4f$ 的比值 $\\av r/r_{\\max}$，解释它随 $n$ 变化的规律。"
               ],
               "solution": [
-                "对于 $l=n-1$，$P(r)\\propto r^{2n}\\ee^{-2r/(na_B)}$。由对数导数为零得 $r_{\\max}=n^2a_B$，而 $\\av r=(n^2+n/2)a_B$。比值 $1+1/(2n)$ 依次为 $1.50,1.25,1.167,1.125$。随 $n$ 增大，分布相对其典型半径变得更集中，长尾相对影响减弱。"
+                "当 $l=n-1$ 时，$P(r)\\propto r^{2n}\\ee^{-2r/(na_B)}$，求极值得 $r_{\\max}=n^2a_B$，而 $\\av r=(n^2+n/2)a_B$。比值 $1+1/(2n)$ 依次为 $1.50,1.25,1.167,1.125$。随着 $n$ 增大，分布相对其平均半径越来越窄，右侧长尾的相对影响变小。"
               ],
               "page": 30
             },
             {
               "no": "iv",
-              "title": "同一个壳层内谁靠核最近",
+              "title": "同一壳层里谁离核更近",
               "prompt": [
-                "固定 $n=3,Z=1$，分别读取 $3s,3p,3d$ 在 $0\\le r\\le2a_B$ 的概率。结合节点数和小半径行为解释。"
+                "取 $n=3,Z=1$，读出 $3s,3p,3d$ 在 $0\\le r\\le2a_B$ 内的概率，结合节点数和小半径行为解释。"
               ],
               "solution": [
-                "对题给径向函数计算 $\\int_0^{2a_B}r^2|R_{3l}|^2\\dd r$。复算并保留较多位，得到 \\[ \\begin{array}{c|ccc} &3s&3p&3d\\\\\\hline n-l-1&2&1&0\\\\ P(r\\le2a_B)&1.435\\%&1.692\\%&0.0468\\%\\\\ P(r\\le0.5a_B)&0.284\\%&0.00601\\%&0.00000678\\% \\end{array} \\] 当 $r$ 很小时，$R_{nl}\\propto r^l$，径向密度按 $r^{2l+2}$ 起步，即 $r^2,r^4,r^6$。极靠近核时 $3s$ 占优势，$3d$ 最弱。但 $3s$ 有两个径向节点，最内峰面积小；$3p$ 只有一个节点，较外面的首峰在 $2a_B$ 的窗口内贡献更多。因此按题设完整窗口比较，$3p$ 略大于 $3s$。缩小窗口后次序改变。"
+                "对径向函数积分 $\\int_0^{2a_B}r^2|R_{3l}|^2\\dd r$，结果如下： \\[ \\begin{array}{c|ccc} &3s&3p&3d\\\\\\hline n-l-1&2&1&0\\\\ P(r\\le2a_B)&1.435\\%&1.692\\%&0.0468\\%\\\\ P(r\\le0.5a_B)&0.284\\%&0.00601\\%&0.00000678\\% \\end{array} \\] 在 $r$ 很小时 $R_{nl}\\propto r^l$，径向密度按 $r^{2l+2}$（即 $r^2,r^4,r^6$）起步，所以极靠近核处 $3s$ 最大、$3d$ 最小。但 $3s$ 有两个径向节点，最内峰很小；$3p$ 只有一个节点，首峰正好落在 $2a_B$ 窗口内贡献较大。因此在 $0\\le r\\le2a_B$ 里 $3p$ 略大于 $3s$，把窗口缩到 $0.5a_B$ 后才变为 $3s$ 领先。"
               ],
               "page": 31
             },
             {
               "no": "v",
-              "title": "增大核电荷数",
+              "title": "增大核电荷数 $Z$",
               "prompt": [
-                "选 $1s$，把 $Z$ 从 1 增至 10，观察 $r_{\\max}$ 与 $\\av r$，用两组数值求 $r\\propto Z^p$ 的指数。再读取 $Z=6,14,26$ 的结合能，与 C、Si、Fe 的 XPS 实验值 $284,1839,7112\\ev$ 比较，讨论误差及重原子的内壳层。"
+                "选 $1s$，把 $Z$ 从 $1$ 调到 $10$，观察 $r_{\\max}$ 和 $\\av r$，求出 $r\\propto Z^p$ 的指数 $p$。再读出 $Z=6,14,26$ 的结合能，和 C、Si、Fe 的 XPS 实验值 $284,1839,7112\\ev$ 比较并分析误差。"
               ],
               "solution": [
-                "程序将 $r$ 缩放为 $Zr$，因此 $r_{\\max}=a_B/Z$、$\\av r=3a_B/(2Z)$。例如 $Z$ 从 1 到 10 时，峰值半径从 $52.9$ 降到 $5.29\\,\\mathrm{pm}$，均值从 $79.4$ 降到 $7.94\\,\\mathrm{pm}$。由两点斜率 \\[ p=\\frac{\\ln[r(10)/r(1)]}{\\ln(10/1)}=\\frac{\\ln(0.1)}{\\ln 10}=-1. \\] 程序显示负的轨道能量。取正的结合能大小 $|E_{1s}|=13.6057 Z^2\\ev$ 得 \\[ \\begin{array}{c|rrr} &\\mathrm C&\\mathrm{Si}&\\mathrm{Fe}\\\\\\hline Z&6&14&26\\\\ |E_{1s}|\\ (\\mathrm{eV})&490&2667&9197\\\\ E_{\\rm XPS}\\ (\\mathrm{eV})&284&1839&7112\\\\ |E_{1s}|/E_{\\rm XPS}&1.72&1.45&1.29 \\end{array} \\] 数量级与上升趋势正确，类氢近似系统性高估。其一，另一个 $1s$ 电子等会屏蔽部分核电荷。原解举例将碳的 $Z$ 改用 $Z_{\\rm eff}=6-0.3$，得到约 $442\\ev$。其二，移去一个电子后其他电子会弛豫，实验测量对应多体初末态能量差。这些修正对较大的 $Z$ 相对较小。",
+                "核电荷数增大把半径按 $1/Z$ 压缩：$r_{\\max}=a_B/Z$，$\\av r=3a_B/(2Z)$。$Z$ 从 $1$ 变到 $10$ 时，峰值半径从 $52.9$ 降到 $5.29\\,\\mathrm{pm}$，平均半径从 $79.4$ 降到 $7.94\\,\\mathrm{pm}$，因此 \\[ p=\\frac{\\ln[r(10)/r(1)]}{\\ln(10/1)}=\\frac{\\ln(0.1)}{\\ln 10}=-1. \\] 结合能大小取 $|E_{1s}|=13.6057 Z^2\\ev$，与实验值对比： \\[ \\begin{array}{c|rrr} &\\mathrm C&\\mathrm{Si}&\\mathrm{Fe}\\\\\\hline Z&6&14&26\\\\ |E_{1s}|\\ (\\mathrm{eV})&490&2667&9197\\\\ E_{\\rm XPS}\\ (\\mathrm{eV})&284&1839&7112\\\\ |E_{1s}|/E_{\\rm XPS}&1.72&1.45&1.29 \\end{array} \\] 量级和随 $Z$ 上升的趋势一致，但类氢公式系统偏高：一是其余电子（含另一颗 $1s$ 电子）屏蔽了部分核电荷（例如碳取 $Z_{\\rm eff}=5.7$ 得约 $442\\ev$）；二是打掉一颗电子后剩余电子云会重新弛豫，实验测的是多电子初末态总能量差。$Z$ 越大，屏蔽的相对占比越小。",
                 {
                   "type": "pruefen",
-                  "text": "从 C 到 Fe，测量值扩大约 25 倍，模型给出 $(26/6)^2\\simeq18.8$ 倍。铁的内层 $1s$ 峰值半径约 $2\\,\\mathrm{pm}$，结合能达到 keV 量级，既不易参与化学键，又有显著的元素特征。"
+                  "text": "从 C 到 Fe，实验结合能增至约 $25$ 倍，类氢模型给 $(26/6)^2\\simeq18.8$ 倍。铁的 $1s$ 半径仅约 $2\\,\\mathrm{pm}$、结合能达 keV 级，几乎不参与成键，却能准确识别元素种类。"
                 }
               ],
               "page": 31
             },
             {
               "no": "vi",
-              "title": "氢分子与碳原子实",
+              "title": "氢分子与碳内层的轨道重叠",
               "prompt": [
-                "取 $1s$ 轨道。先用 $Z=1,D=74\\,\\mathrm{pm}$，再用 $Z=6,D=154\\,\\mathrm{pm}$，读取 $S$。约变化多少个数量级？哪两种效应共同起作用？"
+                "取 $1s$ 轨道，分别在 $Z=1,D=74\\,\\mathrm{pm}$ 和 $Z=6,D=154\\,\\mathrm{pm}$ 处读取重叠积分 $S$。相差约几个数量级？由哪两个原因共同造成？"
               ],
               "solution": [
-                "对同向的两个归一化 $1s$ 轨道，设 $x=ZD/a_B$。重叠积分有解析式 \\[ S=\\int\\psi_A^*\\psi_B\\dd^3r=\\ee^{-x}(1+x+x^2/3). \\] 两次的 $x$ 约为 $1.398,17.46$，给出 $S\\simeq0.7534$ 与 $3.14\\times10^{-6}$。用配套程序的数值积分分别约为 $0.7530$、$3.13\\times10^{-6}$。后者若只显示四位小数会读成 $0.0000$。两者相差约 $2.4\\times10^5$ 倍，即 $5.38$ 个数量级。原解按 $1$ 与 $10^{-6}$ 的粗略量级称约六个数量级。",
-                "碳的核电荷大，轨道因 $1/Z$ 缩小；两原子核的间距又约为氢分子的两倍。这两个效应同时增大指数中的 $ZD/a_B$，于是重叠被强烈压低。"
+                "两个相同归一化 $1s$ 轨道相距 $D$ 时，令 $x=ZD/a_B$，解析重叠积分为 \\[ S=\\int\\psi_A^*\\psi_B\\dd^3r=\\ee^{-x}(1+x+x^2/3). \\] 两组参数分别得 $x\\simeq1.398$ 与 $17.46$，算出 $S\\simeq0.7534$ 和 $3.14\\times10^{-6}$（脚本数值积分给 $0.7530$ 和 $3.13\\times10^{-6}$，界面只显四位小数时会显示 $0.0000$）。两者相差约 $2.4\\times10^5$ 倍，约 $5.4$ 个数量级（原解粗估约 6 个数量级）。",
+                "原因有两个：碳的 $Z$ 更大，轨道按 $1/Z$ 收缩得多；同时碳碳键长约是氢分子的两倍。两个因素一起把指数里的 $x=ZD/a_B$ 放大了十多倍，使重叠几乎消失。"
               ],
               "page": 32
             },
             {
               "no": "vii",
-              "title": "用三句话解释原子实近似",
+              "title": "三句话解释原子实近似",
               "prompt": [
-                "根据 (v)、(vi)，说明为何许多化学问题只显式处理价电子，把内壳层视为原子实（Rumpf）。"
+                "结合 (v) 和 (vi)，说明为什么很多化学问题只需处理价电子，把内层电子看作原子实（Rumpf）。"
               ],
               "solution": [
-                "内层轨道空间紧凑、结合很强，与相邻原子的重叠极小。成键时它们通常变化很少，可以连同原子核一起作为近似固定且有屏蔽作用的原子实。价电子（Valenzelektronen）的轨道更外伸、束缚较弱，能通过重叠和重新分布决定主要成键性质。"
+                "内层轨道尺寸很小、束缚很强，与邻近原子的轨道重叠几乎为零。成键时内层电子基本不变，可以和原子核一起当成固定的屏蔽原子实。外层价电子（Valenzelektronen）轨道伸展得远、束缚较弱，是决定成键的主要部分。"
               ],
               "page": 32
             },
             {
               "no": "viii*",
-              "title": "检验 2p 重叠随距离的变化",
+              "title": "检验 $2p$ 轨道重叠随距离的变化",
               "prompt": [
-                "选 $2p$ 并从小到大改变 $D$。题目问重叠在哪个距离最大，为什么很小时没有达到最大，并要求与 $1s$ 比较。检验这一前提是否符合配套程序。"
+                "选 $2p$ 并改变距离 $D$。原题问重叠在哪个距离最大、为何很小时不是最大，并与 $1s$ 比较。请对照配套程序核查这一说法。"
               ],
               "solution": [
-                "原解认为异号瓣相消会使最大值出现在有限距离。实际程序使用同向、相同的 $m=0$ 轨道，积分带符号。若 $D=0$，两轨道完全相同，归一化直接给 $S(0)=\\int|\\psi|^2\\dd^3r=1$，而柯西不等式保证 $|S(D)|\\le1$。因此在该模型中，最大值恰在重合处。对 $Z=1$ 用原程序的积分函数复算得 \\[ \\begin{array}{c|rrrrrr} D/a_B&0.1&1&2&4&6&8\\\\\\hline S_{2p_z}&0.9989&0.9272&0.7355&0.2255&-0.1592&-0.3186 \\end{array} \\] $2p_z$ 的两瓣异号，分离后会产生抵消，甚至出现负值，再从负侧趋近零。$1s$ 没有变号，重叠则从一单调减小。",
+                "原解认为异号两瓣相消会让最大值落在有限距离。但程序计算的是两个完全相同、同向的 $2p_z$（$m=0$）轨道的带符号重叠积分：当 $D=0$ 时两轨道完全重合，归一化直接给出 $S(0)=\\int|\\psi|^2\\dd^3r=1$，而柯西不等式保证 $|S(D)|\\le1$，所以该程序定义下最大值就在 $D=0$ 处。对 $Z=1$ 复算如下： \\[ \\begin{array}{c|rrrrrr} D/a_B&0.1&1&2&4&6&8\\\\\\hline S_{2p_z}&0.9989&0.9272&0.7355&0.2255&-0.1592&-0.3186 \\end{array} \\] $2p_z$ 两瓣符号相反，拉开后会出现正负抵消甚至变为负值，再从负侧趋于零；$1s$ 没有变号，重叠从 $1$ 单调降到 $0$。",
                 {
                   "type": "anmerkung",
-                  "text": "这里区分轨道重叠和分子的最优键长。后者取决于总能量，包括核间排斥等项。滑块不含零时最大读数在最小可选距离处。数值积分在 $D=0$ 给约 $0.9996$，与 1 的差来自离散网格。"
+                  "text": "注意区分“轨道重叠最大”和“分子平衡键长”，后者由包含核间排斥在内的总能量最小值决定。滑块不含 $0$ 时最大读数出现在最小可选距离处；网格离散误差使 $D=0$ 数值积分约为 $0.9996$。"
                 },
                 "% --- Serie 9 -----------------------------------------------------------"
               ],
@@ -3171,7 +3171,7 @@ const COURSE = {
       "title": "自旋与连续测量",
       "de": "Spin und Stern-Gerlach-Versuch",
       "date": "25.11.2026",
-      "note": "对应题库 66–69、72–73 · 投影振幅必须取复共轭。连续测量还要说明是否保留了路径信息。",
+      "note": "对应题库 66–69、72–73 · 算投影内积时别漏复共轭；连续测量要分清有没有记录路径信息。",
       "page": 33,
       "tasks": [
         {
@@ -3180,115 +3180,115 @@ const COURSE = {
           "de": "Allgemeine Spinzustände",
           "page": 33,
           "items": [
-            "在 $z$ 基下，$s=1/2$ 电子的三个分量算符和本征态为",
+            "在 $z$ 基下，$s=1/2$ 电子的三个自旋算符和本征态为",
             "\\[ \\begin{aligned} \\hat S_x&=\\tfrac\\hbar2\\mat0110,& \\ket{x,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm1},\\\\ \\hat S_y&=\\tfrac\\hbar2\\mat0{-\\ii}{\\ii}0,& \\ket{y,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm\\ii},\\\\ \\hat S_z&=\\tfrac\\hbar2\\mat100{-1},& \\ket{z,+}&=\\colv10,\\quad\\ket{z,-}=\\colv01 . \\end{aligned} \\]",
-            "每个方向的可能读数为 $\\hbar m_s=\\pm\\hbar/2$。先研究电子态 $\\ket\\chi=(1,1-\\ii)^T/\\sqrt3$。",
+            "沿任意方向测量只能读出 $\\pm\\hbar/2$。先研究电子自旋态 $\\ket\\chi=(1,1-\\ii)^T/\\sqrt3$。",
             {
               "no": "i",
               "title": "检验归一化",
               "prompt": [
-                "证明 $\\ket\\chi$ 已归一化。"
+                "证明 $\\ket\\chi$ 已经归一化。"
               ],
               "solution": [
-                "共轭转置给 $\\bra\\chi=(1,1+\\ii)/\\sqrt3$。于是 \\[ \\braket\\chi\\chi=\\frac{1+(1+\\ii)(1-\\ii)}3=\\frac{1+2}3=1 . \\] 第二分量的权重为 $2/3$。直接平方 $(1-\\ii)^2$ 会得到复数，不能用作概率。"
+                "把列向量转置并取复共轭，得行向量 $\\bra\\chi=(1,1+\\ii)/\\sqrt3$，再求内积： \\[ \\braket\\chi\\chi=\\frac{1+(1+\\ii)(1-\\ii)}3=\\frac{1+2}3=1 . \\] 第二分量的模平方是 $2/3$。注意不能直接写 $(1-\\ii)^2$，那是复数，不是概率。"
               ],
               "page": 33
             },
             {
               "no": "ii",
-              "title": "测量 y 分量",
+              "title": "测量 $y$ 分量",
               "prompt": [
-                "求测得 $+\\hbar/2$ 与 $-\\hbar/2$ 的概率。"
+                "求测得 $+\\hbar/2$ 和 $-\\hbar/2$ 的概率。"
               ],
               "solution": [
-                "$\\bra{y,+}=(1,-\\ii)/\\sqrt2$，$\\bra{y,-}=(1,\\ii)/\\sqrt2$，所以 \\[ \\begin{aligned} \\braket{y,+}\\chi&=\\frac{1-\\ii(1-\\ii)}{\\sqrt6}=-\\frac{\\ii}{\\sqrt6}, & p(y+)&=\\frac16,\\\\ \\braket{y,-}\\chi&=\\frac{1+\\ii(1-\\ii)}{\\sqrt6}=\\frac{2+\\ii}{\\sqrt6}, & p(y-)&=\\frac56. \\end{aligned} \\] 概率之和为一。用反向内积会得到这两个振幅的复共轭，概率不变。于是 $\\av{S_y}=(\\hbar/2)(1/6-5/6)=-\\hbar/3$。"
+                "先写出左矢（注意共轭变号）：$\\bra{y,+}=(1,-\\ii)/\\sqrt2$，$\\bra{y,-}=(1,\\ii)/\\sqrt2$，再做内积取模平方： \\[ \\begin{aligned} \\braket{y,+}\\chi&=\\frac{1-\\ii(1-\\ii)}{\\sqrt6}=-\\frac{\\ii}{\\sqrt6}, & p(y+)&=\\frac16,\\\\ \\braket{y,-}\\chi&=\\frac{1+\\ii(1-\\ii)}{\\sqrt6}=\\frac{2+\\ii}{\\sqrt6}, & p(y-)&=\\frac56. \\end{aligned} \\] 两概率之和为 $1$。由此也能直接算出 $\\av{S_y}=(\\hbar/2)(1/6-5/6)=-\\hbar/3$。"
               ],
               "page": 33
             },
             {
               "no": "iii",
-              "title": "计算 x 分量期望值",
+              "title": "计算 $x$ 分量期望值",
               "prompt": [
-                "求给定态的 $\\av{\\hat S_x}$。"
+                "求该自旋态的 $\\av{\\hat S_x}$。"
               ],
               "solution": [
-                "$\\hat S_x$ 交换两个分量再乘 $\\hbar/2$， \\[ \\av{\\hat S_x}=\\frac\\hbar6(1,1+\\ii)\\colv{1-\\ii}1 =\\frac\\hbar6[(1-\\ii)+(1+\\ii)]=\\frac\\hbar3. \\] 平均值在两个读数之间。若改从概率求平均，可得 $p(x+)=5/6,p(x-)=1/6$，结果一致。"
+                "$\\hat S_x$ 作用在列向量上就是把上下两行互换再乘 $\\hbar/2$： \\[ \\av{\\hat S_x}=\\frac\\hbar6(1,1+\\ii)\\colv{1-\\ii}1 =\\frac\\hbar6[(1-\\ii)+(1+\\ii)]=\\frac\\hbar3. \\] 也可以先算出 $p(x+)=5/6$、$p(x-)=1/6$，加权平均结果相同。"
               ],
               "page": 33
             },
             {
               "no": "iv*",
-              "title": "找到自旋的本征方向",
+              "title": "找自旋指向的本征方向",
               "prompt": [
-                "此态不是 $x,y,z$ 中任一分量的本征态。以 $\\bm n=2\\av{\\hat{\\bm S}}/\\hbar$ 找方向，证明 $\\ket\\chi$ 是 $\\hat S_n=\\hat{\\bm S}\\cdot\\bm n$ 的本征态。"
+                "$\\ket\\chi$ 不是 $x,y,z$ 任一方向的本征态。用单位矢量 $\\bm n=2\\av{\\hat{\\bm S}}/\\hbar$ 找出方向，证明 $\\ket\\chi$ 是 $\\hat S_n=\\hat{\\bm S}\\cdot\\bm n$ 的本征态。"
               ],
               "solution": [
-                "由前面和 $z$ 基权重，$\\av{S_z}=(\\hbar/2)(1/3-2/3)=-\\hbar/6$。得 $\\bm n=(2,-2,-1)/3$，模平方为 $(4+4+1)/9=1$。代入三个矩阵的线性组合， \\[ \\hat S_n=\\frac\\hbar6\\mat{-1}{2(1+\\ii)}{2(1-\\ii)}1,\\qquad \\hat S_n\\ket\\chi=\\frac{\\hbar}{6\\sqrt3}\\colv{-1+2(1+\\ii)(1-\\ii)}{2(1-\\ii)+(1-\\ii)} =\\tfrac\\hbar2\\ket\\chi. \\] 所以沿此方向测量必得 $+\\hbar/2$。",
+                "由前面及 $z$ 基权重得 $\\av{S_z}=(\\hbar/2)(1/3-2/3)=-\\hbar/6$。于是 $\\bm n=(2,-2,-1)/3$，检验模平方 $(4+4+1)/9=1$。代入 $\\hat S_n=n_x\\hat S_x+n_y\\hat S_y+n_z\\hat S_z$： \\[ \\hat S_n=\\frac\\hbar6\\mat{-1}{2(1+\\ii)}{2(1-\\ii)}1,\\qquad \\hat S_n\\ket\\chi=\\frac{\\hbar}{6\\sqrt3}\\colv{-1+2(1+\\ii)(1-\\ii)}{2(1-\\ii)+(1-\\ii)} =\\tfrac\\hbar2\\ket\\chi. \\] 说明沿 $\\bm n$ 方向测量必定得到 $+\\hbar/2$。",
                 {
                   "type": "anmerkung",
-                  "text": "德文题面末项重复写成 $\\av{S_y}$。由矩阵和原解可知第二处应为 $\\av{S_z}$。无量纲分量是 $n_i=2\\av{S_i}/\\hbar$，不能漏掉比例因子。"
+                  "text": "德文题面最后一项笔误重复写了 $\\av{S_y}$，从原解矩阵可知应为 $\\av{S_z}$。换算单位矢量时别漏乘因子 $2/\\hbar$。"
                 }
               ],
               "page": 34
             },
-            "以下令炉中发出的钠原子形成速度相同的准直束。价电子的磁矩与非均匀磁场相互作用，原子沿梯度方向或其反方向偏转。简记沿 $i$ 轴分束的装置为 $i$-SG。",
+            "下面讨论炉子发出的准直钠原子束。价电子磁矩在非均匀磁场中受力，原子沿梯度方向或其反方向偏转。把沿 $i$ 轴分束的斯特恩–盖拉赫装置简记为 $i$-SG。",
             {
               "no": "v",
-              "title": "为什么分成两束",
+              "title": "为什么原子束分裂成两束",
               "prompt": [
-                "说明钠原子束的分裂原因。若价电子是取向连续的经典磁偶极子，屏幕上将看到什么？"
+                "解释钠原子束分裂的原因。如果价电子是取向连续的经典小磁针，屏上会看到什么？"
               ],
               "solution": [
-                "钠的价电子处于 $3s$ 轨道，轨道角动量为零。在本题忽略核自旋的模型里，磁矩沿测量轴的投影只有两个值。非均匀场中 $F_z\\simeq\\mu_z\\,\\partial_z B_z$，故形成两个分离斑点。经典偶极的轴向投影可以连续变化，随机取向会给出连续展宽的分布。"
+                "钠的价电子在 $3s$ 轨道，轨道角动量为零；忽略核自旋时，磁矩只来自自旋 $s=1/2$，沿测量轴只有两种投影。非均匀场产生梯度力 $F_z\\simeq\\mu_z\\,\\partial_z B_z$，把两种投影的原子拉开成两个斑点。如果按经典物理磁矩取向连续分布，屏上只会看到一条连续展宽的带。"
               ],
               "page": 34
             },
             {
               "no": "vi",
-              "title": "先沿 y 再分别沿 z 分束",
+              "title": "先沿 $y$ 分束，再分别沿 $z$ 分束",
               "prompt": [
-                "入射态为 $\\ket{z,+}$，先通过 $y$-SG，两个出口分别接一台 $z$-SG。画图并求四个出口各自占入射束的比例。"
+                "入射态为 $\\ket{z,+}$，先过 $y$-SG，两个出口各接一台 $z$-SG。画示意图并求四个末端出口各占入射束的比例。"
               ],
               "solution": [
-                "$\\ket{z,+}=(\\ket{y,+}+\\ket{y,-})/\\sqrt2$，第一步各占一半。对任一 $y$ 分支，$\\ket{y,\\pm}=(\\ket{z,+}\\pm\\ii\\ket{z,-})/\\sqrt2$，故每条路径的联合概率为 $(1/2)(1/2)=1/4$。",
+                "$\\ket{z,+}=(\\ket{y,+}+\\ket{y,-})/\\sqrt2$，第一台装置把束流分成各占 $1/2$ 的两支。每一支进入 $z$-SG 时，因 $\\ket{y,\\pm}=(\\ket{z,+}\\pm\\ii\\ket{z,-})/\\sqrt2$，又各平分为 $1/2$，故四个末端各占 $(1/2)(1/2)=1/4$。",
                 {
                   "type": "figure",
                   "name": "separate",
-                  "text": "两条路径保持分离。每个末端各占四分之一，若只读最后的正负号则各占一半。"
+                  "text": "两条路径保持分开。四个末端各占 $1/4$，合并看 $z+$ 与 $z-$ 则各占一半。"
                 }
               ],
               "page": 34
             },
             {
               "no": "vii",
-              "title": "制备两束等强的 y 自旋态",
+              "title": "制备两束强度相等的 $y$ 自旋态",
               "prompt": [
-                "钠原子沿 $x$ 飞行，入射自旋未知。设计简单装置，分离得到 $\\ket{y,+}$ 和 $\\ket{y,-}$ 两束，使长期平均强度相等。"
+                "钠原子束的入射自旋未知。设计简单装置，分离出 $\\ket{y,+}$ 和 $\\ket{y,-}$ 两束，并保证两束长期平均强度相等。"
               ],
               "solution": [
-                "直接接 $y$-SG 只能确保两个出口的态，不能确保强度相同。例如入射 $(3\\ket{y,+}+4\\ket{y,-})/5$ 时强度比为 $9:16$。",
-                "先用 $z$-SG 制备一束已知的 $z$ 本征态。按原解，挡掉 $z-$，把 $z+$ 送入 $y$-SG。设保留的束流为 $I_+$，则 \\[ I_{y+}=I_+|\\braket{y,+}{z,+}|^2=I_+/2,\\qquad I_{y-}=I_+|\\braket{y,-}{z,+}|^2=I_+/2 . \\]",
+                "直接送进 $y$-SG 只能保证出口的态，不能保证两束一样强，例如入射 $(3\\ket{y,+}+4\\ket{y,-})/5$ 时两束强度比是 $9:16$。",
+                "办法是先放一台 $z$-SG 选出已知的 $z$ 本征态：挡掉 $z-$，把强度为 $I_+$ 的 $z+$ 束送进 $y$-SG，则两出口强度必然相等： \\[ I_{y+}=I_+|\\braket{y,+}{z,+}|^2=I_+/2,\\qquad I_{y-}=I_+|\\braket{y,-}{z,+}|^2=I_+/2 . \\]",
                 {
                   "type": "pruefen",
-                  "text": "若入射恰好是纯 $z-$，原方案会挡掉全部原子。实际可选有流的那一支，例如保留较强的出口。无论选 $z+$ 还是 $z-$，沿 $y$ 测量都各占一半。"
+                  "text": "若入射凑巧是纯 $z-$，挡掉 $z-$ 会什么都不剩；实际操作保留有束流（或较强）的那一支即可，无论用 $z+$ 还是 $z-$，进 $y$-SG 后都是各占一半。"
                 }
               ],
               "page": 35
             },
             {
               "no": "viii*",
-              "title": "相干合束后再测 z",
+              "title": "相干合束后再测 $z$",
               "prompt": [
-                "回到 (vi) 的初态。第一台 $y$-SG 的两条出射束经磁偏转重新合到同一路径，再进入一台 $z$-SG。假设偏转不改变自旋、不引入相对相位且路径不可区分。画图并求两个出口概率。"
+                "回到 (vi) 的初态 $\\ket{z,+}$。把第一台 $y$-SG 的两路出射束用磁场重新合到同一路径，再进一台 $z$-SG（假设不改变自旋、不引入相位差且无法区分路径）。画图并求两个出口概率。"
               ],
               "solution": [
                 {
                   "type": "figure",
                   "name": "rejoin",
-                  "text": "先分离再相干重合，不在中途探测路径。最后一台装置测得 $z+$ 的概率为一。"
+                  "text": "先分束再相干合束，中途不记录路径。最后测得 $z+$ 的概率恢复为 $1$。"
                 },
-                "两路属于同一个纯态的相干分量，先加振幅，再取模平方。重新合并后， \\[ \\ket{\\chi_{\\rm out}}=\\frac{\\ket{y,+}+\\ket{y,-}}{\\sqrt2} =\\frac12\\left(\\colv1\\ii+\\colv1{-\\ii}\\right)=\\colv10=\\ket{z,+}. \\] 下分量相消，故 $p(z+)=1$、$p(z-)=0$。即使一次只放一个原子也一样，这是与双缝干涉相同的振幅叠加。",
-                "\\textbf{改变一个条件检验结论。} 若第二路比第一路多积累相位 $\\delta$，则 $z+$ 振幅变成 $(1+\\ee^{\\ii\\delta})/2$，概率为 $\\cos^2(\\delta/2)$。若路径信息被记录或相位彻底随机，两路不能这样相加，统计上又会得到各半。 % --- Serie 10 ----------------------------------------------------------"
+                "两路仍是同一个纯态的相干分量，必须先把振幅相加再算概率： \\[ \\ket{\\chi_{\\rm out}}=\\frac{\\ket{y,+}+\\ket{y,-}}{\\sqrt2} =\\frac12\\left(\\colv1\\ii+\\colv1{-\\ii}\\right)=\\colv10=\\ket{z,+}. \\] 下分量正好抵消，所以 $p(z+)=1$、$p(z-)=0$。即使一次只放一个原子也是如此，本质和双缝干涉相同。",
+                "\\textbf{破坏条件会怎样：}如果第二路多出相对相位 $\\delta$，则 $z+$ 振幅变为 $(1+\\ee^{\\ii\\delta})/2$，概率变为 $\\cos^2(\\delta/2)$。一旦中途记录了路径信息，或者两路相位随机，干涉消失，结果又变回 $z+$ 和 $z-$ 各占一半。 % --- Serie 10 ----------------------------------------------------------"
               ],
               "page": 35
             }
@@ -3302,7 +3302,7 @@ const COURSE = {
       "title": "钠 D 线、塞曼分裂与共振",
       "de": "Zeeman-Effekt und Resonanz",
       "date": "02.12.2026",
-      "note": "对应题库 66、69–76 · 光谱项符号按题给数据使用。考试仍要求由给定的 $S,L,J$ 求分裂。",
+      "note": "对应题库 66、69–76 · 考试不考自己推光谱项符号，但仍考由题给 $S,L,J$ 算朗德因子和塞曼分裂。",
       "page": 36,
       "tasks": [
         {
@@ -3311,60 +3311,60 @@ const COURSE = {
           "de": "Die Natrium-D-Linien im Magnetfeld",
           "page": 36,
           "items": [
-            "钠在闭壳层外有一个价电子，组态为 $[\\mathrm{Ne}]\\,3s^1$。吸收光子可到 $3p^1$，返回时发出两条邻近的黄光谱线。$D_2$ 为 $589.0\\nm$，$D_1$ 为 $589.6\\nm$。两个跃迁为",
+            "钠的价电子组态为 $[\\mathrm{Ne}]\\,3s^1$，激发到 $3p^1$ 后跃迁回基态发出两条黄光谱线：$D_2$（$589.0\\nm$）和 $D_1$（$589.6\\nm$）：",
             "\\[ D_2:\\ {}^2P_{3/2}\\to{}^2S_{1/2},\\qquad D_1:\\ {}^2P_{1/2}\\to{}^2S_{1/2}. \\]",
-            "题设用 $ {}^{2S+1}L_J$ 标记能级。单电子 $S=1/2$，$s,p$ 轨道分别对应 $L=0,1$，$J=|L-S|,\\ldots,L+S$。在弱磁场下用 $\\bm\\mu_{\\rm eff}=-g_J\\mu_B\\bm J/\\hbar$，能级移动 $\\Delta E=g_J\\mu_B Bm_J$。",
+            "记号 ${}^{2S+1}L_J$ 中，单电子 $S=1/2$，$s,p$ 对应 $L=0,1$，$J=|L-S|,\\ldots,L+S$。弱磁场下有效磁矩 $\\bm\\mu_{\\rm eff}=-g_J\\mu_B\\bm J/\\hbar$，子能级位移 $\\Delta E=g_J\\mu_B Bm_J$。",
             {
               "no": "i",
-              "title": "计算朗德因子",
+              "title": "算朗德因子 $g_J$",
               "prompt": [
-                "分别列出三个能级的 $S,L,J$，用题给公式求 $g_J$。同一个电子为什么会有不同的 $g_J$？"
+                "列出三个能级的 $S,L,J$，代入公式求 $g_J$，解释同一个电子为什么会有不同的 $g_J$。"
               ],
               "solution": [
-                "\\[ g_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)} . \\] 先代 $S(S+1)=3/4$。对 $P_{1/2}$，分子为 $3/4+3/4-2=-1/2$，分母为 $3/2$，所以 $g_J=2/3$。其余两行同理。 \\[ \\begin{array}{c|ccc|c} \\text{Term}&S&L&J&g_J\\\\\\hline {}^2S_{1/2}&1/2&0&1/2&2\\\\ {}^2P_{1/2}&1/2&1&1/2&2/3\\\\ {}^2P_{3/2}&1/2&1&3/2&4/3 \\end{array} \\] 轨道与自旋的磁矩系数分别约为 1 和 2。二者在 $\\bm J$ 方向的投影比例随耦合方式改变，故有效系数不同。$L=0$ 时只有自旋贡献。"
+                "\\[ g_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)} . \\] 先算 $S(S+1)=3/4$。以 $P_{1/2}$ 为例，分子是 $3/4+3/4-2=-1/2$，分母是 $3/2$，得 $g_J=1-1/3=2/3$。其余两行同理： \\[ \\begin{array}{c|ccc|c} \\text{Term}&S&L&J&g_J\\\\\\hline {}^2S_{1/2}&1/2&0&1/2&2\\\\ {}^2P_{1/2}&1/2&1&1/2&2/3\\\\ {}^2P_{3/2}&1/2&1&3/2&4/3 \\end{array} \\] 轨道磁矩和自旋磁矩的 $g$ 因子不同（约为 $1$ 和 $2$）。在不同耦合态里，$\\bm L$ 和 $\\bm S$ 投在总角动量 $\\bm J$ 方向上的比例不同，所以有效 $g_J$ 也不同。$L=0$ 时只有自旋贡献，$g_J=2$。"
               ],
               "page": 36
             },
             {
               "no": "ii",
-              "title": "求所有子能级",
+              "title": "求所有分裂子能级",
               "prompt": [
-                "列出各能级允许的 $m_J$ 以及用 $\\mu_BB$ 表示的能量位移，画零场和有场的能级图。"
+                "列出各能级允许的 $m_J$ 和以 $\\mu_B B$ 为单位的能量位移，画出零场与有场能级图。"
               ],
               "solution": [
-                "$m_J$ 从 $-J$ 依次加 1 到 $J$，共有 $2J+1$ 个值。每个数乘本行的 $g_J$ 就是无量纲位移。 \\[ \\begin{array}{c|c|c} & m_J & \\Delta E/(\\mu_B B)\\\\\\hline {}^2S_{1/2}&-1/2,\\ +1/2&-1,\\ +1\\\\ {}^2P_{1/2}&-1/2,\\ +1/2&-1/3,\\ +1/3\\\\ {}^2P_{3/2}&-3/2,\\ -1/2,\\ +1/2,\\ +3/2&-2,\\ -2/3,\\ +2/3,\\ +2 \\end{array} \\] 同一组内等间距 $g_J\\mu_B B$，不同组的间距各异。下一问将零场能级、有场子能级及所有允许跃迁画在一起。"
+                "$m_J$ 从 $-J$ 步进 $+1$ 取到 $+J$，共 $2J+1$ 个值，逐个乘本行的 $g_J$ 即得无量纲位移： \\[ \\begin{array}{c|c|c} & m_J & \\Delta E/(\\mu_B B)\\\\\\hline {}^2S_{1/2}&-1/2,\\ +1/2&-1,\\ +1\\\\ {}^2P_{1/2}&-1/2,\\ +1/2&-1/3,\\ +1/3\\\\ {}^2P_{3/2}&-3/2,\\ -1/2,\\ +1/2,\\ +3/2&-2,\\ -2/3,\\ +2/3,\\ +2 \\end{array} \\] 同一组相邻子能级间距均为 $g_J\\mu_B B$，不同组的间距不同。下一问画出零场、有场子能级与所有允许跃迁。"
               ],
               "page": 36
             },
             {
               "no": "iii",
-              "title": "列出所有允许的跃迁",
+              "title": "找所有允许的跃迁谱线",
               "prompt": [
-                "电偶极选择定则为 $\\Delta m_J=m_{\\rm u}-m_{\\rm l}=0,\\pm1$，其中 u、l 分别表示上、下能级。把允许的跃迁画出，并求 $D_1,D_2$ 的谱线数及相对零场线的位移。"
+                "按电偶极选择定则 $\\Delta m_J=m_{\\rm u}-m_{\\rm l}=0,\\pm1$（u、l 分别代表上、下能级），画出允许跃迁，求 $D_1,D_2$ 的谱线数和相对零场的能量位移。"
               ],
               "solution": [
-                "光子能量是上下能级之差，故谱线移动量以 $\\mu_BB$ 为单位时是 $g_{\\rm u}m_{\\rm u}-g_{\\rm l}m_{\\rm l}$。左右两图各自的左短线代表零场能量，右长线为分裂后的子能级。",
+                "光子能量等于上能级减下能级，因此谱线相对零场的位移（单位 $\\mu_BB$）是 $g_{\\rm u}m_{\\rm u}-g_{\\rm l}m_{\\rm l}$。下图中左侧短线是零场能级，右侧长线是分裂后的子能级。",
                 {
                   "type": "figure",
                   "name": "sodium",
-                  "text": "两组跃迁均指向下能级。右侧数字是子能级位移，红箭头为 $\\Delta m_J=0$，蓝绿色箭头为 $\\Delta m_J=\\pm1$。分裂幅度夸大。"
+                  "text": "所有跃迁从上能级指向下能级。右侧数字是子能级位移，红箭头为 $\\Delta m_J=0$，蓝绿箭头为 $\\Delta m_J=\\pm1$（分裂幅度夸大）。"
                 },
-                "对 $D_1$，两种上态与两种下态的四种配对都允许。对 $D_2$，从 $+3/2$ 到 $-1/2$ 及从 $-3/2$ 到 $+1/2$ 的两条因 $|\\Delta m_J|=2$ 被排除。表中按上态的 $m_J$ 逐个列出，单元格为谱线位移，横杠表示禁戒。 \\[ \\begin{array}{c|r|rr} & m_{\\rm u}&m_{\\rm l}=-1/2&m_{\\rm l}=+1/2\\\\\\hline D_1&-1/2&+2/3&-4/3\\\\ &+1/2&+4/3&-2/3\\\\\\hline D_2&-3/2&-1&\\text{--}\\\\ &-1/2&+1/3&-5/3\\\\ &+1/2&+5/3&-1/3\\\\ &+3/2&\\text{--}&+1 \\end{array} \\] 例如 $D_2$ 的 $+1/2\\to -1/2$ 给 $2/3-(-1)=5/3$。整理后，$D_1$ 有四条，位于 $\\pm2/3,\\pm4/3$。$D_2$ 有六条，位于 $\\pm1/3,\\pm1,\\pm5/3$，相邻间距 $2/3$。两组均没有光子能量保持在原零场值的跃迁。",
+                "$D_1$ 的 4 种上下配对全部满足 $|\\Delta m_J|\\le1$；$D_2$ 中 $+3/2\\to-1/2$ 和 $-3/2\\to+1/2$ 因 $|\\Delta m_J|=2$ 被排除。下表列出所有谱线位移（横杠代表禁戒）： \\[ \\begin{array}{c|r|rr} & m_{\\rm u}&m_{\\rm l}=-1/2&m_{\\rm l}=+1/2\\\\\\hline D_1&-1/2&+2/3&-4/3\\\\ &+1/2&+4/3&-2/3\\\\\\hline D_2&-3/2&-1&\\text{--}\\\\ &-1/2&+1/3&-5/3\\\\ &+1/2&+5/3&-1/3\\\\ &+3/2&\\text{--}&+1 \\end{array} \\] 例如 $D_2$ 的 $+1/2\\to-1/2$ 为 $2/3-(-1)=+5/3$。汇总得：$D_1$ 有 4 条线（位移 $\\pm2/3,\\pm4/3$）；$D_2$ 有 6 条线（位移 $\\pm1/3,\\pm1,\\pm5/3$，等距 $2/3$）。两组都不含位移为零的谱线。",
                 {
                   "type": "pruefen",
-                  "text": "这里求的是能量位移。若改问波长，$E_\\gamma=hc/\\lambda$，能量增大对应波长变短。两个子能级都发生了移动，计算光子能量时不要只读上能级。"
+                  "text": "这里算的是能量位移；若问波长，由 $E_\\gamma=hc/\\lambda$ 可知能量升高对应波长变短。算跃迁时上下能级的位移都要相减，别只看上能级。"
                 }
               ],
               "page": 37
             },
             {
               "no": "iv*",
-              "title": "磁场何时会破坏角动量耦合",
+              "title": "磁场多强会破坏角动量耦合",
               "prompt": [
-                "两条钠 D 线在零场时相差 $0.6\\nm$。将其换成能差，并与 $1\\,\\mathrm T$ 下的 $\\mu_BB$ 比较。多大磁场使二者相当？此时 $\\bm L$ 与 $\\bm S$ 的耦合如何变化？"
+                "两条钠 D 线零场波长差 $0.6\\nm$，换算成能量差，与 $1\\,\\mathrm T$ 时的 $\\mu_BB$ 比较。多大磁场下两者相当？此时 $\\bm L$ 与 $\\bm S$ 的耦合如何变化？"
               ],
               "solution": [
-                "先分别求光子能量，再作差。两条线的下能级相同，差值来自两个 $P$ 上能级的自旋轨道精细结构。 \\[ \\Delta E_{\\rm FS}=hc\\left(\\frac1{589.0\\nm}-\\frac1{589.6\\nm}\\right) \\simeq2.14\\,\\mathrm{meV}. \\] $\\mu_B=5.788\\times10^{-5}\\,\\mathrm{eV/T}$，故 $1\\,\\mathrm T$ 时只有 $0.0579\\,\\mathrm{meV}$，约小 37 倍。令 $\\mu_BB\\sim\\Delta E_{\\rm FS}$ 得 $B\\sim37\\,\\mathrm T$。这是过渡尺度。更强的场中轨道和自旋逐渐解耦，$J$ 不再是合适的好量子数，改用 $m_l,m_s$ 描述，趋近帕邢–巴克效应（Paschen-Back-Effekt）。"
+                "两条线下能级相同，光子能量差就是两个 $3p$ 上能级的精细结构分裂： \\[ \\Delta E_{\\rm FS}=hc\\left(\\frac1{589.0\\nm}-\\frac1{589.6\\nm}\\right) \\simeq2.14\\,\\mathrm{meV}. \\] 查表 $\\mu_B=5.788\\times10^{-5}\\,\\mathrm{eV/T}$，故 $1\\,\\mathrm T$ 下 $\\mu_BB=0.0579\\,\\mathrm{meV}$，比精细结构小约 $37$ 倍。令 $\\mu_BB\\sim\\Delta E_{\\rm FS}$ 得过渡磁场 $B\\sim37\\,\\mathrm T$。超过这个量级后，外磁场压过自旋轨道耦合，$\\bm L$ 和 $\\bm S$ 逐渐解耦，$J$ 不再是好量子数，改用 $m_l,m_s$ 描述，进入帕邢–巴克效应（Paschen-Back-Effekt）区。"
               ],
               "page": 38
             }
@@ -3372,30 +3372,30 @@ const COURSE = {
         },
         {
           "id": 2,
-          "title": "电子和质子的自旋共振",
+          "title": "电子与质子的自旋共振",
           "de": "Spinresonanz von Elektronen und Protonen",
           "page": 38,
           "items": [
-            "静磁场解除磁量子数简并，辐射满足 $hf=|\\Delta E|=|\\Delta\\mu_z B|$ 时可以激发共振。对电子 $\\Delta\\mu_z=-\\mu_B(\\Delta m_l+g_s\\Delta m_s)$。核磁共振成像利用质子磁化的激发及其在停止驱动后的弛豫差异来区分组织。",
+            "静磁场使磁量子数能级分裂，当交变场满足 $hf=|\\Delta E|=|\\Delta\\mu_z B|$ 时发生共振。对电子 $\\Delta\\mu_z=-\\mu_B(\\Delta m_l+g_s\\Delta m_s)$。核磁共振成像正是利用质子自旋的共振激发和弛豫差异来区分不同组织。",
             {
               "no": "i",
-              "title": "电子自旋共振",
+              "title": "电子自旋共振频率",
               "prompt": [
-                "取 $B=1\\,\\mathrm T$、$\\Delta m_l=0$，电子从 $m_s=-1/2$ 跃迁到 $+1/2$。求共振频率。"
+                "取 $B=1\\,\\mathrm T$、$\\Delta m_l=0$，电子从 $m_s=-1/2$ 跃迁到 $+1/2$，求共振频率。"
               ],
               "solution": [
-                "$\\Delta m_s=1$，$g_s\\simeq2$，所以两个自旋能级的间隔为 $g_s\\mu_BB$。由 $h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}$， \\[ f_e=\\frac{2\\mu_BB}{h} =\\frac{2(9.274\\times10^{-24})(1)}{6.626\\times10^{-34}}\\,\\mathrm{Hz} \\simeq2.80\\times10^{10}\\,\\mathrm{Hz}=28.0\\,\\mathrm{GHz}. \\]"
+                "此时 $\\Delta m_s=1$、$g_s\\simeq2$，能级差为 $2\\mu_BB$。代入 $h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}$： \\[ f_e=\\frac{2\\mu_BB}{h} =\\frac{2(9.274\\times10^{-24})(1)}{6.626\\times10^{-34}}\\,\\mathrm{Hz} \\simeq2.80\\times10^{10}\\,\\mathrm{Hz}=28.0\\,\\mathrm{GHz}. \\]"
               ],
               "page": 38
             },
             {
               "no": "ii",
-              "title": "质子自旋共振",
+              "title": "质子自旋共振频率",
               "prompt": [
-                "同样取 $1\\,\\mathrm T$。氢核的 $m_I=\\pm1/2$，核磁子 $\\mu_N=e\\hbar/(2m_p)=3.152\\times10^{-8}\\,\\mathrm{eV/T}$，$g_p=5.586$。求质子的共振频率并与电子比较。"
+                "同样取 $1\\,\\mathrm T$。氢核 $m_I=\\pm1/2$，核磁子 $\\mu_N=e\\hbar/(2m_p)=3.152\\times10^{-8}\\,\\mathrm{eV/T}$，$g_p=5.586$。求质子共振频率并与电子比较。"
               ],
               "solution": [
-                "用正的能隙大小 $g_p\\mu_NB$，普通频率用 $h$ 而非 $\\hbar$， \\[ f_p=\\frac{5.586(3.152\\times10^{-8})}{4.13567\\times10^{-15}}\\,\\mathrm{Hz} \\simeq4.26\\times10^7\\,\\mathrm{Hz}=42.6\\,\\mathrm{MHz}. \\] 比值 $f_e/f_p=(g_s/g_p)(m_p/m_e)\\simeq657$。质子的质量大得多，核磁子小得多，$g$ 因子的差异又部分补偿了质量比。质子磁矩与自旋同向，能级高低的次序与电子相反，求频率只取正的能量差。 % --- Serie 11 ----------------------------------------------------------"
+                "能级差为 $g_p\\mu_NB$，算普通频率 $f$ 用普朗克常数 $h$（以 $\\mathrm{eV\\,s}$ 计）： \\[ f_p=\\frac{5.586(3.152\\times10^{-8})}{4.13567\\times10^{-15}}\\,\\mathrm{Hz} \\simeq4.26\\times10^7\\,\\mathrm{Hz}=42.6\\,\\mathrm{MHz}. \\] 比值 $f_e/f_p=(g_s/g_p)(m_p/m_e)\\simeq657$。质子比电子重得多，核磁子小很多，$g$ 因子的差异部分抵消了质量比。质子磁矩与自旋同向，能级高低顺序与电子相反，求频率时取正的能量差即可。 % --- Serie 11 ----------------------------------------------------------"
               ],
               "page": 38
             }
@@ -3409,7 +3409,7 @@ const COURSE = {
       "title": "磁场中自旋的时间演化",
       "de": "Zeitentwicklung",
       "date": "09.12.2026",
-      "note": "考试大题重点 · 依次确定场方向、哈密顿量、初始向量、演化和测量基。",
+      "note": "考试必考大题重点 · 按顺序确定磁场方向、哈密顿矩阵、初值、演化方程和测量基。",
       "page": 39,
       "tasks": [
         {
@@ -3418,96 +3418,96 @@ const COURSE = {
           "de": "Zeitabhängige Spinwellenfunktion",
           "page": 39,
           "items": [
-            "练习把薛定谔方程写成矩阵并解初值问题，再计算含时概率与期望值。相同方法也适用于其他二态系统。前半题给出沿 $x$ 的均匀静磁场 $\\bm B=B\\bm e_x$，只考虑电子的自旋。取 $e>0$，$g_s\\simeq2$。",
+            "练习把含时薛定谔方程写成矩阵并求解初值问题，再算含时概率和期望值。前半题设均匀静磁场沿 $x$ 轴 $\\bm B=B\\bm e_x$，只考虑电子自旋，取 $e>0$、$g_s\\simeq2$。",
             {
               "no": "i",
-              "title": "建立一阶方程组",
+              "title": "建立一阶微分方程组",
               "prompt": [
-                "在常用的 $z$ 基中写出含时薛定谔方程和两个展开系数满足的微分方程。"
+                "在 $z$ 基下写出含时薛定谔方程，以及两个展开系数满足的一阶微分方程。"
               ],
               "solution": [
-                "电子带负电，故 $\\hat{\\bm\\mu}=-g_s\\mu_B\\hat{\\bm S}/\\hbar$。磁能还带一个负号，两者相消，场方向选择 $\\hat S_x$， \\[ \\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B =\\frac{g_s\\mu_BB}{\\hbar}\\hat S_x =\\frac{\\hbar\\omega_L}{2}\\mat0110,\\qquad \\omega_L=\\frac{g_s\\mu_BB}{\\hbar}\\simeq\\frac{eB}{m_e}. \\] 写 $\\ket{\\chi(t)}=\\alpha(t)\\ket{z,+}+\\beta(t)\\ket{z,-}$。把 $\\hat H$ 放到方程右侧并逐行读出， \\[ \\ii\\hbar\\colv{\\dot\\alpha}{\\dot\\beta} =\\frac{\\hbar\\omega_L}{2}\\mat0110\\colv\\alpha\\beta,\\qquad \\ii\\dot\\alpha=\\frac{\\omega_L}2\\beta,\\quad \\ii\\dot\\beta=\\frac{\\omega_L}2\\alpha. \\] 选择 $z$ 基只规定向量分量的含义，哈密顿量仍由真实磁场方向决定。"
+                "电子带负电，$\\hat{\\bm\\mu}=-g_s\\mu_B\\hat{\\bm S}/\\hbar$；势能 $\\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B$ 又带负号，两负相消。磁场沿 $x$ 轴所以选 $\\hat S_x$： \\[ \\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B =\\frac{g_s\\mu_BB}{\\hbar}\\hat S_x =\\frac{\\hbar\\omega_L}{2}\\mat0110,\\qquad \\omega_L=\\frac{g_s\\mu_BB}{\\hbar}\\simeq\\frac{eB}{m_e}. \\] 设 $\\ket{\\chi(t)}=\\alpha(t)\\ket{z,+}+\\beta(t)\\ket{z,-}$，代入 $\\ii\\hbar\\partial_t\\ket\\chi=\\hat H\\ket\\chi$ 并逐行写出： \\[ \\ii\\hbar\\colv{\\dot\\alpha}{\\dot\\beta} =\\frac{\\hbar\\omega_L}{2}\\mat0110\\colv\\alpha\\beta,\\qquad \\ii\\dot\\alpha=\\frac{\\omega_L}2\\beta,\\quad \\ii\\dot\\beta=\\frac{\\omega_L}2\\alpha. \\] 选 $z$ 基只是规定列向量上下两行的含义，哈密顿量里用哪个矩阵始终由真实磁场方向决定。"
               ],
               "page": 39
             },
             {
               "no": "ii",
-              "title": "由初态求解",
+              "title": "由初态解出 $\\ket{\\chi(t)}$",
               "prompt": [
-                "给定 $\\ket{\\chi(0)}=\\ket{z,+}$，求任意时刻的自旋态。"
+                "已知初态 $\\ket{\\chi(0)}=\\ket{z,+}$，求任意时刻 $t$ 的自旋态。"
               ],
               "solution": [
-                "初值为 $\\alpha(0)=1,\\beta(0)=0$。对第一行再求导，用第二行消去 $\\dot\\beta$， \\[ \\ddot\\alpha=-\\frac{\\ii\\omega_L}{2}\\dot\\beta =-\\frac{\\omega_L^2}{4}\\alpha . \\] 故 $\\alpha=C\\cos(\\omega_Lt/2)+D\\sin(\\omega_Lt/2)$。由 $\\alpha(0)=1$ 和 $\\dot\\alpha(0)=-\\ii\\omega_L\\beta(0)/2=0$ 得 $C=1,D=0$。由第一行反求 $\\beta=2\\ii\\dot\\alpha/\\omega_L$， \\[ \\boxed{\\ket{\\chi(t)}=\\colv{\\cos(\\omega_Lt/2)}{-\\ii\\sin(\\omega_Lt/2)}} . \\]",
+                "初值为 $\\alpha(0)=1,\\beta(0)=0$。对第一式再求导，把第二式 $\\dot\\beta=-\\ii\\omega_L\\alpha/2$ 代入消去 $\\beta$： \\[ \\ddot\\alpha=-\\frac{\\ii\\omega_L}{2}\\dot\\beta =-\\frac{\\omega_L^2}{4}\\alpha . \\] 通解是 $\\alpha=C\\cos(\\omega_Lt/2)+D\\sin(\\omega_Lt/2)$。由 $\\alpha(0)=1$ 和 $\\dot\\alpha(0)=-\\ii\\omega_L\\beta(0)/2=0$ 定出 $C=1,D=0$。再代回第一式得 $\\beta=2\\ii\\dot\\alpha/\\omega_L$： \\[ \\boxed{\\ket{\\chi(t)}=\\colv{\\cos(\\omega_Lt/2)}{-\\ii\\sin(\\omega_Lt/2)}} . \\]",
                 {
                   "type": "pruefen",
-                  "text": "初值与归一化都能检验答案，但把 $-\\ii$ 写成 $+\\ii$ 也能通过这两个检验。还应检查 $\\dot\\beta(0)=-\\ii\\omega_L/2$，或代回任一条一阶方程。"
+                  "text": "初值和归一化查不出 $-\\ii$ 与 $+\\ii$ 的符号错，必须把解代回一阶方程检查 $\\dot\\beta(0)=-\\ii\\omega_L/2$。"
                 }
               ],
               "page": 39
             },
             {
               "no": "iii",
-              "title": "第一次完全翻转",
+              "title": "第一次完全翻转时间",
               "prompt": [
-                "求测 $S_z$ 得 $-\\hbar/2$ 的概率和首次必然翻转时间 $t_\\pi$。计算 $B=1\\,\\mathrm T$ 的结果，比较 $\\omega_L/(2\\pi)$ 与上一套的电子共振频率并解释。"
+                "求测 $S_z$ 得 $-\\hbar/2$ 的概率和首次完全翻转时间 $t_\\pi$。算 $B=1\\,\\mathrm T$ 时的数值，把 $\\omega_L/(2\\pi)$ 与 Serie 10 的电子共振频率对比并解释。"
               ],
               "solution": [
-                "测量基就是当前展开基，取第二个系数的模平方， \\[ p(z-,t)=|\\beta|^2=\\sin^2(\\omega_Lt/2),\\qquad t_\\pi=\\frac{\\pi}{\\omega_L}=\\frac{1}{2f_L}. \\] $B=1\\,\\mathrm T$ 时 $\\omega_L\\simeq1.76\\times10^{11}\\,\\mathrm{rad/s}$，$f_L\\simeq28.0\\,\\mathrm{GHz}$。周期约 $35.7\\,\\mathrm{ps}$，首次翻转约 $17.9\\,\\mathrm{ps}$。原因是两本征能量为 $\\pm\\hbar\\omega_L/2$，所以 $hf_{\\rm res}=\\Delta E=\\hbar\\omega_L$，恰有 $f_{\\rm res}=f_L$。",
+                "当前正是 $z$ 基，测得 $z-$ 的概率就是下分量 $\\beta(t)$ 的模平方： \\[ p(z-,t)=|\\beta|^2=\\sin^2(\\omega_Lt/2),\\qquad t_\\pi=\\frac{\\pi}{\\omega_L}=\\frac{1}{2f_L}. \\] 当 $B=1\\,\\mathrm T$ 时，$\\omega_L\\simeq1.76\\times10^{11}\\,\\mathrm{rad/s}$，$f_L=\\omega_L/(2\\pi)\\simeq28.0\\,\\mathrm{GHz}$。进动周期约 $35.7\\,\\mathrm{ps}$，半周期（首次完全翻转）约 $17.9\\,\\mathrm{ps}$。两本征能量为 $\\pm\\hbar\\omega_L/2$，能级差 $\\Delta E=\\hbar\\omega_L=hf_{\\rm res}$，所以共振频率正好等于拉莫尔进动频率 $f_L$。",
                 {
                   "type": "figure",
                   "name": "spinflip",
-                  "text": "横坐标为转角 $\\omega_Lt$。红色实线为 $p(z-)$，蓝绿色虚线为 $p(z+)$，任意时刻之和为一。"
+                  "text": "横轴为转角 $\\omega_Lt$。红实线是 $p(z-)$，蓝绿虚线是 $p(z+)$，任意时刻之和为 $1$。"
                 }
               ],
               "page": 40
             },
-            "后半题换成另一个静磁场。给定以下用 $z$ 基表示的旋量，$\\omega_L=eB/m_e$。记 $c=\\cos(\\vartheta/2)$，$s=\\sin(\\vartheta/2)$，$\\phi=\\omega_Lt/2$。",
+            "后半题换另一个静磁场。给定 $z$ 基下的含时旋量，$\\omega_L=eB/m_e$。简记 $c=\\cos(\\vartheta/2)$、$s=\\sin(\\vartheta/2)$、$\\phi=\\omega_Lt/2$：",
             "\\[\\ket{\\chi(t)}=\\colv{\\alpha(t)}{\\beta(t)}=\\colv{c\\,\\ee^{-\\ii\\phi}}{s\\,\\ee^{+\\ii\\phi}}.\\]",
             {
               "no": "iv",
-              "title": "换到 x 基测量",
+              "title": "改在 $x$ 基测量",
               "prompt": [
-                "测量 $S_x$ 得到 $\\ket{x,-}$ 的概率是多少？解释振荡原因。提示：$2\\cos(\\vartheta/2)\\sin(\\vartheta/2)=\\sin\\vartheta$。"
+                "求测 $S_x$ 得 $\\ket{x,-}$ 的概率并解释为何振荡。提示：$2\\cos(\\vartheta/2)\\sin(\\vartheta/2)=\\sin\\vartheta$。"
               ],
               "solution": [
-                "$\\bra{x,-}=(1,-1)/\\sqrt2$。先相减，再取模平方， \\[ \\begin{aligned} p(x-,t)&=\\frac12|c\\ee^{-\\ii\\phi}-s\\ee^{\\ii\\phi}|^2\\\\ &=\\frac12(c^2+s^2-2cs\\cos2\\phi)=\\frac{1-\\sin\\vartheta\\cos(\\omega_Lt)}2 . \\end{aligned} \\] 两项能量不同，相对相位随时间变化。投影到同一个结果时有干涉，故一般会振荡。$\\vartheta=0$ 时只有一个非零能量分量，$p(x-)=1/2$ 恒定。"
+                "左矢 $\\bra{x,-}=(1,-1)/\\sqrt2$，与 $\\ket{\\chi(t)}$ 做内积再取模平方： \\[ \\begin{aligned} p(x-,t)&=\\frac12|c\\ee^{-\\ii\\phi}-s\\ee^{\\ii\\phi}|^2\\\\ &=\\frac12(c^2+s^2-2cs\\cos2\\phi)=\\frac{1-\\sin\\vartheta\\cos(\\omega_Lt)}2 . \\end{aligned} \\] 上下两项对应不同能量，相对相位 $2\\phi=\\omega_Lt$ 随时间变化，投影到 $\\ket{x,-}$ 时两项发生干涉，产生余弦振荡。若 $\\vartheta=0$，初态只含一项，$p(x-)=1/2$ 恒定不变。"
               ],
               "page": 40
             },
             {
               "no": "v",
-              "title": "y 分量能看到相位吗",
+              "title": "求 $y$ 分量期望值",
               "prompt": [
-                "计算 $\\av{S_y}$。只看旋量与算符，能否预料结果是否依赖时间？"
+                "计算 $\\av{S_y}$。只看旋量和算符矩阵，能否提前判断它是否随时间变化？"
               ],
               "solution": [
-                "在 $z$ 基中，$\\hat S_y$ 只有非对角元，必然取到混合项。先算 \\[ \\alpha^*\\beta=cs\\ee^{2\\ii\\phi} =\\tfrac12\\sin\\vartheta\\,\\ee^{\\ii\\omega_Lt}. \\] 再代入矩阵， \\[ \\av{S_y}=\\frac{\\hbar}{2}(\\alpha^*,\\beta^*)\\colv{-\\ii\\beta}{\\ii\\alpha} =\\hbar\\operatorname{Im}(\\alpha^*\\beta) =\\frac{\\hbar}{2}\\sin\\vartheta\\sin(\\omega_Lt). \\] 两项皆存在、场非零时有时间依赖。取 $\\vartheta=\\pi/2$、$\\omega_Lt=\\pi/2$，得到 $+\\hbar/2$，可用于检查虚部前的符号。"
+                "在 $z$ 基下 $\\hat S_y$ 只有非对角元，一定会把 $\\alpha^*$ 和 $\\beta$ 交叉乘在一起。先算 \\[ \\alpha^*\\beta=cs\\ee^{2\\ii\\phi} =\\tfrac12\\sin\\vartheta\\,\\ee^{\\ii\\omega_Lt}. \\] 代入 $\\av{S_y}=\\bra\\chi\\hat S_y\\ket\\chi$： \\[ \\av{S_y}=\\frac{\\hbar}{2}(\\alpha^*,\\beta^*)\\colv{-\\ii\\beta}{\\ii\\alpha} =\\hbar\\operatorname{Im}(\\alpha^*\\beta) =\\frac{\\hbar}{2}\\sin\\vartheta\\sin(\\omega_Lt). \\] 只要 $\\alpha,\\beta$ 都非零且磁场非零，交叉项的相对相位就随时间变化。代入 $\\vartheta=\\pi/2,\\omega_Lt=\\pi/2$ 得 $+\\hbar/2$，可核对正负号。"
               ],
               "page": 41
             },
             {
               "no": "vi",
-              "title": "求期望值矢量并解释守恒",
+              "title": "期望值矢量与守恒量",
               "prompt": [
-                "再求 $\\av{S_x},\\av{S_z}$、矢量 $\\av{\\hat{\\bm S}}$ 的长度和运动。哪一分量不变？对应什么对易关系？"
+                "再求 $\\av{S_x},\\av{S_z}$、矢量 $\\av{\\hat{\\bm S}}$ 的长度和运动轨迹。哪个分量守恒？对应哪条对易关系？"
               ],
               "solution": [
-                "$\\hat S_x$ 读取混合项的实部，$\\hat S_z$ 只比较两个权重， \\[ \\begin{aligned} \\av{S_x}&=\\hbar\\operatorname{Re}(\\alpha^*\\beta)=\\frac{\\hbar}2\\sin\\vartheta\\cos(\\omega_Lt),\\\\ \\av{S_z}&=\\frac{\\hbar}2(|\\alpha|^2-|\\beta|^2)=\\frac{\\hbar}2\\cos\\vartheta . \\end{aligned} \\] 三项平方相加后，$\\cos^2(\\omega_Lt)+\\sin^2(\\omega_Lt)=1$，再用 $\\sin^2\\vartheta+\\cos^2\\vartheta=1$，得到 $|\\av{\\hat{\\bm S}}|=\\hbar/2$。横向分量在圆上旋转，纵向不变，构成拉莫尔进动（Larmorpräzession）。由 $\\hat H=\\omega_L\\hat S_z$ 可知 $[\\hat H,\\hat S_z]=0$，因此 $S_z$ 的整个测量分布守恒。"
+                "$\\hat S_x$ 取出交叉项实部，$\\hat S_z$ 只比较两个系数的模平方： \\[ \\begin{aligned} \\av{S_x}&=\\hbar\\operatorname{Re}(\\alpha^*\\beta)=\\frac{\\hbar}2\\sin\\vartheta\\cos(\\omega_Lt),\\\\ \\av{S_z}&=\\frac{\\hbar}2(|\\alpha|^2-|\\beta|^2)=\\frac{\\hbar}2\\cos\\vartheta . \\end{aligned} \\] 三分量平方和化简得 $|\\av{\\hat{\\bm S}}|=\\hbar/2$。纵向 $\\av{S_z}$ 保持不变，横向分量在 $xy$ 平面匀速画圆，构成拉莫尔进动（Larmorpräzession）。因为 $\\hat H=\\omega_L\\hat S_z$，有 $[\\hat H,\\hat S_z]=0$，所以 $S_z$ 的分布守恒。"
               ],
               "page": 41
             },
             {
               "no": "vii",
-              "title": "两种静磁场为何翻转程度不同",
+              "title": "为什么后半题通常不能完全反向",
               "prompt": [
-                "第二个磁场指向哪里？自旋与场的夹角是多少？与前半题比较，解释后半题为何通常不能完全反向。"
+                "第二个磁场指向哪里？自旋与磁场夹角多大？对比前半题，解释后半题为何一般不能翻转到完全相反的方向。"
               ],
               "solution": [
-                "对给定旋量逐项求导，$\\ii\\hbar\\dot\\alpha=(\\hbar\\omega_L/2)\\alpha$，$\\ii\\hbar\\dot\\beta=-(\\hbar\\omega_L/2)\\beta$。所以 $\\hat H$ 在 $z$ 基中是对角矩阵，对应沿 $+z$ 的场。由 $\\av{S_z}/|\\av{\\hat{\\bm S}}|=\\cos\\vartheta$，夹角为 $\\vartheta$。",
-                "第一种场沿 $x$，初态沿 $z$，没有沿场分量，转半圈可完全反向。第二种场中，半圈后横向分量反号，纵向分量原样保留。只有初始纵向分量为零，即 $\\vartheta=\\pi/2$，才可能完全反向。",
+                "对旋量逐行求导：$\\ii\\hbar\\dot\\alpha=(\\hbar\\omega_L/2)\\alpha$，$\\ii\\hbar\\dot\\beta=-(\\hbar\\omega_L/2)\\beta$，可见 $\\hat H=\\omega_L\\hat S_z$，磁场沿 $+z$ 方向。由 $\\av{S_z}/|\\av{\\hat{\\bm S}}|=\\cos\\vartheta$ 知夹角为 $\\vartheta$。",
+                "前半题磁场沿 $x$、初态沿 $z$，两者垂直（沿场分量为零），转半圈正好完全反向。后半题里沿场的 $\\av{S_z}$ 守恒不变，转半圈只把横向分量反号，只有当 $\\vartheta=\\pi/2$（垂直于磁场）时才能完全反向。",
                 {
                   "type": "pruefen",
-                  "text": "纯自旋态的期望矢量长度是 $\\hbar/2$，而 $\\sqrt{\\av{\\hat{\\bm S}^{\\,2}}}=\\sqrt3\\,\\hbar/2$。两者的平方相差三分量方差之和。静态横场的半周翻转时间也要和外加振荡场驱动的脉冲时间区分。"
+                  "text": "纯自旋态的期望矢量长度是 $\\hbar/2$，而总自旋大小 $\\sqrt{\\av{\\hat{\\bm S}^{\\,2}}}=\\sqrt3\\,\\hbar/2$，两者的平方差等于三个分量的方差之和。静态横场的半周翻转时间也不要和共振交流场的脉冲时间混为一谈。"
                 },
                 "% --- Serie 12 ----------------------------------------------------------"
               ],
@@ -3523,50 +3523,50 @@ const COURSE = {
       "title": "交换反对称性与离子磁矩",
       "de": "Mehrelektronensysteme",
       "date": "16.12.2026",
-      "note": "对应题库 77–86 · 题纲排除 (iv) 的洪特规则和光谱项符号，但这里完整给出其解法。",
+      "note": "对应题库 77–86 · 考纲不考 (iv) 的洪特规则和光谱项符号，此处保留完整解法供参考。",
       "page": 42,
       "tasks": [
         {
           "id": 1,
-          "title": "从泡利原理到磁矩",
+          "title": "从泡利原理到离子磁矩",
           "de": "Vom Pauli-Prinzip zum magnetischen Moment",
           "page": 42,
           "items": [
-            "从全同粒子的交换对称性出发，理解为何不直接作用于自旋的排斥势也能使不同总自旋的态能量不同，再用离子的磁矩与谱学检验模型。以下的粒子标签 1、2 都包含空间和自旋坐标。",
+            "从全同电子的交换反对称出发，理解为什么静电排斥能会让单重态和三重态出现能量差，再结合离子磁矩与谱学实验检验模型。下面粒子编号 1、2 同时包含空间位置和自旋。",
             {
               "no": "i",
               "title": "斯莱特行列式与泡利原理",
               "prompt": [
-                "两电子占据单粒子态 $\\psi_a,\\psi_b$。写出反对称的双电子波函数，交换两个粒子，证明波函数变号。若 $\\psi_a=\\psi_b$ 会发生什么？"
+                "两电子占据单粒子态 $\\psi_a,\\psi_b$。写出反对称双电子波函数，交换两电子证明它变号，并说明 $\\psi_a=\\psi_b$ 时会发生什么。"
               ],
               "solution": [
-                "对两个正交归一的自旋轨道，斯莱特行列式（Slater-Determinante）展开为 \\[ \\begin{aligned} \\Psi(1,2)&=\\frac1{\\sqrt2}\\begin{vmatrix}\\psi_a(1)&\\psi_b(1)\\\\ \\psi_a(2)&\\psi_b(2)\\end{vmatrix}\\\\ &=\\frac{\\psi_a(1)\\psi_b(2)-\\psi_b(1)\\psi_a(2)}{\\sqrt2},\\\\ \\Psi(2,1)&=\\frac{\\psi_a(2)\\psi_b(1)-\\psi_b(2)\\psi_a(1)}{\\sqrt2}=-\\Psi(1,2). \\end{aligned} \\] 交换粒子等价于交换两行。若占据完全相同的单电子态，两列相同，行列式恒为零，无法归一化。这就得到泡利不相容原理（Pauli-Prinzip）。同一空间轨道上的两个电子仍可具有相反自旋。"
+                "对两个正交归一的单电子自旋轨道，斯莱特行列式（Slater-Determinante）展开为 \\[ \\begin{aligned} \\Psi(1,2)&=\\frac1{\\sqrt2}\\begin{vmatrix}\\psi_a(1)&\\psi_b(1)\\\\ \\psi_a(2)&\\psi_b(2)\\end{vmatrix}\\\\ &=\\frac{\\psi_a(1)\\psi_b(2)-\\psi_b(1)\\psi_a(2)}{\\sqrt2},\\\\ \\Psi(2,1)&=\\frac{\\psi_a(2)\\psi_b(1)-\\psi_b(2)\\psi_a(1)}{\\sqrt2}=-\\Psi(1,2). \\end{aligned} \\] 交换两个电子相当于交换行列式的两行，所以整体变号。若 $\\psi_a=\\psi_b$，两列完全相同，行列式恒为零，无法归一化，这就是泡利不相容原理（Pauli-Prinzip）。同一空间轨道仍可放两个自旋相反的电子。"
               ],
               "page": 42
             },
             {
               "no": "ii",
-              "title": "单重态和三重态",
+              "title": "单重态与三重态",
               "prompt": [
-                "两个 $s=1/2$ 的自旋可组成哪四个态？给出自旋部分的交换对称性，推出空间部分的对称性，并解释平行自旋的电子为何平均相隔较远。"
+                "两个 $s=1/2$ 自旋可组成哪四个态？写出各自旋态的交换对称性，推出空间部分的对称性，解释为什么平行自旋电子平均距离更远。"
               ],
               "solution": [
-                "按照总自旋 $S$ 和投影 $M$ 排列，三个三重态（Triplett）为 \\[ \\ket{1,1}=\\ket{\\uparrow\\uparrow},\\qquad \\ket{1,0}=\\frac{\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow}}{\\sqrt2},\\qquad \\ket{1,-1}=\\ket{\\downarrow\\downarrow}. \\] 它们在交换下都保持不变，所以空间部分必须反对称。单重态（Singulett）为 \\[ \\ket{0,0}=\\frac{\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow}}{\\sqrt2}. \\] 此时自旋部分交换变号，空间部分必须对称。平行自旋属于三重态，反对称空间波函数在 $\\bm r_1=\\bm r_2$ 时为零，抑制近距离相遇。在同一对轨道的比较中，这通常降低平均库仑排斥。",
+                "按总自旋 $S$ 和投影 $M$ 列出三个三重态（Triplett）： \\[ \\ket{1,1}=\\ket{\\uparrow\\uparrow},\\qquad \\ket{1,0}=\\frac{\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow}}{\\sqrt2},\\qquad \\ket{1,-1}=\\ket{\\downarrow\\downarrow}. \\] 它们交换两电子时不变号（自旋对称），为保证总波函数反对称，空间部分必须反对称。单重态（Singulett）只有一个： \\[ \\ket{0,0}=\\frac{\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow}}{\\sqrt2}. \\] 它交换时变号（自旋反对称），因此空间部分必须对称。平行自旋属于三重态，反对称空间波函数在 $\\bm r_1=\\bm r_2$ 处恒为零，两电子不易靠得很近，在同一对轨道比较时库仑排斥能更低。",
                 {
                   "type": "pruefen",
-                  "text": "只看 $\\uparrow\\downarrow$ 不能判断总自旋。该直积态同时包含单重态和三重态的 $M=0$ 分量。"
+                  "text": "不能只看 $\\ket{\\uparrow\\downarrow}$ 就认为总自旋是 $0$：这个乘积态其实是单重态 $\\ket{0,0}$ 和三重态 $\\ket{1,0}$ 的等权叠加。"
                 }
               ],
               "page": 42
             },
             {
               "no": "iii",
-              "title": "由总自旋平方求出耦合项",
+              "title": "从总自旋平方推导自旋点积",
               "prompt": [
-                "由 $\\hat{\\bm S}=\\hat{\\bm S}_1+\\hat{\\bm S}_2$ 推出两自旋点积的期望值。分别对单重态和三重态求值。为何可用 $-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$ 表示能差，即使微观哈密顿量没有直接耦合自旋的项？"
+                "由 $\\hat{\\bm S}=\\hat{\\bm S}_1+\\hat{\\bm S}_2$ 求出 $\\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}$，分别代入单重态和三重态。微观哈密顿量里没有直接耦合自旋的项，为什么还能用 $-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$ 表示能差？"
               ],
               "solution": [
-                "不同粒子的自旋算符对易。展开平方并移项得到 \\[ 2\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2=\\hat{\\bm S}^{\\,2}-\\hat{\\bm S}_1^{\\,2}-\\hat{\\bm S}_2^{\\,2}. \\] 每个电子都有 $s(s+1)=3/4$，两个 $1/2$ 相加允许 $S=0,1$。于是 \\[ \\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}= \\frac{\\hbar^2}{2}\\left[S(S+1)-\\frac32\\right]= \\begin{cases} -3\\hbar^2/4,&S=0,\\\\ +\\hbar^2/4,&S=1 . \\end{cases} \\] 在只关心这两个能量的子空间，可以取 $\\hat H_{\\rm eff}=C-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$，使 $E_T-E_S=-J_{\\rm xc}\\hbar^2$。常数 $C$ 确定共同的能量零点。这个形式将空间波函数的对称性与库仑排斥造成的能量差写成等效自旋模型，未引入新的微观力。"
+                "不同电子的自旋算符对易，展开 $\\hat{\\bm S}^{\\,2}=(\\hat{\\bm S}_1+\\hat{\\bm S}_2)^2$ 并移项： \\[ 2\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2=\\hat{\\bm S}^{\\,2}-\\hat{\\bm S}_1^{\\,2}-\\hat{\\bm S}_2^{\\,2}. \\] 单个电子 $s(s+1)=3/4$，总自旋 $S$ 可取 $0$ 或 $1$，于是 \\[ \\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}= \\frac{\\hbar^2}{2}\\left[S(S+1)-\\frac32\\right]= \\begin{cases} -3\\hbar^2/4,&S=0,\\\\ +\\hbar^2/4,&S=1 . \\end{cases} \\] 在只涉及这两个能级的子空间里，可构造等效哈密顿量 $\\hat H_{\\rm eff}=C-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$，使 $E_T-E_S=-J_{\\rm xc}\\hbar^2$（$C$ 定能量零点）。它只是把“交换对称性 + 库仑排斥”带来的能量差改写成方便计算的自旋形式，并未引入新的微观作用力。"
               ],
               "page": 43
             },
@@ -3574,51 +3574,51 @@ const COURSE = {
               "no": "iv",
               "title": "洪特规则与光谱项符号（拓展）",
               "prompt": [
-                "对 $\\mathrm{Fe}^{3+}(3d^5)$ 与 $\\mathrm{Fe}^{2+}(3d^6)$，用洪特规则求 $S,L,J$、项符号 $ {}^{2S+1}L_J$ 和朗德因子。提示：在 $m_l=-2,\\ldots,2$ 的格子中放电子，注意半满与超过半满的区别。"
+                "对 $\\mathrm{Fe}^{3+}(3d^5)$ 和 $\\mathrm{Fe}^{2+}(3d^6)$，按洪特规则求 $S,L,J$、项符号 ${}^{2S+1}L_J$ 和朗德因子 $g_J$。"
               ],
               "solution": [
-                "按题意取自由离子高自旋基态。先尽可能使自旋平行，再在这一条件下使轨道投影达到最大。下面的方格给出最高投影的一种排列。",
+                "自由离子高自旋基态先让总自旋 $S$ 最大，再在同 $S$ 下让轨道投影总和最大。下图给出一组最大投影排布：",
                 {
                   "type": "figure",
                   "name": "ions",
-                  "text": "五个格子代表五个 d 轨道。第二行第六个电子需与原有电子反向配对。"
+                  "text": "五个方格代表五个 $d$ 轨道。$\\mathrm{Fe}^{2+}$ 的第六个电子必须反平行填入。"
                 },
-                "$\\mathrm{Fe}^{3+}$ 恰半满，$S=5/2$，最高 $M_L=-2-1+0+1+2=0$，故 $L=0$，$J=5/2$。项为 $ {}^6S_{5/2}$，$g_J=2$。",
-                "$\\mathrm{Fe}^{2+}$ 的第六个电子放入 $m_l=+2$，$S=(5-1)/2=2$，$L=2$。已超过半满，取 $J=L+S=4$，得 $ {}^5D_4$。代朗德公式，$g_J=1+(20+6-6)/40=3/2$。"
+                "$\\mathrm{Fe}^{3+}$ 恰好半满：$S=5/2$，最高 $M_L=-2-1+0+1+2=0$，故 $L=0$、$J=5/2$，项符号 ${}^6S_{5/2}$，$g_J=2$。",
+                "$\\mathrm{Fe}^{2+}$ 第六个电子填入 $m_l=+2$：$S=(5-1)/2=2$，$L=2$；壳层超过半满取 $J=L+S=4$，项符号 ${}^5D_4$，代入朗德公式得 $g_J=1+(20+6-6)/40=3/2$。"
               ],
               "page": 43
             },
             {
               "no": "v",
-              "title": "哪种磁矩模型更接近实验",
+              "title": "哪种磁矩模型更贴近实验",
               "prompt": [
-                "对上述两种铁离子及 $\\mathrm{Ni}^{2+}(3d^8,S=1,L=3,J=4)$ 求自由离子磁矩与纯自旋磁矩。与实验 $5.9,5.4,3.2\\,\\mu_B$ 依次比较，说明固体中的轨道角动量如何变化。为什么 $\\mathrm{Fe}^{3+}$ 不能区分两种模型？"
+                "计算上述两种铁离子以及 $\\mathrm{Ni}^{2+}(3d^8,S=1,L=3,J=4)$ 的自由离子有效磁矩和纯自旋磁矩，与实测值 $5.9,5.4,3.2\\,\\mu_B$ 对比。固体里轨道角动量怎么变化？为什么 $\\mathrm{Fe}^{3+}$ 区分不了两种模型？"
               ],
               "solution": [
-                "对镍离子 $g_J=1+(20+2-12)/40=5/4$。分别代入 \\[ \\mu_{\\rm eff}=g_J\\sqrt{J(J+1)}\\,\\mu_B,\\qquad \\mu_{\\rm spin}=2\\sqrt{S(S+1)}\\,\\mu_B. \\] 例如 $\\mathrm{Fe}^{2+}$ 的两种结果是 $1.5\\sqrt{20}\\,\\mu_B$ 与 $2\\sqrt6\\,\\mu_B$。整理如下。 \\[ \\begin{array}{c|cccc} &g_J&\\mu_{\\rm eff}/\\mu_B&\\mu_{\\rm spin}/\\mu_B&\\mu_{\\rm exp}/\\mu_B\\\\\\hline \\mathrm{Fe}^{3+}&2&5.92&5.92&5.9\\\\ \\mathrm{Fe}^{2+}&3/2&6.71&4.90&5.4\\\\ \\mathrm{Ni}^{2+}&5/4&5.59&2.83&3.2 \\end{array} \\] 后两行的纯自旋结果更接近实验。邻原子的配位场（Ligandenfeld）破坏球对称性，可使轨道成为没有净环流的实组合，轨道磁矩大幅受抑，称为轨道淬灭（Quenching）。自旋轨道耦合仍可混入少量轨道贡献，所以实测略高于纯自旋值。第一行原本 $L=0$，两种预测相同，无法由这一数据鉴别淬灭。"
+                "先算 $\\mathrm{Ni}^{2+}$ 的朗德因子 $g_J=1+(20+2-12)/40=5/4$，再分别代入 \\[ \\mu_{\\rm eff}=g_J\\sqrt{J(J+1)}\\,\\mu_B,\\qquad \\mu_{\\rm spin}=2\\sqrt{S(S+1)}\\,\\mu_B. \\] 例如 $\\mathrm{Fe}^{2+}$ 分别为 $1.5\\sqrt{20}\\,\\mu_B$ 和 $2\\sqrt6\\,\\mu_B$。结果汇总如下： \\[ \\begin{array}{c|cccc} &g_J&\\mu_{\\rm eff}/\\mu_B&\\mu_{\\rm spin}/\\mu_B&\\mu_{\\rm exp}/\\mu_B\\\\\\hline \\mathrm{Fe}^{3+}&2&5.92&5.92&5.9\\\\ \\mathrm{Fe}^{2+}&3/2&6.71&4.90&5.4\\\\ \\mathrm{Ni}^{2+}&5/4&5.59&2.83&3.2 \\end{array} \\] 后两行纯自旋值离实测更近：晶体中周围离子的配位场（Ligandenfeld）破坏了球对称性，使电子轨道变成没有净环流的实组合，轨道磁矩被大幅抑制，即轨道淬灭（Quenching）；自旋轨道耦合仍会混入少量轨道贡献，因此实测值略高于纯自旋值。$\\mathrm{Fe}^{3+}$ 本身就有 $L=0$，两种模型给出完全相同的数值，无法借它检验淬灭。"
               ],
               "page": 44
             },
             {
               "no": "vi",
-              "title": "铁的电离顺序",
+              "title": "铁离子的电离顺序",
               "prompt": [
-                "中性 Fe 为 $[\\mathrm{Ar}]\\,4s^2 3d^6$。周期表中先填 $4s$，为什么 $\\mathrm{Fe}^{2+}$ 却是 $3d^6$，而非 $4s^2 3d^4$？"
+                "中性铁为 $[\\mathrm{Ar}]\\,4s^2 3d^6$。周期表里先填 $4s$，为什么 $\\mathrm{Fe}^{2+}$ 却是 $3d^6$ 而不是 $4s^2 3d^4$？"
               ],
               "solution": [
-                "逐个原子的构造顺序不能直接当成给定原子电离时的能量顺序。中性铁的稳定组态要同时考虑轨道能与电子间排斥。紧凑的 $3d$ 轨道再加入电子会显著增加排斥能，因此仍有两个电子占据 $4s$。对已有的占据，$4s$ 电子束缚较弱，电离时首先失去这两个电子。光电子谱也可比较两者的结合能。"
+                "不能把周期表的填充顺序直接倒过来当电离顺序。中性铁填 $4s$ 是因为紧凑的 $3d$ 轨道继续塞电子会增加较强的排斥能；但在已经填好的中性铁原子里，$4s$ 电子能量更高、束缚更弱，所以电离时先失去两个 $4s$ 电子得到 $3d^6$。光电子能谱可以直接测出两者的结合能差别。"
               ],
               "page": 44
             },
             {
               "no": "vii",
-              "title": "化学位移和单粒子图像的限制",
+              "title": "化学位移与单粒子模型的局限",
               "prompt": [
-                "碳的 $1s$ 电子不参与成键，为什么更换成键对象会使其能级移动数 eV？用中心场近似解释，并举出单粒子模型不能描述的一个实验现象。"
+                "碳的 $1s$ 电子不参与成键，为什么换了成键对象它的结合能仍会移动几个 $\\mathrm{eV}$？用中心场近似解释，并举出一个单粒子模型无法解释的实验现象。"
               ],
               "solution": [
-                "中心场近似（Zentralfeldnäherung）把其他电子的平均排斥纳入有效势。电负性强的邻原子吸走价电子电荷，使屏蔽减弱。内层电子感受到更大的有效核电荷，束缚能级下移，移走电子所需的结合能升高。因而 XPS 中的化学位移能反映价层的电荷变化。",
-                "X 射线吸收谱（XAS）中的多重态结构是反例。$2p\\to3d$ 激发产生内壳层空穴及额外的 $3d$ 电子。二者相互作用并以不同方式耦合成多种能量的关联终态。单独计算一个初末轨道之差无法给出这些多重谱线。"
+                "在中心场近似（Zentralfeldnäherung）中，内层电子感受到核电荷与其他电子屏蔽后的有效势。电负性强的邻原子拉走部分价电子，削弱了对核的屏蔽，碳 $1s$ 电子受核吸引变强、结合能升高，这就是 XPS 中的化学位移。",
+                "X 射线吸收谱（XAS）中的多重峰结构是单粒子模型的反例：$2p\\to3d$ 跃迁后同时存在内层空穴和新增的 $3d$ 电子，两者的多体相互作用按不同耦合方式劈出多个终态能级，只算一对单电子轨道的能量差无法解释这些多重谱线。"
               ],
               "page": 44
             }
@@ -3629,4 +3629,4 @@ const COURSE = {
     }
   ]
 };
-const LOCAL_TEX = "% !TeX program = xelatex\n% QM1 HS 2026 | 13 exercise sheets, 21 problems, 116 subproblems.\n% Standalone source. Run XeLaTeX twice. No shell escape or external figures.\n\\documentclass[UTF8,a4paper,11pt,oneside,fontset=fandol]{ctexart}\n\\usepackage[left=21mm,right=21mm,top=22mm,bottom=21mm,headheight=23pt,headsep=10pt,footskip=28pt]{geometry}\n\\usepackage{amsmath,amssymb,bm,booktabs,tabularx,array,fancyhdr,tikz,needspace}\n\\usepackage{hyperref,bookmark}\n\\usetikzlibrary{arrows.meta,calc,positioning}\n\\definecolor{ink}{HTML}{172E40}\n\\definecolor{slate}{HTML}{465E6C}\n\\definecolor{redqm}{HTML}{CE252D}\n\\definecolor{lake}{HTML}{006C73}\n\\definecolor{sky}{HTML}{DCEEF2}\n\\definecolor{fog}{HTML}{F0F5F6}\n\\definecolor{lineqm}{HTML}{C3D2D9}\n\\hypersetup{unicode,colorlinks=true,linkcolor=lake,urlcolor=lake,bookmarksopen=true,bookmarksopenlevel=0,\npdftitle={QM1 习题全解｜Serie 0–12 题目中译与中文详解},\npdfauthor={QM1 HS26 学习整理},pdfsubject={ETH Zürich · Quantenmechanik für MaterialwissenschaftlerInnen}}\n\\raggedbottom\n\\setlength\\parindent{0pt}\n\\setlength\\parskip{4pt plus 1pt}\n\\setlength\\emergencystretch{2em}\n\\setlength\\tabcolsep{5pt}\n\\renewcommand{\\arraystretch}{1.22}\n\\linespread{1.10}\n\\pagestyle{fancy}\\fancyhf{}\n\\newcommand{\\smallhead}[1]{{\\small\\sffamily\\bfseries\\color{lake}#1}}\n\\fancyhead[L]{\\sffamily\\small\\bfseries\\textcolor{redqm}{QM1}\\enspace\\textcolor{ink}{/}\\enspace\\textcolor{ink}{HS 2026}\\qquad\\mdseries\\textcolor{slate}{\\rightmark}}\n\\fancyhead[R]{\\small\\hyperlink{overview.0}{返回目录\\enspace$\\nearrow$}}\n\\fancyfoot[L]{\\footnotesize\\sffamily\\color{slate}Quantenmechanik für MaterialwissenschaftlerInnen\\enspace ·\\enspace ETH Zürich}\n\\fancyfoot[R]{\\sffamily\\bfseries\\color{ink}\\thepage}\n\\renewcommand{\\headrule}{\\hbox to\\headwidth{\\color{lineqm}\\leaders\\hrule height .4pt\\hfill}}\n\\newcommand{\\ket}[1]{\\lvert #1\\rangle}\n\\newcommand{\\bra}[1]{\\langle #1\\rvert}\n\\newcommand{\\braket}[2]{\\langle #1\\vert #2\\rangle}\n\\newcommand{\\av}[1]{\\langle #1\\rangle}\n\\newcommand{\\colv}[2]{\\begin{pmatrix}#1\\\\#2\\end{pmatrix}}\n\\newcommand{\\mat}[4]{\\begin{pmatrix}#1&#2\\\\#3&#4\\end{pmatrix}}\n\\newcommand{\\ii}{\\mathrm{i}}\n\\newcommand{\\ee}{\\mathrm{e}}\n\\newcommand{\\dd}{\\mathop{}\\!\\mathrm{d}}\n\\newcommand{\\ev}{\\,\\mathrm{eV}}\n\\newcommand{\\nm}{\\,\\mathrm{nm}}\n\\newcommand{\\mypage}{}\n\\newcommand{\\snum}{}\n\\newcommand{\\anum}{}\n\\newcounter{sheet}\n\\newcommand{\\serie}[5]{\\clearpage\\stepcounter{sheet}\\gdef\\snum{#1}\n\\markright{Serie #1\\enspace /\\enspace #2}\\pdfbookmark[0]{Serie #1 · #2}{ser#1}\n\\phantomsection\\label{s:#1}\\smallhead{SERIE\\enspace #1\\qquad\\textcolor{slate}{#3}}\\hfill{\\footnotesize\\color{slate}#4}\\par\n{\\LARGE\\bfseries\\color{ink}#2}\\par{\\small\\color{slate}#5}\\par}\n\\newcommand{\\blatt}[1]{\\clearpage{\\Large\\bfseries\\color{ink}#1}\\par\\vspace{2pt}}\n\\newcommand{\\aufgabe}[3]{\\par\\Needspace{8\\baselineskip}\\gdef\\anum{#1}\n\\pdfbookmark[1]{#1 · #2}{a\\snum-#1}\\phantomsection\\label{a:\\snum-#1}\n\\vspace{4pt}{\\large\\bfseries\\color{ink}\\textcolor{redqm}{#1}\\enspace #2}\\quad{\\small\\sffamily\\color{lake}#3}\\par}\n\\newcommand{\\kontext}[1]{\\par #1\\par}\n\\newcommand{\\frage}[3]{\\par\\Needspace{6\\baselineskip}\n\\phantomsection\\label{q:\\snum-\\anum-#1}\n\\vskip 6pt plus 4pt{\\color{lineqm}\\hrule height .35pt}\\vskip 5pt\n{\\bfseries\\color{ink}\\textcolor{redqm}{\\sffamily(#1)}\\enspace #2}\\par\\nobreak\n{\\color{ink}#3\\par}\\nobreak}\n\\newcommand{\\loesung}{\\nobreak\\noindent{\\small\\bfseries\\color{lake}解析}\\enspace\\ignorespaces}\n\\newcommand{\\pruefen}[1]{\\par\\vspace{3pt}\\begingroup\\setlength{\\fboxsep}{7pt}\\noindent\n\\colorbox{fog}{\\parbox{\\dimexpr\\linewidth-2\\fboxsep\\relax}{\\small\\color{ink}{\\bfseries\\color{lake}核对}\\quad #1}}\\par\\endgroup}\n\\newcommand{\\anmerkung}[1]{\\par{\\small\\color{slate}\\textbf{\\color{redqm}说明}\\quad #1\\par}}\n\\newenvironment{schema}[2]{\\par\\begingroup\\def\\schemaName{#2}\\begin{center}\\small}{\\par\\vspace{2pt}{\\footnotesize\\color{slate}\\schemaName}\\end{center}\\endgroup}\n\\newcommand{\\srow}[4]{\\hyperref[s:#1]{\\bfseries Serie #1} & \\hyperref[s:#1]{#2} & #3 & #4 & \\pageref{s:#1}\\\\[3pt]}\n\\newcolumntype{Y}{>{\\raggedright\\arraybackslash}X}\n\\begin{document}\n\\setlength{\\abovedisplayskip}{6pt plus 2pt minus 2pt}\n\\setlength{\\belowdisplayskip}{6pt plus 2pt minus 2pt}\n\\setlength{\\abovedisplayshortskip}{4pt}\n\\setlength{\\belowdisplayshortskip}{4pt}\n\\markright{Übungen\\enspace /\\enspace 习题与解答}\n\\pdfbookmark[0]{目录与使用方法}{overview}\n{\\sffamily\\bfseries\\color{redqm}ÜBUNGEN UND LÖSUNGEN\\qquad\\textcolor{slate}{SERIE 0–12}}\\par\n\\vspace{2mm}\n{\\huge\\bfseries\\color{ink}量子力学习题全解}\\par\n{\\large\\color{slate}题目中译与中文详解\\quad 13 套习题\\enspace ·\\enspace 21 道大题\\enspace ·\\enspace 116 个小问}\\par\n\\vspace{3mm}\n{\\small\\color{ink}本资料整理自 ETH Zürich 材料科学专业《量子力学 I》（HS 2026）的课后习题与官方解答，原题署名 Dr. Sebastian Stepanow、Ira Schweizer 与 Mark Canavan。题面全部按原意改写成通顺好读的中文，完整保留题设条件、数值、提示与题号；解析像助教讲题一样补齐了中间推导和物理含义，重绘了全部示意图，并逐处标出德文原解中的笔误。仅供个人学习复习使用。}\\par\n\\vspace{3mm}\n{\\renewcommand{\\arraystretch}{1.29}\n\\begin{tabularx}{\\linewidth}{@{}lYlrr@{}}\n\\toprule\n\\textbf{习题} & \\textbf{主题} & \\textbf{德语关键词} & \\textbf{小问} & \\textbf{页}\\\\\\midrule\n\\srow{0}{复数与平面波}{Komplexe Zahlen}{5}\n\\srow{1}{物质波与光电效应}{Photoeffekt}{9}\n\\srow{2}{本征函数与高斯波包}{Wellenpaket}{10}\n\\srow{3}{无限深势阱与不确定度}{Quantentopf}{7}\n\\srow{4}{势阶、概率流与金属接触}{Potentialstufe}{10}\n\\srow{5}{隧穿、场发射与 $\\alpha$ 衰变}{Tunneleffekt}{6}\n\\srow{6}{偏振、测量与换基}{Messprozess}{17}\n\\srow{7}{对称陀螺与圆环上的电子}{Drehimpuls}{12}\n\\srow{8}{氢原子的叠加态与轨道}{Wasserstoffatom}{12}\n\\srow{9}{自旋与连续测量}{Stern-Gerlach-Versuch}{8}\n\\srow{10}{钠 D 线、塞曼分裂与共振}{Zeeman-Effekt}{6}\n\\srow{11}{磁场中自旋的时间演化}{Zeitentwicklung}{7}\n\\srow{12}{交换反对称性与离子磁矩}{Pauli-Prinzip}{7}\n\\bottomrule\n\\end{tabularx}}\n\\vspace{2mm}\n\\pruefen{点击上方目录即可跳到对应习题，点每页右上角可随时返回目录。做题时建议先读题面，盖住解析自己动笔写出第一行式子；算完再检查一下量纲对不对、有没有归一化、极端情况合不合理、算出的数字在物理上是什么意思。题号带星号（*）的是原习题里的选做拓展题。}\n{\\small\\textbf{考试范围}\\quad HS26 期末大题必考一道时间演化，重点练熟 Serie 8 的第 1(iii) 问和整套 Serie 11。Serie 5 从第 (ii) 问起、自己推光谱项符号与洪特规则明确不考，但本册仍保留完整解法供查阅；直接给出 $S,L,J$ 求塞曼分裂仍在必考范围内。\\par\n\\textbf{常用换算}\\quad 基本电荷取 $e>0$，电子电荷为 $-e$；$1\\ev=1.602\\,176\\,634\\times10^{-19}\\,\\mathrm{J}$，$hc\\simeq1239.84\\ev\\,\\mathrm{nm}$，$\\hbar=h/(2\\pi)$。中间数值按有效位数四舍五入，若与德文原解末位差一两个数，一律以代数公式为准。}\n\n% --- Serie 0 -----------------------------------------------------------\n\\serie{0}{复数与平面波}{Mathematische Grundlagen}{16.09.2026}{热身工具 · 复平面、相位、复共轭与波动方程。对应中文总结第 6–7 页。}\n\\aufgabe{1}{复数及其性质}{Komplexe Zahlen und ihre Eigenschaften}\n\\kontext{量子力学用复值函数来描写物质波（Materiewelle）。同一个复数既可以写成直角坐标（代数）形式 $z=a+\\ii b$，也可以写成极坐标形式 $z=r\\ee^{\\ii\\varphi}$，其中 $a,b,r,\\varphi$ 都是实数，并约定模长 $r\\ge0$。}\n\\frage{i}{从直角坐标换到极坐标}{在复平面上标出复数 $z$ 以及 $a,b,r,\\varphi$ 的几何意义，并用 $a,b$ 表示 $r$ 和 $\\varphi$。}\n\\loesung\n复平面的横轴画实部（Realteil）$a$，纵轴画虚部（Imaginärteil）$b$。原点到点 $z$ 的距离就是模（Betrag）$r$，从实轴正方向逆时针转到该向量的有向角就是辐角（Argument）$\\varphi$。把欧拉公式 $\\ee^{\\ii\\varphi}=\\cos\\varphi+\\ii\\sin\\varphi$ 代入 $z=r\\ee^{\\ii\\varphi}$，再同 $a+\\ii b$ 逐项对比实部和虚部，就得到\n\\[\na=r\\cos\\varphi,\\quad b=r\\sin\\varphi,\\quad\nr=\\sqrt{a^2+b^2},\\quad \\varphi=\\operatorname{atan2}(b,a)\\pmod{2\\pi}.\n\\]\n\\begin{schema}{complex}{取复共轭相当于把点沿实轴上下翻折：到原点的距离 $r$ 不变，辐角 $\\varphi$ 变号。}\n\\begin{tikzpicture}[x=1.24cm,y=.79cm,>=Stealth]\n\\draw[->,slate](-1.2,0)--(4.5,0) node[right]{$\\operatorname{Re} z$};\n\\draw[->,slate](0,-2.6)--(0,2.7) node[above]{$\\operatorname{Im} z$};\n\\draw[dashed,lineqm](0,1.9) node[left,ink]{$b$}--(3,1.9)--(3,-1.9)--(0,-1.9) node[left,ink]{$-b$};\n\\draw[very thick,lake,->](0,0)--(3,1.9)node[midway,above left]{$r$}node[right]{$z=a+\\ii b$};\n\\draw[thick,redqm,->](0,0)--(3,-1.9) node[right]{$z^*=a-\\ii b$};\n\\draw[ink,->](1.15,0)arc[start angle=0,end angle=32.35,radius=1.15];\n\\node at (1.45,.38){$\\varphi$};\n\\node[below left] at (0,0){$0$};\\node[below right] at (3,0){$a$};\n\\end{tikzpicture}\n\\end{schema}\n\\anmerkung{德文原解直接写了 $\\arctan(b/a)$，实际算角度时必须看点落在第几象限。比如 $z=-1+\\ii$ 位于第二象限，真正的辐角是 $3\\pi/4$，单按计算器算 $\\arctan(-1)$ 只会给出 $-\\pi/4$。另外原点 $z=0$ 处辐角没有唯一定义。}\n\\frage{ii}{为什么复数乘自己的共轭一定是实数}{已知极坐标乘法法则 $z_1z_2=r_1r_2\\ee^{\\ii(\\varphi_1+\\varphi_2)}$。请用它证明 $zz^*\\in\\mathbb R$，其中 $z^*$ 是 $z$ 的复共轭。}\n\\loesung\n取复共轭就是把所有的 $\\ii$ 换成 $-\\ii$，所以在极坐标下 $z^*=r\\ee^{-\\ii\\varphi}$。套用题给的乘法法则，两个复数相乘时模长相乘、指数上的相位相加，$+\\varphi$ 和 $-\\varphi$ 正好抵消为零；用直角坐标直接展开，虚部交叉项同样一正一负抵消：\n\\[\nzz^*=r^2\\ee^{\\ii(\\varphi-\\varphi)}=r^2,\\qquad\n(a+\\ii b)(a-\\ii b)=a^2-\\ii^2 b^2=a^2+b^2\\ge0.\n\\]\n\\pruefen{量子力学算概率密度必须写 $|\\psi|^2=\\psi^*\\psi$，千万不能直接写 $\\psi^2$。比如当 $\\psi=\\ii$ 时，$\\psi^2=-1$ 根本没法当概率，而 $|\\psi|^2=(-\\ii)\\ii=1$ 才是正实数。}\n\n\\blatt{平面波的图像与传播}\n\\aufgabe{2}{画出一维平面波}{Graphische Darstellung der ebenen Welle}\n\\kontext{物质波和声波、电磁波的物理含义虽然不同，但数学上都爱用复指数来写。这里先拿一维经典波动方程 $c^{-2}\\partial_t^2 f=\\partial_x^2 f$ 练手，其中波速 $c$ 是正常数。}\n\\frage{i}{代回波动方程验算}{验证复平面波 $f(x,t)=A\\ee^{\\ii(kx-\\omega t)}$（振幅 $A\\in\\mathbb C$）满足上述波动方程。用 $k$ 和 $\\omega$ 表示波速 $c$，并说明它们与波长、频率的换算关系。}\n\\loesung\n求偏导时把另一个变量当常数：对时间 $t$ 每求一次导，指数上就会掉下来一个因子 $-\\ii\\omega$；对位置 $x$ 每求一次导，则会掉下来一个因子 $\\ii k$。连求两次偏导就有\n\\[\n\\partial_t f=-\\ii\\omega f,\\quad \\partial_t^2 f=-\\omega^2 f,\\qquad\n\\partial_x f=\\ii k f,\\quad \\partial_x^2 f=-k^2 f.\n\\]\n代回波动方程后，因为波本身不全为零，两边约去公因子 $f(x,t)$ 就得到 $\\omega^2=c^2 k^2$。约定 $k,\\omega>0$，空间每走一个波长 $\\lambda$、时间每过一个周期 $T$，相位都刚好转过一圈 $2\\pi$，所以波数 $k=2\\pi/\\lambda$，角频率 $\\omega=2\\pi/T=2\\pi\\nu$，波速就是 $c=\\omega/k=\\lambda\\nu$（这里用 $\\nu$ 记频率，免得和波函数 $f$ 混淆）。\n\\frage{ii}{实部和虚部随时间怎么动}{取振幅 $A$ 为正实数，写出并画出 $t=0$ 与某个 $t>0$ 时刻 $f(x,t)$ 的实部和虚部。完整的复数 $f(x,t)$ 能不能直接拿来表示声波的实际测量值？}\n\\loesung\n记相位 $\\eta=kx-\\omega t$，按欧拉公式拆开得 $\\operatorname{Re} f=A\\cos\\eta$、$\\operatorname{Im} f=A\\sin\\eta$，虚部比实部滞后四分之一个周期。想看波形往哪边跑，可以盯住同一个波峰（即让相位 $\\eta$ 保持不变）：由 $kx-\\omega t=\\text{常数}$ 解出 $x(t)=x(0)+(\\omega/k)t$，可见整列波以速率 $\\omega/k$ 向右平移；要是把指数改成 $kx+\\omega t$，波就反过来向左跑。\n\\begin{schema}{plane}{实线是实部，虚线是虚部。右图过了四分之一周期 $t=T/4$，整条波形向右平移了 $\\lambda/4$。}\n\\begin{tikzpicture}[x=.96cm,y=.95cm,>=Stealth]\n\\foreach \\s/\\p/\\lab in {0/0/{t=0},8/90/{t=T/4}}{\n\\begin{scope}[shift={(\\s,0)}]\n\\draw[slate,->](0,-1.3)--(0,1.4);\\draw[slate,->](-.2,0)--(6.6,0)node[right]{$x$};\n\\draw[lake,thick,samples=125,domain=0:6] plot(\\x,{cos(120*\\x-\\p)});\n\\draw[redqm,dashed,thick,samples=125,domain=0:6] plot(\\x,{sin(120*\\x-\\p)});\n\\node[above,ink] at (3,1.1){$\\lab$};\\node[left] at (0,1){$A$};\n\\foreach \\u/\\t in {3/{\\lambda},6/{2\\lambda}}{\\draw[slate](\\u,.1)--(\\u,-.1)node[below,fill=white,inner sep=1pt]{$\\t$};}\n\\end{scope}}\n\\end{tikzpicture}\n\\end{schema}\n不能直接拿复数 $f$ 当声波测量值，因为空气的压强涨落、固体的位移在实验室里测出来都必须是实数。经典波动里借用复指数只是为了求导方便，最后算真实声波时只取它的实部即可。\n\\frage{iii}{模平方会不会随时间变化}{求 $|f(x,t)|^2$，看看它随位置和时间怎样变化。}\n\\loesung\n\\[\n|f|^2=A^*\\ee^{-\\ii(kx-\\omega t)}A\\ee^{\\ii(kx-\\omega t)}=|A|^2.\n\\]\n复共轭把指数上的 $\\ii$ 变成 $-\\ii$，一乘起来整个含时含位置的相位因子全约掉了，只剩常数 $|A|^2$。也就是说平面波的相位在不停往前跑，但各处的模长始终拉平不变。这也顺带说明：非零平面波在整条实轴上积分会发散，没法归一化成单个粒子的物理态。\n\n% --- Serie 1 -----------------------------------------------------------\n\\serie{1}{物质波与光电效应}{Welle und Teilchen}{23.09.2026}{对应题库 1–6、11 · 算波长前先看清：题目锁定的到底是相同动能、相同动量，还是相同波长。}\n\\aufgabe{1}{波粒二象性}{Welle-Teilchen-Dualismus}\n\\kontext{一束光里的每个光子带有能量 $E=hf$ 和动量 $p=\\hbar k=h/\\lambda$。德布罗意把“动量决定波长”这条关系 $\\lambda=h/p$ 推广到了电子、质子、分子乃至宏观物体。下面对有质量的粒子均采用非相对论公式 $p=mv$ 和 $E_{\\rm kin}=p^2/(2m)$，对比不同粒子的物质波波长。}\n\\frage{i}{电子从静止开始加速}{电子由静止经过 $3\\,\\mathrm V$ 电压加速，求它的德布罗意波长（de-Broglie-Wellenlänge）。}\n\\loesung\n设加速电压大小为 $U=3\\,\\mathrm V$。电场做的功全部转化为电子动能，即 $E_{\\rm kin}=eU=3\\ev=4.81\\times10^{-19}\\,\\mathrm J$。由 $E_{\\rm kin}=p^2/(2m_e)$ 反解出动量 $p=\\sqrt{2m_e eU}$，再代进 $\\lambda=h/p$：\n\\[\n\\lambda_e=\\frac{h}{\\sqrt{2m_e eU}}=\n\\frac{6.626\\times10^{-34}}{\\sqrt{2(9.109\\times10^{-31})(4.807\\times10^{-19})}}\\,\\mathrm m\n\\simeq 0.708\\nm .\n\\]\n\\frage{ii}{动能相同的质子}{一个质子的动能与第 (i) 问中的电子相同，求这个质子的德布罗意波长。}\n\\loesung\n动能 $E_{\\rm kin}$ 固定时，由 $p=\\sqrt{2mE_{\\rm kin}}$ 可知动量正比于 $\\sqrt{m}$，波长 $\\lambda=h/p$ 就反比于 $\\sqrt{m}$。直接按质量比缩放：$\\lambda_p/\\lambda_e=\\sqrt{m_e/m_p}\\simeq1/\\sqrt{1836}$，算得 $\\lambda_p=0.0165\\nm=16.5\\,\\mathrm{pm}$。同样带 $3\\ev$ 动能，质子虽然飞得慢得多，但因为质量大，动量反而比电子大 $\\sqrt{1836}\\simeq43$ 倍，波长也就短了 43 倍。\n\\frage{iii}{调到相同波长与观测干涉}{如果想把电子加速到和第 (ii) 问中质子一样的波长，需要多高的加速电压？这对做粒子干涉实验有什么启示？}\n\\loesung\n波长相同就要求动量大小相同（$p_e=p_p$）。两边平方并用 $p^2=2mE_{\\rm kin}$ 展开，由 $2m_e eU_e=2m_p(3\\ev)$ 解得\n\\[\nU_e=\\frac{m_p}{m_e}\\,3\\,\\mathrm V\\simeq5.51\\,\\mathrm{kV}.\n\\]\n双缝干涉在远处屏上的条纹间距近似为 $\\lambda D/d$（$D$ 是缝到屏的距离，$d$ 是双缝间距）。同一套装置要是改用质量更大、动量更大的粒子，波长变短会让干涉条纹挤得非常密；想看清条纹就得把狭缝做得更精细、提高探测器空间分辨率，并维持整束粒子的相干性。\n\\frage{iv}{飞行的网球也有物质波吗}{网球质量 $m=58\\,\\mathrm g$、飞行速率 $v=30\\,\\mathrm{m/s}$，算算它的德布罗意波长。}\n\\loesung\n先把质量换算成 $0.058\\,\\mathrm{kg}$，算出动量 $p=mv=1.74\\,\\mathrm{kg\\,m/s}$，代入得 $\\lambda=h/(mv)\\simeq3.81\\times10^{-34}\\,\\mathrm m$。这个波长比原子核还小近二十个数量级，没有任何狭缝或仪器能分辨出这么密的干涉条纹，所以宏观网球看上去完全按经典轨迹运动。\n\\frage{v}{能量同样是 3 eV 的光子}{求能量为 $3\\ev$ 的光子波长，并和第 (i) 问中带 $3\\ev$ 动能的电子对比。为什么差这么多？}\n\\loesung\n光子没有静止质量，能量和动量满足相对论关系 $E=pc=hc/\\lambda$，因此 $\\lambda_\\gamma=1239.84\\nm/3\\simeq413\\nm$（紫光），比 $3\\ev$ 电子的 $0.708\\nm$ 长了近六百倍。根源在于两者的能量–动量关系不同：虽然都遵守 $p=h/\\lambda$，但光子能量正比于 $1/\\lambda$，而非相对论电子的动能 $p^2/(2m_e)$ 正比于 $1/\\lambda^2$。\n\n\\blatt{从入射光功率算到每秒打出的电子数}\n\\aufgabe{2}{光电效应}{Photoeffekt}\n\\kontext{真空玻璃泡里装有一块半径 $r=1\\,\\mathrm{cm}$ 的圆形铝电极并接地，铝的逸出功（Austrittsarbeit）为 $W_A=4.1\\ev$。现在用光强 $I=1\\,\\mathrm{W/m^2}$ 的单色光垂直照在电极上。假设照射到的光被电极全部吸收，且只要单个光子能量够大，就必定一对一打出一个光电子。}\n\\frage{i}{波长 250 nm 的紫外光照射}{当入射波长为 $\\lambda=250\\nm$ 时，每秒钟有多少个电子从电极逸出？}\n\\loesung\n第一步先看单个光子够不够把电子敲出来：$E_\\gamma=hc/\\lambda\\simeq4.96\\ev>4.1\\ev$，超过逸出功，能打出电子（逸出电子的最大初动能约为 $0.86\\ev$）。第二步算电极每秒接收的总光能，即光强乘照射面积得到总功率：\n\\[\nA=\\pi r^2=3.142\\times10^{-4}\\,\\mathrm{m^2},\\qquad\nP=IA=3.142\\times10^{-4}\\,\\mathrm W.\n\\]\n第三步用总功率除以单个光子的能量，就得到每秒打上来的光子数；按题设“一个达标光子打出一个电子”的理想效率，每秒逸出的电子数就是\n\\[\n\\dot N_e=\\frac{P}{E_\\gamma}=\\frac{\\pi r^2I\\lambda}{hc}\n\\simeq\\frac{3.142\\times10^{-4}\\,\\mathrm{J/s}}{7.95\\times10^{-19}\\,\\mathrm J}\n=3.95\\times10^{14}\\,\\mathrm{s^{-1}}.\n\\]\n换算成光电流约为 $e\\dot N_e\\simeq63.3\\,\\mu\\mathrm A$（德文原解中间粗略舍入取了 $64\\,\\mu\\mathrm A$）。真实金属表面会反射相当一部分光，被吸收的光子能量也可能耗散成晶格热振动，实际量子效率远低于 $100\\%$。\n\\frage{ii}{波长拉长一倍、光强也加倍}{改用波长 $\\lambda=500\\nm$ 的绿光，同时把光强加倍，每秒能打出多少个电子？}\n\\loesung\n由 $\\dot N_\\gamma\\propto I\\lambda$ 可知，每秒飞来的光子数确实变成了原来的 4 倍；但此时单个光子的能量只有 $E_\\gamma\\simeq2.48\\ev<W_A$，连逸出功门槛都够不着。按“一个电子一次吸收一个光子”的规则，单个光子能量不够就一个电子也逃不出来，故 $\\dot N_e=0$——光强再大也只是光子变多，填不上单个光子的能量缺口。\n\\frage{iii}{算出光电效应的截止波长}{入射光波长最长到多少时，这块电极就不再发射光电子了？}\n\\loesung\n临界情况就是单个光子的能量刚好够克服逸出功，即 $hc/\\lambda_{\\max}=W_A$，由此解得\n\\[\n\\lambda_{\\max}=\\frac{1239.84\\ev\\,\\mathrm{nm}}{4.1\\ev}\\simeq302.4\\nm.\n\\]\n波长一旦超过 $302.4\\nm$，单个光子能量就低于 $4.1\\ev$，光电发射随即停止；刚好卡在阈值波长时，电子勉强脱离金属表面，逃出时的最大初动能为零。\n\\frage{iv*}{光照射在电极上产生的推力}{如果电极把照射过来的光全部吸收，这束光会对电极施加多大的力？}\n\\loesung\n每个光子带有动量 $p_\\gamma=h/\\lambda=E_\\gamma/c$，光被完全吸收时，每秒钟传给电极的总动量就等于推力。回到题干最初的光强 $I=1\\,\\mathrm{W/m^2}$，\n\\[\nF=\\dot N_\\gamma p_\\gamma=\\frac{P}{E_\\gamma}\\frac{E_\\gamma}{c}\n=\\frac{I\\pi r^2}{c}=1.05\\times10^{-12}\\,\\mathrm N=1.05\\,\\mathrm{pN}.\n\\]\n\\pruefen{力的单位是 $\\mathrm N$，除以面积就是辐射压（Strahlungsdruck）$F/A=I/c$，单位是 $\\mathrm{Pa}$。要是按第 (ii) 问的双倍光强来算，推力也翻倍——哪怕打不出光电子，金属吸收光子照样会实打实地接收动量。}\n\n% --- Serie 2 -----------------------------------------------------------\n\\serie{2}{本征函数与高斯波包}{Operatoren und Wellenpakete}{30.09.2026}{对应题库 7–15 · 分清两件事：“算符作用在函数上”（验本征态）和“对测量结果取平均”（夹在积分里算）。}\n\\aufgabe{1}{平面波作为本征函数}{Ebene Wellen als Eigenfunktionen}\n\\kontext{在位置表象中，动量算符写作 $\\hat{\\bm p}=-\\ii\\hbar\\nabla$，动能算符写作 $\\hat T=\\hat{\\bm p}^{\\,2}/(2m)=-\\hbar^2\\nabla^2/(2m)$。下面借一维和三维平面波来练熟梯度（Gradient）与拉普拉斯算符（Laplace-Operator）的求导运算。}\n\\frage{i}{一维平面波的动量}{给定一维波函数 $\\psi(x,t)=A\\ee^{\\ii(kx-\\omega t)}$。把动量算符 $\\hat p_x=-\\ii\\hbar\\partial_x$ 作用上去，证明 $\\psi$ 是它的本征函数并求出本征值。}\n\\loesung\n对 $x$ 求偏导时，$A\\ee^{-\\ii\\omega t}$ 不含 $x$，直接当常数提出来；指数函数求导按链式法则掉下一个因子 $\\ii k$，于是\n\\[\n\\partial_x\\psi=\\ii k\\psi,\\qquad\n\\hat p_x\\psi=(-\\ii\\hbar)(\\ii k)\\psi=\\hbar k\\psi.\n\\]\n算符作用完等于“常数 $\\hbar k$ 乘回原函数 $\\psi$”，这正是本征方程的标准形式。因此动量的本征值（Eigenwert）是 $\\hbar k$，其正负号直接代表传播方向（若指数中改成 $-\\ii kx$，算出来的本征值就是 $-\\hbar k$）。\n\\frage{ii}{推广到三维平面波}{对三维平面波 $\\psi(\\bm r,t)=A\\ee^{\\ii(\\bm k\\cdot\\bm r-\\omega t)}$，先把指数里的点积展开成分量，再求 $\\nabla\\psi$ 和动量矢量的本征值。}\n\\loesung\n先把点积展开为 $\\bm k\\cdot\\bm r=k_xx+k_yy+k_zz$。对 $x$ 求偏导时，$y,z$ 两项都像常数一样留在指数里，只从 $k_xx$ 掉下因子 $\\ii k_x$；对 $y$ 和 $z$ 求偏导同理，合写成列向量就是\n\\[\n\\nabla\\psi=\n\\begin{pmatrix}\\partial_x\\psi\\\\\\partial_y\\psi\\\\\\partial_z\\psi\\end{pmatrix}\n=\\ii\\begin{pmatrix}k_x\\\\k_y\\\\k_z\\end{pmatrix}\\psi=\\ii\\bm k\\psi,\n\\qquad \\hat{\\bm p}\\psi=\\hbar\\bm k\\psi.\n\\]\n这一条矢量方程同时表明 $\\psi$ 是三个动量分量的共同本征函数，动量矢量本征值为 $\\hbar\\bm k$，动量大小为 $\\hbar\\sqrt{k_x^2+k_y^2+k_z^2}$。\n\\frage{iii}{自由粒子的动能与色散关系}{对同一个三维平面波求 $\\Delta\\psi=\\nabla^2\\psi$ 和动能本征值，再与自由粒子物质波的色散关系（Dispersionsrelation）对比。}\n\\loesung\n拉普拉斯算符就是把 $x,y,z$ 三个方向的二阶偏导加起来。每个方向连求两次导都会掉下 $(\\ii k_j)^2=-k_j^2$，三项相加得\n\\[\n\\nabla^2\\psi=-(k_x^2+k_y^2+k_z^2)\\psi=-k^2\\psi,\\qquad\n\\hat T\\psi=\\frac{\\hbar^2 k^2}{2m}\\psi.\n\\]\n自由粒子不受外力，$\\hat H=\\hat T$；另一方面含时薛定谔方程左边给出 $\\ii\\hbar\\partial_t\\psi=\\hbar\\omega\\psi$。两边对比本征值立得 $\\hbar\\omega=\\hbar^2k^2/(2m)$，即色散关系 $\\omega=\\hbar k^2/(2m)$，与经典非相对论动能公式 $E=p^2/(2m)$ 完全一致。\n\\pruefen{由 $\\omega=\\hbar k^2/(2m)$ 要分清两个速度：单列波相位推进的相速度是 $\\omega/k=\\hbar k/(2m)$，而波包中心整体移动的群速度才是 $\\dd\\omega/\\dd k=\\hbar k/m=p/m$，后者才对应粒子的真实运动速度。}\n\n\\blatt{从波函数振幅到位置概率分布}\n\\aufgabe{2}{高斯波包中的粒子}{Ein Teilchen im gaußschen Wellenpaket}\n\\kontext{物理上合理的单粒子波函数必须在全空间平方可积。平面波处处等高、积分发散，而向两端快速衰减的高斯函数既能描写局域在某处附近的粒子，也是量子谐振子的基态形状。设质量为 $m$ 的粒子在 $t=0$ 时满足 $\\psi(x)=N\\ee^{-x^2/(2a^2)}$（长度参数 $a>0$）。已知 $b>0$ 时的两个积分：}\n\\kontext{\\[\n\\int_{-\\infty}^{\\infty}\\ee^{-x^2/b^2}\\dd x=b\\sqrt\\pi,\\qquad\n\\int_{-\\infty}^{\\infty}x^2\\ee^{-x^2/b^2}\\dd x=\\frac{\\sqrt\\pi}{2}b^3.\n\\]}\n\\frage{i}{求归一化系数}{求使 $\\psi(x)$ 满足全空间归一化的系数 $N$。}\n\\loesung\n取模平方时指数翻倍，$|\\psi|^2=|N|^2\\ee^{-x^2/a^2}$，分母里的 2 刚好消掉。套用第一个积分公式并取 $b=a$：\n\\[\n1=\\int_{\\mathbb R}|\\psi|^2\\dd x=|N|^2a\\sqrt\\pi\n\\quad\\Longrightarrow\\quad N=(\\pi a^2)^{-1/4}.\n\\]\n按惯例取正实数解（再乘任意常数相位 $\\ee^{\\ii\\phi}$ 也照样归一化）。一维下 $N$ 的量纲是长度的 $-1/2$ 次方。\n\\frage{ii}{对比波函数与概率密度曲线}{画出 $\\psi(x)$ 和 $|\\psi(x)|^2$，说明两者的物理含义有什么区别。}\n\\loesung\n$\\psi(x)$ 是概率幅（一般可取复数）；$|\\psi(x)|^2=|N|^2\\ee^{-x^2/a^2}$ 才是位置概率密度，处处非负，对区间积分才给出找到粒子的概率。两条曲线都以原点为中心，按各自峰值归一化后，密度曲线的宽度缩为振幅曲线的 $1/\\sqrt2$。\n\\begin{schema}{gauss}{按各自峰值缩放后的宽度对比：实线为 $\\psi/N$，虚线为更窄的 $|\\psi|^2/|N|^2$。}\n\\begin{tikzpicture}[x=1.84cm,y=2.3cm,>=Stealth]\n\\draw[slate,->](-3.3,0)--(3.4,0)node[right]{$x/a$};\n\\draw[slate,->](0,0)--(0,1.17) node[left]{$1$};\n\\foreach \\v in {-3,...,3}{\\draw[slate](\\v,0)--(\\v,-.04)node[below]{$\\v$};}\n\\draw[lake,very thick,samples=100,domain=-3.1:3.1]plot(\\x,{exp(-.5*\\x*\\x)});\n\\draw[redqm,thick,dashed,samples=100,domain=-3.1:3.1]plot(\\x,{exp(-\\x*\\x)});\n\\end{tikzpicture}\n\\end{schema}\n\\frage{iii}{位置的平均值}{计算 $\\av{x}$，并说明为什么不用动手算积分就能直接看出答案。}\n\\loesung\n$\\av{x}=|N|^2\\int_{\\mathbb R}x\\ee^{-x^2/a^2}\\dd x=0$。不用算积分的理由是对称性：概率密度 $\\ee^{-x^2/a^2}$ 是偶函数，乘上 $x$ 后变成奇函数，原点左右等距处的正负贡献成对抵消。注意平均位置在原点，单次测量落点仍有散布。\n\\frage{iv}{位置的标准差}{先求 $\\av{x^2}$，再由方差求出位置标准差 $\\Delta x$。}\n\\loesung\n套第二个积分（取 $b=a$）得 $\\av{x^2}=(a\\sqrt\\pi)^{-1}(\\sqrt\\pi\\,a^3/2)=a^2/2$。结合第 (iii) 问的 $\\av{x}=0$，\n\\[\n\\Delta x=\\sqrt{\\av{x^2}-\\av{x}^2}=\\frac{a}{\\sqrt2}.\n\\]\n若公式表用标准差 $\\sigma$ 记高斯分布宽度，跟本题参数的换算关系就是 $a=\\sqrt2\\,\\sigma$。\n\n\\blatt{从实波函数算动量涨落与不确定性下界}\n\\frage{v*}{为什么实波函数的平均动量一定为零}{证明：只要实值归一化波函数 $\\psi(x)$ 满足动量算符定义域并在无穷远处衰减为零，就必有 $\\av{p}=0$。}\n\\loesung\n因为 $\\psi(x)$ 是实函数，$\\psi^*=\\psi$，被积函数里的 $\\psi\\psi'$ 逆用复合函数求导法则正好写成 $\\frac12(\\psi^2)'$。积分直接化成无穷远处的边界项：\n\\[\n\\av{p}=-\\ii\\hbar\\int_{-\\infty}^{\\infty}\\psi\\frac{\\dd\\psi}{\\dd x}\\dd x\n=-\\frac{\\ii\\hbar}{2}\\big[\\psi^2(x)\\big]_{-\\infty}^{+\\infty}=0.\n\\]\n由于可归一化的物理波函数在 $x\\to\\pm\\infty$ 时趋于零，上下限相减即为零（整体再乘一个固定常数相位结论也一样）。想让波包带着非零平均动量往一边跑，必须乘上随位置变化的相位因子 $\\ee^{\\ii kx}$，求导时多掉下一项 $\\ii k$，平均动量才会平移 $\\hbar k$。当然，$\\av{p}=0$ 只说明正负动量对称抵消，绝不代表动量没有涨落。\n\\frage{vi*}{动量标准差与不确定性下界}{计算该高斯波包的 $\\av{p^2}$、$\\Delta p$ 与 $\\Delta x\\,\\Delta p$，并解释它对位置和动量测量的物理意义。}\n\\loesung\n要算 $\\av{p^2}=\\int\\psi^*(-\\hbar^2\\partial_x^2\\psi)\\dd x$，先把 $\\psi$ 连求两次导（第二次对乘积 $(-x/a^2)\\psi$ 用乘法求导法则）：\n\\[\n\\psi'=-\\frac{x}{a^2}\\psi,\\qquad\n\\psi''=\\left(-\\frac1{a^2}+\\frac{x^2}{a^4}\\right)\\psi .\n\\]\n代进 $\\av{p^2}$ 的积分后拆成两项：第一项提常数后就是归一化积分 $1$，第二项正好凑出第 (iv) 问算过的 $\\av{x^2}=a^2/2$，不用重算任何积分：\n\\[\n\\av{p^2}=-\\hbar^2\\left(-\\frac{1}{a^2}+\\frac{\\av{x^2}}{a^4}\\right)\n=\\frac{\\hbar^2}{2a^2},\\quad\n\\Delta p=\\frac{\\hbar}{\\sqrt2\\,a},\\quad\n\\Delta x\\,\\Delta p=\\frac{\\hbar}{2}.\n\\]\n可见高斯波包刚好达到海森堡不确定性关系的最小值 $\\hbar/2$。物理上，若把波包宽度 $a$ 压缩一半，按同样方式制备大批粒子去测位置，落点分布确实收窄一半；但去测动量时的读数散布就会被迫撑宽一倍——这是量子态本身固有的统计限制，与仪器精度无关。\n\\frage{vii*}{把电子关在 1 nm 范围内会有多大动能}{令电子的位置不确定度 $\\Delta x=1\\nm$，求对应的 $\\Delta p$、速度涨落 $\\Delta v$ 与平均动能，并与室温（$300\\,\\mathrm K$）下的 $k_BT$ 对比。}\n\\loesung\n沿用上面取等号的高斯态（注意题干直接给的是 $\\Delta x=1\\nm$ 而不是 $a$），由 $\\Delta x\\,\\Delta p=\\hbar/2$ 解得\n\\[\n\\Delta p=\\frac{\\hbar}{2\\Delta x}\\simeq5.27\\times10^{-26}\\,\\mathrm{kg\\,m/s},\\qquad\n\\Delta v=\\frac{\\Delta p}{m_e}\\simeq5.79\\times10^4\\,\\mathrm{m/s}.\n\\]\n因为 $\\av{p}=0$，方差就等于二阶矩 $\\av{p^2}=(\\Delta p)^2$，电子光靠局域在 $1\\nm$ 内就不得不带有的平均动能为\n\\[\n\\av T\\simeq1.53\\times10^{-21}\\,\\mathrm J=9.53\\,\\mathrm{meV},\\qquad\nk_B(300\\,\\mathrm K)\\simeq25.9\\,\\mathrm{meV}.\n\\]\n室温热能大约是它的 $2.7$ 倍，两者处在同一个量级。这意味着如果纳米结构里的能级间距只有几到几十 $\\mathrm{meV}$，室温热涨落就会把电子到处激发、模糊光谱，所以这类实验常需要降温来做。\n\\pruefen{一般量子态只保证不等式 $\\Delta p\\ge\\hbar/(2\\Delta x)$；若平均动量 $\\av p\\ne0$，总平均动能还得加上 $\\av p^2/(2m)$。宏观上拿一颗质量 $1\\,\\mathrm g$、位置定准到 $1\\,\\mu\\mathrm m$ 的微粒来算，速度标准差下界仅约 $5.3\\times10^{-26}\\,\\mathrm{m/s}$，量子涨落完全觉察不到。}\n\n% --- Serie 3 -----------------------------------------------------------\n\\serie{3}{无限深势阱与不确定度}{Quantentopf}{07.10.2026}{对应题库 16–18、23–27 · 先看势阱尺寸怎样决定发光颜色，再用势阱定态一步步验算海森堡不确定性关系。}\n\\aufgabe{1}{量子阱中的期望值与不确定度}{Erwartungswerte und Unbestimmtheit}\n\\kontext{纳米半导体量子点的发光颜色直接由尺寸决定（2023 年诺贝尔化学奖即表彰了量子点的发现与合成）。比如 QLED 屏幕里，蓝光把电子激发到高能级，电子跳回基态时就会发出特定颜色的光。这里用宽为 $L$ 的一维无限深势阱做最简模型：阱内 $0<x<L$ 势能 $V=0$，阱外势能无穷大，定态波函数与能级为}\n\\kontext{\\[\n\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}{L},\\qquad\nE_n=\\frac{\\hbar^2\\pi^2 n^2}{2mL^2}=\\frac{h^2n^2}{8mL^2},\\qquad n=1,2,\\ldots\n\\]}\n\\frage{i}{分子尺度的势阱与量子点调色}{电子被限制在宽 $L=1\\nm$ 的势阱内。求基态能量 $E_1$、能级差 $E_2-E_1$（单位 $\\mathrm{eV}$），以及 $1\\to2$ 跃迁吸收光的波长和所在光谱区。若想改成吸收 $550\\nm$ 的绿光，阱宽 $L$ 应调为多少？}\n\\loesung\n把 $L=10^{-9}\\,\\mathrm m$ 和电子质量 $m_e$ 代入 $n=1$ 的能级公式，算出焦耳后再换算成电子伏特：\n\\[\nE_1=\\frac{(6.626\\times10^{-34})^2}{8(9.109\\times10^{-31})(10^{-9})^2}\\,\\mathrm J\n=6.02\\times10^{-20}\\,\\mathrm J=0.376\\ev .\n\\]\n第二能级为 $E_2=4E_1$，跃迁要补足的能量差为 $\\Delta E=3E_1\\simeq1.13\\ev$，对应光子波长 $\\lambda=hc/\\Delta E\\simeq1100\\nm$，落在近红外（nahes Infrarot）波段。反过来指定吸收 $\\lambda=550\\nm$ 的绿光，由 $\\Delta E=hc/\\lambda$ 解出阱宽：\n\\[\n\\frac{hc}{\\lambda}=\\frac{3h^2}{8m_eL^2}\n\\quad\\Longrightarrow\\quad\nL=\\sqrt{\\frac{3h\\lambda}{8m_ec}}\\simeq0.707\\nm .\n\\]\n波长减半时，因为 $\\Delta E\\propto1/L^2$，阱宽只需缩为原来的 $1/\\sqrt2$。可见量子点尺寸越小，能级间距越大，发出的光波长就越短。真实材料当然还要考虑带隙、有效质量与电子–空穴库仑吸引。\n\\frage{ii}{关在盒子里的宏观尘埃}{一颗尘埃质量 $1\\,\\mu\\mathrm g$，速率 $1\\,\\mathrm{mm/s}$，盒宽 $1\\,\\mathrm{cm}$。求基态能量 $E_1$、当前运动对应的量子数 $n$ 和相邻能级的相对间隔。日常世界为什么看不出能量是量子化的？}\n\\loesung\n先把数据都换成国际单位：$m=10^{-9}\\,\\mathrm{kg}$，$L=10^{-2}\\,\\mathrm m$，$v=10^{-3}\\,\\mathrm{m/s}$。代入公式算出基态能量与尘埃当前的经典动能，再由 $E=n^2E_1$ 反推量子数 $n$：\n\\[\nE_1=5.49\\times10^{-55}\\,\\mathrm J,\\qquad\nE=\\tfrac12mv^2=5.0\\times10^{-16}\\,\\mathrm J,\\qquad n\\simeq\\sqrt{E/E_1}=3.02\\times10^{19}.\n\\]\n取最接近的正整数即可。再看往上跳一级时能量的相对变化：\n\\[\n\\frac{E_{n+1}-E_n}{E_n}=\\frac{(n+1)^2-n^2}{n^2}\n=\\frac2n+\\frac1{n^2}\\simeq6.6\\times10^{-20}.\n\\]\n能级在数学上依然是离散的，但相邻两级的相对差距只有 $10^{-20}$ 量级，远小于任何测量手段的分辨率，所以宏观物体的能谱看起来完全连续。\n\n\\blatt{先画定态波函数，再读概率与期望值}\n\\frage{iii}{波函数的节点与概率峰值}{对 $n=1,2,3$ 分别画出 $\\psi_n(x)$ 和 $|\\psi_n(x)|^2$。节点在哪里？$n=2$ 时电子在何处出现的概率密度最大？}\n\\loesung\n令正弦相位 $n\\pi x/L=j\\pi$，得零点位置 $x=jL/n$。两端硬壁 $x=0,L$ 永远为零；严格落在势阱内部的零点才算节点（Knoten），对应 $j=1,\\ldots,n-1$，共 $n-1$ 个。取平方后，负半波翻折到横轴上方变成正峰，零点位置不变。\n\\begin{schema}{box}{横轴为 $x/L$。左列画 $\\psi_n/\\sqrt{2/L}$，右列画 $|\\psi_n|^2/(2/L)$；红点标出 $n=2$ 的两个概率密度最高峰。}\n\\begin{tikzpicture}[x=1cm,y=.94cm]\n\\node[ink] at (3,1.41){$\\psi_n$};\\node[ink] at (10.5,1.41){$|\\psi_n|^2$};\n\\foreach \\n in {1,2,3}{\n\\begin{scope}[shift={(0,{-2.18*(\\n-1)})}]\n\\node[left] at (-.3,0){$n=\\n$};\n\\foreach \\s in {0,7.5}{\n\\draw[slate](\\s,.95)--(\\s,0)--++(6,0)--++(0,.95);\n\\draw[lineqm,dashed]({\\s+3},-.77)--++(0,1.72);\n}\n\\draw[lake,very thick,samples=121,domain=0:6]plot(\\x,{.84*sin(30*\\n*\\x)});\n\\draw[redqm,thick,fill=redqm!7,samples=121,domain=0:6]plot({\\x+7.5},{.84*sin(30*\\n*\\x)^2});\n\\ifnum\\n=2 \\fill[redqm](9,.84)circle(2pt) (12,.84)circle(2pt);\\fi\n\\end{scope}}\n\\foreach \\s in {0,7.5}{\n\\foreach \\k/\\nmbr in {0/0,1.5/{1/4},3/{1/2},4.5/{3/4},6/1}{\\node[below] at ({\\s+\\k},-5.24){$\\nmbr$};}}\n\\end{tikzpicture}\n\\end{schema}\n当 $n=2$ 时，阱内唯一的节点在正中央 $L/2$；让 $|\\sin(2\\pi x/L)|=1$ 的位置在 $L/4$ 与 $3L/4$，这两处的概率密度最大（峰值为 $2/L$，对一段区间积分才得到概率）。\n\\frage{iv}{位置的一阶矩与二阶矩}{利用题给的两个定积分（$n\\ge1$ 为正整数），计算 $\\av x$、$\\av{x^2}$ 和位置标准差 $\\Delta x$。}\n\\loesung\n记 $u=n\\pi x/L$。下式第一行是题目给好的定积分，第二行把归一化系数的平方 $2/L$ 乘上去即得期望值：\n\\[\n\\begin{aligned}\n\\int_0^L x\\sin^2u\\,\\dd x&=\\frac{L^2}4,&\n\\int_0^L x^2\\sin^2u\\,\\dd x&=L^3\\left(\\frac16-\\frac1{4n^2\\pi^2}\\right),\\\\\n\\av x&=\\frac L2,&\n\\av{x^2}&=L^2\\left(\\frac13-\\frac1{2n^2\\pi^2}\\right).\n\\end{aligned}\n\\]\n代入标准差定义得 $\\Delta x=\\sqrt{\\av{x^2}-\\av{x}^2}=L\\sqrt{1/12-1/(2n^2\\pi^2)}$。因为 $|\\psi_n|^2$ 关于阱中心 $L/2$ 左右对称，不用积分也能直接看出 $\\av x=L/2$。注意在 $n=2$ 态中，平均位置 $L/2$ 偏偏是个节点，电子在平均值位置出现的概率密度反而是零。\n\n\\blatt{势阱里的动量涨落与经典极限}\n\\frage{v}{平均动量明明为零，为什么动能不为零}{证明 $\\av{\\hat p}=0$ 并计算 $\\av{\\hat p^2}$。提示：在阱内直接利用 $\\hat p^2=2m\\hat H$ 和能量本征方程。}\n\\loesung\n$\\psi_n$ 是实函数，且在两端硬壁 $0,L$ 处均为零。沿用高斯波包那题的分部凑微分做法：\n\\[\n\\av{\\hat p}=-\\ii\\hbar\\int_0^L\\psi_n\\psi_n'\\dd x\n=-\\frac{\\ii\\hbar}{2}\\big[\\psi_n^2\\big]_0^L=0.\n\\]\n物理上，正弦波可拆成两列振幅相等、分别向左和向右跑的行波，迎头叠加合成驻波（stehende Welle），正反动量平均下来正好抵消。但动能看的是 $\\hat p^2$，往左和往右跑动能都是正的，绝不会抵消；按提示在阱内把 $\\hat p^2$ 换成 $2m\\hat H$，一步就能算出：\n\\[\n\\av{\\hat p^2}=2m\\int_0^L\\psi_n^*\\hat H\\psi_n\\dd x\n=2mE_n\\int_0^L|\\psi_n|^2\\dd x=\\frac{n^2\\pi^2\\hbar^2}{L^2}.\n\\]\n结合 $\\av{\\hat p}=0$ 得 $\\Delta p=n\\pi\\hbar/L=nh/(2L)$。记住：“动量的统计平均值为零”和“每次去测动量都测出零”完全是两回事。\n\\frage{vi}{检验前三态的不确定性关系}{求乘积 $\\Delta x\\,\\Delta p$ 的通式，在 $n=1,2,3$ 时分别检验海森堡下界。哪一态的乘积最小？}\n\\loesung\n把第 (iv) 问的 $\\Delta x$ 与第 (v) 问的 $\\Delta p$ 相乘，阱宽 $L$ 恰好约掉：\n\\[\n\\Delta x\\,\\Delta p=\\hbar\\sqrt{\\frac{n^2\\pi^2}{12}-\\frac12},\\qquad\n\\begin{array}{c|ccc}\nn&1&2&3\\\\\\hline\n\\Delta x\\,\\Delta p/\\hbar&0.568&1.670&2.627\n\\end{array}\n\\]\n三者全都大于下界 $0.5$。根号内随 $n$ 单调增大，因此基态 $n=1$ 的乘积最小。无限深势阱的两堵硬墙强行把波函数在边界压成零，不是高斯波形，所以基态也比 $0.5\\hbar$ 略大一点。\n\\frage{vii}{高量子数下如何回到经典结果}{取 $n\\to\\infty$ 的极限，把量子力学算出的 $\\Delta x$ 与在阱内均匀往返的经典粒子做对比。}\n\\loesung\n当 $n\\to\\infty$ 时，第 (iv) 问根号里的 $1/(2n^2\\pi^2)$ 趋于零，得 $\\Delta x\\to L/\\sqrt{12}\\simeq0.289L$。再看经典粒子：它在两壁间匀速来回反弹，在等长区间内停留的时间相等，故经典概率密度是均匀常数 $\\rho_{\\rm cl}=1/L$。直接积分算一阶矩和二阶矩：\n\\[\n\\av x_{\\rm cl}=\\frac1L\\int_0^Lx\\dd x=\\frac L2,\\qquad\n\\av{x^2}_{\\rm cl}=\\frac1L\\int_0^Lx^2\\dd x=\\frac{L^2}3.\n\\]\n算出来的经典标准差 $\\sqrt{L^2/3-L^2/4}=L/\\sqrt{12}$ 与量子极限分毫不差。高量子数下节点虽然还在，但任何实际探测器的空间分辨率都有限，对小区间积分时会自动把极密的振荡平均掉，这正是对应原理（Korrespondenzprinzip）在此处的体现。\n\\pruefen{电子落在任意区间 $0\\le a<b\\le L$ 内的精确概率为 $(b-a)/L-[\\sin(2n\\pi b/L)-\\sin(2n\\pi a/L)]/(2n\\pi)$。当 $n$ 很大时，分母里的 $2n\\pi$ 直接把第二项量子振荡压到了零。}\n\n% --- Serie 4 -----------------------------------------------------------\n\\serie{4}{势阶、概率流与金属接触}{Potentialstufe und Strom}{14.10.2026}{对应题库 19–22、28–34 · 抓住一个核心区分：“某处能找到电子”（密度非零）不等于“电子在往那边净流动”（概率流非零）。}\n\\aufgabe{1}{势阶与概率流}{Potentialstufe und Wahrscheinlichkeitsstrom}\n\\kontext{在金属与真空的表面、异种金属接触面或晶粒界面处，如果势能跳变的过渡区厚度远小于电子的德布罗意波长（金属中约 $0.5\\nm$），就可把界面理想化为突变势阶。能量高于势阶的电子撞上去也会部分反射；能量低于势阶时，电子在经典禁区里虽无净电流，概率密度却不为零。题目给出一维概率流密度（Wahrscheinlichkeitsstromdichte）：}\n\\kontext{\\[\nj(x)=\\frac{\\hbar}{2m\\ii}(\\psi^*\\psi'-\\psi\\psi^{*\\prime})\n=\\frac{\\hbar}{m}\\operatorname{Im}(\\psi^*\\psi').\n\\]}\n\\kontext{势阶位于 $x=0$：左区 $x<0$ 势能 $V=0$，入射振幅为 $A$、反射振幅为 $B$；右区 $x\\ge0$ 势能为 $V_0$，透射（或衰减）振幅为 $C$。记 $k_1=\\sqrt{2mE}/\\hbar$，右区取 $k_2=\\sqrt{2m(E-V_0)}/\\hbar$（$E>V_0$）或 $\\kappa=\\sqrt{2m(V_0-E)}/\\hbar$（$E<V_0$）。在 $x=0$ 处匹配 $\\psi$ 和 $\\psi'$ 连续，得到题给振幅比：}\n\\kontext{\\[\n\\begin{aligned}\n E>V_0:\\quad & B/A=(k_1-k_2)/(k_1+k_2),& C/A&=2k_1/(k_1+k_2),\\\\\n E<V_0:\\quad & B/A=(k_1-\\ii\\kappa)/(k_1+\\ii\\kappa),& C/A&=2k_1/(k_1+\\ii\\kappa).\n\\end{aligned}\n\\]}\n\\frage{i}{单列平面行波的概率流}{计算 $\\psi=A\\ee^{\\ii kx}$ 的概率流密度 $j$，证明 $j=|A|^2v$（其中 $v=\\hbar k/m$）。一维时 $j$ 的单位是什么？怎么理解 $|A|^2$ 和 $j$？}\n\\loesung\n先求导得 $\\psi'=\\ii kA\\ee^{\\ii kx}$，乘上共轭 $\\psi^*=A^*\\ee^{-\\ii kx}$ 后指数相位消掉，剩下 $\\psi^*\\psi'=\\ii k|A|^2$，取虚部即得 $j=(\\hbar k/m)|A|^2=|A|^2v$。一维概率密度 $|\\psi|^2$ 的单位是 $\\mathrm{m^{-1}}$，乘速度后 $j$ 的单位是 $\\mathrm{s^{-1}}$。对一束均匀飞行的粒子流，$|A|^2$ 代表每米长度上的粒子数，$j$ 就是每秒钟穿过某一点的有向粒子数（三维粒子束则按单位体积算密度，$j$ 的单位变为 $\\mathrm{m^{-2}s^{-1}}$）。\n\\frage{ii}{入射波与反射波叠加时的净流}{令 $\\psi=A\\ee^{\\ii kx}+B\\ee^{-\\ii kx}$，计算净概率流 $j$。展开相乘时的交叉干涉项去了哪里？}\n\\loesung\n把 $\\psi^*$ 和 $\\psi'=\\ii k(A\\ee^{\\ii kx}-B\\ee^{-\\ii kx})$ 乘开，将带空间相位的交叉项记作 $z=B^*A\\ee^{2\\ii kx}$，整理得\n\\[\n\\psi^*\\psi'=\\ii k\\big(|A|^2-|B|^2+z-z^*\\big).\n\\]\n关键在于：$z-z^*=2\\ii\\operatorname{Im}z$ 本身是纯虚数，再乘外面的 $\\ii k$ 就变成了纯实数！算概率流只取 $\\psi^*\\psi'$ 的虚部，所以交叉项对流毫无贡献，直接只剩\n\\[\nj=\\frac{\\hbar k}{m}(|A|^2-|B|^2)=j_{\\rm in}-|j_{\\rm ref}|.\n\\]\n总净流就是向右的入射流减去向左的反射流。概率密度 $|\\psi|^2$ 里虽然照样有干涉条纹，但只要入射与反射等强（$|A|=|B|$），来回流量相抵，净流就处处为零。\n\\frage{iii}{实函数乘固定常数相位为什么没有流}{证明：若 $\\psi(x)=\\ee^{\\ii\\alpha}f(x)$，其中 $\\alpha$ 是实常数、$f(x)$ 是实函数，则必有 $j=0$，并举例说明。}\n\\loesung\n常相位 $\\ee^{\\ii\\alpha}$ 求导时原样提出，与 $\\psi^*$ 里的 $\\ee^{-\\ii\\alpha}$ 相乘抵消，剩下 $\\psi^*\\psi'=f(x)f'(x)$ 全是实数，虚部为零，故 $j=0$。无限深势阱里的正弦驻波、$E<V_0$ 时左区的全反射驻波，以及势阶后单独一项实指数衰减波 $C\\ee^{-\\kappa x}$ 都属于这种情况。\n\n\\blatt{渗入经典禁区的指数尾与金属表面偶极层}\n\\frage{iv*}{经典禁区里的实指数解什么情况下才能传出概率流}{令禁区波函数为 $\\psi=C\\ee^{-\\kappa x}+D\\ee^{\\kappa x}$（系数 $C,D$ 允许为复数）。计算 $j$ 并给出产生非零概率流的条件。}\n\\loesung\n求导时衰减项与增长项差一个负号：$\\psi'=-\\kappa C\\ee^{-\\kappa x}+\\kappa D\\ee^{\\kappa x}$。同共轭 $\\psi^*$ 乘开得\n\\[\n\\psi^*\\psi'=-\\kappa|C|^2\\ee^{-2\\kappa x}\n+\\kappa|D|^2\\ee^{2\\kappa x}\n+\\kappa(C^*D-D^*C).\n\\]\n前两项全为实数，取虚部自动归零；只有最后那组与 $x$ 无关的交叉项能留下虚部。把 $C,D$ 写成极坐标 $C=|C|\\ee^{\\ii\\varphi_C}$、$D=|D|\\ee^{\\ii\\varphi_D}$，利用 $C^*D-D^*C=2\\ii\\operatorname{Im}(C^*D)$ 得\n\\[\nj=\\frac{2\\hbar\\kappa}{m}\\operatorname{Im}(C^*D)\n=\\frac{2\\hbar\\kappa}{m}|C||D|\\sin(\\varphi_D-\\varphi_C).\n\\]\n要想在禁区里传出非零流，衰减项 $C$ 和增长项 $D$ 必须同时存在，而且两者的相位差不能是 $\\pi$ 的整数倍。单个半无限长势阶的右区一直延伸到 $+\\infty$，为防发散必须令 $D=0$，因此绝无透射流；但**有限宽势垒**的禁区只占中间一段，右端还要衔接透射波，通常 $C,D$ 两项都在且带有复相位差，电子就能穿过禁区形成隧穿流。\n\\kontext{现在看垂直冲向金属表面的自由电子：金属内 $x<0$ 势能 $V=0$，真空侧 $x\\ge0$ 势能为 $V_0$。电子在金属内的动能为 $E_M=5.5\\ev$，逸出功为 $\\Phi=V_0-E_M=4.5\\ev$。题给电子波数速算系数 $\\sqrt{2m_e(1\\ev)}/\\hbar\\simeq5.12\\,\\mathrm{nm^{-1}}$。}\n\\frage{v}{电子渗入真空的概率衰减长度}{往真空外走出多远后，电子的概率密度会降到界面处（$x=0$）的 $1/\\ee$？}\n\\loesung\n势阶总高度为 $V_0=E_M+\\Phi=10.0\\ev$，能量缺口正是 $V_0-E_M=4.5\\ev$。真空侧只留衰减项 $C\\ee^{-\\kappa x}$，套速算系数得\n\\[\n\\kappa=5.12\\sqrt{4.5}\\,\\mathrm{nm^{-1}}=10.86\\,\\mathrm{nm^{-1}},\\qquad\n\\frac{|\\psi(x)|^2}{|\\psi(0)|^2}=\\ee^{-2\\kappa x}.\n\\]\n注意概率密度带平方，指数上是 $2\\kappa x$！令 $2\\kappa x=1$，解得 $x=1/(2\\kappa)=0.0460\\nm=46.0\\,\\mathrm{pm}$。要是题目改问波函数振幅 $|\\psi|$ 降为界面值的 $1/\\ee$，距离才是 $1/\\kappa$。\n\\frage{vi*}{没有净电流跑出去，为什么还会有表面电学效应}{电子无法逃离金属（净流 $j=0$），但仍有一定概率出现在金属表面外，这对表面电荷分布和逸出功有什么影响？}\n\\loesung\n带负电的电子云把尾巴往真空外探出了几十皮米，而带正电的离子实仍留在金属边界内，导致界面外侧略偏负、内侧略偏正，形成一层微观的表面偶极层（Dipolschicht）。内部电子要想逃出金属，就得穿过这层偶极电势差，从而直接影响逸出功的大小。不同晶面的表层原子排列疏密不同，表面偶极层强弱与逸出功也会随之改变。\n\\pruefen{在 $E<V_0$ 的单个势阶上，$B/A=(k_1-\\ii\\kappa)/(k_1+\\ii\\kappa)$ 的分子与分母互为复共轭，模长相等，故反射率 $R=|B/A|^2=1$。势阶后留着一截静态电子云尾巴，与入射流百分百全反射完全相容。}\n\n\\blatt{铝导线与铜触点的界面反射}\n\\kontext{把一根铝导线接到铜触点上。题设铜侧势能比铝侧高 $V_0=4.7\\ev$，铝中射向界面的电子动能为 $11.7\\ev$。假设碰撞弹性、垂直入射，且两侧质量均取 $m_e$。已知 $\\hbar/m_e=1.158\\times10^{-4}\\,\\mathrm{m^2/s}$，$e=1.602\\times10^{-19}\\,\\mathrm C$。}\n\\frage{vii}{画出界面势阶与电子能量线}{画出界面两侧的势能与入射电子的总能量线。进入铜侧后电子动能还剩多少？属于哪种散射情形？}\n\\loesung\n取铝侧势能为零基准。总能量 $E=11.7\\ev$ 守恒不变，跨进铜侧后动能降为 $E-V_0=7.0\\ev>0$，因此两侧都是振荡传播的行波，属于部分反射、部分透射情形。\n\\begin{schema}{contact}{红虚线为守恒的总能量 $E$，竖直箭头标出各侧动能：爬上势阶 $V_0$ 后动能减小。}\n\\begin{tikzpicture}[x=1.2cm,y=.25cm,>=Stealth]\n\\draw[slate,->](-4.5,-.8)--(4.8,-.8)node[right]{$x$};\n\\draw[very thick,lake](-4,0)--(0,0)--(0,4.7)--(4,4.7) node[right]{$V_0$};\n\\draw[redqm,dashed,thick](-4,11.7)--(4,11.7) node[right]{$E$};\n\\draw[ink,<->](-2.4,.2)--(-2.4,11.5)node[midway,right]{$11.7\\ev$};\n\\draw[ink,<->](1.4,4.9)--(1.4,11.5)node[midway,right]{$7.0\\ev$};\n\\node[below] at (-2,-1){Al};\\node[below] at (2,-1){Cu};\n\\end{tikzpicture}\n\\end{schema}\n\\frage{viii}{两侧金属中的波数与速率}{电子从铝侧入射，求两侧的波数 $k_1,k_2$ 和运动速率 $v_1,v_2$。}\n\\loesung\n每侧波数必须代入电子在该侧的实际动能（铝侧 $11.7\\ev$、铜侧 $7.0\\ev$）；算速率 $v=\\hbar k/m_e$ 时记得把 $\\mathrm{nm^{-1}}$ 乘 $10^9$ 换成 $\\mathrm{m^{-1}}$：\n\\[\n\\begin{aligned}\nk_1&=5.12\\sqrt{11.7}\\,\\mathrm{nm^{-1}}\\simeq17.5\\,\\mathrm{nm^{-1}},&\nv_1&=\\hbar k_1/m_e\\simeq2.03\\times10^6\\,\\mathrm{m/s},\\\\\nk_2&=5.12\\sqrt{7.0}\\,\\mathrm{nm^{-1}}\\simeq13.5\\,\\mathrm{nm^{-1}},&\nv_2&=\\hbar k_2/m_e\\simeq1.57\\times10^6\\,\\mathrm{m/s}.\n\\end{aligned}\n\\]\n这是费米面附近单个电子的微观速率；日常通电导线里大量电子整体的平均漂移速度（Driftgeschwindigkeit）要慢得多。\n\\frage{ix}{反射率与透射率}{计算反射率 $R$ 与透射率 $T$，并验证概率流守恒。}\n\\loesung\n反射波仍在铝侧（速率同为 $v_1$），直接取 $|B/A|^2$；透射波进了铜侧，流速慢成了 $v_2$，算透射流占比 $T=j_{\\rm trans}/j_{\\rm in}$ 时千万别漏乘速度比 $v_2/v_1=k_2/k_1$：\n\\[\nR=\\left|\\frac BA\\right|^2=\\frac{(k_1-k_2)^2}{(k_1+k_2)^2}\\simeq0.0163,\\qquad\nT=\\frac{k_2}{k_1}\\left|\\frac CA\\right|^2=\\frac{4k_1k_2}{(k_1+k_2)^2}\\simeq0.984.\n\\]\n两项分子相加 $(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$ 恰等于分母，严格满足 $R+T=1$。界面处约有 $1.6\\%$ 的电子流被弹回。\n\\frage{x}{反过来从铜射向铝}{若同样总能量的电子反过来从铜射向铝，振幅公式要改哪里？$R$ 和 $T$ 会变吗？}\n\\loesung\n把入射侧与透射侧对调，即把 $k_1$ 和 $k_2$ 互换：反射振幅比变号，透射振幅比改成 $2k_2/(k_1+k_2)$，同时透射流要乘的速度比也反过来变成 $k_1/k_2$。代进去一算，$R$ 和 $T$ 的公式与数值跟正向入射完全相同——哪怕是走“下坡”势阶，波数突变照样会引起约 $1.6\\%$ 的量子反射。真实接头的接触电阻还受入射角、能带与有效质量、表面氧化粗糙及势能过渡平缓程度的影响。\n\n% --- Serie 5 -----------------------------------------------------------\n\\serie{5}{隧穿、场发射与阿尔法衰变}{Tunneleffekt}{21.10.2026}{考试范围提示 · 本套仅第 (i) 问属于考试范围；从第 (ii) 问起为拓展内容，原题将 (iv)–(vi) 列为自愿附加题。}\n\\aufgabe{1}{从矩形势垒到两类应用}{Feldemission und Alphazerfall}\n\\kontext{既高又宽的矩形势垒满足 $\\kappa d\\gg1$。按题目给定的指数近似，略去量级为 1 的前因子后，隧穿透射率写作 $T\\simeq\\ee^{-2\\kappa d}$，其中 $\\kappa=\\sqrt{2m(V_0-E)}/\\hbar$ 为衰减常数，$d$ 为势垒宽度。}\n\\frage{i}{间距变化 1 埃对隧穿率的影响}{把电子衰减常数写成以 $\\mathrm{eV}$ 和埃（$1\\,\\text{Å}=0.1\\nm$）为单位的速算公式。对 $V_0-E=4\\ev$，求 $d=0.5\\nm$ 与 $1\\nm$ 时的透射率 $T$；间距再拉开 $1\\,\\text{Å}$ 时 $T$ 怎样变化？说明它与扫描隧道显微镜的联系。}\n\\loesung\n记无量纲能量差数值 $u=(V_0-E)/(1\\ev)$，结合 $1\\,\\text{Å}=10^{-10}\\,\\mathrm m$ 代入电子质量换算得\n\\[\n\\kappa=\\frac{\\sqrt{2(9.109\\times10^{-31})(1.602\\times10^{-19})}}{1.055\\times10^{-34}}\n\\sqrt u\\,\\mathrm{m}^{-1}\\simeq0.512\\sqrt u\\,\\text{Å}^{-1}.\n\\]\n代入 $u=4$ 得 $\\kappa\\simeq1.024\\,\\text{Å}^{-1}$。把宽度统一换成埃（$5\\,\\text{Å}$ 与 $10\\,\\text{Å}$）代入 $T\\simeq\\ee^{-2\\kappa d}$：\n\\[\n\\begin{array}{c|cc}\nd& 5\\,\\text{Å}&10\\,\\text{Å}\\\\\\hline\n2\\kappa d&10.24&20.48\\\\\nT&3.57\\times10^{-5}&1.28\\times10^{-9}\n\\end{array}\n\\qquad\n\\frac{T(d+1\\,\\text{Å})}{T(d)}=\\ee^{-2.048}\\simeq0.129.\n\\]\n针尖往后退 $1\\,\\text{Å}$，隧穿电流就跌到原来的约 $1/7.8$（往前靠 $1\\,\\text{Å}$ 则暴涨约 $7.8$ 倍）。因此隧穿电流几乎全由针尖最前端那颗原子贡献，扫描隧道显微镜（Rastertunnelmikroskop）借此获得了分辨单颗原子的空间灵敏度。\n\\frage{ii}{把任意连续势垒切成薄片求和}{将 $V(x)>E$ 的禁区按宽度 $\\Delta x$ 切成 $N$ 片窄矩形，忽略薄片交界处的附加反射。把总透射率写成各片透射率的连乘并化为指数求和，再取 $\\Delta x\\to0$ 推出 Gamow 因子 $G$。}\n\\loesung\n第 $i$ 片近似看作高度恒为 $V(x_i)$、宽为 $\\Delta x$ 的矩形势垒，单片衰减因子为 $\\ee^{-2\\kappa_i\\Delta x}$。连乘时底数相同、指数相加，再令 $\\Delta x\\to0$ 把黎曼和变成定积分：\n\\[\n\\begin{aligned}\nT&\\simeq\\prod_{i=1}^{N}\\ee^{-2\\kappa_i\\Delta x}\n=\\exp\\left[-\\frac2\\hbar\\sum_{i=1}^{N}\\sqrt{2m(V(x_i)-E)}\\,\\Delta x\\right],\\\\\nT&\\simeq\\ee^{-G},\\qquad\nG=\\frac2\\hbar\\int_{x_\\ell}^{x_r}\\sqrt{2m(V(x)-E)}\\,\\dd x .\n\\end{aligned}\n\\]\n\\begin{schema}{barrier}{用窄矩形阶梯逼近连续势垒 $V(x)$：红虚线为能量 $E$，蓝色阴影是取在 $x_i$ 处的一个薄片。}\n\\begin{tikzpicture}[x=1.05cm,y=1.65cm]\n\\fill[sky](3.5,0)rectangle(4,{4*3.75*4.25/64});\n\\foreach \\j in {0,.5,...,7.5}{\\draw[lineqm](\\j,0) rectangle ({\\j+.5},{(\\j+.25)*(7.75-\\j)/16});}\n\\draw[lake,very thick,domain=-.5:8.5]plot(\\x,{\\x*(8-\\x)/16});\n\\draw[redqm,dashed](-.8,0)--(8.8,0)node[right]{$E$};\n\\foreach \\x/\\s in {0/{x_\\ell},3.75/{x_i},8/{x_r}}{\\fill[ink](\\x,0)circle(1.2pt)node[below]{$\\s$};}\n\\node[above,lake]at(4,1){$V(x)$};\n\\end{tikzpicture}\n\\end{schema}\n积分上下限 $x_\\ell,x_r$ 是满足 $V(x)=E$ 的两个经典转折点。这套切片法给出了 WKB 近似最核心的主指数项，前提是势能在局部波长尺度上变化平缓（转折点处严格讲还需另做连接匹配），它给不出精确的前因子。\n\n\\blatt{强电场下的冷场发射与三角形势垒}\n\\kontext{在金属表面外施加强电场 $F$，可把真空势垒拉斜。取费米能级处的电子能量为零基准（$E_F=0$），则表面外 $x>0$ 的势能为 $V(x)=\\phi-eFx$（$\\phi$ 为金属逸出功）。无外场时势垒一直平着延伸到无穷远，加上强电场后势垒被压成有限宽度的三角形，电子就能直接隧穿到真空里。}\n\\frage{iii}{钨表面的场发射隧穿率}{写出经典禁区区间、积出 Gamow 因子 $G$ 和透射率 $T$。对钨表面（$\\phi=4.5\\ev$），分别取场强 $F=2,3,5\\,\\mathrm{GV/m}$，计算势垒宽度与透射率。}\n\\loesung\n电子从表面 $x=0$ 出发，在 $V(x)=\\phi-eFx>0$ 的区间内都处于经典禁区，直到 $V(x_1)=0$ 穿出势垒，故禁区为 $0<x<x_1=\\phi/(eF)$。\n\\begin{schema}{field}{强电场拉斜后的三角形势垒：虚线是无外场时的真空势能 $\\phi$，蓝色阴影区满足 $V>E_F$。}\n\\begin{tikzpicture}[x=1.3cm,y=1.2cm,>=Stealth]\n\\fill[sky](0,0)--(0,1.9)--(5,0)--cycle;\n\\draw[slate,->](-2,0)--(6.3,0)node[right]{$x$};\n\\draw[slate,dashed](0,1.9)--(6,1.9) node[right]{$\\phi$};\n\\draw[lake,very thick](-1.8,-.52)--(0,-.52)--(0,1.9)--(6,-.38);\n\\draw[redqm,thick](-1.8,0)--(0,0)node[pos=0,left]{$E_F$};\n\\node[below right]at(0,0){$0$};\\node[below left]at(5,0){$x_1$};\n\\node[above,lake]at(3.2,1.05){$\\phi-eFx$};\n\\end{tikzpicture}\n\\end{schema}\n令 $u=\\phi-eFx$ 做换元，则 $\\dd x=-\\dd u/(eF)$，负号正好把积分限从 $(\\phi,0)$ 翻回 $(0,\\phi)$：\n\\[\nG=\\frac{2\\sqrt{2m}}{\\hbar eF}\\int_0^\\phi u^{1/2}\\dd u\n=\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF},\\qquad\nT\\simeq\\exp\\left[-\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF}\\right].\n\\]\n代国际单位时要把 $\\phi$ 换成焦耳；若 $\\phi$ 直接填 $\\mathrm{eV}$ 数值、$F$ 填 $\\mathrm{GV/m}$ 数值，可用速算式 $G\\simeq6.831\\,\\phi^{3/2}/F$。结合 $1\\,\\mathrm{GV/m}=1\\,\\mathrm{V/nm}$ 算得：\n\\[\n\\begin{array}{c|ccc}\nF\\ (\\mathrm{GV/m})&2&3&5\\\\\\hline\nx_1\\ (\\mathrm{nm})&2.25&1.50&0.90\\\\\nG&32.6&21.7&13.0\\\\\nT&6.93\\times10^{-15}&3.63\\times10^{-10}&2.17\\times10^{-6}\n\\end{array}\n\\]\n场强只增大到原来的 $2.5$ 倍，因为 $F$ 在指数分母上，透射率竟暴涨了三亿多倍，所以实验上冷场发射电流随电压的开启极其陡峭。\n\\frage{iv*}{Fowler–Nordheim 直线图与针尖场增强}{若发射电流密度满足 $J\\propto F^2T$，说明怎样画直线从斜率读出样品的逸出功。按针尖表面电场 $F\\simeq U/(5r)$ 估算，曲率半径 $50\\nm$ 的针尖要产生 $3\\,\\mathrm{GV/m}$ 需多高电压？换成毫米级半径或平行板呢？}\n\\loesung\n写成 $J=CF^2\\ee^{-b/F}$，两边除以 $F^2$ 后取自然对数，即拉直为 $\\ln(J/F^2)=\\ln C-b\\cdot(1/F)$。以 $1/F$ 为横轴画图，直线斜率为 $-b$，其中 $b=4\\sqrt{2m}\\,\\phi^{3/2}/(3\\hbar e)$，由此可反解出逸出功 $\\phi=[3\\hbar e b/(4\\sqrt{2m})]^{2/3}$。\n算电压时，对 $r=50\\nm$ 的细针尖代 $U=5rF$ 只需 $750\\,\\mathrm V$；若换成 $r=1\\,\\mathrm{mm}$ 的钝头则高达 $15\\,\\mathrm{MV}$（德文原解另举间距 $d=1\\,\\mathrm{mm}$ 的平行板，按 $U=Fd$ 也需 $3\\,\\mathrm{MV}$）。可见把阴极做成纳米尖端利用几何场增强有多关键。\n\n\\blatt{原子核外的库仑势垒与阿尔法衰变}\n\\kontext{设 $\\alpha$ 粒子（氦核）携带能量 $E>0$，在核内受恒定强吸引势，越过接触半径 $R$ 后受子核的库仑排斥势 $V_C(r)=\\gamma/r$，其中 $\\gamma=2Ze^2/(4\\pi\\varepsilon_0)$，$Z,A$ 为衰变后**子核**的质子数与质量数，接触半径取 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\\,\\mathrm{fm}$。}\n\\frage{v*}{求库仑外转折点并做小量展开}{写出经典禁区并积分求 $G$。利用题给原函数在 $R/r_c\\ll1$ 时展开，说明为何有 $G\\simeq c_1 Z/\\sqrt E-c_2\\sqrt{Z A^{1/3}}$，并代入 $^{238}\\mathrm U$（子核 $Z=90,A=234$，$E=4.27\\,\\mathrm{MeV}$）验算。}\n\\loesung\n令 $\\gamma/r_c=E$ 解得外转折点 $r_c=\\gamma/E$，从核边界 $R$ 到 $r_c$ 就是经典禁区。记无量纲小量 $u=R/r_c$。\n\\begin{schema}{alpha}{核内为强吸引势阱，核外为库仑排斥势 $\\gamma/r$，蓝色阴影区 $R<r<r_c$ 为隧穿禁区（未按真实比例绘制）。}\n\\begin{tikzpicture}[x=1.12cm,y=.67cm,>=Stealth]\n\\fill[sky](1.5,1)--(1.5,4) --plot[domain=1.5:6,samples=60](\\x,{6/\\x})--cycle;\n\\draw[slate,->](0,0)--(9,0)node[right]{$r$};\n\\draw[very thick,lake](0,-1)--(1.5,-1)--(1.5,4)--plot[domain=1.5:8.5,samples=60](\\x,{6/\\x});\n\\draw[redqm,dashed](0,1)node[left]{$E$}--(8.5,1);\n\\draw[dashed,slate](6,0)--(6,1);\n\\node[below right]at(1.5,0){$R$};\\node[below]at(6,0){$r_c$};\n\\node[lake]at(3.9,2.85){$V_C=\\gamma/r$};\\node[lake,left]at(0,-1){$-V_0$};\n\\end{tikzpicture}\n\\end{schema}\n利用 $\\gamma=Er_c$ 把势能差改写为 $\\gamma(1/r-1/r_c)$。题给积分用三角换元 $r=r_c\\sin^2\\theta$ 即可验证：根号乘微分正好化为 $2\\sqrt{r_c}\\cos^2\\theta\\,\\dd\\theta$，积分限从 $\\arcsin\\sqrt u$ 到 $\\pi/2$，积出\n\\[\nG=\\frac{2\\sqrt{2m_\\alpha\\gamma}}{\\hbar}\\int_R^{r_c}\\sqrt{\\frac1r-\\frac1{r_c}}\\dd r\n=\\frac{2\\sqrt{2m_\\alpha\\gamma r_c}}{\\hbar}\n\\left(\\frac\\pi2-\\arcsin\\sqrt u-\\sqrt{u(1-u)}\\right).\n\\]\n当 $u\\ll1$ 时，$\\arcsin\\sqrt u$ 与 $\\sqrt{u(1-u)}$ 的最低阶都是 $\\sqrt u$，合起来减去 $2\\sqrt u$。代入并用 $r_c=\\gamma/E$ 消去 $r_c$：\n\\[\nG\\simeq\\frac{\\pi\\gamma}{\\hbar}\\sqrt{\\frac{2m_\\alpha}E}\n-\\frac4\\hbar\\sqrt{2m_\\alpha\\gamma R}.\n\\]\n再把 $\\gamma=gZ$（$g=2e^2/(4\\pi\\varepsilon_0)$）代入，并在尺度估计中略去氦核半径取 $R\\simeq r_0A^{1/3}$，即得目标式，其中 $c_1=\\pi g\\sqrt{2m_\\alpha}/\\hbar$，$c_2=4\\sqrt{2m_\\alpha g r_0}/\\hbar$（当 $E$ 直接填 $\\mathrm{MeV}$ 数值时分别约为 $3.96$ 和 $3.25$）。\n\\pruefen{$^{238}\\mathrm U$ 的 $R=9.30\\,\\mathrm{fm}$、$r_c=60.70\\,\\mathrm{fm}$。保留完整 $R$ 只展开圆括号得 $G\\simeq86.5$；同时略去氦核半径的粗略式给出约 $95.8$；直接代未展开的精确积分式得 $G=88.74$，对应 $T\\simeq2.89\\times10^{-39}$。算寿命时宜采用精确积分值。}\n\n\\blatt{半衰期为什么能横跨二十四个数量级}\n\\frage{vi*}{从单次隧穿率估算核素寿命}{设核内 $\\alpha$ 粒子以速率 $v=\\sqrt{2E/m_\\alpha}$ 往返，每隔 $t_{\\rm Kern}=2R/v$ 撞击势垒尝试隧穿一次，平均寿命 $\\tau\\simeq t_{\\rm Kern}/T$。计算 $^{238}\\mathrm U$ 与 $^{212}\\mathrm{Po}$（子核 $Z=82,A=208$，$E=8.78\\,\\mathrm{MeV}$）的半衰期 $t_{1/2}=\\tau\\ln2$（实验值分别为 $4.5\\times10^9$ 年和 $0.3\\,\\mu\\mathrm s$），并导出 Geiger–Nuttall 定律。}\n\\loesung\n每次撞墙逃出的概率为 $T$，连撞 $N$ 次仍未逃出的留存概率为 $(1-T)^N$。当 $T\\ll1$ 且 $N\\simeq t/t_{\\rm Kern}$ 时，留存概率近似为 $\\ee^{-tT/t_{\\rm Kern}}$；令其降到 $1/2$ 即得半衰期公式：\n\\[\nt_{1/2}\\simeq(\\ln2)\\frac{2R}{v}\\,\\ee^G .\n\\]\n代值时采用核物理常数 $m_\\alpha c^2=3727.38\\,\\mathrm{MeV}$、$\\hbar c=197.327\\,\\mathrm{MeV\\,fm}$、$g=2.880\\,\\mathrm{MeV\\,fm}$，速率按 $v/c=\\sqrt{2E/(m_\\alpha c^2)}$ 算，$G$ 用上一问未展开的精确积分式：\n\\[\n\\begin{array}{l|cc}\n&{}^{238}\\mathrm U&{}^{212}\\mathrm{Po}\\\\\\hline\nR\\ (\\mathrm{fm})&9.30&9.01\\\\\nr_c\\ (\\mathrm{fm})&60.70&26.90\\\\\nv\\ (\\mathrm{m/s})&1.43\\times10^7&2.06\\times10^7\\\\\nt_{\\rm Kern}\\ (\\mathrm s)&1.30\\times10^{-21}&8.76\\times10^{-22}\\\\\nG&88.74&33.57\\\\\nT&2.89\\times10^{-39}&2.64\\times10^{-15}\\\\\nt_{1/2}\\ (\\mathrm s)&3.11\\times10^{17}&2.30\\times10^{-7}\n\\end{array}\n\\]\n换算后 $^{238}\\mathrm U$ 约 $9.86\\times10^9$ 年，$^{212}\\mathrm{Po}$ 约 $0.230\\,\\mu\\mathrm s$！两种核里撞墙周期 $t_{\\rm Kern}$ 其实差不多，能量 $E$ 也只差两倍出头，但能量决定了库仑外转折点的宽窄，放到指数 $\\ee^G$ 上立刻把寿命拉开了二十四个数量级。该简化模型未计入核内细致结构与 $\\alpha$ 粒子预形成概率，用来把握数量级已经非常出色。\n\\par\n\\textbf{两边取对数拉直成经验定律。} 把半衰期以秒为单位取常用对数，代入上问的展开式：\n\\[\n\\log_{10}\\frac{t_{1/2}}{\\mathrm s}=\n\\log_{10}\\frac{(\\ln2)t_{\\rm Kern}}{\\mathrm s}+\\frac{G}{\\ln10}\n\\simeq a\\frac{Z}{\\sqrt E}+b,\\qquad a=\\frac{c_1}{\\ln10}\\simeq1.72 .\n\\]\n在相近重核区里，把变化平缓的撞墙周期项与 $G$ 的第二项一并归入常数截距 $b$，就得到 1911 年实验发现、1928 年由量子隧穿成功解释的 Geiger–Nuttall 线性定律。\n\\anmerkung{德文原解给出从 $^{232}\\mathrm{Th}$ 到 $^{212}\\mathrm{Po}$ 的实验拟合直线：斜率 $1.49$，截距 $-47.4$，$R^2=0.999$。理论粗算的斜率 $1.72$ 略偏大，主要是因为第二项也会随 $Z$ 缓慢增大，提供了一点负斜率。}\n\n% --- Serie 6 -----------------------------------------------------------\n\\serie{6}{偏振、测量与换基}{Polarisation und Messprozess}{28.10.2026}{对应题库 35–47 · 大题重点为题 1、2。计算振幅时取内积，计算概率时取模平方。}\n\\aufgabe{1}{偏振态的代数运算}{Rechnen mit Polarisationszuständen}\n\\kontext{沿 $z$ 方向传播的光子用水平和竖直线偏振态作基。沿水平方向逆时针旋转 $\\theta$ 的线偏振态为}\n\\kontext{\\[\n\\ket H=\\colv10,\\quad \\ket V=\\colv01,\\quad\n\\ket\\theta=\\cos\\theta\\ket H+\\sin\\theta\\ket V.\n\\]}\n\\kontext{记 $\\ket D=\\ket{45^\\circ}$，$\\ket A=\\ket{-45^\\circ}$。本题练习狄拉克记号（Dirac-Notation）中的内积、外积以及投影。}\n\\frage{i}{写成列向量}{把 $\\theta=30^\\circ$ 的态写成列向量并检查归一化。}\n\\loesung\n在有序基 $(H,V)$ 下，第一行是水平分量，第二行是竖直分量。\n\\[\n\\ket{30^\\circ}=\\colv{\\cos30^\\circ}{\\sin30^\\circ}\n=\\tfrac12\\colv{\\sqrt3}{1},\\qquad\n\\|\\ket{30^\\circ}\\|^2=\\tfrac34+\\tfrac14=1.\n\\]\n\\frage{ii}{从 Ket 得到 Bra}{求 $\\braket H\\theta$ 和 $\\braket V\\theta$。列向量表示中，$\\bra H$ 表示怎样的运算？}\n\\loesung\n将 Ket 取共轭转置得 Bra。若 $\\ket u=(a,b)^T$，则 $\\bra u=(a^*,b^*)$。这里两基向量全实，\n\\[\n\\braket H\\theta=(1,0)\\colv{\\cos\\theta}{\\sin\\theta}=\\cos\\theta,\\qquad\n\\braket V\\theta=(0,1)\\colv{\\cos\\theta}{\\sin\\theta}=\\sin\\theta .\n\\]\n它们分别抽出两项的复振幅。在 (i) 的角度下为 $\\sqrt3/2$ 与 $1/2$。\n\\frage{iii}{对角偏振基}{写出 $\\ket D,\\ket A$ 并证明二者构成正交归一系。}\n\\loesung\n利用 $\\cos(\\pm45^\\circ)=1/\\sqrt2$，$\\sin(\\pm45^\\circ)=\\pm1/\\sqrt2$，\n\\[\n\\ket D=\\frac1{\\sqrt2}\\colv11,\\qquad \\ket A=\\frac1{\\sqrt2}\\colv1{-1}.\n\\]\n两者模平方都是 $(1+1)/2=1$，且 $\\braket DA=(1-1)/2=0$。两个正交非零向量已经张成整个二维偏振空间。\n\\frage{iv}{把水平态展开到新基}{求 $\\ket H=c_D\\ket D+c_A\\ket A$ 中的两个系数。提示：向新基作投影。}\n\\loesung\n左乘 $\\bra D$，利用正交归一性消去 $\\ket A$ 项，得到 $c_D=\\braket DH=1/\\sqrt2$。同理 $c_A=\\braket AH=1/\\sqrt2$。故 $\\ket H=(\\ket D+\\ket A)/\\sqrt2$。两列向量相加后竖直分量正好抵消。\n\n\\blatt{投影算符与一次测量}\n\\frage{v}{计算外积}{求 $\\hat P_D=\\ket D\\bra D$ 的矩阵，证明 $\\hat P_D^2=\\hat P_D$ 并计算 $\\hat P_D+\\hat P_A$。直观解释两条等式。}\n\\loesung\n列乘行得到矩阵。将 $\\ket D$ 的每一分量分别乘上整行 $\\bra D$，\n\\[\n\\hat P_D=\\frac12\\colv11(1,1)=\\frac12\\mat1111,\\qquad\n\\hat P_A=\\frac12\\mat1{-1}{-1}1.\n\\]\n两次投影给 $\\hat P_D^2=\\ket D\\braket DD\\bra D=\\hat P_D$，称为幂等性（Idempotenz）。已经在 $D$ 方向的态不再改变。两矩阵相加得单位阵 $I$，表示完备性（Vollständigkeit），即任意态都恰好由两个正交分量构成。\n\\frage{vi}{测量值为正负一的算符}{写出 $\\hat P_{HV}=\\ket H\\bra H-\\ket V\\bra V$ 的矩阵。分别作用在 $\\ket H,\\ket V$ 上，验证本征值为 $+1,-1$。}\n\\loesung\n\\[\n\\hat P_{HV}=\\mat1000-\\mat0001=\\mat100{-1},\\qquad\n\\hat P_{HV}\\colv10=\\colv10,\\quad\n\\hat P_{HV}\\colv01=-\\colv01.\n\\]\n它记录两个偏振方向的差。$\\hat P_{HV}^2=I$，而单通道投影算符的本征值为 1 和 0。\n\\aufgabe{2}{偏振片上的测量过程}{Der Messprozess am Polarisator}\n\\kontext{理想线偏振片的通过方向为 $\\theta$，投影算符 $\\hat P_\\theta=\\ket\\theta\\bra\\theta$。单个光子或通过，或被吸收；已经通过的光子处于该偏振片所选的态。}\n\\frage{i}{同一概率的两条算法}{让 $\\ket\\theta$ 入射水平偏振片，分别用振幅模平方和 $\\hat P_H$ 的期望值求通过概率。通过后光子处于什么态？}\n\\loesung\n\\[\np(H)=|\\braket H\\theta|^2=\\cos^2\\theta,\\qquad\n\\bra\\theta\\hat P_H\\ket\\theta=\\braket\\theta H\\braket H\\theta=\\cos^2\\theta .\n\\]\n若通过，末态为 $\\hat P_H\\ket\\theta/\\sqrt{p(H)}$，即 $\\ket H$ 乘一个无关的整体相位。若 $p(H)=0$，不存在这个通过分支。对简并测量值，投影算符可把整个相应子空间保留下来。\n\\frage{ii}{两片正交偏振片}{水平片后紧接竖直片。通过两片的概率是多少？用内积解释。}\n\\loesung\n通过第一片后，光子处于 $\\ket H$。因两方向正交，第二步概率 $|\\braket VH|^2=0$。故通过两片的联合概率为 $\\cos^2\\theta\\,|\\braket VH|^2=0$，与入射角无关。\n\n\\blatt{三片偏振片与连续投影}\n\\frage{iii}{多放一片反而透光}{在水平片与竖直片之间插入一片 $45^\\circ$ 偏振片。若入射已经是 $\\ket H$，求通过三片的概率。只筛选粒子原有性质的经典模型能解释吗？}\n\\loesung\n第一步概率为 1。中间片把通过的光子制备为 $\\ket D$，最后一片收到的态有非零竖直分量，\n\\[\np=1\\cdot|\\braket DH|^2|\\braket VD|^2=1\\cdot\\frac12\\cdot\\frac12=\\frac14.\n\\]\n\\begin{schema}{polar}{各箭头下标出通过该片后的累计比例。输入为水平偏振光。}\n\\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]\n\\foreach \\a/\\x/\\lab/\\pr in {0/1/{H}/{1},45/5/{D}/{1/2},90/9/{V}/{1/4}}{\n\\draw[lake,thick,fill=sky!55](\\x,0)circle(.74);\n\\draw[redqm,very thick]({\\x-.59*cos(\\a)},{-.59*sin(\\a)})--({\\x+.59*cos(\\a)},{.59*sin(\\a)});\n\\node[above]at(\\x,.75){$\\ket{\\lab}$};\n\\draw[slate,->](\\x+.9,0)--++(1.9,0)node[midway,below]{$\\pr$};}\n\\end{tikzpicture}\n\\end{schema}\n若装置只能剔除带有固定标签的粒子，增加筛选步骤无法增加幸存数。关键是测量改变了后续输入态。经典电磁波的偏振投影同样能预言这里的平均光强。\n\\frage{iv}{期望值和马吕斯定律}{求 $\\bra\\theta\\hat P_{HV}\\ket\\theta$，与马吕斯定律（Gesetz von Malus）给出的透射光强比较。}\n\\loesung\n测量值 $+1,-1$ 的概率分别为 $\\cos^2\\theta,\\sin^2\\theta$，所以\n\\[\n\\av{\\hat P_{HV}}=\\cos^2\\theta-\\sin^2\\theta=\\cos2\\theta,\\qquad\nI/I_0=\\cos^2\\theta=\\frac{1+\\av{\\hat P_{HV}}}{2}.\n\\]\n前者是两个通道概率之差，后者只统计水平通道。$\\theta=45^\\circ$ 时平均读数为零，透射光强却仍为入射的一半。\n\\frage{v*}{换成偏振分束器}{无吸收的偏振分束器把 $H,V$ 送到不同路径，各放一台探测器。上述哪些结果改变？为何称它为 $\\hat P_{HV}$ 的完整测量？}\n\\loesung\n两个通道的概率仍为 $\\cos^2\\theta,\\sin^2\\theta$，各自的条件态仍为 $\\ket H,\\ket V$，分配给它们的读数仍是 $+1,-1$。分束器保留两条路径，可在末端分别记录，探测前还能对任一分支继续操作。吸收型偏振片只保留通过光子，另一结果只能从缺失的光子推断，无法再使用被吸收的那一支。\n\\pruefen{如果入射光没有偏振而第一片是水平片，首次通过率还要乘 $1/2$，三片的累计通过率就成了 $1/8$。原题给定水平输入，所以答案是 $1/4$。}\n\n\\blatt{小角度旋转与圆偏振基}\n\\frage{vi*}{把直角分为许多小步}{将中间的 $45^\\circ$ 偏振片换成逐步转向的偏振片组，相邻方向相差 $90^\\circ/N$。证明 $p(N)=\\cos^{2N}(90^\\circ/N)$，算 $N=10,90$ 和极限，并解释。}\n\\loesung\n按原题公式，$N$ 表示从水平转到竖直的步数，最后一步是竖直片。每片把通过态重置到自己的方向。令 $\\alpha=\\pi/(2N)$，每一步的条件概率都是 $\\cos^2\\alpha$，因此\n\\[\np(N)=(\\cos^2\\alpha)^N,\\qquad p(10)\\simeq0.78055,\\quad p(90)\\simeq0.97296.\n\\]\n小角度时 $\\ln(\\cos\\alpha)=-\\alpha^2/2+O(\\alpha^4)$，所以\n\\[\n\\ln p(N)=2N\\ln(\\cos\\alpha)=-\\frac{\\pi^2}{4N}+O(N^{-3})\\longrightarrow0.\n\\]\n总概率趋于 1。步骤越细，每步的损失按角度平方减小，累计损失也趋于零。频繁投影可使状态沿缓慢变化的方向移动，这与量子芝诺效应（Quanten-Zeno-Effekt）有关。\n\\anmerkung{若严格把 $N$ 定义为两端之间额外插入的片数，角度间隔就有 $N+1$ 个。此时应把公式里的步数换成 $N+1$。}\n\\aufgabe{3}{换基与不相容的观测量}{Basiswechsel und unverträgliche Messgrössen}\n\\kontext{取圆偏振（zirkulare Polarisation）基 $\\ket{\\pm}=(\\ket H\\pm\\ii\\ket V)/\\sqrt2$，旧基 $\\{\\ket{a_n}\\}=\\{\\ket H,\\ket V\\}$，新基 $\\{\\ket{b_m}\\}=\\{\\ket+,\\ket-\\}$。}\n\\frage{i}{构造酉矩阵}{按 $U_{mn}=\\braket{b_m}{a_n}$ 构造 $U$，证明它是酉矩阵并求行列式。}\n\\loesung\n新基的 Bra 排成行，故 $\\bra+=(1,-\\ii)/\\sqrt2$，$\\bra-=(1,\\ii)/\\sqrt2$。于是\n\\[\nU=\\frac1{\\sqrt2}\\mat1{-\\ii}1\\ii,\\qquad U^\\dagger=\\frac1{\\sqrt2}\\mat11\\ii{-\\ii},\n\\qquad U^\\dagger U=\\frac12\\mat2002=I.\n\\]\n$\\det U=(\\ii+\\ii)/2=\\ii$，模为一。酉性只要求行列式具有单位模。若把新基的 Ket 排成列，则得到这里的 $U^\\dagger$。\n\\frage{ii}{同一算符的新矩阵}{求 $\\hat P_{HV}$ 在圆偏振基的矩阵元，与线偏振基比较。怎样理解“算符是对角的”？}\n\\loesung\n$\\hat P_{HV}$ 使竖直分量变号，因此 $\\hat P_{HV}\\ket+=\\ket-$、$\\hat P_{HV}\\ket-=\\ket+$。在新基中这两列组成 $U\\,\\mathrm{diag}(1,-1)U^\\dagger=\\mat0110$。对角性依赖于所选基底，本征值保持不变。\n\n\\blatt{对易子与不确定性下界}\n\\frage{iii}{两种偏振测量是否相容}{在线偏振基中计算 $[\\hat P_{HV},\\hat P_{DA}]$，其中 $\\hat P_{DA}=\\ket D\\bra D-\\ket A\\bra A$。}\n\\loesung\n记 $A=\\hat P_{HV}$，$B=\\hat P_{DA}$。用题 1(v) 的两个投影相减得\n\\[\nA=\\mat100{-1},\\qquad B=\\mat0110,\\qquad\nAB=\\mat01{-1}0,\\quad BA=\\mat0{-1}10 .\n\\]\n由定义 $[A,B]=AB-BA=\\mat02{-2}0\\ne0$。先测哪个量会影响后续测量的统计，三片偏振片实验正体现了这一点。\n\\frage{iv}{为什么同一对算符给出不同下界}{一般不确定性关系是 $\\Delta A\\,\\Delta B\\ge\\tfrac12|\\bra\\psi[A,B]\\ket\\psi|$。分别在 $\\ket\\theta$ 与 $\\ket+$ 中求右边并解释差异。}\n\\loesung\n令 $c=\\cos\\theta$，$s=\\sin\\theta$。线偏振态给出\n\\[\n\\bra\\theta[A,B]\\ket\\theta=(c,s)\\colv{2s}{-2c}=2cs-2sc=0.\n\\]\n下界为零，只表明这条不等式在当前态没有给出正的约束。例如 $\\theta=0$ 时 $A$ 确定而 $B$ 仍不确定。两算符的对易子依然非零。\n\\par\n在圆偏振态中，Bra 对虚数分量取共轭，\n\\[\n\\bra+[A,B]\\ket+=\\tfrac12(1,-\\ii)\\colv{2\\ii}{-2}=2\\ii,\\qquad\n\\tfrac12|2\\ii|=1.\n\\]\n线偏振的两分量之间没有虚部交叉项，圆偏振则有相对相位 $\\pi/2$，因此对同一算符的平均值不同。这里下界非零，两个测量的结果不可能都无散布。\n\\frage{v*}{直接求标准差}{在 $\\ket+$ 中分别计算 $\\Delta A,\\Delta B$，与 (iv) 比较。提示：$A^2=B^2=I$。}\n\\loesung\n$A\\ket+=\\ket-$，$B\\ket+=\\ii\\ket-$，而 $\\braket+-=0$，故 $\\av A=\\av B=0$。运用平方等于单位阵的性质，\n\\[\n\\Delta A=\\sqrt{\\av{A^2}-\\av A^2}=\\sqrt{1-0}=1,\\quad\n\\Delta B=\\sqrt{\\av{B^2}-\\av B^2}=1 .\n\\]\n两者乘积为 1，恰好达到下界。对于只取 $\\pm1$ 的测量，各占一半时标准差最大。\n\\pruefen{把状态和算符一起换基，$c_b=Uc_a$，$A_b=UA_aU^\\dagger$，于是 $c_b^\\dagger A_b c_b=c_a^\\dagger A_a c_a$。这个等式可以发现把 $U$ 和 $U^\\dagger$ 写反的错误。}\n\n% --- Serie 7 -----------------------------------------------------------\n\\serie{7}{对称陀螺与圆环上的电子}{Drehimpuls}{11.11.2026}{对应题库 48–54 · 用共同本征态读出能谱，比较投影量子数与角动量大小。}\n\\aufgabe{1}{对称陀螺}{Der symmetrische Kreisel}\n\\kontext{刚性分子绕质心旋转。在题给模型中，绕 $x,y$ 轴的转动惯量都是 $I_1$，绕 $z$ 轴的是 $I_2$，两者均为正。已知旋转动能算符如下，目标是不另解微分方程而求得能谱。}\n\\kontext{\\[\\hat H=\\frac{\\hat L_x^2+\\hat L_y^2}{2I_1}+\\frac{\\hat L_z^2}{2I_2}.\\]}\n\\frage{i}{消去横向分量}{把 $\\hat H$ 写成只含 $\\hat{\\bm L}^{\\,2}$ 与 $\\hat L_z$ 的形式。}\n\\loesung\n由 $\\hat L_x^2+\\hat L_y^2=\\hat{\\bm L}^{\\,2}-\\hat L_z^2$，代入后合并两个 $\\hat L_z^2$ 项，\n\\[\n\\hat H=\\frac{\\hat{\\bm L}^{\\,2}}{2I_1}\n+\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right)\\hat L_z^2 .\n\\]\n第二项衡量轴向转动惯量与横向转动惯量不同时带来的能量修正。\n\\frage{ii}{为什么仍能用球谐函数}{哈密顿量一般不具备完整球对称性。为什么 $Y_{lm}(\\vartheta,\\varphi)$ 仍然是它的本征函数？}\n\\loesung\n球谐函数（Kugelflächenfunktionen）同时满足\n\\[\n\\hat{\\bm L}^{\\,2}Y_{lm}=\\hbar^2l(l+1)Y_{lm},\\qquad\n\\hat L_zY_{lm}=m\\hbar Y_{lm}.\n\\]\n上问的哈密顿量只由这两个对易算符构成。逐项作用时都只给出一个数乘原函数。保留绕 $z$ 轴的旋转对称性足以保证 $L_z$ 守恒，无需假定所有轴等价。\n\\frage{iii}{读出能谱}{求 $E_{lm}$ 并列出允许的 $l,m$。}\n\\loesung\n对 $\\hat L_z$ 作用两次，故第二项进入的是 $m^2$。能量为\n\\[\nE_{lm}=\\frac{\\hbar^2 l(l+1)}{2I_1}\n+\\hbar^2m^2\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right),\\qquad\nl=0,1,\\ldots,\\quad m=-l,-l+1,\\ldots,l .\n\\]\n\\frage{iv}{讨论简并度}{比较 $I_1=I_2$ 与 $I_1\\ne I_2$。每个能量值有多少个态？}\n\\loesung\n当 $I_1=I_2=I$，剩下 $E_l=\\hbar^2l(l+1)/(2I)$，对固定 $l$ 有 $2l+1$ 个不同的 $m$，故简并度（Entartung）是 $2l+1$。当 $I_1\\ne I_2$ 时，固定 $l$ 的能量按 $|m|$ 分成 $l+1$ 组。$m=0$ 单独一态，每对 $\\pm m$ 二重简并。这里按题给模型计数，未计不同 $l$ 之间参数恰巧导致的重合。\n\n\\blatt{从能级分裂到连续测量}\n\\frage{v}{找出基态}{证明基态与 $I_2$ 比 $I_1$ 大还是小无关。}\n\\loesung\n取 $l=0$ 时只能有 $m=0$，能量为零。对 $l>0$，将能量重排为两项非负的形式，\n\\[\nE_{lm}=\\frac{\\hbar^2[l(l+1)-m^2]}{2I_1}+\\frac{\\hbar^2m^2}{2I_2}\n\\ge\\frac{\\hbar^2l}{2I_1}>0.\n\\]\n这里用了 $m^2\\le l^2$。因此即使 $I_2>I_1$，上页式中的负修正也不能把激发态能量降至零。\n\\begin{schema}{rotor}{固定 $l=2$。横线旁为 $m$ 值。两侧的惯量比只作示意，纵轴为能量。}\n\\begin{tikzpicture}[x=.96cm,y=.7cm,>=Stealth]\n\\draw[slate,->](-.4,0)--(-.4,4.7)node[left]{$E$};\n\\draw[lineqm,dashed](.1,2.3)--(13.4,2.3);\n\\foreach \\x/\\k/\\lab in {1/.45/{I_2<I_1},5.8/0/{I_2=I_1},10.6/-.4/{I_2>I_1}}{\n\\node[below]at({\\x+.7},-.15){$\\lab$};\n\\ifdim\\k pt=0pt\n\\draw[lake,very thick](\\x,2.3)--++(1.5,0)node[right,ink]{$0,\\pm1,\\pm2$};\n\\else\n\\foreach \\v/\\txt in {0/0,1/{\\pm1},2/{\\pm2}}{\n\\draw[lake,very thick](\\x,{2.3+\\k*\\v*\\v})--++(1.5,0)node[right,ink]{$\\txt$};}\n\\fi}\n\\end{tikzpicture}\n\\end{schema}\n\\frage{vi}{把测量轴转到 x 方向}{对 $l=2$ 的态先测得 $L_z=+2\\hbar$，接着测 $L_x$。可能得到哪些值？为什么 $l$ 不变，$m$ 却可能改变？}\n\\loesung\n任意方向的角动量分量都有相同的本征值集合。由 $[\\hat{\\bm L}^{\\,2},\\hat L_x]=0$，测量仍在 $l=2$ 子空间内进行，因此\n\\[\nL_x\\in\\{-2\\hbar,-\\hbar,0,\\hbar,2\\hbar\\}.\n\\]\n但 $[\\hat L_z,\\hat L_x]=\\ii\\hbar\\hat L_y$。第一次确定的是 $m_z=2$，第二次选的是 $m_x$。分别写出下标可以避免把关于不同轴的两个量子数当成同一个读数。\n\\frage{vii}{再测一次原来的分量}{测完 $L_x$ 后再测 $L_z$，一定还会得到 $+2\\hbar$ 吗？和三片偏振片比较。}\n\\loesung\n不保证。中间测量把粒子制备为某个 $L_x$ 本征态，它通常含有多个 $m_z$ 分量。给定中间结果后，回到原结果的条件概率是 $|\\braket{2,2_z}{2,m_x}|^2$。若不区分中间结果，就要对各条测量路径的联合概率求和。类似地，$\\ket H$ 经 $45^\\circ$ 偏振片后变成 $\\ket D$，再测 $H/V$ 得到两种结果各半。\n\\pruefen{非对易意味着一般没有共同本征基。$l=0$ 时所有分量同时为零，不能把结论扩大到每个态。}\n\n\\blatt{圆环上的能量和概率密度}\n\\aufgabe{2}{原子尺度圆环上的电子}{Elektron auf einem Ring atomarer Grösse}\n\\kontext{电子被限制在半径 $R=0.1\\nm$ 的圆环上，只有方位角 $\\varphi$ 一个自由度。质量记作 $m_e$，整数 $m$ 是角量子数。令 $\\psi(\\varphi+2\\pi)=\\psi(\\varphi)$，并按 $\\int_0^{2\\pi}|\\psi|^2\\dd\\varphi=1$ 归一化。}\n\\frage{i}{最低三个不同能级}{计算前三个不同能级，单位为 eV。相邻能量差与典型原子电子能量相比如何？}\n\\loesung\n圆环无端壁，常函数也允许。$\\hat H=\\hat L_z^2/(2m_eR^2)$，其中 $\\hat L_z=-\\ii\\hbar\\partial_\\varphi$。单值条件使 $\\psi_m=\\ee^{\\ii m\\varphi}/\\sqrt{2\\pi}$ 中的 $m$ 必须为整数。于是\n\\[\nE_m=\\frac{\\hbar^2m^2}{2m_eR^2},\\qquad\n\\frac{\\hbar^2}{2m_eR^2}=6.10\\times10^{-19}\\,\\mathrm J=3.81\\ev .\n\\]\n三个能级 $|m|=0,1,2$ 分别为 $0,3.81,15.24\\ev$，相邻差约 $3.81,11.43\\ev$，与原子外层电子的能量尺度相近。忽略自旋时，基态无简并，其余各级二重简并。\n\\frage{ii}{按角度展开图像}{取 $m=+1,-1,0$，以 $\\varphi$ 为横轴，画出波函数实部、虚部及概率密度。}\n\\loesung\n\\[\n\\psi_{\\pm1}=\\frac{\\cos\\varphi\\pm\\ii\\sin\\varphi}{\\sqrt{2\\pi}},\\qquad\n\\psi_0=\\frac1{\\sqrt{2\\pi}},\\qquad |\\psi_m|^2=\\frac1{2\\pi}.\n\\]\n正负角量子数的实部相同，虚部恰好反号。取模平方后方向信息消失，三者沿整圈都是均匀的。\n\\begin{schema}{ring}{左列为实部（实线）与虚部（虚线），以 $1/\\sqrt{2\\pi}$ 为单位。右列为密度，以 $1/(2\\pi)$ 为单位。}\n\\begin{tikzpicture}[x=1cm,y=.9cm]\n\\foreach \\k/\\mm in {0/1,1/-1,2/0}{\n\\begin{scope}[shift={(0,{-2.15*\\k})}]\n\\node[left] at (-.3,0){$m=\\mm$};\n\\foreach \\s in {0,7.6}{\\draw[slate](\\s,1)--(\\s,0)--++(6,0);\n\\draw[dashed,lineqm](\\s+3,-.8)--++(0,1.8);}\n\\draw[lake,very thick,domain=0:6,samples=90]plot(\\x,{.79*cos(60*\\mm*\\x)});\n\\draw[redqm,thick,dashed,domain=0:6,samples=90]plot(\\x,{.79*sin(60*\\mm*\\x)});\n\\draw[thick,ink](7.6,.79)--(13.6,.79);\n\\end{scope}}\n\\foreach \\s in {0,7.6}{\\foreach \\x/\\lab in {0/0,3/{\\pi},6/{2\\pi}}{\\node[below]at({\\s+\\x},-4.52){$\\lab$};}}\n\\end{tikzpicture}\n\\end{schema}\n\\pruefen{圆环问题在区间首尾相接，$m=0$ 的非零常数解符合条件。无限深势阱两端各要求波函数为零，常数解只能是无法归一化的零函数。}\n\n\\blatt{同样的能量，不同的流}\n\\frage{iii}{顺时针和逆时针的概率流}{求 $|m|\\ne0$ 和 $m=0$ 时的切向流，比较 $m$ 的正负。提示：沿圆环用 $\\nabla_\\varphi=R^{-1}\\partial_\\varphi$。}\n\\loesung\n沿弧长的导数多一个 $1/R$。因此 $\\nabla_\\varphi\\psi_m=(\\ii m/R)\\psi_m$。沿用原解对角度归一化的波函数记号，\n\\[\n j_\\varphi=\\frac{\\hbar}{m_e}\\operatorname{Im}(\\psi_m^*\\nabla_\\varphi\\psi_m)\n =\\frac1{2\\pi}\\frac{\\hbar m}{m_eR}=\\frac{v_m}{2\\pi}.\n\\]\n$m>0$ 沿 $\\varphi$ 增大方向，$m<0$ 沿相反方向，基态 $m=0$ 没有流。定态密度可以不随时间变化，同时存在稳定环流。\n\\anmerkung{若要求每秒通过圆环上固定一点的概率，须按弧长 $s=R\\varphi$ 归一化。用 $\\psi_m/\\sqrt R$ 得 $j_s=j_\\varphi/R=\\hbar m/(2\\pi m_eR^2)$，单位为 $\\mathrm{s^{-1}}$。}\n\\frage{iv}{简并态的线性组合}{为什么 $+|m|$ 与 $-|m|$ 的线性组合仍是哈密顿量的本征函数？}\n\\loesung\n二者对应同一个 $E_m$。利用线性性可把公共因子提出，\n\\[\n\\hat H(a\\psi_m+b\\psi_{-m})=aE_m\\psi_m+bE_m\\psi_{-m}\n=E_m(a\\psi_m+b\\psi_{-m}).\n\\]\n只要组合非零就仍是本征函数。任意两个能量不同的定态也可以组合成含时方程的解，但一般不能再提出同一个能量。\n\\frage{v}{实驻波的角动量}{取 $m>0$。对下列两个实组合分别求 $L_z$ 的单次结果、概率、期望值和概率流。}\n\\kontext{\\[\n\\begin{aligned}\n\\psi_{c,m}&=\\frac{\\psi_m+\\psi_{-m}}{\\sqrt2}=\\frac{\\cos(m\\varphi)}{\\sqrt\\pi},\\\\\n\\psi_{s,m}&=\\frac{\\psi_m-\\psi_{-m}}{\\ii\\sqrt2}=\\frac{\\sin(m\\varphi)}{\\sqrt\\pi}.\n\\end{aligned}\n\\]}\n\\loesung\n每种组合中两项的系数模平方都是 $1/2$。因此只会得到 $+m\\hbar$ 或 $-m\\hbar$，概率各半，平均值 $\\av{L_z}=0$。两种波函数都为实函数，所以 $j_\\varphi=0$。相反的环流在等权叠加中相消。\n\\[\n|\\psi_{c,m}|^2=\\frac{\\cos^2(m\\varphi)}{\\pi},\\qquad\n|\\psi_{s,m}|^2=\\frac{\\sin^2(m\\varphi)}{\\pi}.\n\\]\n它们的角分布出现节点。$m=1$ 时两图互转 $90^\\circ$，与 $p_x,p_y$ 轨道的方位角分布对应。相同的能量可以对应不同的空间密度和环流。\n\n% --- Serie 8 -----------------------------------------------------------\n\\serie{8}{氢原子的叠加态与轨道}{Wasserstoffatom und Orbitale}{18.11.2026}{对应题库 55–65 · 题 1(iii) 是题纲点名的时间演化练习。先标注每个分量的量子数。}\n\\aufgabe{1}{氢原子中的状态}{Zustände im Wasserstoffatom}\n\\kontext{忽略自旋和外场。$\\psi_{nlm}$ 是 $\\hat H,\\hat{\\bm L}^{\\,2},\\hat L_z$ 的正交归一共同本征态。取基态能量 $E_1=-13.6\\ev$，其余 $E_n=E_1/n^2$。给定初态}\n\\kontext{\\[\n\\psi(0)=\\frac1{\\sqrt{12}}\\left(2\\psi_{100}-\\psi_{210}\n+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}}+\\sqrt2\\,\\psi_{321}\\right).\n\\]}\n\\frage{i}{读出测量值和简并度}{测量能量和角动量大小，可能得到哪些结果？各能量简并几重？只测能量时 $l$ 有哪些可能？再测角动量大小后 $m$ 还剩哪些可能？}\n\\loesung\n每个正交分量的权重就是系数的模平方。把公共分母 12 提出，整数权重之和为 $4+1+2+3+2=12$。先列分量，再按所测物理量合并。\n\\[\n\\begin{array}{c|ccccc}\n&\\psi_{100}&\\psi_{210}&\\psi_{211}&\\psi_{21{-1}}&\\psi_{321}\\\\\\hline\n12|c|^2&4&1&2&3&2\\\\\nE/E_1&1&1/4&1/4&1/4&1/9\\\\\nL^2/\\hbar^2&0&2&2&2&6\\\\\nL_z/\\hbar&0&0&1&-1&1\n\\end{array}\n\\]\n能量的可能值 $-13.6,-3.4,-1.51\\ev$ 分别以 $1/3,1/2,1/6$ 出现。角动量大小 $|\\bm L|=\\hbar\\sqrt{l(l+1)}$ 的可能值为 $0,\\sqrt2\\,\\hbar,\\sqrt6\\,\\hbar$，在本题中恰好也有这三项概率。测 $L_z$ 时，$0,+\\hbar,-\\hbar$ 的概率依次为 $5/12,4/12,3/12$。\n\\par\n\\textbf{整个氢原子能级。} 固定 $n$ 时，$l$ 可取 $0,\\ldots,n-1$。固定 $n,l$ 后，$m=-l,\\ldots,l$ 共 $2l+1$ 种。因此忽略自旋的能量简并度为\n\\[\nd_n=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\qquad d_1=1,\\quad d_2=4,\\quad d_3=9 .\n\\]\n\\textbf{这一次制备的状态。} 测量只能保留初态已有的分量。若测得 $E_2$，初态里没有 $\\psi_{200}$，所以这里 $l=1$ 已确定，可能的 $m$ 是 $0,+1,-1$，条件概率为 $1/6,2/6,3/6$。若测得 $E_3$，只剩 $\\psi_{321}$，已知 $l=2,m=1$。这和整个 $n=3$ 能级九重简并并不冲突。\n\\pruefen{若测得 $E_2$，测后态是 $(-\\psi_{210}+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}})/\\sqrt6$。理想简并测量保留子空间中原有的相对相位，不能随意只留其中一项。}\n\n\\blatt{从概率表到时间因子}\n\\frage{ii}{三个期望值}{求 $\\av{\\hat H}$（以 $E_1$ 为单位）、$\\av{\\hat{\\bm L}^{\\,2}}$ 和 $\\av{\\hat L_z}$。}\n\\loesung\n在相应算符的正交归一本征基下，$\\bra i\\hat A\\ket j=a_j\\delta_{ij}$，双重求和只留下 $\\sum_j|c_j|^2a_j$。依次利用上页各行，\n\\[\n\\begin{aligned}\n\\av{\\hat H}&=\\frac{E_1}{12}\\left(4+\\frac64+\\frac29\\right)\n=\\frac{103}{216}E_1\\simeq-6.485\\ev,\\\\\n\\av{\\hat{\\bm L}^{\\,2}}&=\\frac{\\hbar^2}{12}(4\\cdot0+6\\cdot2+2\\cdot6)=2\\hbar^2,\\\\\n\\av{\\hat L_z}&=\\frac{\\hbar}{12}(0+0+2-3+2)=\\frac{\\hbar}{12}.\n\\end{aligned}\n\\]\n\\anmerkung{德文解答第 2 页末行将能量印成 $103/206$ 乘正的 $13.6\\ev$。前一行通分得 $(72+27+4)/(18\\cdot12)=103/216$，并且三个束缚能量都为负，平均值也应为负。}\n\\frage{iii}{五个分量的时间演化}{由 $t=0$ 的给定波函数求 $t>0$ 的状态。}\n\\loesung\n在静态哈密顿量下，每个能量本征分量独立积累 $\\ee^{-\\ii E_nt/\\hbar}$。将三个 $n=2$ 的分量先组合成 $\\Phi_2=-\\psi_{210}+\\sqrt2\\psi_{211}+\\sqrt3\\psi_{21{-1}}$，得到\n\\[\n\\psi(t)=\\frac1{\\sqrt{12}}\\left(\n2\\psi_{100}\\ee^{-\\ii E_1t/\\hbar}+\\Phi_2\\ee^{-\\ii E_2t/\\hbar}\n+\\sqrt2\\,\\psi_{321}\\ee^{-\\ii E_3t/\\hbar}\\right).\n\\]\n五项只需要三个不同的相位。各项权重不变，能量测量的概率不变；不同能量之间的相位差却可使位置密度变化。令 $t=0$ 应能还原原式。\n\\frage{iv}{杂化态的归一化与联合测量}{乙烯等分子中可用一个 $s$ 和两个 $p$ 轨道的组合描述 $sp^2$ 杂化。对题给的 $\\Psi$ 检查归一化并按需归一化，再求同时测得 $L^2=2\\hbar^2$ 和 $L_z=\\hbar$ 的概率。}\n\\kontext{\\[\n\\Psi=\\psi_{200}+\\frac{\\sqrt3-1}{\\sqrt2}\\psi_{211}\n-\\frac{\\sqrt3+1}{\\sqrt2}\\psi_{21{-1}} .\n\\]}\n\\loesung\n三项正交，故 $\\|\\Psi\\|^2=1+[(\\sqrt3-1)^2+(\\sqrt3+1)^2]/2=5$，归一化态为 $\\Psi/\\sqrt5$。两个结果共同要求 $l=1,m=1$，只保留 $\\psi_{211}$。因此\n\\[\nP=\\left|\\frac{\\sqrt3-1}{\\sqrt{10}}\\right|^2\n=\\frac{2-\\sqrt3}{5}\\simeq0.05359=5.36\\%.\n\\]\n\n\\blatt{用径向分布辨认壳层}\n\\aufgabe{2}{用计算机探索轨道}{Orbitale am Rechner erkunden}\n\\kontext{配套程序 orbitale.py 左侧显示 $P(r)=r^2|R_{nl}(r)|^2$，可用 $r_1,r_2$ 选取积分区间。右侧显示两个同种轨道相隔 $D$ 时的重叠积分（Überlappintegral）。长度以 $a_B\\simeq52.9\\,\\mathrm{pm}$ 为单位，滑块范围随 $n,Z$ 调整。每小问需要同时写出数值和理由。若 Spyder 不支持拖动，在控制台输入 \\texttt{\\%matplotlib qt} 后重启脚本，或把图形后端改成 Automatic。}\n\\frage{i}{六个轨道的平均半径}{设 $Z=1$，读取 $n\\le3$ 的六个轨道的 $\\av r$ 并标在数轴上。比较同壳层内部与不同壳层之间的差别。}\n\\loesung\n程序采用类氢原子公式 $\\av r/a_B=[3n^2-l(l+1)]/(2Z)$。按由小到大排列，\n\\[\n\\begin{array}{c|rrrrrr}\n&1s&2p&2s&3d&3p&3s\\\\\\hline\n\\av r/a_B&1.5&5&6&10.5&12.5&13.5\n\\end{array}\n\\]\n\\begin{schema}{shells}{三组点对应 $n=1,2,3$。同一壳层内的均值聚集在相近的半径范围。}\n\\begin{tikzpicture}[x=.93cm,y=1cm,>=Stealth]\n\\draw[->,slate](0,0)--(15,0)node[right]{$r/a_B$};\n\\foreach \\i in {0,2,...,14}{\\draw[slate](\\i,.06)--(\\i,-.07)node[below]{$\\i$};}\n\\foreach \\r/\\s/\\c in {1.5/1s/redqm,5/2p/lake,6/2s/lake,10.5/3d/ink,12.5/3p/ink,13.5/3s/ink}{\n\\fill[\\c](\\r,0)circle(2.4pt)node[above=4pt]{$\\s$};}\n\\end{tikzpicture}\n\\end{schema}\n主量子数决定轨道大小的主要尺度。同一 $n$ 内平均半径随 $l$ 增大略减小。不同壳层的分布仍可彼此穿插，壳层没有硬边界。\n\\frage{ii}{最概然半径是否平分概率}{读取 $1s$ 的 $r_{\\max}$ 和 $\\av r$，再求 $0\\le r\\le a_B$ 的概率。为什么它不足一半？}\n\\loesung\n令 $u=r/a_B$，则 $P(r)\\dd r=4u^2\\ee^{-2u}\\dd u$。对密度求导得到正半轴上的峰在 $u=1$。因此 $r_{\\max}=a_B$，而 $\\av r=1.5a_B$。\n\\[\nP(r\\le a_B)=\\int_0^1 4u^2\\ee^{-2u}\\dd u=1-5\\ee^{-2}\\simeq0.3233 .\n\\]\n右侧有长尾，峰的位置是众数。平分概率的是中位数，两者通常不同。注意体密度 $|\\psi_{100}|^2$ 在核处最大，而球壳的体积因子使径向密度在原点为零。\n\\frage{iii}{比较无径向节点的轨道}{比较 $1s,2p,3d,4f$ 的 $\\av r/r_{\\max}$，解释该比值随 $n$ 的变化。}\n\\loesung\n对于 $l=n-1$，$P(r)\\propto r^{2n}\\ee^{-2r/(na_B)}$。由对数导数为零得 $r_{\\max}=n^2a_B$，而 $\\av r=(n^2+n/2)a_B$。比值 $1+1/(2n)$ 依次为 $1.50,1.25,1.167,1.125$。随 $n$ 增大，分布相对其典型半径变得更集中，长尾相对影响减弱。\n\n\\blatt{近核穿透、屏蔽与结合能}\n\\frage{iv}{同一个壳层内谁靠核最近}{固定 $n=3,Z=1$，分别读取 $3s,3p,3d$ 在 $0\\le r\\le2a_B$ 的概率。结合节点数和小半径行为解释。}\n\\loesung\n对题给径向函数计算 $\\int_0^{2a_B}r^2|R_{3l}|^2\\dd r$。复算并保留较多位，得到\n\\[\n\\begin{array}{c|ccc}\n&3s&3p&3d\\\\\\hline\nn-l-1&2&1&0\\\\\nP(r\\le2a_B)&1.435\\%&1.692\\%&0.0468\\%\\\\\nP(r\\le0.5a_B)&0.284\\%&0.00601\\%&0.00000678\\%\n\\end{array}\n\\]\n当 $r$ 很小时，$R_{nl}\\propto r^l$，径向密度按 $r^{2l+2}$ 起步，即 $r^2,r^4,r^6$。极靠近核时 $3s$ 占优势，$3d$ 最弱。但 $3s$ 有两个径向节点，最内峰面积小；$3p$ 只有一个节点，较外面的首峰在 $2a_B$ 的窗口内贡献更多。因此按题设完整窗口比较，$3p$ 略大于 $3s$。缩小窗口后次序改变。\n\\frage{v}{增大核电荷数}{选 $1s$，把 $Z$ 从 1 增至 10，观察 $r_{\\max}$ 与 $\\av r$，用两组数值求 $r\\propto Z^p$ 的指数。再读取 $Z=6,14,26$ 的结合能，与 C、Si、Fe 的 XPS 实验值 $284,1839,7112\\ev$ 比较，讨论误差及重原子的内壳层。}\n\\loesung\n程序将 $r$ 缩放为 $Zr$，因此 $r_{\\max}=a_B/Z$、$\\av r=3a_B/(2Z)$。例如 $Z$ 从 1 到 10 时，峰值半径从 $52.9$ 降到 $5.29\\,\\mathrm{pm}$，均值从 $79.4$ 降到 $7.94\\,\\mathrm{pm}$。由两点斜率\n\\[\np=\\frac{\\ln[r(10)/r(1)]}{\\ln(10/1)}=\\frac{\\ln(0.1)}{\\ln 10}=-1.\n\\]\n程序显示负的轨道能量。取正的结合能大小 $|E_{1s}|=13.6057 Z^2\\ev$ 得\n\\[\n\\begin{array}{c|rrr}\n &\\mathrm C&\\mathrm{Si}&\\mathrm{Fe}\\\\\\hline\nZ&6&14&26\\\\\n|E_{1s}|\\ (\\mathrm{eV})&490&2667&9197\\\\\nE_{\\rm XPS}\\ (\\mathrm{eV})&284&1839&7112\\\\\n|E_{1s}|/E_{\\rm XPS}&1.72&1.45&1.29\n\\end{array}\n\\]\n数量级与上升趋势正确，类氢近似系统性高估。其一，另一个 $1s$ 电子等会屏蔽部分核电荷。原解举例将碳的 $Z$ 改用 $Z_{\\rm eff}=6-0.3$，得到约 $442\\ev$。其二，移去一个电子后其他电子会弛豫，实验测量对应多体初末态能量差。这些修正对较大的 $Z$ 相对较小。\n\\pruefen{从 C 到 Fe，测量值扩大约 25 倍，模型给出 $(26/6)^2\\simeq18.8$ 倍。铁的内层 $1s$ 峰值半径约 $2\\,\\mathrm{pm}$，结合能达到 keV 量级，既不易参与化学键，又有显著的元素特征。}\n\n\\blatt{轨道重叠与原子实近似}\n\\frage{vi}{氢分子与碳原子实}{取 $1s$ 轨道。先用 $Z=1,D=74\\,\\mathrm{pm}$，再用 $Z=6,D=154\\,\\mathrm{pm}$，读取 $S$。约变化多少个数量级？哪两种效应共同起作用？}\n\\loesung\n对同向的两个归一化 $1s$ 轨道，设 $x=ZD/a_B$。重叠积分有解析式\n\\[\nS=\\int\\psi_A^*\\psi_B\\dd^3r=\\ee^{-x}(1+x+x^2/3).\n\\]\n两次的 $x$ 约为 $1.398,17.46$，给出 $S\\simeq0.7534$ 与 $3.14\\times10^{-6}$。用配套程序的数值积分分别约为 $0.7530$、$3.13\\times10^{-6}$。后者若只显示四位小数会读成 $0.0000$。两者相差约 $2.4\\times10^5$ 倍，即 $5.38$ 个数量级。原解按 $1$ 与 $10^{-6}$ 的粗略量级称约六个数量级。\n\\par\n碳的核电荷大，轨道因 $1/Z$ 缩小；两原子核的间距又约为氢分子的两倍。这两个效应同时增大指数中的 $ZD/a_B$，于是重叠被强烈压低。\n\\frage{vii}{用三句话解释原子实近似}{根据 (v)、(vi)，说明为何许多化学问题只显式处理价电子，把内壳层视为原子实（Rumpf）。}\n\\loesung\n内层轨道空间紧凑、结合很强，与相邻原子的重叠极小。成键时它们通常变化很少，可以连同原子核一起作为近似固定且有屏蔽作用的原子实。价电子（Valenzelektronen）的轨道更外伸、束缚较弱，能通过重叠和重新分布决定主要成键性质。\n\\frage{viii*}{检验 2p 重叠随距离的变化}{选 $2p$ 并从小到大改变 $D$。题目问重叠在哪个距离最大，为什么很小时没有达到最大，并要求与 $1s$ 比较。检验这一前提是否符合配套程序。}\n\\loesung\n原解认为异号瓣相消会使最大值出现在有限距离。实际程序使用同向、相同的 $m=0$ 轨道，积分带符号。若 $D=0$，两轨道完全相同，归一化直接给 $S(0)=\\int|\\psi|^2\\dd^3r=1$，而柯西不等式保证 $|S(D)|\\le1$。因此在该模型中，最大值恰在重合处。对 $Z=1$ 用原程序的积分函数复算得\n\\[\n\\begin{array}{c|rrrrrr}\nD/a_B&0.1&1&2&4&6&8\\\\\\hline\nS_{2p_z}&0.9989&0.9272&0.7355&0.2255&-0.1592&-0.3186\n\\end{array}\n\\]\n$2p_z$ 的两瓣异号，分离后会产生抵消，甚至出现负值，再从负侧趋近零。$1s$ 没有变号，重叠则从一单调减小。\n\\anmerkung{这里区分轨道重叠和分子的最优键长。后者取决于总能量，包括核间排斥等项。滑块不含零时最大读数在最小可选距离处。数值积分在 $D=0$ 给约 $0.9996$，与 1 的差来自离散网格。}\n\n% --- Serie 9 -----------------------------------------------------------\n\\serie{9}{自旋与连续测量}{Spin und Stern-Gerlach-Versuch}{25.11.2026}{对应题库 66–69、72–73 · 投影振幅必须取复共轭。连续测量还要说明是否保留了路径信息。}\n\\aufgabe{1}{一般自旋态与斯特恩–盖拉赫装置}{Allgemeine Spinzustände}\n\\kontext{在 $z$ 基下，$s=1/2$ 电子的三个分量算符和本征态为}\n\\kontext{\\[\n\\begin{aligned}\n\\hat S_x&=\\tfrac\\hbar2\\mat0110,& \\ket{x,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm1},\\\\\n\\hat S_y&=\\tfrac\\hbar2\\mat0{-\\ii}{\\ii}0,& \\ket{y,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm\\ii},\\\\\n\\hat S_z&=\\tfrac\\hbar2\\mat100{-1},& \\ket{z,+}&=\\colv10,\\quad\\ket{z,-}=\\colv01 .\n\\end{aligned}\n\\]}\n\\kontext{每个方向的可能读数为 $\\hbar m_s=\\pm\\hbar/2$。先研究电子态 $\\ket\\chi=(1,1-\\ii)^T/\\sqrt3$。}\n\\frage{i}{检验归一化}{证明 $\\ket\\chi$ 已归一化。}\n\\loesung\n共轭转置给 $\\bra\\chi=(1,1+\\ii)/\\sqrt3$。于是\n\\[\n\\braket\\chi\\chi=\\frac{1+(1+\\ii)(1-\\ii)}3=\\frac{1+2}3=1 .\n\\]\n第二分量的权重为 $2/3$。直接平方 $(1-\\ii)^2$ 会得到复数，不能用作概率。\n\\frage{ii}{测量 y 分量}{求测得 $+\\hbar/2$ 与 $-\\hbar/2$ 的概率。}\n\\loesung\n$\\bra{y,+}=(1,-\\ii)/\\sqrt2$，$\\bra{y,-}=(1,\\ii)/\\sqrt2$，所以\n\\[\n\\begin{aligned}\n\\braket{y,+}\\chi&=\\frac{1-\\ii(1-\\ii)}{\\sqrt6}=-\\frac{\\ii}{\\sqrt6},\n& p(y+)&=\\frac16,\\\\\n\\braket{y,-}\\chi&=\\frac{1+\\ii(1-\\ii)}{\\sqrt6}=\\frac{2+\\ii}{\\sqrt6},\n& p(y-)&=\\frac56.\n\\end{aligned}\n\\]\n概率之和为一。用反向内积会得到这两个振幅的复共轭，概率不变。于是 $\\av{S_y}=(\\hbar/2)(1/6-5/6)=-\\hbar/3$。\n\\frage{iii}{计算 x 分量期望值}{求给定态的 $\\av{\\hat S_x}$。}\n\\loesung\n$\\hat S_x$ 交换两个分量再乘 $\\hbar/2$，\n\\[\n\\av{\\hat S_x}=\\frac\\hbar6(1,1+\\ii)\\colv{1-\\ii}1\n=\\frac\\hbar6[(1-\\ii)+(1+\\ii)]=\\frac\\hbar3.\n\\]\n平均值在两个读数之间。若改从概率求平均，可得 $p(x+)=5/6,p(x-)=1/6$，结果一致。\n\n\\blatt{寻找本征方向，追踪四条路径}\n\\frage{iv*}{找到自旋的本征方向}{此态不是 $x,y,z$ 中任一分量的本征态。以 $\\bm n=2\\av{\\hat{\\bm S}}/\\hbar$ 找方向，证明 $\\ket\\chi$ 是 $\\hat S_n=\\hat{\\bm S}\\cdot\\bm n$ 的本征态。}\n\\loesung\n由上一页和 $z$ 基权重，$\\av{S_z}=(\\hbar/2)(1/3-2/3)=-\\hbar/6$。得 $\\bm n=(2,-2,-1)/3$，模平方为 $(4+4+1)/9=1$。代入三个矩阵的线性组合，\n\\[\n\\hat S_n=\\frac\\hbar6\\mat{-1}{2(1+\\ii)}{2(1-\\ii)}1,\\qquad\n\\hat S_n\\ket\\chi=\\frac{\\hbar}{6\\sqrt3}\\colv{-1+2(1+\\ii)(1-\\ii)}{2(1-\\ii)+(1-\\ii)}\n=\\tfrac\\hbar2\\ket\\chi.\n\\]\n所以沿此方向测量必得 $+\\hbar/2$。\n\\anmerkung{德文题面末项重复写成 $\\av{S_y}$。由矩阵和原解可知第二处应为 $\\av{S_z}$。无量纲分量是 $n_i=2\\av{S_i}/\\hbar$，不能漏掉比例因子。}\n\\kontext{以下令炉中发出的钠原子形成速度相同的准直束。价电子的磁矩与非均匀磁场相互作用，原子沿梯度方向或其反方向偏转。简记沿 $i$ 轴分束的装置为 $i$-SG。}\n\\frage{v}{为什么分成两束}{说明钠原子束的分裂原因。若价电子是取向连续的经典磁偶极子，屏幕上将看到什么？}\n\\loesung\n钠的价电子处于 $3s$ 轨道，轨道角动量为零。在本题忽略核自旋的模型里，磁矩沿测量轴的投影只有两个值。非均匀场中 $F_z\\simeq\\mu_z\\,\\partial_z B_z$，故形成两个分离斑点。经典偶极的轴向投影可以连续变化，随机取向会给出连续展宽的分布。\n\\frage{vi}{先沿 y 再分别沿 z 分束}{入射态为 $\\ket{z,+}$，先通过 $y$-SG，两个出口分别接一台 $z$-SG。画图并求四个出口各自占入射束的比例。}\n\\loesung\n$\\ket{z,+}=(\\ket{y,+}+\\ket{y,-})/\\sqrt2$，第一步各占一半。对任一 $y$ 分支，$\\ket{y,\\pm}=(\\ket{z,+}\\pm\\ii\\ket{z,-})/\\sqrt2$，故每条路径的联合概率为 $(1/2)(1/2)=1/4$。\n\\begin{schema}{separate}{两条路径保持分离。每个末端各占四分之一，若只读最后的正负号则各占一半。}\n\\begin{tikzpicture}[x=1.01cm,y=.74cm,>=Stealth,unit/.style={draw=lake,fill=sky,minimum width=11mm,minimum height=6mm}]\n\\node[unit](y) at (2,0){$y$-SG};\\draw[ink,->](-.45,0)node[left]{$\\ket{z,+}$}--(y);\n\\foreach \\s/\\sign in {1/+,-1/-}{\n\\node[unit](z)at(7,1.23*\\s){$z$-SG};\n\\draw[lake,->](y)--(z)node[midway,fill=white,inner sep=1pt]{$y\\sign:\\ 1/2$};\n\\foreach \\a/\\lab in {1/+,-1/-}{\\draw[ink,->](z)--(10.6,{1.23*\\s+.57*\\a})node[right]{$z\\lab:\\ 1/4$};}}\n\\end{tikzpicture}\n\\end{schema}\n\n\\blatt{分束后是否保留相干性}\n\\frage{vii}{制备两束等强的 y 自旋态}{钠原子沿 $x$ 飞行，入射自旋未知。设计简单装置，分离得到 $\\ket{y,+}$ 和 $\\ket{y,-}$ 两束，使长期平均强度相等。}\n\\loesung\n直接接 $y$-SG 只能确保两个出口的态，不能确保强度相同。例如入射 $(3\\ket{y,+}+4\\ket{y,-})/5$ 时强度比为 $9:16$。\n\\par\n先用 $z$-SG 制备一束已知的 $z$ 本征态。按原解，挡掉 $z-$，把 $z+$ 送入 $y$-SG。设保留的束流为 $I_+$，则\n\\[\nI_{y+}=I_+|\\braket{y,+}{z,+}|^2=I_+/2,\\qquad\nI_{y-}=I_+|\\braket{y,-}{z,+}|^2=I_+/2 .\n\\]\n\\pruefen{若入射恰好是纯 $z-$，原方案会挡掉全部原子。实际可选有流的那一支，例如保留较强的出口。无论选 $z+$ 还是 $z-$，沿 $y$ 测量都各占一半。}\n\\frage{viii*}{相干合束后再测 z}{回到 (vi) 的初态。第一台 $y$-SG 的两条出射束经磁偏转重新合到同一路径，再进入一台 $z$-SG。假设偏转不改变自旋、不引入相对相位且路径不可区分。画图并求两个出口概率。}\n\\loesung\n\\begin{schema}{rejoin}{先分离再相干重合，不在中途探测路径。最后一台装置测得 $z+$ 的概率为一。}\n\\begin{tikzpicture}[x=1cm,y=.89cm,>=Stealth,unit/.style={draw=lake,fill=sky,minimum width=11mm,minimum height=7mm}]\n\\node[unit](y)at(1.8,0){$y$-SG};\\node[unit](z)at(9.1,0){$z$-SG};\n\\draw[ink,->](-.1,0)node[left]{$\\ket{z,+}$}--(y);\n\\foreach \\a/\\lab in {1/+,-1/-}{\\draw[lake,thick,->](y.east)--(4,\\a)--(5.6,\\a)node[midway,above]{$\\ket{y,\\lab}$}--(7,0);}\n\\draw[ink,->](7,0)--(z.west);\\draw[ink,->](z.east)--(11.7,.7)node[right]{$z+:\\ 1$};\n\\draw[slate,dashed,->](z.east)--(11.7,-.7)node[right]{$z-:\\ 0$};\n\\end{tikzpicture}\n\\end{schema}\n两路属于同一个纯态的相干分量，先加振幅，再取模平方。重新合并后，\n\\[\n\\ket{\\chi_{\\rm out}}=\\frac{\\ket{y,+}+\\ket{y,-}}{\\sqrt2}\n=\\frac12\\left(\\colv1\\ii+\\colv1{-\\ii}\\right)=\\colv10=\\ket{z,+}.\n\\]\n下分量相消，故 $p(z+)=1$、$p(z-)=0$。即使一次只放一个原子也一样，这是与双缝干涉相同的振幅叠加。\n\\par\n\\textbf{改变一个条件检验结论。} 若第二路比第一路多积累相位 $\\delta$，则 $z+$ 振幅变成 $(1+\\ee^{\\ii\\delta})/2$，概率为 $\\cos^2(\\delta/2)$。若路径信息被记录或相位彻底随机，两路不能这样相加，统计上又会得到各半。\n\n% --- Serie 10 ----------------------------------------------------------\n\\serie{10}{钠 D 线、塞曼分裂与共振}{Zeeman-Effekt und Resonanz}{02.12.2026}{对应题库 66、69–76 · 光谱项符号按题给数据使用。考试仍要求由给定的 $S,L,J$ 求分裂。}\n\\aufgabe{1}{磁场中的钠 D 双线}{Die Natrium-D-Linien im Magnetfeld}\n\\kontext{钠在闭壳层外有一个价电子，组态为 $[\\mathrm{Ne}]\\,3s^1$。吸收光子可到 $3p^1$，返回时发出两条邻近的黄光谱线。$D_2$ 为 $589.0\\nm$，$D_1$ 为 $589.6\\nm$。两个跃迁为}\n\\kontext{\\[\nD_2:\\ {}^2P_{3/2}\\to{}^2S_{1/2},\\qquad\nD_1:\\ {}^2P_{1/2}\\to{}^2S_{1/2}.\n\\]}\n\\kontext{题设用 $ {}^{2S+1}L_J$ 标记能级。单电子 $S=1/2$，$s,p$ 轨道分别对应 $L=0,1$，$J=|L-S|,\\ldots,L+S$。在弱磁场下用 $\\bm\\mu_{\\rm eff}=-g_J\\mu_B\\bm J/\\hbar$，能级移动 $\\Delta E=g_J\\mu_B Bm_J$。}\n\\frage{i}{计算朗德因子}{分别列出三个能级的 $S,L,J$，用题给公式求 $g_J$。同一个电子为什么会有不同的 $g_J$？}\n\\loesung\n\\[\ng_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)} .\n\\]\n先代 $S(S+1)=3/4$。对 $P_{1/2}$，分子为 $3/4+3/4-2=-1/2$，分母为 $3/2$，所以 $g_J=2/3$。其余两行同理。\n\\[\n\\begin{array}{c|ccc|c}\n\\text{Term}&S&L&J&g_J\\\\\\hline\n{}^2S_{1/2}&1/2&0&1/2&2\\\\\n{}^2P_{1/2}&1/2&1&1/2&2/3\\\\\n{}^2P_{3/2}&1/2&1&3/2&4/3\n\\end{array}\n\\]\n轨道与自旋的磁矩系数分别约为 1 和 2。二者在 $\\bm J$ 方向的投影比例随耦合方式改变，故有效系数不同。$L=0$ 时只有自旋贡献。\n\\frage{ii}{求所有子能级}{列出各能级允许的 $m_J$ 以及用 $\\mu_BB$ 表示的能量位移，画零场和有场的能级图。}\n\\loesung\n$m_J$ 从 $-J$ 依次加 1 到 $J$，共有 $2J+1$ 个值。每个数乘本行的 $g_J$ 就是无量纲位移。\n\\[\n\\begin{array}{c|c|c}\n& m_J & \\Delta E/(\\mu_B B)\\\\\\hline\n{}^2S_{1/2}&-1/2,\\ +1/2&-1,\\ +1\\\\\n{}^2P_{1/2}&-1/2,\\ +1/2&-1/3,\\ +1/3\\\\\n{}^2P_{3/2}&-3/2,\\ -1/2,\\ +1/2,\\ +3/2&-2,\\ -2/3,\\ +2/3,\\ +2\n\\end{array}\n\\]\n同一组内等间距 $g_J\\mu_B B$，不同组的间距各异。下一页将零场能级、有场子能级及所有允许跃迁画在一起。\n\n\\blatt{从子能级算到光子的位移}\n\\frage{iii}{列出所有允许的跃迁}{电偶极选择定则为 $\\Delta m_J=m_{\\rm u}-m_{\\rm l}=0,\\pm1$，其中 u、l 分别表示上、下能级。把允许的跃迁画出，并求 $D_1,D_2$ 的谱线数及相对零场线的位移。}\n\\loesung\n光子能量是上下能级之差，故谱线移动量以 $\\mu_BB$ 为单位时是 $g_{\\rm u}m_{\\rm u}-g_{\\rm l}m_{\\rm l}$。左右两图各自的左短线代表零场能量，右长线为分裂后的子能级。\n\\begin{schema}{sodium}{两组跃迁均指向下能级。右侧数字是子能级位移，红箭头为 $\\Delta m_J=0$，蓝绿色箭头为 $\\Delta m_J=\\pm1$。分裂幅度夸大。}\n\\begin{tikzpicture}[x=.92cm,y=.76cm,>=Stealth]\n\\foreach \\off/\\D in {0/1,8.5/2}{\n\\begin{scope}[shift={(\\off,0)}]\n\\node[ink,above] at (2.8,6.7){$D_{\\D}$};\n\\draw[ink,very thick](-.15,5.3)--(1,5.3);\\draw[ink,very thick](-.15,1)--(1,1);\n\\node[above]at(.4,1){$S_{1/2}$};\n\\foreach \\y/\\t in {.35/{-1},1.65/{+1}}{\n\\draw[lineqm](1,1)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\ifnum\\D=1\n\\node[above]at(.4,5.3){$P_{1/2}$};\n\\foreach \\y/\\t in {5.083/{-1/3},5.517/{+1/3}}{\n\\draw[lineqm](1,5.3)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\foreach \\x/\\u/\\l/\\c in {2.1/5.083/.35/redqm,3.1/5.083/1.65/lake,4.1/5.517/.35/lake,5.1/5.517/1.65/redqm}{\n\\draw[\\c,thick,->](\\x,\\u)--(\\x,\\l);\\fill[\\c](\\x,\\u)circle(1.45pt);}\n\\else\n\\node[above]at(.4,5.3){$P_{3/2}$};\n\\foreach \\y/\\t in {4/{-2},4.867/{-2/3},5.733/{+2/3},6.6/{+2}}{\n\\draw[lineqm](1,5.3)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\foreach \\x/\\u/\\l/\\c in {2/4/.35/lake,2.7/4.867/.35/redqm,3.4/4.867/1.65/lake,4.1/5.733/.35/lake,4.8/5.733/1.65/redqm,5.5/6.6/1.65/lake}{\n\\draw[\\c,thick,->](\\x,\\u)--(\\x,\\l);\\fill[\\c](\\x,\\u)circle(1.45pt);}\n\\fi\n\\end{scope}}\n\\end{tikzpicture}\n\\end{schema}\n对 $D_1$，两种上态与两种下态的四种配对都允许。对 $D_2$，从 $+3/2$ 到 $-1/2$ 及从 $-3/2$ 到 $+1/2$ 的两条因 $|\\Delta m_J|=2$ 被排除。表中按上态的 $m_J$ 逐个列出，单元格为谱线位移，横杠表示禁戒。\n\\[\n\\begin{array}{c|r|rr}\n& m_{\\rm u}&m_{\\rm l}=-1/2&m_{\\rm l}=+1/2\\\\\\hline\nD_1&-1/2&+2/3&-4/3\\\\\n&+1/2&+4/3&-2/3\\\\\\hline\nD_2&-3/2&-1&\\text{--}\\\\\n&-1/2&+1/3&-5/3\\\\\n&+1/2&+5/3&-1/3\\\\\n&+3/2&\\text{--}&+1\n\\end{array}\n\\]\n例如 $D_2$ 的 $+1/2\\to -1/2$ 给 $2/3-(-1)=5/3$。整理后，$D_1$ 有四条，位于 $\\pm2/3,\\pm4/3$。$D_2$ 有六条，位于 $\\pm1/3,\\pm1,\\pm5/3$，相邻间距 $2/3$。两组均没有光子能量保持在原零场值的跃迁。\n\\pruefen{这里求的是能量位移。若改问波长，$E_\\gamma=hc/\\lambda$，能量增大对应波长变短。两个子能级都发生了移动，计算光子能量时不要只读上能级。}\n\n\\blatt{弱场模型的边界与共振频率}\n\\frage{iv*}{磁场何时会破坏角动量耦合}{两条钠 D 线在零场时相差 $0.6\\nm$。将其换成能差，并与 $1\\,\\mathrm T$ 下的 $\\mu_BB$ 比较。多大磁场使二者相当？此时 $\\bm L$ 与 $\\bm S$ 的耦合如何变化？}\n\\loesung\n先分别求光子能量，再作差。两条线的下能级相同，差值来自两个 $P$ 上能级的自旋轨道精细结构。\n\\[\n\\Delta E_{\\rm FS}=hc\\left(\\frac1{589.0\\nm}-\\frac1{589.6\\nm}\\right)\n\\simeq2.14\\,\\mathrm{meV}.\n\\]\n$\\mu_B=5.788\\times10^{-5}\\,\\mathrm{eV/T}$，故 $1\\,\\mathrm T$ 时只有 $0.0579\\,\\mathrm{meV}$，约小 37 倍。令 $\\mu_BB\\sim\\Delta E_{\\rm FS}$ 得 $B\\sim37\\,\\mathrm T$。这是过渡尺度。更强的场中轨道和自旋逐渐解耦，$J$ 不再是合适的好量子数，改用 $m_l,m_s$ 描述，趋近帕邢–巴克效应（Paschen-Back-Effekt）。\n\\aufgabe{2}{电子和质子的自旋共振}{Spinresonanz von Elektronen und Protonen}\n\\kontext{静磁场解除磁量子数简并，辐射满足 $hf=|\\Delta E|=|\\Delta\\mu_z B|$ 时可以激发共振。对电子 $\\Delta\\mu_z=-\\mu_B(\\Delta m_l+g_s\\Delta m_s)$。核磁共振成像利用质子磁化的激发及其在停止驱动后的弛豫差异来区分组织。}\n\\frage{i}{电子自旋共振}{取 $B=1\\,\\mathrm T$、$\\Delta m_l=0$，电子从 $m_s=-1/2$ 跃迁到 $+1/2$。求共振频率。}\n\\loesung\n$\\Delta m_s=1$，$g_s\\simeq2$，所以两个自旋能级的间隔为 $g_s\\mu_BB$。由 $h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}$，\n\\[\nf_e=\\frac{2\\mu_BB}{h}\n=\\frac{2(9.274\\times10^{-24})(1)}{6.626\\times10^{-34}}\\,\\mathrm{Hz}\n\\simeq2.80\\times10^{10}\\,\\mathrm{Hz}=28.0\\,\\mathrm{GHz}.\n\\]\n\\frage{ii}{质子自旋共振}{同样取 $1\\,\\mathrm T$。氢核的 $m_I=\\pm1/2$，核磁子 $\\mu_N=e\\hbar/(2m_p)=3.152\\times10^{-8}\\,\\mathrm{eV/T}$，$g_p=5.586$。求质子的共振频率并与电子比较。}\n\\loesung\n用正的能隙大小 $g_p\\mu_NB$，普通频率用 $h$ 而非 $\\hbar$，\n\\[\nf_p=\\frac{5.586(3.152\\times10^{-8})}{4.13567\\times10^{-15}}\\,\\mathrm{Hz}\n\\simeq4.26\\times10^7\\,\\mathrm{Hz}=42.6\\,\\mathrm{MHz}.\n\\]\n比值 $f_e/f_p=(g_s/g_p)(m_p/m_e)\\simeq657$。质子的质量大得多，核磁子小得多，$g$ 因子的差异又部分补偿了质量比。质子磁矩与自旋同向，能级高低的次序与电子相反，求频率只取正的能量差。\n\n% --- Serie 11 ----------------------------------------------------------\n\\serie{11}{磁场中自旋的时间演化}{Zeitentwicklung}{09.12.2026}{考试大题重点 · 依次确定场方向、哈密顿量、初始向量、演化和测量基。}\n\\aufgabe{1}{含时自旋波函数}{Zeitabhängige Spinwellenfunktion}\n\\kontext{练习把薛定谔方程写成矩阵并解初值问题，再计算含时概率与期望值。相同方法也适用于其他二态系统。前半题给出沿 $x$ 的均匀静磁场 $\\bm B=B\\bm e_x$，只考虑电子的自旋。取 $e>0$，$g_s\\simeq2$。}\n\\frage{i}{建立一阶方程组}{在常用的 $z$ 基中写出含时薛定谔方程和两个展开系数满足的微分方程。}\n\\loesung\n电子带负电，故 $\\hat{\\bm\\mu}=-g_s\\mu_B\\hat{\\bm S}/\\hbar$。磁能还带一个负号，两者相消，场方向选择 $\\hat S_x$，\n\\[\n\\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B\n=\\frac{g_s\\mu_BB}{\\hbar}\\hat S_x\n=\\frac{\\hbar\\omega_L}{2}\\mat0110,\\qquad\n\\omega_L=\\frac{g_s\\mu_BB}{\\hbar}\\simeq\\frac{eB}{m_e}.\n\\]\n写 $\\ket{\\chi(t)}=\\alpha(t)\\ket{z,+}+\\beta(t)\\ket{z,-}$。把 $\\hat H$ 放到方程右侧并逐行读出，\n\\[\n\\ii\\hbar\\colv{\\dot\\alpha}{\\dot\\beta}\n=\\frac{\\hbar\\omega_L}{2}\\mat0110\\colv\\alpha\\beta,\\qquad\n\\ii\\dot\\alpha=\\frac{\\omega_L}2\\beta,\\quad\n\\ii\\dot\\beta=\\frac{\\omega_L}2\\alpha.\n\\]\n选择 $z$ 基只规定向量分量的含义，哈密顿量仍由真实磁场方向决定。\n\\frage{ii}{由初态求解}{给定 $\\ket{\\chi(0)}=\\ket{z,+}$，求任意时刻的自旋态。}\n\\loesung\n初值为 $\\alpha(0)=1,\\beta(0)=0$。对第一行再求导，用第二行消去 $\\dot\\beta$，\n\\[\n\\ddot\\alpha=-\\frac{\\ii\\omega_L}{2}\\dot\\beta\n=-\\frac{\\omega_L^2}{4}\\alpha .\n\\]\n故 $\\alpha=C\\cos(\\omega_Lt/2)+D\\sin(\\omega_Lt/2)$。由 $\\alpha(0)=1$ 和 $\\dot\\alpha(0)=-\\ii\\omega_L\\beta(0)/2=0$ 得 $C=1,D=0$。由第一行反求 $\\beta=2\\ii\\dot\\alpha/\\omega_L$，\n\\[\n\\boxed{\\ket{\\chi(t)}=\\colv{\\cos(\\omega_Lt/2)}{-\\ii\\sin(\\omega_Lt/2)}} .\n\\]\n\\pruefen{初值与归一化都能检验答案，但把 $-\\ii$ 写成 $+\\ii$ 也能通过这两个检验。还应检查 $\\dot\\beta(0)=-\\ii\\omega_L/2$，或代回任一条一阶方程。}\n\n\\blatt{翻转时间与相对相位}\n\\frage{iii}{第一次完全翻转}{求测 $S_z$ 得 $-\\hbar/2$ 的概率和首次必然翻转时间 $t_\\pi$。计算 $B=1\\,\\mathrm T$ 的结果，比较 $\\omega_L/(2\\pi)$ 与上一套的电子共振频率并解释。}\n\\loesung\n测量基就是当前展开基，取第二个系数的模平方，\n\\[\np(z-,t)=|\\beta|^2=\\sin^2(\\omega_Lt/2),\\qquad\nt_\\pi=\\frac{\\pi}{\\omega_L}=\\frac{1}{2f_L}.\n\\]\n$B=1\\,\\mathrm T$ 时 $\\omega_L\\simeq1.76\\times10^{11}\\,\\mathrm{rad/s}$，$f_L\\simeq28.0\\,\\mathrm{GHz}$。周期约 $35.7\\,\\mathrm{ps}$，首次翻转约 $17.9\\,\\mathrm{ps}$。原因是两本征能量为 $\\pm\\hbar\\omega_L/2$，所以 $hf_{\\rm res}=\\Delta E=\\hbar\\omega_L$，恰有 $f_{\\rm res}=f_L$。\n\\begin{schema}{spinflip}{横坐标为转角 $\\omega_Lt$。红色实线为 $p(z-)$，蓝绿色虚线为 $p(z+)$，任意时刻之和为一。}\n\\begin{tikzpicture}[x=1.86cm,y=2.22cm,>=Stealth]\n\\draw[slate,->](0,0)--(6.65,0)node[right]{$\\omega_L t$};\n\\draw[slate,->](0,0)--(0,1.24)node[above]{$p$};\n\\foreach \\v/\\lab in {0/0,1.571/{\\pi/2},3.142/{\\pi},4.712/{3\\pi/2},6.283/{2\\pi}}{\\draw[lineqm,dashed](\\v,1)--(\\v,0)node[below,ink]{$\\lab$};}\n\\foreach \\v/\\lab in {.5/{1/2},1/1}{\\draw[lineqm](0,\\v)node[left,ink]{$\\lab$}--(6.283,\\v);}\n\\draw[redqm,very thick,domain=0:6.283,samples=100]plot(\\x,{(1-cos(deg(\\x)))/2});\n\\draw[lake,dashed,thick,domain=0:6.283,samples=100]plot(\\x,{(1+cos(deg(\\x)))/2});\n\\fill[redqm](3.142,1)circle(2pt);\n\\end{tikzpicture}\n\\end{schema}\n\\kontext{后半题换成另一个静磁场。给定以下用 $z$ 基表示的旋量，$\\omega_L=eB/m_e$。记 $c=\\cos(\\vartheta/2)$，$s=\\sin(\\vartheta/2)$，$\\phi=\\omega_Lt/2$。}\n\\kontext{\\[\\ket{\\chi(t)}=\\colv{\\alpha(t)}{\\beta(t)}=\\colv{c\\,\\ee^{-\\ii\\phi}}{s\\,\\ee^{+\\ii\\phi}}.\\]}\n\\frage{iv}{换到 x 基测量}{测量 $S_x$ 得到 $\\ket{x,-}$ 的概率是多少？解释振荡原因。提示：$2\\cos(\\vartheta/2)\\sin(\\vartheta/2)=\\sin\\vartheta$。}\n\\loesung\n$\\bra{x,-}=(1,-1)/\\sqrt2$。先相减，再取模平方，\n\\[\n\\begin{aligned}\np(x-,t)&=\\frac12|c\\ee^{-\\ii\\phi}-s\\ee^{\\ii\\phi}|^2\\\\\n&=\\frac12(c^2+s^2-2cs\\cos2\\phi)=\\frac{1-\\sin\\vartheta\\cos(\\omega_Lt)}2 .\n\\end{aligned}\n\\]\n两项能量不同，相对相位随时间变化。投影到同一个结果时有干涉，故一般会振荡。$\\vartheta=0$ 时只有一个非零能量分量，$p(x-)=1/2$ 恒定。\n\n\\blatt{从含时旋量读出进动轴}\n\\frage{v}{y 分量能看到相位吗}{计算 $\\av{S_y}$。只看旋量与算符，能否预料结果是否依赖时间？}\n\\loesung\n在 $z$ 基中，$\\hat S_y$ 只有非对角元，必然取到混合项。先算\n\\[\n\\alpha^*\\beta=cs\\ee^{2\\ii\\phi}\n=\\tfrac12\\sin\\vartheta\\,\\ee^{\\ii\\omega_Lt}.\n\\]\n再代入矩阵，\n\\[\n\\av{S_y}=\\frac{\\hbar}{2}(\\alpha^*,\\beta^*)\\colv{-\\ii\\beta}{\\ii\\alpha}\n=\\hbar\\operatorname{Im}(\\alpha^*\\beta)\n=\\frac{\\hbar}{2}\\sin\\vartheta\\sin(\\omega_Lt).\n\\]\n两项皆存在、场非零时有时间依赖。取 $\\vartheta=\\pi/2$、$\\omega_Lt=\\pi/2$，得到 $+\\hbar/2$，可用于检查虚部前的符号。\n\\frage{vi}{求期望值矢量并解释守恒}{再求 $\\av{S_x},\\av{S_z}$、矢量 $\\av{\\hat{\\bm S}}$ 的长度和运动。哪一分量不变？对应什么对易关系？}\n\\loesung\n$\\hat S_x$ 读取混合项的实部，$\\hat S_z$ 只比较两个权重，\n\\[\n\\begin{aligned}\n\\av{S_x}&=\\hbar\\operatorname{Re}(\\alpha^*\\beta)=\\frac{\\hbar}2\\sin\\vartheta\\cos(\\omega_Lt),\\\\\n\\av{S_z}&=\\frac{\\hbar}2(|\\alpha|^2-|\\beta|^2)=\\frac{\\hbar}2\\cos\\vartheta .\n\\end{aligned}\n\\]\n三项平方相加后，$\\cos^2(\\omega_Lt)+\\sin^2(\\omega_Lt)=1$，再用 $\\sin^2\\vartheta+\\cos^2\\vartheta=1$，得到 $|\\av{\\hat{\\bm S}}|=\\hbar/2$。横向分量在圆上旋转，纵向不变，构成拉莫尔进动（Larmorpräzession）。由 $\\hat H=\\omega_L\\hat S_z$ 可知 $[\\hat H,\\hat S_z]=0$，因此 $S_z$ 的整个测量分布守恒。\n\\frage{vii}{两种静磁场为何翻转程度不同}{第二个磁场指向哪里？自旋与场的夹角是多少？与前半题比较，解释后半题为何通常不能完全反向。}\n\\loesung\n对给定旋量逐项求导，$\\ii\\hbar\\dot\\alpha=(\\hbar\\omega_L/2)\\alpha$，$\\ii\\hbar\\dot\\beta=-(\\hbar\\omega_L/2)\\beta$。所以 $\\hat H$ 在 $z$ 基中是对角矩阵，对应沿 $+z$ 的场。由 $\\av{S_z}/|\\av{\\hat{\\bm S}}|=\\cos\\vartheta$，夹角为 $\\vartheta$。\n\\par\n第一种场沿 $x$，初态沿 $z$，没有沿场分量，转半圈可完全反向。第二种场中，半圈后横向分量反号，纵向分量原样保留。只有初始纵向分量为零，即 $\\vartheta=\\pi/2$，才可能完全反向。\n\\pruefen{纯自旋态的期望矢量长度是 $\\hbar/2$，而 $\\sqrt{\\av{\\hat{\\bm S}^{\\,2}}}=\\sqrt3\\,\\hbar/2$。两者的平方相差三分量方差之和。静态横场的半周翻转时间也要和外加振荡场驱动的脉冲时间区分。}\n\n% --- Serie 12 ----------------------------------------------------------\n\\serie{12}{交换反对称性与离子磁矩}{Mehrelektronensysteme}{16.12.2026}{对应题库 77–86 · 题纲排除 (iv) 的洪特规则和光谱项符号，但这里完整给出其解法。}\n\\aufgabe{1}{从泡利原理到磁矩}{Vom Pauli-Prinzip zum magnetischen Moment}\n\\kontext{从全同粒子的交换对称性出发，理解为何不直接作用于自旋的排斥势也能使不同总自旋的态能量不同，再用离子的磁矩与谱学检验模型。以下的粒子标签 1、2 都包含空间和自旋坐标。}\n\\frage{i}{斯莱特行列式与泡利原理}{两电子占据单粒子态 $\\psi_a,\\psi_b$。写出反对称的双电子波函数，交换两个粒子，证明波函数变号。若 $\\psi_a=\\psi_b$ 会发生什么？}\n\\loesung\n对两个正交归一的自旋轨道，斯莱特行列式（Slater-Determinante）展开为\n\\[\n\\begin{aligned}\n\\Psi(1,2)&=\\frac1{\\sqrt2}\\begin{vmatrix}\\psi_a(1)&\\psi_b(1)\\\\ \\psi_a(2)&\\psi_b(2)\\end{vmatrix}\\\\\n&=\\frac{\\psi_a(1)\\psi_b(2)-\\psi_b(1)\\psi_a(2)}{\\sqrt2},\\\\\n\\Psi(2,1)&=\\frac{\\psi_a(2)\\psi_b(1)-\\psi_b(2)\\psi_a(1)}{\\sqrt2}=-\\Psi(1,2).\n\\end{aligned}\n\\]\n交换粒子等价于交换两行。若占据完全相同的单电子态，两列相同，行列式恒为零，无法归一化。这就得到泡利不相容原理（Pauli-Prinzip）。同一空间轨道上的两个电子仍可具有相反自旋。\n\\frage{ii}{单重态和三重态}{两个 $s=1/2$ 的自旋可组成哪四个态？给出自旋部分的交换对称性，推出空间部分的对称性，并解释平行自旋的电子为何平均相隔较远。}\n\\loesung\n按照总自旋 $S$ 和投影 $M$ 排列，三个三重态（Triplett）为\n\\[\n\\ket{1,1}=\\ket{\\uparrow\\uparrow},\\qquad\n\\ket{1,0}=\\frac{\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow}}{\\sqrt2},\\qquad\n\\ket{1,-1}=\\ket{\\downarrow\\downarrow}.\n\\]\n它们在交换下都保持不变，所以空间部分必须反对称。单重态（Singulett）为\n\\[\n\\ket{0,0}=\\frac{\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow}}{\\sqrt2}.\n\\]\n此时自旋部分交换变号，空间部分必须对称。平行自旋属于三重态，反对称空间波函数在 $\\bm r_1=\\bm r_2$ 时为零，抑制近距离相遇。在同一对轨道的比较中，这通常降低平均库仑排斥。\n\\pruefen{只看 $\\uparrow\\downarrow$ 不能判断总自旋。该直积态同时包含单重态和三重态的 $M=0$ 分量。}\n\n\\blatt{交换能与自由离子量子数}\n\\frage{iii}{由总自旋平方求出耦合项}{由 $\\hat{\\bm S}=\\hat{\\bm S}_1+\\hat{\\bm S}_2$ 推出两自旋点积的期望值。分别对单重态和三重态求值。为何可用 $-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$ 表示能差，即使微观哈密顿量没有直接耦合自旋的项？}\n\\loesung\n不同粒子的自旋算符对易。展开平方并移项得到\n\\[\n2\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2=\\hat{\\bm S}^{\\,2}-\\hat{\\bm S}_1^{\\,2}-\\hat{\\bm S}_2^{\\,2}.\n\\]\n每个电子都有 $s(s+1)=3/4$，两个 $1/2$ 相加允许 $S=0,1$。于是\n\\[\n\\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}=\n\\frac{\\hbar^2}{2}\\left[S(S+1)-\\frac32\\right]=\n\\begin{cases}\n-3\\hbar^2/4,&S=0,\\\\\n+\\hbar^2/4,&S=1 .\n\\end{cases}\n\\]\n在只关心这两个能量的子空间，可以取 $\\hat H_{\\rm eff}=C-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$，使 $E_T-E_S=-J_{\\rm xc}\\hbar^2$。常数 $C$ 确定共同的能量零点。这个形式将空间波函数的对称性与库仑排斥造成的能量差写成等效自旋模型，未引入新的微观力。\n\\frage{iv}{洪特规则与光谱项符号（拓展）}{对 $\\mathrm{Fe}^{3+}(3d^5)$ 与 $\\mathrm{Fe}^{2+}(3d^6)$，用洪特规则求 $S,L,J$、项符号 $ {}^{2S+1}L_J$ 和朗德因子。提示：在 $m_l=-2,\\ldots,2$ 的格子中放电子，注意半满与超过半满的区别。}\n\\loesung\n按题意取自由离子高自旋基态。先尽可能使自旋平行，再在这一条件下使轨道投影达到最大。下面的方格给出最高投影的一种排列。\n\\begin{schema}{ions}{五个格子代表五个 d 轨道。第二行第六个电子需与原有电子反向配对。}\n\\begin{tikzpicture}[x=1.28cm,y=.86cm]\n\\foreach \\m in {-2,-1,0,1,2}{\n\\node[ink] at (\\m,1.03){$\\m$};\n\\foreach \\r in {0,-1}{\\draw[lake,fill=sky!40](\\m-.47,\\r-.44)rectangle(\\m+.47,\\r+.44);\n\\node[ink]at(\\m-.13,\\r){$\\uparrow$};}}\n\\node[redqm] at (2.15,-1){$\\downarrow$};\n\\node[left]at(-2.7,1.03){$m_l$};\n\\node[left]at(-2.7,0){$\\mathrm{Fe}^{3+}$};\\node[left]at(-2.7,-1){$\\mathrm{Fe}^{2+}$};\n\\end{tikzpicture}\n\\end{schema}\n$\\mathrm{Fe}^{3+}$ 恰半满，$S=5/2$，最高 $M_L=-2-1+0+1+2=0$，故 $L=0$，$J=5/2$。项为 $ {}^6S_{5/2}$，$g_J=2$。\n\\par\n$\\mathrm{Fe}^{2+}$ 的第六个电子放入 $m_l=+2$，$S=(5-1)/2=2$，$L=2$。已超过半满，取 $J=L+S=4$，得 $ {}^5D_4$。代朗德公式，$g_J=1+(20+6-6)/40=3/2$。\n\n\\blatt{用磁矩、光电子谱与吸收谱检验模型}\n\\frage{v}{哪种磁矩模型更接近实验}{对上述两种铁离子及 $\\mathrm{Ni}^{2+}(3d^8,S=1,L=3,J=4)$ 求自由离子磁矩与纯自旋磁矩。与实验 $5.9,5.4,3.2\\,\\mu_B$ 依次比较，说明固体中的轨道角动量如何变化。为什么 $\\mathrm{Fe}^{3+}$ 不能区分两种模型？}\n\\loesung\n对镍离子 $g_J=1+(20+2-12)/40=5/4$。分别代入\n\\[\n\\mu_{\\rm eff}=g_J\\sqrt{J(J+1)}\\,\\mu_B,\\qquad\n\\mu_{\\rm spin}=2\\sqrt{S(S+1)}\\,\\mu_B.\n\\]\n例如 $\\mathrm{Fe}^{2+}$ 的两种结果是 $1.5\\sqrt{20}\\,\\mu_B$ 与 $2\\sqrt6\\,\\mu_B$。整理如下。\n\\[\n\\begin{array}{c|cccc}\n&g_J&\\mu_{\\rm eff}/\\mu_B&\\mu_{\\rm spin}/\\mu_B&\\mu_{\\rm exp}/\\mu_B\\\\\\hline\n\\mathrm{Fe}^{3+}&2&5.92&5.92&5.9\\\\\n\\mathrm{Fe}^{2+}&3/2&6.71&4.90&5.4\\\\\n\\mathrm{Ni}^{2+}&5/4&5.59&2.83&3.2\n\\end{array}\n\\]\n后两行的纯自旋结果更接近实验。邻原子的配位场（Ligandenfeld）破坏球对称性，可使轨道成为没有净环流的实组合，轨道磁矩大幅受抑，称为轨道淬灭（Quenching）。自旋轨道耦合仍可混入少量轨道贡献，所以实测略高于纯自旋值。第一行原本 $L=0$，两种预测相同，无法由这一数据鉴别淬灭。\n\\frage{vi}{铁的电离顺序}{中性 Fe 为 $[\\mathrm{Ar}]\\,4s^2 3d^6$。周期表中先填 $4s$，为什么 $\\mathrm{Fe}^{2+}$ 却是 $3d^6$，而非 $4s^2 3d^4$？}\n\\loesung\n逐个原子的构造顺序不能直接当成给定原子电离时的能量顺序。中性铁的稳定组态要同时考虑轨道能与电子间排斥。紧凑的 $3d$ 轨道再加入电子会显著增加排斥能，因此仍有两个电子占据 $4s$。对已有的占据，$4s$ 电子束缚较弱，电离时首先失去这两个电子。光电子谱也可比较两者的结合能。\n\\frage{vii}{化学位移和单粒子图像的限制}{碳的 $1s$ 电子不参与成键，为什么更换成键对象会使其能级移动数 eV？用中心场近似解释，并举出单粒子模型不能描述的一个实验现象。}\n\\loesung\n中心场近似（Zentralfeldnäherung）把其他电子的平均排斥纳入有效势。电负性强的邻原子吸走价电子电荷，使屏蔽减弱。内层电子感受到更大的有效核电荷，束缚能级下移，移走电子所需的结合能升高。因而 XPS 中的化学位移能反映价层的电荷变化。\n\\par\nX 射线吸收谱（XAS）中的多重态结构是反例。$2p\\to3d$ 激发产生内壳层空穴及额外的 $3d$ 电子。二者相互作用并以不同方式耦合成多种能量的关联终态。单独计算一个初末轨道之差无法给出这些多重谱线。\n\n\\end{document}\n";
+const LOCAL_TEX = "% !TeX program = xelatex\n% QM1 HS 2026 | 13 exercise sheets, 21 problems, 116 subproblems.\n% Standalone source. Run XeLaTeX twice. No shell escape or external figures.\n\\documentclass[UTF8,a4paper,11pt,oneside,fontset=fandol]{ctexart}\n\\usepackage[left=21mm,right=21mm,top=22mm,bottom=21mm,headheight=23pt,headsep=10pt,footskip=28pt]{geometry}\n\\usepackage{amsmath,amssymb,bm,booktabs,tabularx,array,fancyhdr,tikz,needspace}\n\\usepackage{hyperref,bookmark}\n\\usetikzlibrary{arrows.meta,calc,positioning}\n\\definecolor{ink}{HTML}{172E40}\n\\definecolor{slate}{HTML}{465E6C}\n\\definecolor{redqm}{HTML}{CE252D}\n\\definecolor{lake}{HTML}{006C73}\n\\definecolor{sky}{HTML}{DCEEF2}\n\\definecolor{fog}{HTML}{F0F5F6}\n\\definecolor{lineqm}{HTML}{C3D2D9}\n\\hypersetup{unicode,colorlinks=true,linkcolor=lake,urlcolor=lake,bookmarksopen=true,bookmarksopenlevel=0,\npdftitle={QM1 习题全解｜Serie 0–12 题目中译与中文详解},\npdfauthor={QM1 HS26 学习整理},pdfsubject={ETH Zürich · Quantenmechanik für MaterialwissenschaftlerInnen}}\n\\raggedbottom\n\\setlength\\parindent{0pt}\n\\setlength\\parskip{4pt plus 1pt}\n\\setlength\\emergencystretch{2em}\n\\setlength\\tabcolsep{5pt}\n\\renewcommand{\\arraystretch}{1.22}\n\\linespread{1.10}\n\\pagestyle{fancy}\\fancyhf{}\n\\newcommand{\\smallhead}[1]{{\\small\\sffamily\\bfseries\\color{lake}#1}}\n\\fancyhead[L]{\\sffamily\\small\\bfseries\\textcolor{redqm}{QM1}\\enspace\\textcolor{ink}{/}\\enspace\\textcolor{ink}{HS 2026}\\qquad\\mdseries\\textcolor{slate}{\\rightmark}}\n\\fancyhead[R]{\\small\\hyperlink{overview.0}{返回目录\\enspace$\\nearrow$}}\n\\fancyfoot[L]{\\footnotesize\\sffamily\\color{slate}Quantenmechanik für MaterialwissenschaftlerInnen\\enspace ·\\enspace ETH Zürich}\n\\fancyfoot[R]{\\sffamily\\bfseries\\color{ink}\\thepage}\n\\renewcommand{\\headrule}{\\hbox to\\headwidth{\\color{lineqm}\\leaders\\hrule height .4pt\\hfill}}\n\\newcommand{\\ket}[1]{\\lvert #1\\rangle}\n\\newcommand{\\bra}[1]{\\langle #1\\rvert}\n\\newcommand{\\braket}[2]{\\langle #1\\vert #2\\rangle}\n\\newcommand{\\av}[1]{\\langle #1\\rangle}\n\\newcommand{\\colv}[2]{\\begin{pmatrix}#1\\\\#2\\end{pmatrix}}\n\\newcommand{\\mat}[4]{\\begin{pmatrix}#1&#2\\\\#3&#4\\end{pmatrix}}\n\\newcommand{\\ii}{\\mathrm{i}}\n\\newcommand{\\ee}{\\mathrm{e}}\n\\newcommand{\\dd}{\\mathop{}\\!\\mathrm{d}}\n\\newcommand{\\ev}{\\,\\mathrm{eV}}\n\\newcommand{\\nm}{\\,\\mathrm{nm}}\n\\newcommand{\\mypage}{}\n\\newcommand{\\snum}{}\n\\newcommand{\\anum}{}\n\\newcounter{sheet}\n\\newcommand{\\serie}[5]{\\clearpage\\stepcounter{sheet}\\gdef\\snum{#1}\n\\markright{Serie #1\\enspace /\\enspace #2}\\pdfbookmark[0]{Serie #1 · #2}{ser#1}\n\\phantomsection\\label{s:#1}\\smallhead{SERIE\\enspace #1\\qquad\\textcolor{slate}{#3}}\\hfill{\\footnotesize\\color{slate}#4}\\par\n{\\LARGE\\bfseries\\color{ink}#2}\\par{\\small\\color{slate}#5}\\par}\n\\newcommand{\\blatt}[1]{\\clearpage{\\Large\\bfseries\\color{ink}#1}\\par\\vspace{2pt}}\n\\newcommand{\\aufgabe}[3]{\\par\\Needspace{8\\baselineskip}\\gdef\\anum{#1}\n\\pdfbookmark[1]{#1 · #2}{a\\snum-#1}\\phantomsection\\label{a:\\snum-#1}\n\\vspace{4pt}{\\large\\bfseries\\color{ink}\\textcolor{redqm}{#1}\\enspace #2}\\quad{\\small\\sffamily\\color{lake}#3}\\par}\n\\newcommand{\\kontext}[1]{\\par #1\\par}\n\\newcommand{\\frage}[3]{\\par\\Needspace{6\\baselineskip}\n\\phantomsection\\label{q:\\snum-\\anum-#1}\n\\vskip 6pt plus 4pt{\\color{lineqm}\\hrule height .35pt}\\vskip 5pt\n{\\bfseries\\color{ink}\\textcolor{redqm}{\\sffamily(#1)}\\enspace #2}\\par\\nobreak\n{\\color{ink}#3\\par}\\nobreak}\n\\newcommand{\\loesung}{\\nobreak\\noindent{\\small\\bfseries\\color{lake}解析}\\enspace\\ignorespaces}\n\\newcommand{\\pruefen}[1]{\\par\\vspace{3pt}\\begingroup\\setlength{\\fboxsep}{7pt}\\noindent\n\\colorbox{fog}{\\parbox{\\dimexpr\\linewidth-2\\fboxsep\\relax}{\\small\\color{ink}{\\bfseries\\color{lake}核对}\\quad #1}}\\par\\endgroup}\n\\newcommand{\\anmerkung}[1]{\\par{\\small\\color{slate}\\textbf{\\color{redqm}说明}\\quad #1\\par}}\n\\newenvironment{schema}[2]{\\par\\begingroup\\def\\schemaName{#2}\\begin{center}\\small}{\\par\\vspace{2pt}{\\footnotesize\\color{slate}\\schemaName}\\end{center}\\endgroup}\n\\newcommand{\\srow}[4]{\\hyperref[s:#1]{\\bfseries Serie #1} & \\hyperref[s:#1]{#2} & #3 & #4 & \\pageref{s:#1}\\\\[3pt]}\n\\newcolumntype{Y}{>{\\raggedright\\arraybackslash}X}\n\\begin{document}\n\\setlength{\\abovedisplayskip}{6pt plus 2pt minus 2pt}\n\\setlength{\\belowdisplayskip}{6pt plus 2pt minus 2pt}\n\\setlength{\\abovedisplayshortskip}{4pt}\n\\setlength{\\belowdisplayshortskip}{4pt}\n\\markright{Übungen\\enspace /\\enspace 习题与解答}\n\\pdfbookmark[0]{目录与使用方法}{overview}\n{\\sffamily\\bfseries\\color{redqm}ÜBUNGEN UND LÖSUNGEN\\qquad\\textcolor{slate}{SERIE 0–12}}\\par\n\\vspace{2mm}\n{\\huge\\bfseries\\color{ink}量子力学习题全解}\\par\n{\\large\\color{slate}题目中译与中文详解\\quad 13 套习题\\enspace ·\\enspace 21 道大题\\enspace ·\\enspace 116 个小问}\\par\n\\vspace{3mm}\n{\\small\\color{ink}本资料整理自 ETH Zürich 材料科学专业《量子力学 I》（HS 2026）的课后习题与官方解答，原题署名 Dr. Sebastian Stepanow、Ira Schweizer 与 Mark Canavan。题面全部按原意改写成通顺好读的中文，完整保留题设条件、数值、提示与题号；解析像助教讲题一样补齐了中间推导和物理含义，重绘了全部示意图，并逐处标出德文原解中的笔误。仅供个人学习复习使用。}\\par\n\\vspace{3mm}\n{\\renewcommand{\\arraystretch}{1.29}\n\\begin{tabularx}{\\linewidth}{@{}lYlrr@{}}\n\\toprule\n\\textbf{习题} & \\textbf{主题} & \\textbf{德语关键词} & \\textbf{小问} & \\textbf{页}\\\\\\midrule\n\\srow{0}{复数与平面波}{Komplexe Zahlen}{5}\n\\srow{1}{物质波与光电效应}{Photoeffekt}{9}\n\\srow{2}{本征函数与高斯波包}{Wellenpaket}{10}\n\\srow{3}{无限深势阱与不确定度}{Quantentopf}{7}\n\\srow{4}{势阶、概率流与金属接触}{Potentialstufe}{10}\n\\srow{5}{隧穿、场发射与 $\\alpha$ 衰变}{Tunneleffekt}{6}\n\\srow{6}{偏振、测量与换基}{Messprozess}{17}\n\\srow{7}{对称陀螺与圆环上的电子}{Drehimpuls}{12}\n\\srow{8}{氢原子的叠加态与轨道}{Wasserstoffatom}{12}\n\\srow{9}{自旋与连续测量}{Stern-Gerlach-Versuch}{8}\n\\srow{10}{钠 D 线、塞曼分裂与共振}{Zeeman-Effekt}{6}\n\\srow{11}{磁场中自旋的时间演化}{Zeitentwicklung}{7}\n\\srow{12}{交换反对称性与离子磁矩}{Pauli-Prinzip}{7}\n\\bottomrule\n\\end{tabularx}}\n\\vspace{2mm}\n\\pruefen{点击上方目录即可跳到对应习题，点每页右上角可随时返回目录。做题时建议先读题面，盖住解析自己动笔写出第一行式子；算完再检查一下量纲对不对、有没有归一化、极端情况合不合理、算出的数字在物理上是什么意思。题号带星号（*）的是原习题里的选做拓展题。}\n{\\small\\textbf{考试范围}\\quad HS26 期末大题必考一道时间演化，重点练熟 Serie 8 的第 1(iii) 问和整套 Serie 11。Serie 5 从第 (ii) 问起、自己推光谱项符号与洪特规则明确不考，但本册仍保留完整解法供查阅；直接给出 $S,L,J$ 求塞曼分裂仍在必考范围内。\\par\n\\textbf{常用换算}\\quad 基本电荷取 $e>0$，电子电荷为 $-e$；$1\\ev=1.602\\,176\\,634\\times10^{-19}\\,\\mathrm{J}$，$hc\\simeq1239.84\\ev\\,\\mathrm{nm}$，$\\hbar=h/(2\\pi)$。中间数值按有效位数四舍五入，若与德文原解末位差一两个数，一律以代数公式为准。}\n\n% --- Serie 0 -----------------------------------------------------------\n\\serie{0}{复数与平面波}{Mathematische Grundlagen}{16.09.2026}{热身工具 · 复平面、相位、复共轭与波动方程。对应中文总结第 6–7 页。}\n\\aufgabe{1}{复数及其性质}{Komplexe Zahlen und ihre Eigenschaften}\n\\kontext{量子力学用复值函数来描写物质波（Materiewelle）。同一个复数既可以写成直角坐标（代数）形式 $z=a+\\ii b$，也可以写成极坐标形式 $z=r\\ee^{\\ii\\varphi}$，其中 $a,b,r,\\varphi$ 都是实数，并约定模长 $r\\ge0$。}\n\\frage{i}{从直角坐标换到极坐标}{在复平面上标出复数 $z$ 以及 $a,b,r,\\varphi$ 的几何意义，并用 $a,b$ 表示 $r$ 和 $\\varphi$。}\n\\loesung\n复平面的横轴画实部（Realteil）$a$，纵轴画虚部（Imaginärteil）$b$。原点到点 $z$ 的距离就是模（Betrag）$r$，从实轴正方向逆时针转到该向量的有向角就是辐角（Argument）$\\varphi$。把欧拉公式 $\\ee^{\\ii\\varphi}=\\cos\\varphi+\\ii\\sin\\varphi$ 代入 $z=r\\ee^{\\ii\\varphi}$，再同 $a+\\ii b$ 逐项对比实部和虚部，就得到\n\\[\na=r\\cos\\varphi,\\quad b=r\\sin\\varphi,\\quad\nr=\\sqrt{a^2+b^2},\\quad \\varphi=\\operatorname{atan2}(b,a)\\pmod{2\\pi}.\n\\]\n\\begin{schema}{complex}{取复共轭相当于把点沿实轴上下翻折：到原点的距离 $r$ 不变，辐角 $\\varphi$ 变号。}\n\\begin{tikzpicture}[x=1.24cm,y=.79cm,>=Stealth]\n\\draw[->,slate](-1.2,0)--(4.5,0) node[right]{$\\operatorname{Re} z$};\n\\draw[->,slate](0,-2.6)--(0,2.7) node[above]{$\\operatorname{Im} z$};\n\\draw[dashed,lineqm](0,1.9) node[left,ink]{$b$}--(3,1.9)--(3,-1.9)--(0,-1.9) node[left,ink]{$-b$};\n\\draw[very thick,lake,->](0,0)--(3,1.9)node[midway,above left]{$r$}node[right]{$z=a+\\ii b$};\n\\draw[thick,redqm,->](0,0)--(3,-1.9) node[right]{$z^*=a-\\ii b$};\n\\draw[ink,->](1.15,0)arc[start angle=0,end angle=32.35,radius=1.15];\n\\node at (1.45,.38){$\\varphi$};\n\\node[below left] at (0,0){$0$};\\node[below right] at (3,0){$a$};\n\\end{tikzpicture}\n\\end{schema}\n\\anmerkung{德文原解直接写了 $\\arctan(b/a)$，实际算角度时必须看点落在第几象限。比如 $z=-1+\\ii$ 位于第二象限，真正的辐角是 $3\\pi/4$，单按计算器算 $\\arctan(-1)$ 只会给出 $-\\pi/4$。另外原点 $z=0$ 处辐角没有唯一定义。}\n\\frage{ii}{为什么复数乘自己的共轭一定是实数}{已知极坐标乘法法则 $z_1z_2=r_1r_2\\ee^{\\ii(\\varphi_1+\\varphi_2)}$。请用它证明 $zz^*\\in\\mathbb R$，其中 $z^*$ 是 $z$ 的复共轭。}\n\\loesung\n取复共轭就是把所有的 $\\ii$ 换成 $-\\ii$，所以在极坐标下 $z^*=r\\ee^{-\\ii\\varphi}$。套用题给的乘法法则，两个复数相乘时模长相乘、指数上的相位相加，$+\\varphi$ 和 $-\\varphi$ 正好抵消为零；用直角坐标直接展开，虚部交叉项同样一正一负抵消：\n\\[\nzz^*=r^2\\ee^{\\ii(\\varphi-\\varphi)}=r^2,\\qquad\n(a+\\ii b)(a-\\ii b)=a^2-\\ii^2 b^2=a^2+b^2\\ge0.\n\\]\n\\pruefen{量子力学算概率密度必须写 $|\\psi|^2=\\psi^*\\psi$，千万不能直接写 $\\psi^2$。比如当 $\\psi=\\ii$ 时，$\\psi^2=-1$ 根本没法当概率，而 $|\\psi|^2=(-\\ii)\\ii=1$ 才是正实数。}\n\n\\blatt{平面波的图像与传播}\n\\aufgabe{2}{画出一维平面波}{Graphische Darstellung der ebenen Welle}\n\\kontext{物质波和声波、电磁波的物理含义虽然不同，但数学上都爱用复指数来写。这里先拿一维经典波动方程 $c^{-2}\\partial_t^2 f=\\partial_x^2 f$ 练手，其中波速 $c$ 是正常数。}\n\\frage{i}{代回波动方程验算}{验证复平面波 $f(x,t)=A\\ee^{\\ii(kx-\\omega t)}$（振幅 $A\\in\\mathbb C$）满足上述波动方程。用 $k$ 和 $\\omega$ 表示波速 $c$，并说明它们与波长、频率的换算关系。}\n\\loesung\n求偏导时把另一个变量当常数：对时间 $t$ 每求一次导，指数上就会掉下来一个因子 $-\\ii\\omega$；对位置 $x$ 每求一次导，则会掉下来一个因子 $\\ii k$。连求两次偏导就有\n\\[\n\\partial_t f=-\\ii\\omega f,\\quad \\partial_t^2 f=-\\omega^2 f,\\qquad\n\\partial_x f=\\ii k f,\\quad \\partial_x^2 f=-k^2 f.\n\\]\n代回波动方程后，因为波本身不全为零，两边约去公因子 $f(x,t)$ 就得到 $\\omega^2=c^2 k^2$。约定 $k,\\omega>0$，空间每走一个波长 $\\lambda$、时间每过一个周期 $T$，相位都刚好转过一圈 $2\\pi$，所以波数 $k=2\\pi/\\lambda$，角频率 $\\omega=2\\pi/T=2\\pi\\nu$，波速就是 $c=\\omega/k=\\lambda\\nu$（这里用 $\\nu$ 记频率，免得和波函数 $f$ 混淆）。\n\\frage{ii}{实部和虚部随时间怎么动}{取振幅 $A$ 为正实数，写出并画出 $t=0$ 与某个 $t>0$ 时刻 $f(x,t)$ 的实部和虚部。完整的复数 $f(x,t)$ 能不能直接拿来表示声波的实际测量值？}\n\\loesung\n记相位 $\\eta=kx-\\omega t$，按欧拉公式拆开得 $\\operatorname{Re} f=A\\cos\\eta$、$\\operatorname{Im} f=A\\sin\\eta$，虚部比实部滞后四分之一个周期。想看波形往哪边跑，可以盯住同一个波峰（即让相位 $\\eta$ 保持不变）：由 $kx-\\omega t=\\text{常数}$ 解出 $x(t)=x(0)+(\\omega/k)t$，可见整列波以速率 $\\omega/k$ 向右平移；要是把指数改成 $kx+\\omega t$，波就反过来向左跑。\n\\begin{schema}{plane}{实线是实部，虚线是虚部。右图过了四分之一周期 $t=T/4$，整条波形向右平移了 $\\lambda/4$。}\n\\begin{tikzpicture}[x=.96cm,y=.95cm,>=Stealth]\n\\foreach \\s/\\p/\\lab in {0/0/{t=0},8/90/{t=T/4}}{\n\\begin{scope}[shift={(\\s,0)}]\n\\draw[slate,->](0,-1.3)--(0,1.4);\\draw[slate,->](-.2,0)--(6.6,0)node[right]{$x$};\n\\draw[lake,thick,samples=125,domain=0:6] plot(\\x,{cos(120*\\x-\\p)});\n\\draw[redqm,dashed,thick,samples=125,domain=0:6] plot(\\x,{sin(120*\\x-\\p)});\n\\node[above,ink] at (3,1.1){$\\lab$};\\node[left] at (0,1){$A$};\n\\foreach \\u/\\t in {3/{\\lambda},6/{2\\lambda}}{\\draw[slate](\\u,.1)--(\\u,-.1)node[below,fill=white,inner sep=1pt]{$\\t$};}\n\\end{scope}}\n\\end{tikzpicture}\n\\end{schema}\n不能直接拿复数 $f$ 当声波测量值，因为空气的压强涨落、固体的位移在实验室里测出来都必须是实数。经典波动里借用复指数只是为了求导方便，最后算真实声波时只取它的实部即可。\n\\frage{iii}{模平方会不会随时间变化}{求 $|f(x,t)|^2$，看看它随位置和时间怎样变化。}\n\\loesung\n\\[\n|f|^2=A^*\\ee^{-\\ii(kx-\\omega t)}A\\ee^{\\ii(kx-\\omega t)}=|A|^2.\n\\]\n复共轭把指数上的 $\\ii$ 变成 $-\\ii$，一乘起来整个含时含位置的相位因子全约掉了，只剩常数 $|A|^2$。也就是说平面波的相位在不停往前跑，但各处的模长始终拉平不变。这也顺带说明：非零平面波在整条实轴上积分会发散，没法归一化成单个粒子的物理态。\n\n% --- Serie 1 -----------------------------------------------------------\n\\serie{1}{物质波与光电效应}{Welle und Teilchen}{23.09.2026}{对应题库 1–6、11 · 算波长前先看清：题目锁定的到底是相同动能、相同动量，还是相同波长。}\n\\aufgabe{1}{波粒二象性}{Welle-Teilchen-Dualismus}\n\\kontext{一束光里的每个光子带有能量 $E=hf$ 和动量 $p=\\hbar k=h/\\lambda$。德布罗意把“动量决定波长”这条关系 $\\lambda=h/p$ 推广到了电子、质子、分子乃至宏观物体。下面对有质量的粒子均采用非相对论公式 $p=mv$ 和 $E_{\\rm kin}=p^2/(2m)$，对比不同粒子的物质波波长。}\n\\frage{i}{电子从静止开始加速}{电子由静止经过 $3\\,\\mathrm V$ 电压加速，求它的德布罗意波长（de-Broglie-Wellenlänge）。}\n\\loesung\n设加速电压大小为 $U=3\\,\\mathrm V$。电场做的功全部转化为电子动能，即 $E_{\\rm kin}=eU=3\\ev=4.81\\times10^{-19}\\,\\mathrm J$。由 $E_{\\rm kin}=p^2/(2m_e)$ 反解出动量 $p=\\sqrt{2m_e eU}$，再代进 $\\lambda=h/p$：\n\\[\n\\lambda_e=\\frac{h}{\\sqrt{2m_e eU}}=\n\\frac{6.626\\times10^{-34}}{\\sqrt{2(9.109\\times10^{-31})(4.807\\times10^{-19})}}\\,\\mathrm m\n\\simeq 0.708\\nm .\n\\]\n\\frage{ii}{动能相同的质子}{一个质子的动能与第 (i) 问中的电子相同，求这个质子的德布罗意波长。}\n\\loesung\n动能 $E_{\\rm kin}$ 固定时，由 $p=\\sqrt{2mE_{\\rm kin}}$ 可知动量正比于 $\\sqrt{m}$，波长 $\\lambda=h/p$ 就反比于 $\\sqrt{m}$。直接按质量比缩放：$\\lambda_p/\\lambda_e=\\sqrt{m_e/m_p}\\simeq1/\\sqrt{1836}$，算得 $\\lambda_p=0.0165\\nm=16.5\\,\\mathrm{pm}$。同样带 $3\\ev$ 动能，质子虽然飞得慢得多，但因为质量大，动量反而比电子大 $\\sqrt{1836}\\simeq43$ 倍，波长也就短了 43 倍。\n\\frage{iii}{调到相同波长与观测干涉}{如果想把电子加速到和第 (ii) 问中质子一样的波长，需要多高的加速电压？这对做粒子干涉实验有什么启示？}\n\\loesung\n波长相同就要求动量大小相同（$p_e=p_p$）。两边平方并用 $p^2=2mE_{\\rm kin}$ 展开，由 $2m_e eU_e=2m_p(3\\ev)$ 解得\n\\[\nU_e=\\frac{m_p}{m_e}\\,3\\,\\mathrm V\\simeq5.51\\,\\mathrm{kV}.\n\\]\n双缝干涉在远处屏上的条纹间距近似为 $\\lambda D/d$（$D$ 是缝到屏的距离，$d$ 是双缝间距）。同一套装置要是改用质量更大、动量更大的粒子，波长变短会让干涉条纹挤得非常密；想看清条纹就得把狭缝做得更精细、提高探测器空间分辨率，并维持整束粒子的相干性。\n\\frage{iv}{飞行的网球也有物质波吗}{网球质量 $m=58\\,\\mathrm g$、飞行速率 $v=30\\,\\mathrm{m/s}$，算算它的德布罗意波长。}\n\\loesung\n先把质量换算成 $0.058\\,\\mathrm{kg}$，算出动量 $p=mv=1.74\\,\\mathrm{kg\\,m/s}$，代入得 $\\lambda=h/(mv)\\simeq3.81\\times10^{-34}\\,\\mathrm m$。这个波长比原子核还小近二十个数量级，没有任何狭缝或仪器能分辨出这么密的干涉条纹，所以宏观网球看上去完全按经典轨迹运动。\n\\frage{v}{能量同样是 3 eV 的光子}{求能量为 $3\\ev$ 的光子波长，并和第 (i) 问中带 $3\\ev$ 动能的电子对比。为什么差这么多？}\n\\loesung\n光子没有静止质量，能量和动量满足相对论关系 $E=pc=hc/\\lambda$，因此 $\\lambda_\\gamma=1239.84\\nm/3\\simeq413\\nm$（紫光），比 $3\\ev$ 电子的 $0.708\\nm$ 长了近六百倍。根源在于两者的能量–动量关系不同：虽然都遵守 $p=h/\\lambda$，但光子能量正比于 $1/\\lambda$，而非相对论电子的动能 $p^2/(2m_e)$ 正比于 $1/\\lambda^2$。\n\n\\blatt{从入射光功率算到每秒打出的电子数}\n\\aufgabe{2}{光电效应}{Photoeffekt}\n\\kontext{真空玻璃泡里装有一块半径 $r=1\\,\\mathrm{cm}$ 的圆形铝电极并接地，铝的逸出功（Austrittsarbeit）为 $W_A=4.1\\ev$。现在用光强 $I=1\\,\\mathrm{W/m^2}$ 的单色光垂直照在电极上。假设照射到的光被电极全部吸收，且只要单个光子能量够大，就必定一对一打出一个光电子。}\n\\frage{i}{波长 250 nm 的紫外光照射}{当入射波长为 $\\lambda=250\\nm$ 时，每秒钟有多少个电子从电极逸出？}\n\\loesung\n第一步先看单个光子够不够把电子敲出来：$E_\\gamma=hc/\\lambda\\simeq4.96\\ev>4.1\\ev$，超过逸出功，能打出电子（逸出电子的最大初动能约为 $0.86\\ev$）。第二步算电极每秒接收的总光能，即光强乘照射面积得到总功率：\n\\[\nA=\\pi r^2=3.142\\times10^{-4}\\,\\mathrm{m^2},\\qquad\nP=IA=3.142\\times10^{-4}\\,\\mathrm W.\n\\]\n第三步用总功率除以单个光子的能量，就得到每秒打上来的光子数；按题设“一个达标光子打出一个电子”的理想效率，每秒逸出的电子数就是\n\\[\n\\dot N_e=\\frac{P}{E_\\gamma}=\\frac{\\pi r^2I\\lambda}{hc}\n\\simeq\\frac{3.142\\times10^{-4}\\,\\mathrm{J/s}}{7.95\\times10^{-19}\\,\\mathrm J}\n=3.95\\times10^{14}\\,\\mathrm{s^{-1}}.\n\\]\n换算成光电流约为 $e\\dot N_e\\simeq63.3\\,\\mu\\mathrm A$（德文原解中间粗略舍入取了 $64\\,\\mu\\mathrm A$）。真实金属表面会反射相当一部分光，被吸收的光子能量也可能耗散成晶格热振动，实际量子效率远低于 $100\\%$。\n\\frage{ii}{波长拉长一倍、光强也加倍}{改用波长 $\\lambda=500\\nm$ 的绿光，同时把光强加倍，每秒能打出多少个电子？}\n\\loesung\n由 $\\dot N_\\gamma\\propto I\\lambda$ 可知，每秒飞来的光子数确实变成了原来的 4 倍；但此时单个光子的能量只有 $E_\\gamma\\simeq2.48\\ev<W_A$，连逸出功门槛都够不着。按“一个电子一次吸收一个光子”的规则，单个光子能量不够就一个电子也逃不出来，故 $\\dot N_e=0$——光强再大也只是光子变多，填不上单个光子的能量缺口。\n\\frage{iii}{算出光电效应的截止波长}{入射光波长最长到多少时，这块电极就不再发射光电子了？}\n\\loesung\n临界情况就是单个光子的能量刚好够克服逸出功，即 $hc/\\lambda_{\\max}=W_A$，由此解得\n\\[\n\\lambda_{\\max}=\\frac{1239.84\\ev\\,\\mathrm{nm}}{4.1\\ev}\\simeq302.4\\nm.\n\\]\n波长一旦超过 $302.4\\nm$，单个光子能量就低于 $4.1\\ev$，光电发射随即停止；刚好卡在阈值波长时，电子勉强脱离金属表面，逃出时的最大初动能为零。\n\\frage{iv*}{光照射在电极上产生的推力}{如果电极把照射过来的光全部吸收，这束光会对电极施加多大的力？}\n\\loesung\n每个光子带有动量 $p_\\gamma=h/\\lambda=E_\\gamma/c$，光被完全吸收时，每秒钟传给电极的总动量就等于推力。回到题干最初的光强 $I=1\\,\\mathrm{W/m^2}$，\n\\[\nF=\\dot N_\\gamma p_\\gamma=\\frac{P}{E_\\gamma}\\frac{E_\\gamma}{c}\n=\\frac{I\\pi r^2}{c}=1.05\\times10^{-12}\\,\\mathrm N=1.05\\,\\mathrm{pN}.\n\\]\n\\pruefen{力的单位是 $\\mathrm N$，除以面积就是辐射压（Strahlungsdruck）$F/A=I/c$，单位是 $\\mathrm{Pa}$。要是按第 (ii) 问的双倍光强来算，推力也翻倍——哪怕打不出光电子，金属吸收光子照样会实打实地接收动量。}\n\n% --- Serie 2 -----------------------------------------------------------\n\\serie{2}{本征函数与高斯波包}{Operatoren und Wellenpakete}{30.09.2026}{对应题库 7–15 · 分清两件事：“算符作用在函数上”（验本征态）和“对测量结果取平均”（夹在积分里算）。}\n\\aufgabe{1}{平面波作为本征函数}{Ebene Wellen als Eigenfunktionen}\n\\kontext{在位置表象中，动量算符写作 $\\hat{\\bm p}=-\\ii\\hbar\\nabla$，动能算符写作 $\\hat T=\\hat{\\bm p}^{\\,2}/(2m)=-\\hbar^2\\nabla^2/(2m)$。下面借一维和三维平面波来练熟梯度（Gradient）与拉普拉斯算符（Laplace-Operator）的求导运算。}\n\\frage{i}{一维平面波的动量}{给定一维波函数 $\\psi(x,t)=A\\ee^{\\ii(kx-\\omega t)}$。把动量算符 $\\hat p_x=-\\ii\\hbar\\partial_x$ 作用上去，证明 $\\psi$ 是它的本征函数并求出本征值。}\n\\loesung\n对 $x$ 求偏导时，$A\\ee^{-\\ii\\omega t}$ 不含 $x$，直接当常数提出来；指数函数求导按链式法则掉下一个因子 $\\ii k$，于是\n\\[\n\\partial_x\\psi=\\ii k\\psi,\\qquad\n\\hat p_x\\psi=(-\\ii\\hbar)(\\ii k)\\psi=\\hbar k\\psi.\n\\]\n算符作用完等于“常数 $\\hbar k$ 乘回原函数 $\\psi$”，这正是本征方程的标准形式。因此动量的本征值（Eigenwert）是 $\\hbar k$，其正负号直接代表传播方向（若指数中改成 $-\\ii kx$，算出来的本征值就是 $-\\hbar k$）。\n\\frage{ii}{推广到三维平面波}{对三维平面波 $\\psi(\\bm r,t)=A\\ee^{\\ii(\\bm k\\cdot\\bm r-\\omega t)}$，先把指数里的点积展开成分量，再求 $\\nabla\\psi$ 和动量矢量的本征值。}\n\\loesung\n先把点积展开为 $\\bm k\\cdot\\bm r=k_xx+k_yy+k_zz$。对 $x$ 求偏导时，$y,z$ 两项都像常数一样留在指数里，只从 $k_xx$ 掉下因子 $\\ii k_x$；对 $y$ 和 $z$ 求偏导同理，合写成列向量就是\n\\[\n\\nabla\\psi=\n\\begin{pmatrix}\\partial_x\\psi\\\\\\partial_y\\psi\\\\\\partial_z\\psi\\end{pmatrix}\n=\\ii\\begin{pmatrix}k_x\\\\k_y\\\\k_z\\end{pmatrix}\\psi=\\ii\\bm k\\psi,\n\\qquad \\hat{\\bm p}\\psi=\\hbar\\bm k\\psi.\n\\]\n这一条矢量方程同时表明 $\\psi$ 是三个动量分量的共同本征函数，动量矢量本征值为 $\\hbar\\bm k$，动量大小为 $\\hbar\\sqrt{k_x^2+k_y^2+k_z^2}$。\n\\frage{iii}{自由粒子的动能与色散关系}{对同一个三维平面波求 $\\Delta\\psi=\\nabla^2\\psi$ 和动能本征值，再与自由粒子物质波的色散关系（Dispersionsrelation）对比。}\n\\loesung\n拉普拉斯算符就是把 $x,y,z$ 三个方向的二阶偏导加起来。每个方向连求两次导都会掉下 $(\\ii k_j)^2=-k_j^2$，三项相加得\n\\[\n\\nabla^2\\psi=-(k_x^2+k_y^2+k_z^2)\\psi=-k^2\\psi,\\qquad\n\\hat T\\psi=\\frac{\\hbar^2 k^2}{2m}\\psi.\n\\]\n自由粒子不受外力，$\\hat H=\\hat T$；另一方面含时薛定谔方程左边给出 $\\ii\\hbar\\partial_t\\psi=\\hbar\\omega\\psi$。两边对比本征值立得 $\\hbar\\omega=\\hbar^2k^2/(2m)$，即色散关系 $\\omega=\\hbar k^2/(2m)$，与经典非相对论动能公式 $E=p^2/(2m)$ 完全一致。\n\\pruefen{由 $\\omega=\\hbar k^2/(2m)$ 要分清两个速度：单列波相位推进的相速度是 $\\omega/k=\\hbar k/(2m)$，而波包中心整体移动的群速度才是 $\\dd\\omega/\\dd k=\\hbar k/m=p/m$，后者才对应粒子的真实运动速度。}\n\n\\blatt{从波函数振幅到位置概率分布}\n\\aufgabe{2}{高斯波包中的粒子}{Ein Teilchen im gaußschen Wellenpaket}\n\\kontext{物理上合理的单粒子波函数必须在全空间平方可积。平面波处处等高、积分发散，而向两端快速衰减的高斯函数既能描写局域在某处附近的粒子，也是量子谐振子的基态形状。设质量为 $m$ 的粒子在 $t=0$ 时满足 $\\psi(x)=N\\ee^{-x^2/(2a^2)}$（长度参数 $a>0$）。已知 $b>0$ 时的两个积分：}\n\\kontext{\\[\n\\int_{-\\infty}^{\\infty}\\ee^{-x^2/b^2}\\dd x=b\\sqrt\\pi,\\qquad\n\\int_{-\\infty}^{\\infty}x^2\\ee^{-x^2/b^2}\\dd x=\\frac{\\sqrt\\pi}{2}b^3.\n\\]}\n\\frage{i}{求归一化系数}{求使 $\\psi(x)$ 满足全空间归一化的系数 $N$。}\n\\loesung\n取模平方时指数翻倍，$|\\psi|^2=|N|^2\\ee^{-x^2/a^2}$，分母里的 2 刚好消掉。套用第一个积分公式并取 $b=a$：\n\\[\n1=\\int_{\\mathbb R}|\\psi|^2\\dd x=|N|^2a\\sqrt\\pi\n\\quad\\Longrightarrow\\quad N=(\\pi a^2)^{-1/4}.\n\\]\n按惯例取正实数解（再乘任意常数相位 $\\ee^{\\ii\\phi}$ 也照样归一化）。一维下 $N$ 的量纲是长度的 $-1/2$ 次方。\n\\frage{ii}{对比波函数与概率密度曲线}{画出 $\\psi(x)$ 和 $|\\psi(x)|^2$，说明两者的物理含义有什么区别。}\n\\loesung\n$\\psi(x)$ 是概率幅（一般可取复数）；$|\\psi(x)|^2=|N|^2\\ee^{-x^2/a^2}$ 才是位置概率密度，处处非负，对区间积分才给出找到粒子的概率。两条曲线都以原点为中心，按各自峰值归一化后，密度曲线的宽度缩为振幅曲线的 $1/\\sqrt2$。\n\\begin{schema}{gauss}{按各自峰值缩放后的宽度对比：实线为 $\\psi/N$，虚线为更窄的 $|\\psi|^2/|N|^2$。}\n\\begin{tikzpicture}[x=1.84cm,y=2.3cm,>=Stealth]\n\\draw[slate,->](-3.3,0)--(3.4,0)node[right]{$x/a$};\n\\draw[slate,->](0,0)--(0,1.17) node[left]{$1$};\n\\foreach \\v in {-3,...,3}{\\draw[slate](\\v,0)--(\\v,-.04)node[below]{$\\v$};}\n\\draw[lake,very thick,samples=100,domain=-3.1:3.1]plot(\\x,{exp(-.5*\\x*\\x)});\n\\draw[redqm,thick,dashed,samples=100,domain=-3.1:3.1]plot(\\x,{exp(-\\x*\\x)});\n\\end{tikzpicture}\n\\end{schema}\n\\frage{iii}{位置的平均值}{计算 $\\av{x}$，并说明为什么不用动手算积分就能直接看出答案。}\n\\loesung\n$\\av{x}=|N|^2\\int_{\\mathbb R}x\\ee^{-x^2/a^2}\\dd x=0$。不用算积分的理由是对称性：概率密度 $\\ee^{-x^2/a^2}$ 是偶函数，乘上 $x$ 后变成奇函数，原点左右等距处的正负贡献成对抵消。注意平均位置在原点，单次测量落点仍有散布。\n\\frage{iv}{位置的标准差}{先求 $\\av{x^2}$，再由方差求出位置标准差 $\\Delta x$。}\n\\loesung\n套第二个积分（取 $b=a$）得 $\\av{x^2}=(a\\sqrt\\pi)^{-1}(\\sqrt\\pi\\,a^3/2)=a^2/2$。结合第 (iii) 问的 $\\av{x}=0$，\n\\[\n\\Delta x=\\sqrt{\\av{x^2}-\\av{x}^2}=\\frac{a}{\\sqrt2}.\n\\]\n若公式表用标准差 $\\sigma$ 记高斯分布宽度，跟本题参数的换算关系就是 $a=\\sqrt2\\,\\sigma$。\n\n\\blatt{从实波函数算动量涨落与不确定性下界}\n\\frage{v*}{为什么实波函数的平均动量一定为零}{证明：只要实值归一化波函数 $\\psi(x)$ 满足动量算符定义域并在无穷远处衰减为零，就必有 $\\av{p}=0$。}\n\\loesung\n因为 $\\psi(x)$ 是实函数，$\\psi^*=\\psi$，被积函数里的 $\\psi\\psi'$ 逆用复合函数求导法则正好写成 $\\frac12(\\psi^2)'$。积分直接化成无穷远处的边界项：\n\\[\n\\av{p}=-\\ii\\hbar\\int_{-\\infty}^{\\infty}\\psi\\frac{\\dd\\psi}{\\dd x}\\dd x\n=-\\frac{\\ii\\hbar}{2}\\big[\\psi^2(x)\\big]_{-\\infty}^{+\\infty}=0.\n\\]\n由于可归一化的物理波函数在 $x\\to\\pm\\infty$ 时趋于零，上下限相减即为零（整体再乘一个固定常数相位结论也一样）。想让波包带着非零平均动量往一边跑，必须乘上随位置变化的相位因子 $\\ee^{\\ii kx}$，求导时多掉下一项 $\\ii k$，平均动量才会平移 $\\hbar k$。当然，$\\av{p}=0$ 只说明正负动量对称抵消，绝不代表动量没有涨落。\n\\frage{vi*}{动量标准差与不确定性下界}{计算该高斯波包的 $\\av{p^2}$、$\\Delta p$ 与 $\\Delta x\\,\\Delta p$，并解释它对位置和动量测量的物理意义。}\n\\loesung\n要算 $\\av{p^2}=\\int\\psi^*(-\\hbar^2\\partial_x^2\\psi)\\dd x$，先把 $\\psi$ 连求两次导（第二次对乘积 $(-x/a^2)\\psi$ 用乘法求导法则）：\n\\[\n\\psi'=-\\frac{x}{a^2}\\psi,\\qquad\n\\psi''=\\left(-\\frac1{a^2}+\\frac{x^2}{a^4}\\right)\\psi .\n\\]\n代进 $\\av{p^2}$ 的积分后拆成两项：第一项提常数后就是归一化积分 $1$，第二项正好凑出第 (iv) 问算过的 $\\av{x^2}=a^2/2$，不用重算任何积分：\n\\[\n\\av{p^2}=-\\hbar^2\\left(-\\frac{1}{a^2}+\\frac{\\av{x^2}}{a^4}\\right)\n=\\frac{\\hbar^2}{2a^2},\\quad\n\\Delta p=\\frac{\\hbar}{\\sqrt2\\,a},\\quad\n\\Delta x\\,\\Delta p=\\frac{\\hbar}{2}.\n\\]\n可见高斯波包刚好达到海森堡不确定性关系的最小值 $\\hbar/2$。物理上，若把波包宽度 $a$ 压缩一半，按同样方式制备大批粒子去测位置，落点分布确实收窄一半；但去测动量时的读数散布就会被迫撑宽一倍——这是量子态本身固有的统计限制，与仪器精度无关。\n\\frage{vii*}{把电子关在 1 nm 范围内会有多大动能}{令电子的位置不确定度 $\\Delta x=1\\nm$，求对应的 $\\Delta p$、速度涨落 $\\Delta v$ 与平均动能，并与室温（$300\\,\\mathrm K$）下的 $k_BT$ 对比。}\n\\loesung\n沿用上面取等号的高斯态（注意题干直接给的是 $\\Delta x=1\\nm$ 而不是 $a$），由 $\\Delta x\\,\\Delta p=\\hbar/2$ 解得\n\\[\n\\Delta p=\\frac{\\hbar}{2\\Delta x}\\simeq5.27\\times10^{-26}\\,\\mathrm{kg\\,m/s},\\qquad\n\\Delta v=\\frac{\\Delta p}{m_e}\\simeq5.79\\times10^4\\,\\mathrm{m/s}.\n\\]\n因为 $\\av{p}=0$，方差就等于二阶矩 $\\av{p^2}=(\\Delta p)^2$，电子光靠局域在 $1\\nm$ 内就不得不带有的平均动能为\n\\[\n\\av T\\simeq1.53\\times10^{-21}\\,\\mathrm J=9.53\\,\\mathrm{meV},\\qquad\nk_B(300\\,\\mathrm K)\\simeq25.9\\,\\mathrm{meV}.\n\\]\n室温热能大约是它的 $2.7$ 倍，两者处在同一个量级。这意味着如果纳米结构里的能级间距只有几到几十 $\\mathrm{meV}$，室温热涨落就会把电子到处激发、模糊光谱，所以这类实验常需要降温来做。\n\\pruefen{一般量子态只保证不等式 $\\Delta p\\ge\\hbar/(2\\Delta x)$；若平均动量 $\\av p\\ne0$，总平均动能还得加上 $\\av p^2/(2m)$。宏观上拿一颗质量 $1\\,\\mathrm g$、位置定准到 $1\\,\\mu\\mathrm m$ 的微粒来算，速度标准差下界仅约 $5.3\\times10^{-26}\\,\\mathrm{m/s}$，量子涨落完全觉察不到。}\n\n% --- Serie 3 -----------------------------------------------------------\n\\serie{3}{无限深势阱与不确定度}{Quantentopf}{07.10.2026}{对应题库 16–18、23–27 · 先看势阱尺寸怎样决定发光颜色，再用势阱定态一步步验算海森堡不确定性关系。}\n\\aufgabe{1}{量子阱中的期望值与不确定度}{Erwartungswerte und Unbestimmtheit}\n\\kontext{纳米半导体量子点的发光颜色直接由尺寸决定（2023 年诺贝尔化学奖即表彰了量子点的发现与合成）。比如 QLED 屏幕里，蓝光把电子激发到高能级，电子跳回基态时就会发出特定颜色的光。这里用宽为 $L$ 的一维无限深势阱做最简模型：阱内 $0<x<L$ 势能 $V=0$，阱外势能无穷大，定态波函数与能级为}\n\\kontext{\\[\n\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}{L},\\qquad\nE_n=\\frac{\\hbar^2\\pi^2 n^2}{2mL^2}=\\frac{h^2n^2}{8mL^2},\\qquad n=1,2,\\ldots\n\\]}\n\\frage{i}{分子尺度的势阱与量子点调色}{电子被限制在宽 $L=1\\nm$ 的势阱内。求基态能量 $E_1$、能级差 $E_2-E_1$（单位 $\\mathrm{eV}$），以及 $1\\to2$ 跃迁吸收光的波长和所在光谱区。若想改成吸收 $550\\nm$ 的绿光，阱宽 $L$ 应调为多少？}\n\\loesung\n把 $L=10^{-9}\\,\\mathrm m$ 和电子质量 $m_e$ 代入 $n=1$ 的能级公式，算出焦耳后再换算成电子伏特：\n\\[\nE_1=\\frac{(6.626\\times10^{-34})^2}{8(9.109\\times10^{-31})(10^{-9})^2}\\,\\mathrm J\n=6.02\\times10^{-20}\\,\\mathrm J=0.376\\ev .\n\\]\n第二能级为 $E_2=4E_1$，跃迁要补足的能量差为 $\\Delta E=3E_1\\simeq1.13\\ev$，对应光子波长 $\\lambda=hc/\\Delta E\\simeq1100\\nm$，落在近红外（nahes Infrarot）波段。反过来指定吸收 $\\lambda=550\\nm$ 的绿光，由 $\\Delta E=hc/\\lambda$ 解出阱宽：\n\\[\n\\frac{hc}{\\lambda}=\\frac{3h^2}{8m_eL^2}\n\\quad\\Longrightarrow\\quad\nL=\\sqrt{\\frac{3h\\lambda}{8m_ec}}\\simeq0.707\\nm .\n\\]\n波长减半时，因为 $\\Delta E\\propto1/L^2$，阱宽只需缩为原来的 $1/\\sqrt2$。可见量子点尺寸越小，能级间距越大，发出的光波长就越短。真实材料当然还要考虑带隙、有效质量与电子–空穴库仑吸引。\n\\frage{ii}{关在盒子里的宏观尘埃}{一颗尘埃质量 $1\\,\\mu\\mathrm g$，速率 $1\\,\\mathrm{mm/s}$，盒宽 $1\\,\\mathrm{cm}$。求基态能量 $E_1$、当前运动对应的量子数 $n$ 和相邻能级的相对间隔。日常世界为什么看不出能量是量子化的？}\n\\loesung\n先把数据都换成国际单位：$m=10^{-9}\\,\\mathrm{kg}$，$L=10^{-2}\\,\\mathrm m$，$v=10^{-3}\\,\\mathrm{m/s}$。代入公式算出基态能量与尘埃当前的经典动能，再由 $E=n^2E_1$ 反推量子数 $n$：\n\\[\nE_1=5.49\\times10^{-55}\\,\\mathrm J,\\qquad\nE=\\tfrac12mv^2=5.0\\times10^{-16}\\,\\mathrm J,\\qquad n\\simeq\\sqrt{E/E_1}=3.02\\times10^{19}.\n\\]\n取最接近的正整数即可。再看往上跳一级时能量的相对变化：\n\\[\n\\frac{E_{n+1}-E_n}{E_n}=\\frac{(n+1)^2-n^2}{n^2}\n=\\frac2n+\\frac1{n^2}\\simeq6.6\\times10^{-20}.\n\\]\n能级在数学上依然是离散的，但相邻两级的相对差距只有 $10^{-20}$ 量级，远小于任何测量手段的分辨率，所以宏观物体的能谱看起来完全连续。\n\n\\blatt{先画定态波函数，再读概率与期望值}\n\\frage{iii}{波函数的节点与概率峰值}{对 $n=1,2,3$ 分别画出 $\\psi_n(x)$ 和 $|\\psi_n(x)|^2$。节点在哪里？$n=2$ 时电子在何处出现的概率密度最大？}\n\\loesung\n令正弦相位 $n\\pi x/L=j\\pi$，得零点位置 $x=jL/n$。两端硬壁 $x=0,L$ 永远为零；严格落在势阱内部的零点才算节点（Knoten），对应 $j=1,\\ldots,n-1$，共 $n-1$ 个。取平方后，负半波翻折到横轴上方变成正峰，零点位置不变。\n\\begin{schema}{box}{横轴为 $x/L$。左列画 $\\psi_n/\\sqrt{2/L}$，右列画 $|\\psi_n|^2/(2/L)$；红点标出 $n=2$ 的两个概率密度最高峰。}\n\\begin{tikzpicture}[x=1cm,y=.94cm]\n\\node[ink] at (3,1.41){$\\psi_n$};\\node[ink] at (10.5,1.41){$|\\psi_n|^2$};\n\\foreach \\n in {1,2,3}{\n\\begin{scope}[shift={(0,{-2.18*(\\n-1)})}]\n\\node[left] at (-.3,0){$n=\\n$};\n\\foreach \\s in {0,7.5}{\n\\draw[slate](\\s,.95)--(\\s,0)--++(6,0)--++(0,.95);\n\\draw[lineqm,dashed]({\\s+3},-.77)--++(0,1.72);\n}\n\\draw[lake,very thick,samples=121,domain=0:6]plot(\\x,{.84*sin(30*\\n*\\x)});\n\\draw[redqm,thick,fill=redqm!7,samples=121,domain=0:6]plot({\\x+7.5},{.84*sin(30*\\n*\\x)^2});\n\\ifnum\\n=2 \\fill[redqm](9,.84)circle(2pt) (12,.84)circle(2pt);\\fi\n\\end{scope}}\n\\foreach \\s in {0,7.5}{\n\\foreach \\k/\\nmbr in {0/0,1.5/{1/4},3/{1/2},4.5/{3/4},6/1}{\\node[below] at ({\\s+\\k},-5.24){$\\nmbr$};}}\n\\end{tikzpicture}\n\\end{schema}\n当 $n=2$ 时，阱内唯一的节点在正中央 $L/2$；让 $|\\sin(2\\pi x/L)|=1$ 的位置在 $L/4$ 与 $3L/4$，这两处的概率密度最大（峰值为 $2/L$，对一段区间积分才得到概率）。\n\\frage{iv}{位置的一阶矩与二阶矩}{利用题给的两个定积分（$n\\ge1$ 为正整数），计算 $\\av x$、$\\av{x^2}$ 和位置标准差 $\\Delta x$。}\n\\loesung\n记 $u=n\\pi x/L$。下式第一行是题目给好的定积分，第二行把归一化系数的平方 $2/L$ 乘上去即得期望值：\n\\[\n\\begin{aligned}\n\\int_0^L x\\sin^2u\\,\\dd x&=\\frac{L^2}4,&\n\\int_0^L x^2\\sin^2u\\,\\dd x&=L^3\\left(\\frac16-\\frac1{4n^2\\pi^2}\\right),\\\\\n\\av x&=\\frac L2,&\n\\av{x^2}&=L^2\\left(\\frac13-\\frac1{2n^2\\pi^2}\\right).\n\\end{aligned}\n\\]\n代入标准差定义得 $\\Delta x=\\sqrt{\\av{x^2}-\\av{x}^2}=L\\sqrt{1/12-1/(2n^2\\pi^2)}$。因为 $|\\psi_n|^2$ 关于阱中心 $L/2$ 左右对称，不用积分也能直接看出 $\\av x=L/2$。注意在 $n=2$ 态中，平均位置 $L/2$ 偏偏是个节点，电子在平均值位置出现的概率密度反而是零。\n\n\\blatt{势阱里的动量涨落与经典极限}\n\\frage{v}{平均动量明明为零，为什么动能不为零}{证明 $\\av{\\hat p}=0$ 并计算 $\\av{\\hat p^2}$。提示：在阱内直接利用 $\\hat p^2=2m\\hat H$ 和能量本征方程。}\n\\loesung\n$\\psi_n$ 是实函数，且在两端硬壁 $0,L$ 处均为零。沿用高斯波包那题的分部凑微分做法：\n\\[\n\\av{\\hat p}=-\\ii\\hbar\\int_0^L\\psi_n\\psi_n'\\dd x\n=-\\frac{\\ii\\hbar}{2}\\big[\\psi_n^2\\big]_0^L=0.\n\\]\n物理上，正弦波可拆成两列振幅相等、分别向左和向右跑的行波，迎头叠加合成驻波（stehende Welle），正反动量平均下来正好抵消。但动能看的是 $\\hat p^2$，往左和往右跑动能都是正的，绝不会抵消；按提示在阱内把 $\\hat p^2$ 换成 $2m\\hat H$，一步就能算出：\n\\[\n\\av{\\hat p^2}=2m\\int_0^L\\psi_n^*\\hat H\\psi_n\\dd x\n=2mE_n\\int_0^L|\\psi_n|^2\\dd x=\\frac{n^2\\pi^2\\hbar^2}{L^2}.\n\\]\n结合 $\\av{\\hat p}=0$ 得 $\\Delta p=n\\pi\\hbar/L=nh/(2L)$。记住：“动量的统计平均值为零”和“每次去测动量都测出零”完全是两回事。\n\\frage{vi}{检验前三态的不确定性关系}{求乘积 $\\Delta x\\,\\Delta p$ 的通式，在 $n=1,2,3$ 时分别检验海森堡下界。哪一态的乘积最小？}\n\\loesung\n把第 (iv) 问的 $\\Delta x$ 与第 (v) 问的 $\\Delta p$ 相乘，阱宽 $L$ 恰好约掉：\n\\[\n\\Delta x\\,\\Delta p=\\hbar\\sqrt{\\frac{n^2\\pi^2}{12}-\\frac12},\\qquad\n\\begin{array}{c|ccc}\nn&1&2&3\\\\\\hline\n\\Delta x\\,\\Delta p/\\hbar&0.568&1.670&2.627\n\\end{array}\n\\]\n三者全都大于下界 $0.5$。根号内随 $n$ 单调增大，因此基态 $n=1$ 的乘积最小。无限深势阱的两堵硬墙强行把波函数在边界压成零，不是高斯波形，所以基态也比 $0.5\\hbar$ 略大一点。\n\\frage{vii}{高量子数下如何回到经典结果}{取 $n\\to\\infty$ 的极限，把量子力学算出的 $\\Delta x$ 与在阱内均匀往返的经典粒子做对比。}\n\\loesung\n当 $n\\to\\infty$ 时，第 (iv) 问根号里的 $1/(2n^2\\pi^2)$ 趋于零，得 $\\Delta x\\to L/\\sqrt{12}\\simeq0.289L$。再看经典粒子：它在两壁间匀速来回反弹，在等长区间内停留的时间相等，故经典概率密度是均匀常数 $\\rho_{\\rm cl}=1/L$。直接积分算一阶矩和二阶矩：\n\\[\n\\av x_{\\rm cl}=\\frac1L\\int_0^Lx\\dd x=\\frac L2,\\qquad\n\\av{x^2}_{\\rm cl}=\\frac1L\\int_0^Lx^2\\dd x=\\frac{L^2}3.\n\\]\n算出来的经典标准差 $\\sqrt{L^2/3-L^2/4}=L/\\sqrt{12}$ 与量子极限分毫不差。高量子数下节点虽然还在，但任何实际探测器的空间分辨率都有限，对小区间积分时会自动把极密的振荡平均掉，这正是对应原理（Korrespondenzprinzip）在此处的体现。\n\\pruefen{电子落在任意区间 $0\\le a<b\\le L$ 内的精确概率为 $(b-a)/L-[\\sin(2n\\pi b/L)-\\sin(2n\\pi a/L)]/(2n\\pi)$。当 $n$ 很大时，分母里的 $2n\\pi$ 直接把第二项量子振荡压到了零。}\n\n% --- Serie 4 -----------------------------------------------------------\n\\serie{4}{势阶、概率流与金属接触}{Potentialstufe und Strom}{14.10.2026}{对应题库 19–22、28–34 · 抓住一个核心区分：“某处能找到电子”（密度非零）不等于“电子在往那边净流动”（概率流非零）。}\n\\aufgabe{1}{势阶与概率流}{Potentialstufe und Wahrscheinlichkeitsstrom}\n\\kontext{在金属与真空的表面、异种金属接触面或晶粒界面处，如果势能跳变的过渡区厚度远小于电子的德布罗意波长（金属中约 $0.5\\nm$），就可把界面理想化为突变势阶。能量高于势阶的电子撞上去也会部分反射；能量低于势阶时，电子在经典禁区里虽无净电流，概率密度却不为零。题目给出一维概率流密度（Wahrscheinlichkeitsstromdichte）：}\n\\kontext{\\[\nj(x)=\\frac{\\hbar}{2m\\ii}(\\psi^*\\psi'-\\psi\\psi^{*\\prime})\n=\\frac{\\hbar}{m}\\operatorname{Im}(\\psi^*\\psi').\n\\]}\n\\kontext{势阶位于 $x=0$：左区 $x<0$ 势能 $V=0$，入射振幅为 $A$、反射振幅为 $B$；右区 $x\\ge0$ 势能为 $V_0$，透射（或衰减）振幅为 $C$。记 $k_1=\\sqrt{2mE}/\\hbar$，右区取 $k_2=\\sqrt{2m(E-V_0)}/\\hbar$（$E>V_0$）或 $\\kappa=\\sqrt{2m(V_0-E)}/\\hbar$（$E<V_0$）。在 $x=0$ 处匹配 $\\psi$ 和 $\\psi'$ 连续，得到题给振幅比：}\n\\kontext{\\[\n\\begin{aligned}\n E>V_0:\\quad & B/A=(k_1-k_2)/(k_1+k_2),& C/A&=2k_1/(k_1+k_2),\\\\\n E<V_0:\\quad & B/A=(k_1-\\ii\\kappa)/(k_1+\\ii\\kappa),& C/A&=2k_1/(k_1+\\ii\\kappa).\n\\end{aligned}\n\\]}\n\\frage{i}{单列平面行波的概率流}{计算 $\\psi=A\\ee^{\\ii kx}$ 的概率流密度 $j$，证明 $j=|A|^2v$（其中 $v=\\hbar k/m$）。一维时 $j$ 的单位是什么？怎么理解 $|A|^2$ 和 $j$？}\n\\loesung\n先求导得 $\\psi'=\\ii kA\\ee^{\\ii kx}$，乘上共轭 $\\psi^*=A^*\\ee^{-\\ii kx}$ 后指数相位消掉，剩下 $\\psi^*\\psi'=\\ii k|A|^2$，取虚部即得 $j=(\\hbar k/m)|A|^2=|A|^2v$。一维概率密度 $|\\psi|^2$ 的单位是 $\\mathrm{m^{-1}}$，乘速度后 $j$ 的单位是 $\\mathrm{s^{-1}}$。对一束均匀飞行的粒子流，$|A|^2$ 代表每米长度上的粒子数，$j$ 就是每秒钟穿过某一点的有向粒子数（三维粒子束则按单位体积算密度，$j$ 的单位变为 $\\mathrm{m^{-2}s^{-1}}$）。\n\\frage{ii}{入射波与反射波叠加时的净流}{令 $\\psi=A\\ee^{\\ii kx}+B\\ee^{-\\ii kx}$，计算净概率流 $j$。展开相乘时的交叉干涉项去了哪里？}\n\\loesung\n把 $\\psi^*$ 和 $\\psi'=\\ii k(A\\ee^{\\ii kx}-B\\ee^{-\\ii kx})$ 乘开，将带空间相位的交叉项记作 $z=B^*A\\ee^{2\\ii kx}$，整理得\n\\[\n\\psi^*\\psi'=\\ii k\\big(|A|^2-|B|^2+z-z^*\\big).\n\\]\n这里 $z-z^*=2\\ii\\operatorname{Im}z$ 是纯虚数，乘上外面的 $\\ii k$ 后变成纯实数。算概率流只取 $\\psi^*\\psi'$ 的虚部，所以交叉项对流没有贡献，只剩下\n\\[\nj=\\frac{\\hbar k}{m}(|A|^2-|B|^2)=j_{\\rm in}-|j_{\\rm ref}|.\n\\]\n总净流就是向右的入射流减去向左的反射流。概率密度 $|\\psi|^2$ 里虽然照样有干涉条纹，但只要入射与反射等强（$|A|=|B|$），来回流量相抵，净流就处处为零。\n\\frage{iii}{实函数乘固定常数相位为什么没有流}{证明：若 $\\psi(x)=\\ee^{\\ii\\alpha}f(x)$，其中 $\\alpha$ 是实常数、$f(x)$ 是实函数，则必有 $j=0$，并举例说明。}\n\\loesung\n常相位 $\\ee^{\\ii\\alpha}$ 求导时原样提出，与 $\\psi^*$ 里的 $\\ee^{-\\ii\\alpha}$ 相乘抵消，剩下 $\\psi^*\\psi'=f(x)f'(x)$ 全是实数，虚部为零，故 $j=0$。无限深势阱里的正弦驻波、$E<V_0$ 时左区的全反射驻波，以及势阶后单独一项实指数衰减波 $C\\ee^{-\\kappa x}$ 都属于这种情况。\n\n\\blatt{渗入经典禁区的指数尾与金属表面偶极层}\n\\frage{iv*}{经典禁区里的实指数解什么情况下才能传出概率流}{令禁区波函数为 $\\psi=C\\ee^{-\\kappa x}+D\\ee^{\\kappa x}$（系数 $C,D$ 允许为复数）。计算 $j$ 并给出产生非零概率流的条件。}\n\\loesung\n求导时衰减项与增长项差一个负号：$\\psi'=-\\kappa C\\ee^{-\\kappa x}+\\kappa D\\ee^{\\kappa x}$。同共轭 $\\psi^*$ 乘开得\n\\[\n\\psi^*\\psi'=-\\kappa|C|^2\\ee^{-2\\kappa x}\n+\\kappa|D|^2\\ee^{2\\kappa x}\n+\\kappa(C^*D-D^*C).\n\\]\n前两项全为实数，取虚部自动归零；只有最后那组与 $x$ 无关的交叉项能留下虚部。把 $C,D$ 写成极坐标 $C=|C|\\ee^{\\ii\\varphi_C}$、$D=|D|\\ee^{\\ii\\varphi_D}$，利用 $C^*D-D^*C=2\\ii\\operatorname{Im}(C^*D)$ 得\n\\[\nj=\\frac{2\\hbar\\kappa}{m}\\operatorname{Im}(C^*D)\n=\\frac{2\\hbar\\kappa}{m}|C||D|\\sin(\\varphi_D-\\varphi_C).\n\\]\n要想在禁区里传出非零流，衰减项 $C$ 和增长项 $D$ 必须同时存在，而且两者的相位差不能是 $\\pi$ 的整数倍。单个半无限长势阶的右区延伸到 $+\\infty$，为了不发散必须令 $D=0$，因此没有透射流；但\\textbf{有限宽势垒}的禁区只占中间一段，右端还要衔接透射波，通常 $C,D$ 两项都在且带有复相位差，电子就能穿过禁区形成隧穿流。\n\\kontext{现在看垂直冲向金属表面的自由电子：金属内 $x<0$ 势能 $V=0$，真空侧 $x\\ge0$ 势能为 $V_0$。电子在金属内的动能为 $E_M=5.5\\ev$，逸出功为 $\\Phi=V_0-E_M=4.5\\ev$。题给电子波数速算系数 $\\sqrt{2m_e(1\\ev)}/\\hbar\\simeq5.12\\,\\mathrm{nm^{-1}}$。}\n\\frage{v}{电子渗入真空的概率衰减长度}{往真空外走出多远后，电子的概率密度会降到界面处（$x=0$）的 $1/\\ee$？}\n\\loesung\n势阶总高度为 $V_0=E_M+\\Phi=10.0\\ev$，能量缺口正是 $V_0-E_M=4.5\\ev$。真空侧只留衰减项 $C\\ee^{-\\kappa x}$，套速算系数得\n\\[\n\\kappa=5.12\\sqrt{4.5}\\,\\mathrm{nm^{-1}}=10.86\\,\\mathrm{nm^{-1}},\\qquad\n\\frac{|\\psi(x)|^2}{|\\psi(0)|^2}=\\ee^{-2\\kappa x}.\n\\]\n注意概率密度带平方，指数上是 $2\\kappa x$。令 $2\\kappa x=1$，解得 $x=1/(2\\kappa)=0.0460\\nm=46.0\\,\\mathrm{pm}$。要是题目改问波函数振幅 $|\\psi|$ 降为界面值的 $1/\\ee$，距离才是 $1/\\kappa$。\n\\frage{vi*}{没有净电流跑出去，为什么还会有表面电学效应}{电子无法逃离金属（净流 $j=0$），但仍有一定概率出现在金属表面外，这对表面电荷分布和逸出功有什么影响？}\n\\loesung\n带负电的电子云把尾巴往真空外探出了几十皮米，而带正电的离子实仍留在金属边界内，导致界面外侧略偏负、内侧略偏正，形成一层微观的表面偶极层（Dipolschicht）。内部电子要想逃出金属，就得穿过这层偶极电势差，从而直接影响逸出功的大小。不同晶面的表层原子排列疏密不同，表面偶极层强弱与逸出功也会随之改变。\n\\pruefen{在 $E<V_0$ 的单个势阶上，$B/A=(k_1-\\ii\\kappa)/(k_1+\\ii\\kappa)$ 的分子与分母互为复共轭，模长相等，故反射率 $R=|B/A|^2=1$。势阶后留着一截静态电子云尾巴，与入射流百分百全反射完全相容。}\n\n\\blatt{铝导线与铜触点的界面反射}\n\\kontext{把一根铝导线接到铜触点上。题设铜侧势能比铝侧高 $V_0=4.7\\ev$，铝中射向界面的电子动能为 $11.7\\ev$。假设碰撞弹性、垂直入射，且两侧质量均取 $m_e$。已知 $\\hbar/m_e=1.158\\times10^{-4}\\,\\mathrm{m^2/s}$，$e=1.602\\times10^{-19}\\,\\mathrm C$。}\n\\frage{vii}{画出界面势阶与电子能量线}{画出界面两侧的势能与入射电子的总能量线。进入铜侧后电子动能还剩多少？属于哪种散射情形？}\n\\loesung\n取铝侧势能为零基准。总能量 $E=11.7\\ev$ 守恒不变，跨进铜侧后动能降为 $E-V_0=7.0\\ev>0$，因此两侧都是振荡传播的行波，属于部分反射、部分透射情形。\n\\begin{schema}{contact}{红虚线为守恒的总能量 $E$，竖直箭头标出各侧动能：爬上势阶 $V_0$ 后动能减小。}\n\\begin{tikzpicture}[x=1.2cm,y=.25cm,>=Stealth]\n\\draw[slate,->](-4.5,-.8)--(4.8,-.8)node[right]{$x$};\n\\draw[very thick,lake](-4,0)--(0,0)--(0,4.7)--(4,4.7) node[right]{$V_0$};\n\\draw[redqm,dashed,thick](-4,11.7)--(4,11.7) node[right]{$E$};\n\\draw[ink,<->](-2.4,.2)--(-2.4,11.5)node[midway,right]{$11.7\\ev$};\n\\draw[ink,<->](1.4,4.9)--(1.4,11.5)node[midway,right]{$7.0\\ev$};\n\\node[below] at (-2,-1){Al};\\node[below] at (2,-1){Cu};\n\\end{tikzpicture}\n\\end{schema}\n\\frage{viii}{两侧金属中的波数与速率}{电子从铝侧入射，求两侧的波数 $k_1,k_2$ 和运动速率 $v_1,v_2$。}\n\\loesung\n每侧波数必须代入电子在该侧的实际动能（铝侧 $11.7\\ev$、铜侧 $7.0\\ev$）；算速率 $v=\\hbar k/m_e$ 时记得把 $\\mathrm{nm^{-1}}$ 乘 $10^9$ 换成 $\\mathrm{m^{-1}}$：\n\\[\n\\begin{aligned}\nk_1&=5.12\\sqrt{11.7}\\,\\mathrm{nm^{-1}}\\simeq17.5\\,\\mathrm{nm^{-1}},&\nv_1&=\\hbar k_1/m_e\\simeq2.03\\times10^6\\,\\mathrm{m/s},\\\\\nk_2&=5.12\\sqrt{7.0}\\,\\mathrm{nm^{-1}}\\simeq13.5\\,\\mathrm{nm^{-1}},&\nv_2&=\\hbar k_2/m_e\\simeq1.57\\times10^6\\,\\mathrm{m/s}.\n\\end{aligned}\n\\]\n这是费米面附近单个电子的微观速率；日常通电导线里大量电子整体的平均漂移速度（Driftgeschwindigkeit）要慢得多。\n\\frage{ix}{反射率与透射率}{计算反射率 $R$ 与透射率 $T$，并验证概率流守恒。}\n\\loesung\n反射波仍在铝侧（速率同为 $v_1$），直接取 $|B/A|^2$；透射波进了铜侧，速率变为 $v_2$，算透射流占比 $T=j_{\\rm trans}/j_{\\rm in}$ 时必须乘上速度比 $v_2/v_1=k_2/k_1$：\n\\[\nR=\\left|\\frac BA\\right|^2=\\frac{(k_1-k_2)^2}{(k_1+k_2)^2}\\simeq0.0163,\\qquad\nT=\\frac{k_2}{k_1}\\left|\\frac CA\\right|^2=\\frac{4k_1k_2}{(k_1+k_2)^2}\\simeq0.984.\n\\]\n两项分子相加 $(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$ 恰等于分母，严格满足 $R+T=1$。界面处约有 $1.6\\%$ 的电子流被弹回。\n\\frage{x}{反过来从铜射向铝}{若同样总能量的电子反过来从铜射向铝，振幅公式要改哪里？$R$ 和 $T$ 会变吗？}\n\\loesung\n把入射侧与透射侧对调，即把 $k_1$ 和 $k_2$ 互换：反射振幅比变号，透射振幅比改成 $2k_2/(k_1+k_2)$，同时透射流要乘的速度比也反过来变成 $k_1/k_2$。代进去一算，$R$ 和 $T$ 的公式与数值跟正向入射完全相同——哪怕是走“下坡”势阶，波数突变照样会引起约 $1.6\\%$ 的量子反射。真实接头的接触电阻还受入射角、能带与有效质量、表面氧化粗糙及势能过渡平缓程度的影响。\n\n% --- Serie 5 -----------------------------------------------------------\n\\serie{5}{隧穿、场发射与阿尔法衰变}{Tunneleffekt}{21.10.2026}{考试范围提示 · 本套仅第 (i) 问属于考试范围；从第 (ii) 问起为拓展内容，原题将 (iv)–(vi) 列为自愿附加题。}\n\\aufgabe{1}{从矩形势垒到两类应用}{Feldemission und Alphazerfall}\n\\kontext{既高又宽的矩形势垒满足 $\\kappa d\\gg1$。按题目给定的指数近似，略去量级为 1 的前因子后，隧穿透射率写作 $T\\simeq\\ee^{-2\\kappa d}$，其中 $\\kappa=\\sqrt{2m(V_0-E)}/\\hbar$ 为衰减常数，$d$ 为势垒宽度。}\n\\frage{i}{间距变化 1 埃对隧穿率的影响}{把电子衰减常数写成以 $\\mathrm{eV}$ 和埃（$1\\,\\text{Å}=0.1\\nm$）为单位的速算公式。对 $V_0-E=4\\ev$，求 $d=0.5\\nm$ 与 $1\\nm$ 时的透射率 $T$；间距再拉开 $1\\,\\text{Å}$ 时 $T$ 怎样变化？说明它与扫描隧道显微镜的联系。}\n\\loesung\n记无量纲能量差数值 $u=(V_0-E)/(1\\ev)$，结合 $1\\,\\text{Å}=10^{-10}\\,\\mathrm m$ 代入电子质量换算得\n\\[\n\\kappa=\\frac{\\sqrt{2(9.109\\times10^{-31})(1.602\\times10^{-19})}}{1.055\\times10^{-34}}\n\\sqrt u\\,\\mathrm{m}^{-1}\\simeq0.512\\sqrt u\\,\\text{Å}^{-1}.\n\\]\n代入 $u=4$ 得 $\\kappa\\simeq1.024\\,\\text{Å}^{-1}$。把宽度统一换成埃（$5\\,\\text{Å}$ 与 $10\\,\\text{Å}$）代入 $T\\simeq\\ee^{-2\\kappa d}$：\n\\[\n\\begin{array}{c|cc}\nd& 5\\,\\text{Å}&10\\,\\text{Å}\\\\\\hline\n2\\kappa d&10.24&20.48\\\\\nT&3.57\\times10^{-5}&1.28\\times10^{-9}\n\\end{array}\n\\qquad\n\\frac{T(d+1\\,\\text{Å})}{T(d)}=\\ee^{-2.048}\\simeq0.129.\n\\]\n针尖往后退 $1\\,\\text{Å}$，隧穿电流就降到原来的约 $1/7.8$（靠近 $1\\,\\text{Å}$ 则增大约 $7.8$ 倍）。因此隧穿电流几乎全由针尖最前端那颗原子贡献，扫描隧道显微镜（Rastertunnelmikroskop）借此获得了原子级空间分辨率。\n\\frage{ii}{把任意连续势垒切成薄片求和}{将 $V(x)>E$ 的禁区按宽度 $\\Delta x$ 切成 $N$ 片窄矩形，忽略薄片交界处的附加反射。把总透射率写成各片透射率的连乘并化为指数求和，再取 $\\Delta x\\to0$ 推出 Gamow 因子 $G$。}\n\\loesung\n第 $i$ 片近似看作高度恒为 $V(x_i)$、宽为 $\\Delta x$ 的矩形势垒，单片衰减因子为 $\\ee^{-2\\kappa_i\\Delta x}$。连乘时底数相同、指数相加，再令 $\\Delta x\\to0$ 把黎曼和变成定积分：\n\\[\n\\begin{aligned}\nT&\\simeq\\prod_{i=1}^{N}\\ee^{-2\\kappa_i\\Delta x}\n=\\exp\\left[-\\frac2\\hbar\\sum_{i=1}^{N}\\sqrt{2m(V(x_i)-E)}\\,\\Delta x\\right],\\\\\nT&\\simeq\\ee^{-G},\\qquad\nG=\\frac2\\hbar\\int_{x_\\ell}^{x_r}\\sqrt{2m(V(x)-E)}\\,\\dd x .\n\\end{aligned}\n\\]\n\\begin{schema}{barrier}{用窄矩形阶梯逼近连续势垒 $V(x)$：红虚线为能量 $E$，蓝色阴影是取在 $x_i$ 处的一个薄片。}\n\\begin{tikzpicture}[x=1.05cm,y=1.65cm]\n\\fill[sky](3.5,0)rectangle(4,{4*3.75*4.25/64});\n\\foreach \\j in {0,.5,...,7.5}{\\draw[lineqm](\\j,0) rectangle ({\\j+.5},{(\\j+.25)*(7.75-\\j)/16});}\n\\draw[lake,very thick,domain=-.5:8.5]plot(\\x,{\\x*(8-\\x)/16});\n\\draw[redqm,dashed](-.8,0)--(8.8,0)node[right]{$E$};\n\\foreach \\x/\\s in {0/{x_\\ell},3.75/{x_i},8/{x_r}}{\\fill[ink](\\x,0)circle(1.2pt)node[below]{$\\s$};}\n\\node[above,lake]at(4,1){$V(x)$};\n\\end{tikzpicture}\n\\end{schema}\n积分上下限 $x_\\ell,x_r$ 是满足 $V(x)=E$ 的两个经典转折点。这套切片法给出了 WKB 近似最核心的主指数项，前提是势能在局部波长尺度上变化平缓（转折点处严格讲还需另做连接匹配），它给不出精确的前因子。\n\n\\blatt{强电场下的冷场发射与三角形势垒}\n\\kontext{在金属表面外施加强电场 $F$，可把真空势垒拉斜。取费米能级处的电子能量为零基准（$E_F=0$），则表面外 $x>0$ 的势能为 $V(x)=\\phi-eFx$（$\\phi$ 为金属逸出功）。无外场时势垒一直平着延伸到无穷远，加上强电场后势垒被压成有限宽度的三角形，电子就能直接隧穿到真空里。}\n\\frage{iii}{钨表面的场发射隧穿率}{写出经典禁区区间、积出 Gamow 因子 $G$ 和透射率 $T$。对钨表面（$\\phi=4.5\\ev$），分别取场强 $F=2,3,5\\,\\mathrm{GV/m}$，计算势垒宽度与透射率。}\n\\loesung\n电子从表面 $x=0$ 出发，在 $V(x)=\\phi-eFx>0$ 的区间内都处于经典禁区，直到 $V(x_1)=0$ 穿出势垒，故禁区为 $0<x<x_1=\\phi/(eF)$。\n\\begin{schema}{field}{强电场拉斜后的三角形势垒：虚线是无外场时的真空势能 $\\phi$，蓝色阴影区满足 $V>E_F$。}\n\\begin{tikzpicture}[x=1.3cm,y=1.2cm,>=Stealth]\n\\fill[sky](0,0)--(0,1.9)--(5,0)--cycle;\n\\draw[slate,->](-2,0)--(6.3,0)node[right]{$x$};\n\\draw[slate,dashed](0,1.9)--(6,1.9) node[right]{$\\phi$};\n\\draw[lake,very thick](-1.8,-.52)--(0,-.52)--(0,1.9)--(6,-.38);\n\\draw[redqm,thick](-1.8,0)--(0,0)node[pos=0,left]{$E_F$};\n\\node[below right]at(0,0){$0$};\\node[below left]at(5,0){$x_1$};\n\\node[above,lake]at(3.2,1.05){$\\phi-eFx$};\n\\end{tikzpicture}\n\\end{schema}\n令 $u=\\phi-eFx$ 做换元，则 $\\dd x=-\\dd u/(eF)$，负号正好把积分限从 $(\\phi,0)$ 翻回 $(0,\\phi)$：\n\\[\nG=\\frac{2\\sqrt{2m}}{\\hbar eF}\\int_0^\\phi u^{1/2}\\dd u\n=\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF},\\qquad\nT\\simeq\\exp\\left[-\\frac{4\\sqrt{2m}\\,\\phi^{3/2}}{3\\hbar eF}\\right].\n\\]\n代国际单位时要把 $\\phi$ 换成焦耳；若 $\\phi$ 直接填 $\\mathrm{eV}$ 数值、$F$ 填 $\\mathrm{GV/m}$ 数值，可用速算式 $G\\simeq6.831\\,\\phi^{3/2}/F$。结合 $1\\,\\mathrm{GV/m}=1\\,\\mathrm{V/nm}$ 算得：\n\\[\n\\begin{array}{c|ccc}\nF\\ (\\mathrm{GV/m})&2&3&5\\\\\\hline\nx_1\\ (\\mathrm{nm})&2.25&1.50&0.90\\\\\nG&32.6&21.7&13.0\\\\\nT&6.93\\times10^{-15}&3.63\\times10^{-10}&2.17\\times10^{-6}\n\\end{array}\n\\]\n场强只增大到原来的 $2.5$ 倍，因为 $F$ 在指数分母上，透射率就增大了三亿多倍，所以实验上冷场发射电流随电压的开启非常陡峭。\n\\frage{iv*}{Fowler–Nordheim 直线图与针尖场增强}{若发射电流密度满足 $J\\propto F^2T$，说明怎样画直线从斜率读出样品的逸出功。按针尖表面电场 $F\\simeq U/(5r)$ 估算，曲率半径 $50\\nm$ 的针尖要产生 $3\\,\\mathrm{GV/m}$ 需多高电压？换成毫米级半径或平行板呢？}\n\\loesung\n写成 $J=CF^2\\ee^{-b/F}$，两边除以 $F^2$ 后取自然对数，即拉直为 $\\ln(J/F^2)=\\ln C-b\\cdot(1/F)$。以 $1/F$ 为横轴画图，直线斜率为 $-b$，其中 $b=4\\sqrt{2m}\\,\\phi^{3/2}/(3\\hbar e)$，由此可反解出逸出功 $\\phi=[3\\hbar e b/(4\\sqrt{2m})]^{2/3}$。\n算电压时，对 $r=50\\nm$ 的细针尖代 $U=5rF$ 只需 $750\\,\\mathrm V$；若换成 $r=1\\,\\mathrm{mm}$ 的钝头则高达 $15\\,\\mathrm{MV}$（德文原解另举间距 $d=1\\,\\mathrm{mm}$ 的平行板，按 $U=Fd$ 也需 $3\\,\\mathrm{MV}$）。可见把阴极做成纳米尖端利用几何场增强有多关键。\n\n\\blatt{原子核外的库仑势垒与阿尔法衰变}\n\\kontext{设 $\\alpha$ 粒子（氦核）携带能量 $E>0$，在核内受恒定强吸引势，越过接触半径 $R$ 后受子核的库仑排斥势 $V_C(r)=\\gamma/r$，其中 $\\gamma=2Ze^2/(4\\pi\\varepsilon_0)$，$Z,A$ 为衰变后\\textbf{子核}的质子数与质量数，接触半径取 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\\,\\mathrm{fm}$。}\n\\frage{v*}{求库仑外转折点并做小量展开}{写出经典禁区并积分求 $G$。利用题给原函数在 $R/r_c\\ll1$ 时展开，说明为何有 $G\\simeq c_1 Z/\\sqrt E-c_2\\sqrt{Z A^{1/3}}$，并代入 $^{238}\\mathrm U$（子核 $Z=90,A=234$，$E=4.27\\,\\mathrm{MeV}$）验算。}\n\\loesung\n令 $\\gamma/r_c=E$ 解得外转折点 $r_c=\\gamma/E$，从核边界 $R$ 到 $r_c$ 就是经典禁区。记无量纲小量 $u=R/r_c$。\n\\begin{schema}{alpha}{核内为强吸引势阱，核外为库仑排斥势 $\\gamma/r$，蓝色阴影区 $R<r<r_c$ 为隧穿禁区（未按真实比例绘制）。}\n\\begin{tikzpicture}[x=1.12cm,y=.67cm,>=Stealth]\n\\fill[sky](1.5,1)--(1.5,4) --plot[domain=1.5:6,samples=60](\\x,{6/\\x})--cycle;\n\\draw[slate,->](0,0)--(9,0)node[right]{$r$};\n\\draw[very thick,lake](0,-1)--(1.5,-1)--(1.5,4)--plot[domain=1.5:8.5,samples=60](\\x,{6/\\x});\n\\draw[redqm,dashed](0,1)node[left]{$E$}--(8.5,1);\n\\draw[dashed,slate](6,0)--(6,1);\n\\node[below right]at(1.5,0){$R$};\\node[below]at(6,0){$r_c$};\n\\node[lake]at(3.9,2.85){$V_C=\\gamma/r$};\\node[lake,left]at(0,-1){$-V_0$};\n\\end{tikzpicture}\n\\end{schema}\n利用 $\\gamma=Er_c$ 把势能差改写为 $\\gamma(1/r-1/r_c)$。题给积分用三角换元 $r=r_c\\sin^2\\theta$ 即可验证：根号乘微分正好化为 $2\\sqrt{r_c}\\cos^2\\theta\\,\\dd\\theta$，积分限从 $\\arcsin\\sqrt u$ 到 $\\pi/2$，积出\n\\[\nG=\\frac{2\\sqrt{2m_\\alpha\\gamma}}{\\hbar}\\int_R^{r_c}\\sqrt{\\frac1r-\\frac1{r_c}}\\dd r\n=\\frac{2\\sqrt{2m_\\alpha\\gamma r_c}}{\\hbar}\n\\left(\\frac\\pi2-\\arcsin\\sqrt u-\\sqrt{u(1-u)}\\right).\n\\]\n当 $u\\ll1$ 时，$\\arcsin\\sqrt u$ 与 $\\sqrt{u(1-u)}$ 的最低阶都是 $\\sqrt u$，合起来减去 $2\\sqrt u$。代入并用 $r_c=\\gamma/E$ 消去 $r_c$：\n\\[\nG\\simeq\\frac{\\pi\\gamma}{\\hbar}\\sqrt{\\frac{2m_\\alpha}E}\n-\\frac4\\hbar\\sqrt{2m_\\alpha\\gamma R}.\n\\]\n再把 $\\gamma=gZ$（$g=2e^2/(4\\pi\\varepsilon_0)$）代入，并在尺度估计中略去氦核半径取 $R\\simeq r_0A^{1/3}$，即得目标式，其中 $c_1=\\pi g\\sqrt{2m_\\alpha}/\\hbar$，$c_2=4\\sqrt{2m_\\alpha g r_0}/\\hbar$（当 $E$ 直接填 $\\mathrm{MeV}$ 数值时分别约为 $3.96$ 和 $3.25$）。\n\\pruefen{$^{238}\\mathrm U$ 的 $R=9.30\\,\\mathrm{fm}$、$r_c=60.70\\,\\mathrm{fm}$。保留完整 $R$ 只展开圆括号得 $G\\simeq86.5$；同时略去氦核半径的粗略式给出约 $95.8$；直接代未展开的精确积分式得 $G=88.74$，对应 $T\\simeq2.89\\times10^{-39}$。算寿命时宜采用精确积分值。}\n\n\\blatt{半衰期为什么能横跨二十四个数量级}\n\\frage{vi*}{从单次隧穿率估算核素寿命}{设核内 $\\alpha$ 粒子以速率 $v=\\sqrt{2E/m_\\alpha}$ 往返，每隔 $t_{\\rm Kern}=2R/v$ 撞击势垒尝试隧穿一次，平均寿命 $\\tau\\simeq t_{\\rm Kern}/T$。计算 $^{238}\\mathrm U$ 与 $^{212}\\mathrm{Po}$（子核 $Z=82,A=208$，$E=8.78\\,\\mathrm{MeV}$）的半衰期 $t_{1/2}=\\tau\\ln2$（实验值分别为 $4.5\\times10^9$ 年和 $0.3\\,\\mu\\mathrm s$），并导出 Geiger–Nuttall 定律。}\n\\loesung\n每次撞墙逃出的概率为 $T$，连撞 $N$ 次仍未逃出的留存概率为 $(1-T)^N$。当 $T\\ll1$ 且 $N\\simeq t/t_{\\rm Kern}$ 时，留存概率近似为 $\\ee^{-tT/t_{\\rm Kern}}$；令其降到 $1/2$ 即得半衰期公式：\n\\[\nt_{1/2}\\simeq(\\ln2)\\frac{2R}{v}\\,\\ee^G .\n\\]\n代值时采用核物理常数 $m_\\alpha c^2=3727.38\\,\\mathrm{MeV}$、$\\hbar c=197.327\\,\\mathrm{MeV\\,fm}$、$g=2.880\\,\\mathrm{MeV\\,fm}$，速率按 $v/c=\\sqrt{2E/(m_\\alpha c^2)}$ 算，$G$ 用上一问未展开的精确积分式：\n\\[\n\\begin{array}{l|cc}\n&{}^{238}\\mathrm U&{}^{212}\\mathrm{Po}\\\\\\hline\nR\\ (\\mathrm{fm})&9.30&9.01\\\\\nr_c\\ (\\mathrm{fm})&60.70&26.90\\\\\nv\\ (\\mathrm{m/s})&1.43\\times10^7&2.06\\times10^7\\\\\nt_{\\rm Kern}\\ (\\mathrm s)&1.30\\times10^{-21}&8.76\\times10^{-22}\\\\\nG&88.74&33.57\\\\\nT&2.89\\times10^{-39}&2.64\\times10^{-15}\\\\\nt_{1/2}\\ (\\mathrm s)&3.11\\times10^{17}&2.30\\times10^{-7}\n\\end{array}\n\\]\n换算后 $^{238}\\mathrm U$ 约 $9.86\\times10^9$ 年，$^{212}\\mathrm{Po}$ 约 $0.230\\,\\mu\\mathrm s$。两种核的撞墙周期 $t_{\\rm Kern}$ 相近，能量 $E$ 也只差两倍多，但能量决定了库仑势垒的宽窄，放进指数 $\\ee^G$ 里就把半衰期拉开了二十四个数量级。该模型忽略了核内结构与 $\\alpha$ 粒子预形成概率，用于把握数量级已经足够。\n\\par\n\\textbf{两边取对数拉直成经验定律。} 把半衰期以秒为单位取常用对数，代入上问的展开式：\n\\[\n\\log_{10}\\frac{t_{1/2}}{\\mathrm s}=\n\\log_{10}\\frac{(\\ln2)t_{\\rm Kern}}{\\mathrm s}+\\frac{G}{\\ln10}\n\\simeq a\\frac{Z}{\\sqrt E}+b,\\qquad a=\\frac{c_1}{\\ln10}\\simeq1.72 .\n\\]\n在相近重核区里，把变化平缓的撞墙周期项与 $G$ 的第二项一并归入常数截距 $b$，就得到 1911 年实验发现、1928 年由量子隧穿成功解释的 Geiger–Nuttall 线性定律。\n\\anmerkung{德文原解给出从 $^{232}\\mathrm{Th}$ 到 $^{212}\\mathrm{Po}$ 的实验拟合直线：斜率 $1.49$，截距 $-47.4$，$R^2=0.999$。理论粗算的斜率 $1.72$ 略偏大，主要是因为第二项也会随 $Z$ 缓慢增大，提供了一点负斜率。}\n\n% --- Serie 6 -----------------------------------------------------------\n\\serie{6}{偏振、测量与换基}{Polarisation und Messprozess}{28.10.2026}{对应题库 35–47 · 考试大题重点为题 1 和题 2。求投影振幅做内积，求测量概率取模平方。}\n\\aufgabe{1}{偏振态的代数运算}{Rechnen mit Polarisationszuständen}\n\\kontext{沿 $z$ 方向传播的光子，用水平偏振态 $\\ket H$ 和竖直偏振态 $\\ket V$ 作为基底。偏振方向与水平成 $\\theta$ 角的线偏振态写作}\n\\kontext{\\[\n\\ket H=\\colv10,\\quad \\ket V=\\colv01,\\quad\n\\ket\\theta=\\cos\\theta\\ket H+\\sin\\theta\\ket V.\n\\]}\n\\kontext{记对角偏振态 $\\ket D=\\ket{45^\\circ}$，反对角偏振态 $\\ket A=\\ket{-45^\\circ}$。本题练习狄拉克记号（Dirac-Notation）中的内积、外积和投影。}\n\\frage{i}{把偏振态写成列向量}{写出 $\\theta=30^\\circ$ 的列向量并检验是否已归一化。}\n\\loesung\n在基底 $(\\ket H,\\ket V)$ 下，列向量的第一行是水平分量，第二行是竖直分量：\n\\[\n\\ket{30^\\circ}=\\colv{\\cos30^\\circ}{\\sin30^\\circ}\n=\\tfrac12\\colv{\\sqrt3}{1},\\qquad\n\\|\\ket{30^\\circ}\\|^2=\\tfrac34+\\tfrac14=1.\n\\]\n\\frage{ii}{从右矢（Ket）得到左矢（Bra）}{计算 $\\braket H\\theta$ 和 $\\braket V\\theta$。在列向量表示中，$\\bra H$ 对应什么操作？}\n\\loesung\n把列向量（Ket）转置再取复共轭，就得到行向量（Bra）：若 $\\ket u=(a,b)^T$，则 $\\bra u=(a^*,b^*)$。这里两基矢全为实数，因此\n\\[\n\\braket H\\theta=(1,0)\\colv{\\cos\\theta}{\\sin\\theta}=\\cos\\theta,\\qquad\n\\braket V\\theta=(0,1)\\colv{\\cos\\theta}{\\sin\\theta}=\\sin\\theta .\n\\]\n它们分别取出水平和竖直方向的振幅。代入 $\\theta=30^\\circ$ 得到 $\\sqrt3/2$ 和 $1/2$。\n\\frage{iii}{对角偏振基}{写出 $\\ket D,\\ket A$ 的列向量，证明它们构成一组正交归一基。}\n\\loesung\n代入 $\\cos(\\pm45^\\circ)=1/\\sqrt2$ 和 $\\sin(\\pm45^\\circ)=\\pm1/\\sqrt2$：\n\\[\n\\ket D=\\frac1{\\sqrt2}\\colv11,\\qquad \\ket A=\\frac1{\\sqrt2}\\colv1{-1}.\n\\]\n两者的模平方都是 $(1+1)/2=1$，内积 $\\braket DA=(1-1)/2=0$，说明它们正交且归一化，张成整个二维偏振空间。\n\\frage{iv}{把水平态展开到对角基}{求 $\\ket H=c_D\\ket D+c_A\\ket A$ 中的系数 $c_D,c_A$。提示：向新基矢做投影。}\n\\loesung\n等式两边左乘 $\\bra D$，因为 $\\braket DD=1$、$\\braket DA=0$，直接读出 $c_D=\\braket DH=1/\\sqrt2$。同理 $c_A=\\braket AH=1/\\sqrt2$。所以 $\\ket H=(\\ket D+\\ket A)/\\sqrt2$，两列向量相加后竖直分量正好抵消。\n\n\\blatt{投影算符与一次测量}\n\\frage{v}{求外积矩阵}{写出 $\\hat P_D=\\ket D\\bra D$ 的矩阵，验证 $\\hat P_D^2=\\hat P_D$ 并计算 $\\hat P_D+\\hat P_A$，说明这两条等式的物理含义。}\n\\loesung\n外积是列向量乘行向量，得到 $2\\times2$ 矩阵：\n\\[\n\\hat P_D=\\frac12\\colv11(1,1)=\\frac12\\mat1111,\\qquad\n\\hat P_A=\\frac12\\mat1{-1}{-1}1.\n\\]\n连做两次投影得到 $\\hat P_D^2=\\ket D\\braket DD\\bra D=\\hat P_D$（幂等性，Idempotenz），意思是已经在 $D$ 方向的态再投影一次不变。两矩阵相加等于单位矩阵 $I$（完备性，Vollständigkeit），表示任何态都可以分解成这两个正交方向之和。\n\\frage{vi}{本征值为 $+1,-1$ 的算符}{写出 $\\hat P_{HV}=\\ket H\\bra H-\\ket V\\bra V$ 的矩阵，分别作用在 $\\ket H,\\ket V$ 上验证本征值为 $+1,-1$。}\n\\loesung\n\\[\n\\hat P_{HV}=\\mat1000-\\mat0001=\\mat100{-1},\\qquad\n\\hat P_{HV}\\colv10=\\colv10,\\quad\n\\hat P_{HV}\\colv01=-\\colv01.\n\\]\n它给水平偏振赋读数 $+1$、竖直偏振赋读数 $-1$。注意 $\\hat P_{HV}^2=I$，而单个投影算符的本征值是 $1$ 和 $0$。\n\\aufgabe{2}{偏振片上的测量过程}{Der Messprozess am Polarisator}\n\\kontext{理想线偏振片的透振方向为 $\\theta$，对应投影算符 $\\hat P_\\theta=\\ket\\theta\\bra\\theta$。单个光子要么通过，要么被吸收；通过后的光子一定处于该偏振片所选的态。}\n\\frage{i}{用两种方法算通过概率}{态 $\\ket\\theta$ 入射水平偏振片，分别用内积模平方和 $\\hat P_H$ 的期望值求通过概率，并写出通过后的态。}\n\\loesung\n\\[\np(H)=|\\braket H\\theta|^2=\\cos^2\\theta,\\qquad\n\\bra\\theta\\hat P_H\\ket\\theta=\\braket\\theta H\\braket H\\theta=\\cos^2\\theta .\n\\]\n如果光子通过，测后态为 $\\hat P_H\\ket\\theta/\\sqrt{p(H)}$，也就是 $\\ket H$（差一个无关整体相位）。如果 $p(H)=0$，则不存在通过分支。对简并本征值，用对应的总投影算符可保留整个子空间。\n\\frage{ii}{两片互相垂直的偏振片}{水平偏振片后紧接竖直偏振片，求光子通过两片的概率并用内积解释。}\n\\loesung\n通过第一片后，光子的态变为 $\\ket H$。由于水平与竖直正交，通过第二片的概率是 $|\\braket VH|^2=0$。因此两步联合概率为 $\\cos^2\\theta\\cdot|\\braket VH|^2=0$，无论入射角 $\\theta$ 是多少都没有光通过。\n\n\\blatt{三片偏振片与连续投影}\n\\frage{iii}{中间多放一片反而透光}{在水平片和竖直片之间插入一片 $45^\\circ$ 偏振片。设入射态已经是 $\\ket H$，求通过三片的概率。只做筛选的经典模型能解释吗？}\n\\loesung\n入射态已是 $\\ket H$，通过第一片概率为 $1$。中间片把通过的光子重置为 $\\ket D$，它对竖直方向有非零分量，所以最终总概率为\n\\[\np=1\\cdot|\\braket DH|^2|\\braket VD|^2=1\\cdot\\frac12\\cdot\\frac12=\\frac14.\n\\]\n\\begin{schema}{polar}{箭头下标出通过该片后剩余光子的比例。入射光已处于水平偏振态。}\n\\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]\n\\foreach \\a/\\x/\\lab/\\pr in {0/1/{H}/{1},45/5/{D}/{1/2},90/9/{V}/{1/4}}{\n\\draw[lake,thick,fill=sky!55](\\x,0)circle(.74);\n\\draw[redqm,very thick]({\\x-.59*cos(\\a)},{-.59*sin(\\a)})--({\\x+.59*cos(\\a)},{.59*sin(\\a)});\n\\node[above]at(\\x,.75){$\\ket{\\lab}$};\n\\draw[slate,->](\\x+.9,0)--++(1.9,0)node[midway,below]{$\\pr$};}\n\\end{tikzpicture}\n\\end{schema}\n如果装置只是筛掉不符合条件的经典粒子、不改变粒子状态，多加一道筛子不可能让通过的粒子变多。这里透光是因为中间的测量改变了光子的偏振态。经典电磁波的偏振投影也能给出同样的平均光强。\n\\frage{iv}{期望值与马吕斯定律}{求 $\\bra\\theta\\hat P_{HV}\\ket\\theta$，并与马吕斯定律（Gesetz von Malus）给出的透射光强比较。}\n\\loesung\n读数 $+1$ 和 $-1$ 的概率分别是 $\\cos^2\\theta$ 和 $\\sin^2\\theta$，所以\n\\[\n\\av{\\hat P_{HV}}=\\cos^2\\theta-\\sin^2\\theta=\\cos2\\theta,\\qquad\nI/I_0=\\cos^2\\theta=\\frac{1+\\av{\\hat P_{HV}}}{2}.\n\\]\n前者是两个出口概率之差，后者只看水平出口的透过比例。例如 $\\theta=45^\\circ$ 时 $\\av{\\hat P_{HV}}=0$，而透射光强仍是入射光强的一半。\n\\frage{v*}{换成偏振分束器}{无吸收的偏振分束器把 $H$ 和 $V$ 分到两条光路并分别放探测器。上面的哪些结果会变？为什么称它是 $\\hat P_{HV}$ 的完整测量？}\n\\loesung\n两个结果的概率仍是 $\\cos^2\\theta$ 和 $\\sin^2\\theta$，各自得到的末态仍是 $\\ket H$ 和 $\\ket V$，读数仍是 $+1$ 和 $-1$。区别在于分束器把两条光路都保留下来，两路都能直接计数，探测前还能继续操控任一支；而吸收型偏振片把另一支直接吸收掉了，只能从“没收到光子”间接推断。\n\\pruefen{如果入射的是非偏振自然光，过第一片水平偏振片还要先乘 $1/2$，三片总透射率变为 $1/8$。本题给定入射已经是 $\\ket H$，所以是 $1/4$。}\n\n\\blatt{小角度旋转与圆偏振基}\n\\frage{vi*}{把 $90^\\circ$ 分成很多小步}{把中间的 $45^\\circ$ 偏振片换成一系列逐步旋转的偏振片，相邻两片夹角为 $90^\\circ/N$。证明总通过概率 $p(N)=\\cos^{2N}(90^\\circ/N)$，计算 $N=10,90$ 和 $N\\to\\infty$ 的极限并解释。}\n\\loesung\n按题给公式，从水平转到竖直一共转 $N$ 步（最后一片是竖直片），每片把通过的光子重置到自己的方向。令 $\\alpha=\\pi/(2N)$，每步条件概率都是 $\\cos^2\\alpha$，因此\n\\[\np(N)=(\\cos^2\\alpha)^N,\\qquad p(10)\\simeq0.78055,\\quad p(90)\\simeq0.97296.\n\\]\n当 $\\alpha$ 很小时，$\\ln(\\cos\\alpha)=-\\alpha^2/2+O(\\alpha^4)$，于是\n\\[\n\\ln p(N)=2N\\ln(\\cos\\alpha)=-\\frac{\\pi^2}{4N}+O(N^{-3})\\longrightarrow0.\n\\]\n所以 $N\\to\\infty$ 时 $p(N)\\to1$。步子分得越细，每步损失按角度平方 $\\alpha^2\\propto 1/N^2$ 缩小，乘以 $N$ 步后总损失仍趋于零。通过频繁投影可以引导量子态缓慢转向，这与量子芝诺效应（Quanten-Zeno-Effekt）相关。\n\\anmerkung{如果把 $N$ 严格理解为两端之间额外插入的片数，则步数为 $N+1$，把公式里的 $N$ 换成 $N+1$ 即可。}\n\\aufgabe{3}{换基与不相容的可观测量}{Basiswechsel und unverträgliche Messgrössen}\n\\kontext{取圆偏振（zirkulare Polarisation）基 $\\ket{\\pm}=(\\ket H\\pm\\ii\\ket V)/\\sqrt2$。旧基为 $\\{\\ket{a_n}\\}=\\{\\ket H,\\ket V\\}$，新基为 $\\{\\ket{b_m}\\}=\\{\\ket+,\\ket-\\}$。}\n\\frage{i}{构造换基酉矩阵}{按 $U_{mn}=\\braket{b_m}{a_n}$ 写出矩阵 $U$，验证它是酉矩阵并求行列式。}\n\\loesung\n按定义，把新基的左矢 $\\bra+=(1,-\\ii)/\\sqrt2$ 和 $\\bra-=(1,\\ii)/\\sqrt2$ 作为矩阵的两行：\n\\[\nU=\\frac1{\\sqrt2}\\mat1{-\\ii}1\\ii,\\qquad U^\\dagger=\\frac1{\\sqrt2}\\mat11\\ii{-\\ii},\n\\qquad U^\\dagger U=\\frac12\\mat2002=I.\n\\]\n行列式 $\\det U=(\\ii+\\ii)/2=\\ii$，模长为 $1$（酉矩阵只要求 $|\\det U|=1$）。注意如果习惯把新基列向量按列排成矩阵，得到的是这里的 $U^\\dagger$。\n\\frage{ii}{把算符换到新基}{求 $\\hat P_{HV}$ 在圆偏振基下的矩阵，与线偏振基比较，说明“算符是否对角”意味着什么。}\n\\loesung\n$\\hat P_{HV}$ 把 $\\ket V$ 变号，所以 $\\hat P_{HV}\\ket+=\\ket-$、$\\hat P_{HV}\\ket-=\\ket+$。在新基下矩阵为 $U\\,\\mathrm{diag}(1,-1)U^\\dagger=\\mat0110$。矩阵是不是对角阵取决于所选的基底（选它自己的本征基时才对角），但本征值 $\\pm1$ 不会随换基改变。\n\n\\blatt{对易子与不确定性下界}\n\\frage{iii}{两种偏振测量是否相容}{在线偏振基下计算 $[\\hat P_{HV},\\hat P_{DA}]$，其中 $\\hat P_{DA}=\\ket D\\bra D-\\ket A\\bra A$。}\n\\loesung\n简记 $A=\\hat P_{HV}$，$B=\\hat P_{DA}$。用题 1(v) 的矩阵相减得 $B$：\n\\[\nA=\\mat100{-1},\\qquad B=\\mat0110,\\qquad\nAB=\\mat01{-1}0,\\quad BA=\\mat0{-1}10 .\n\\]\n所以对易子 $[A,B]=AB-BA=\\mat02{-2}0\\ne0$。两者不对易，说明先测哪一个会影响后续测量的概率分布，三片偏振片实验正是例子。\n\\frage{iv}{为什么同一对算符在不同态里下界不同}{一般不确定性关系为 $\\Delta A\\,\\Delta B\\ge\\tfrac12|\\bra\\psi[A,B]\\ket\\psi|$。分别在 $\\ket\\theta$ 和 $\\ket+$ 中算出右边并解释差别。}\n\\loesung\n记 $c=\\cos\\theta$，$s=\\sin\\theta$。在线偏振态 $\\ket\\theta$ 中：\n\\[\n\\bra\\theta[A,B]\\ket\\theta=(c,s)\\colv{2s}{-2c}=2cs-2sc=0.\n\\]\n右边等于 $0$ 只是说明在这个态里不等式没给出大于零的下界（比如 $\\theta=0$ 时 $\\Delta A=0$，而 $\\Delta B=1$），并不代表两算符对易。\n\\par\n在圆偏振态 $\\ket+$ 中，左矢要对虚数取共轭：\n\\[\n\\bra+[A,B]\\ket+=\\tfrac12(1,-\\ii)\\colv{2\\ii}{-2}=2\\ii,\\qquad\n\\tfrac12|2\\ii|=1.\n\\]\n线偏振两分量没有虚部相位差，而圆偏振带有 $\\pi/2$ 的相对相位，因此对同一个反对易算符的期望值不同。下界为 $1$ 说明在 $\\ket+$ 中，$A$ 和 $B$ 的测量结果都不可能没有涨落。\n\\frage{v*}{直接算标准差验证}{在 $\\ket+$ 中直接求 $\\Delta A$ 和 $\\Delta B$，与 (iv) 的下界对比。提示：$A^2=B^2=I$。}\n\\loesung\n因为 $A\\ket+=\\ket-$、$B\\ket+=\\ii\\ket-$ 且 $\\braket+-=0$，所以 $\\av A=\\av B=0$。利用 $A^2=B^2=I$，得\n\\[\n\\Delta A=\\sqrt{\\av{A^2}-\\av A^2}=\\sqrt{1-0}=1,\\quad\n\\Delta B=\\sqrt{\\av{B^2}-\\av B^2}=1 .\n\\]\n乘积 $\\Delta A\\,\\Delta B=1$，正好取到下界。对于只取 $+1,-1$ 两个值的测量，各占一半概率时标准差最大，等于 $1$。\n\\pruefen{换基公式 $c_b=Uc_a$、$A_b=UA_aU^\\dagger$ 满足 $c_b^\\dagger A_b c_b=c_a^\\dagger A_a c_a$。做题时可以用这一条检查有没有把 $U$ 和 $U^\\dagger$ 写反。}\n\n% --- Serie 7 -----------------------------------------------------------\n\\serie{7}{对称陀螺与圆环上的电子}{Drehimpuls}{11.11.2026}{对应题库 48–54 · 用 $\\hat{\\bm L}^2$ 和 $\\hat L_z$ 的共同本征态直接读出能级，分清角动量大小与分量投影。}\n\\aufgabe{1}{对称陀螺}{Der symmetrische Kreisel}\n\\kontext{刚性分子绕质心转动。设绕 $x,y$ 轴的转动惯量都是 $I_1$，绕对称轴 $z$ 的转动惯量是 $I_2$（均为正）。已知转动哈密顿算符如下，要求不用重新解微分方程，直接求出能谱。}\n\\kontext{\\[\\hat H=\\frac{\\hat L_x^2+\\hat L_y^2}{2I_1}+\\frac{\\hat L_z^2}{2I_2}.\\]}\n\\frage{i}{消去 $L_x^2+L_y^2$}{把 $\\hat H$ 改写成只含 $\\hat{\\bm L}^{\\,2}$ 和 $\\hat L_z$ 的形式。}\n\\loesung\n把 $\\hat L_x^2+\\hat L_y^2=\\hat{\\bm L}^{\\,2}-\\hat L_z^2$ 代入原式，再合并两项 $\\hat L_z^2$：\n\\[\n\\hat H=\\frac{\\hat{\\bm L}^{\\,2}}{2I_1}\n+\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right)\\hat L_z^2 .\n\\]\n第二项反映了对称轴转动惯量 $I_2$ 与横向转动惯量 $I_1$ 不同带来的能量修正。\n\\frage{ii}{为什么球谐函数仍然是本征函数}{当 $I_1\\ne I_2$ 时，哈密顿量不再具有完整的球对称性，为什么 $Y_{lm}(\\vartheta,\\varphi)$ 依然是它的本征函数？}\n\\loesung\n球谐函数（Kugelflächenfunktionen）同时是 $\\hat{\\bm L}^{\\,2}$ 和 $\\hat L_z$ 的本征函数：\n\\[\n\\hat{\\bm L}^{\\,2}Y_{lm}=\\hbar^2l(l+1)Y_{lm},\\qquad\n\\hat L_zY_{lm}=m\\hbar Y_{lm}.\n\\]\n(i) 中的 $\\hat H$ 完全由这两个互相对易的算符组成，作用在 $Y_{lm}$ 上每一项都只乘一个常数，所以 $Y_{lm}$ 仍是 $\\hat H$ 的本征函数。体系保留了绕 $z$ 轴的旋转对称性，足以保证 $L_z$ 守恒。\n\\frage{iii}{写出能谱}{求出能量本征值 $E_{lm}$ 并写出 $l,m$ 的允许取值。}\n\\loesung\n把 $\\hat{\\bm L}^{\\,2}\\to\\hbar^2l(l+1)$ 和 $\\hat L_z^2\\to\\hbar^2m^2$ 代入 $\\hat H$：\n\\[\nE_{lm}=\\frac{\\hbar^2 l(l+1)}{2I_1}\n+\\hbar^2m^2\\left(\\frac1{2I_2}-\\frac1{2I_1}\\right),\\qquad\nl=0,1,\\ldots,\\quad m=-l,-l+1,\\ldots,l .\n\\]\n\\frage{iv}{比较两种情况的简并度}{分别讨论 $I_1=I_2$ 和 $I_1\\ne I_2$ 时，每个能级有多少个简并态？}\n\\loesung\n当 $I_1=I_2=I$ 时，第二项为零，能量 $E_l=\\hbar^2l(l+1)/(2I)$ 只看 $l$，每个能级对应 $m=-l,\\ldots,l$ 共 $2l+1$ 重简并（Entartung）。当 $I_1\\ne I_2$ 时，固定 $l$ 的能级按 $|m|$ 裂成 $l+1$ 层：$m=0$ 单独一层（非简并），其余每对 $\\pm m$ 二重简并（不计参数碰巧引起的不同 $l$ 重合）。\n\n\\blatt{从能级分裂到连续测量}\n\\frage{v}{证明基态与惯量大小无关}{证明无论 $I_2>I_1$ 还是 $I_2<I_1$，基态都是 $l=0,m=0$。}\n\\loesung\n当 $l=0$ 时只能取 $m=0$，能量为 $0$。对任意 $l>0$，把能量改写成两项之和：\n\\[\nE_{lm}=\\frac{\\hbar^2[l(l+1)-m^2]}{2I_1}+\\frac{\\hbar^2m^2}{2I_2}\n\\ge\\frac{\\hbar^2l}{2I_1}>0.\n\\]\n因为 $m^2\\le l^2$，第一项分子至少为 $l>0$，两项都非负。所以即使 $I_2>I_1$ 使 $(1/I_2-1/I_1)<0$，所有激发态能量依然严格大于 $0$，基态不变。\n\\begin{schema}{rotor}{固定 $l=2$ 时的能级分裂示意，横线旁标出 $m$，纵轴为能量。}\n\\begin{tikzpicture}[x=.96cm,y=.7cm,>=Stealth]\n\\draw[slate,->](-.4,0)--(-.4,4.7)node[left]{$E$};\n\\draw[lineqm,dashed](.1,2.3)--(13.4,2.3);\n\\foreach \\x/\\k/\\lab in {1/.45/{I_2<I_1},5.8/0/{I_2=I_1},10.6/-.4/{I_2>I_1}}{\n\\node[below]at({\\x+.7},-.15){$\\lab$};\n\\ifdim\\k pt=0pt\n\\draw[lake,very thick](\\x,2.3)--++(1.5,0)node[right,ink]{$0,\\pm1,\\pm2$};\n\\else\n\\foreach \\v/\\txt in {0/0,1/{\\pm1},2/{\\pm2}}{\n\\draw[lake,very thick](\\x,{2.3+\\k*\\v*\\v})--++(1.5,0)node[right,ink]{$\\txt$};}\n\\fi}\n\\end{tikzpicture}\n\\end{schema}\n\\frage{vi}{先测 $L_z$，再改测 $L_x$}{对 $l=2$ 的态先测得 $L_z=+2\\hbar$，接着测 $L_x$，可能读出哪些值？为什么 $l$ 不变而 $m$ 会变？}\n\\loesung\n角动量在任意轴上的本征值集合相同。因为 $[\\hat{\\bm L}^{\\,2},\\hat L_x]=0$，测 $L_x$ 不改变总角动量量子数 $l=2$，所以可能读出\n\\[\nL_x\\in\\{-2\\hbar,-\\hbar,0,\\hbar,2\\hbar\\}.\n\\]\n但 $[\\hat L_z,\\hat L_x]=\\ii\\hbar\\hat L_y\\ne0$，第一次确定的是沿 $z$ 轴的 $m_z=2$，第二次测的是沿 $x$ 轴的 $m_x$，两者对应不同的方向，互不锁定。\n\\frage{vii}{测完 $L_x$ 再测回 $L_z$}{接着再测一次 $L_z$，一定还能得到 $+2\\hbar$ 吗？和三片偏振片做个类比。}\n\\loesung\n不一定。中间测 $L_x$ 使状态坍缩到了某个 $L_x$ 本征态，而它本身是多个不同 $m_z$ 态的叠加。已知中间测得 $m_x$ 时，再测得 $m_z=2$ 的条件概率是 $|\\braket{2,2_z}{2,m_x}|^2$；若不挑中间结果，则需对各条路径的联合概率求和。这和三片偏振片同理：$\\ket H$ 经 $45^\\circ$ 片变成 $\\ket D$ 后，再测 $H/V$ 就不再必得 $H$ 了。\n\\pruefen{两算符不对易只说明一般没有共同本征基。$l=0$ 是特例，此时 $L_x,L_y,L_z$ 同时确定为零。}\n\n\\blatt{圆环上的能量和概率密度}\n\\aufgabe{2}{原子尺度圆环上的电子}{Elektron auf einem Ring atomarer Grösse}\n\\kontext{电子限制在半径 $R=0.1\\nm$ 的圆环上，只用方位角 $\\varphi$ 描述位置，质量为 $m_e$。要求绕环一周回到原值 $\\psi(\\varphi+2\\pi)=\\psi(\\varphi)$，并按角度归一化 $\\int_0^{2\\pi}|\\psi|^2\\dd\\varphi=1$。}\n\\frage{i}{求最低三个不同能级}{计算前三个不同能级（单位 $\\mathrm{eV}$），与典型原子电子能量比较。}\n\\loesung\n圆环没有墙，哈密顿量 $\\hat H=\\hat L_z^2/(2m_eR^2)$，其中 $\\hat L_z=-\\ii\\hbar\\partial_\\varphi$。周期条件要求 $\\psi_m=\\ee^{\\ii m\\varphi}/\\sqrt{2\\pi}$ 中的 $m$ 为整数（包括 $m=0$）：\n\\[\nE_m=\\frac{\\hbar^2m^2}{2m_eR^2},\\qquad\n\\frac{\\hbar^2}{2m_eR^2}=6.10\\times10^{-19}\\,\\mathrm J=3.81\\ev .\n\\]\n对应 $|m|=0,1,2$，最低三个能级是 $0,\\,3.81,\\,15.24\\ev$，能级间隔分别为 $3.81\\ev$ 和 $11.43\\ev$，和原子外层电子的能量尺度相当。忽略自旋时，基态 $m=0$ 非简并，其余各级二重简并。\n\\frage{ii}{画出波函数和概率密度}{以 $\\varphi$ 为横轴，画出 $m=+1,-1,0$ 的波函数实部、虚部和概率密度。}\n\\loesung\n\\[\n\\psi_{\\pm1}=\\frac{\\cos\\varphi\\pm\\ii\\sin\\varphi}{\\sqrt{2\\pi}},\\qquad\n\\psi_0=\\frac1{\\sqrt{2\\pi}},\\qquad |\\psi_m|^2=\\frac1{2\\pi}.\n\\]\n$m=+1$ 和 $m=-1$ 的实部相同、虚部相反；取模平方后方向信息消掉，三个态沿整圈的概率密度都是均匀常数 $1/(2\\pi)$。\n\\begin{schema}{ring}{左列为实部（实线）和虚部（虚线），单位 $1/\\sqrt{2\\pi}$；右列为概率密度，单位 $1/(2\\pi)$。}\n\\begin{tikzpicture}[x=1cm,y=.9cm]\n\\foreach \\k/\\mm in {0/1,1/-1,2/0}{\n\\begin{scope}[shift={(0,{-2.15*\\k})}]\n\\node[left] at (-.3,0){$m=\\mm$};\n\\foreach \\s in {0,7.6}{\\draw[slate](\\s,1)--(\\s,0)--++(6,0);\n\\draw[dashed,lineqm](\\s+3,-.8)--++(0,1.8);}\n\\draw[lake,very thick,domain=0:6,samples=90]plot(\\x,{.79*cos(60*\\mm*\\x)});\n\\draw[redqm,thick,dashed,domain=0:6,samples=90]plot(\\x,{.79*sin(60*\\mm*\\x)});\n\\draw[thick,ink](7.6,.79)--(13.6,.79);\n\\end{scope}}\n\\foreach \\s in {0,7.6}{\\foreach \\x/\\lab in {0/0,3/{\\pi},6/{2\\pi}}{\\node[below]at({\\s+\\x},-4.52){$\\lab$};}}\n\\end{tikzpicture}\n\\end{schema}\n\\pruefen{圆环首尾相接，非零常函数 $m=0$ 满足周期条件且能归一化；无限深势阱两壁要求 $\\psi=0$，常函数只能为零，所以势阱不允许 $n=0$。}\n\n\\blatt{同样的能量，不同的流}\n\\frage{iii}{顺时针与逆时针的概率流}{求 $|m|\\ne0$ 和 $m=0$ 时的切向概率流，比较正负 $m$ 的区别。提示：沿圆环用 $\\nabla_\\varphi=R^{-1}\\partial_\\varphi$。}\n\\loesung\n沿弧长求导多出 $1/R$，即 $\\nabla_\\varphi\\psi_m=(\\ii m/R)\\psi_m$。沿用原解的角度归一化波函数代入概率流公式：\n\\[\n j_\\varphi=\\frac{\\hbar}{m_e}\\operatorname{Im}(\\psi_m^*\\nabla_\\varphi\\psi_m)\n =\\frac1{2\\pi}\\frac{\\hbar m}{m_eR}=\\frac{v_m}{2\\pi}.\n\\]\n$m>0$ 沿 $\\varphi$ 增大方向流动，$m<0$ 反向流动，基态 $m=0$ 概率流为零。可见定态的概率密度虽然不随时间变，仍可以存在稳定的环流。\n\\anmerkung{若要算每秒穿过环上固定一点的概率，须按弧长 $s=R\\varphi$ 归一化（波函数除以 $\\sqrt R$），得 $j_s=j_\\varphi/R=\\hbar m/(2\\pi m_eR^2)$，单位 $\\mathrm{s^{-1}}$。}\n\\frage{iv}{为什么简并态的线性组合仍是能量本征态}{说明 $+|m|$ 和 $-|m|$ 的任意线性组合为何仍是 $\\hat H$ 的本征函数。}\n\\loesung\n因为 $\\psi_m$ 和 $\\psi_{-m}$ 能量相同（都等于 $E_m$），利用算符线性性可以把公共能量 $E_m$ 提出来：\n\\[\n\\hat H(a\\psi_m+b\\psi_{-m})=aE_m\\psi_m+bE_m\\psi_{-m}\n=E_m(a\\psi_m+b\\psi_{-m}).\n\\]\n只要组合非零，它就是能量为 $E_m$ 的本征函数。若两态能量不同，则不能提出同一个数。\n\\frage{v}{实驻波的角动量与概率流}{取 $m>0$。对下面两个实数叠加态，分别求测 $L_z$ 的可能值、概率、期望值和概率流。}\n\\kontext{\\[\n\\begin{aligned}\n\\psi_{c,m}&=\\frac{\\psi_m+\\psi_{-m}}{\\sqrt2}=\\frac{\\cos(m\\varphi)}{\\sqrt\\pi},\\\\\n\\psi_{s,m}&=\\frac{\\psi_m-\\psi_{-m}}{\\ii\\sqrt2}=\\frac{\\sin(m\\varphi)}{\\sqrt\\pi}.\n\\end{aligned}\n\\]}\n\\loesung\n两项系数模平方都是 $1/2$，所以测 $L_z$ 只会得到 $+m\\hbar$ 或 $-m\\hbar$，概率各为 $1/2$，期望值 $\\av{L_z}=0$。两个波函数都是实函数，虚部为零，所以净概率流 $j_\\varphi=0$（相反方向的两股环流正好抵消）：\n\\[\n|\\psi_{c,m}|^2=\\frac{\\cos^2(m\\varphi)}{\\pi},\\qquad\n|\\psi_{s,m}|^2=\\frac{\\sin^2(m\\varphi)}{\\pi}.\n\\]\n它们的密度不再均匀，而是出现固定节点。$m=1$ 时两者相差 $90^\\circ$，对应 $p_x,p_y$ 轨道的角度分布。\n\n% --- Serie 8 -----------------------------------------------------------\n\\serie{8}{氢原子的叠加态与轨道}{Wasserstoffatom und Orbitale}{18.11.2026}{对应题库 55–65 · 题 1(iii) 是题纲点名的时间演化练习。做题前先把每个分量的 $(n,l,m)$ 标出来。}\n\\aufgabe{1}{氢原子中的状态}{Zustände im Wasserstoffatom}\n\\kontext{忽略自旋和外场。$\\psi_{nlm}$ 是 $\\hat H,\\hat{\\bm L}^{\\,2},\\hat L_z$ 的正交归一共同本征态，能级 $E_n=E_1/n^2$（$E_1=-13.6\\ev$）。给定初态}\n\\kontext{\\[\n\\psi(0)=\\frac1{\\sqrt{12}}\\left(2\\psi_{100}-\\psi_{210}\n+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}}+\\sqrt2\\,\\psi_{321}\\right).\n\\]}\n\\frage{i}{列出测量值、概率与简并度}{测能量和角动量大小，可能读出哪些值？各能级简并几重？只测能量后 $l$ 有哪些可能？再测角动量大小后 $m$ 还剩哪些可能？}\n\\loesung\n先算 5 个正交分量的系数模平方：分子依次是 $4,1,2,3,2$，分母都是 $12$，加起来正好等于 $1$（已归一化）。列表后按被测物理量合并相同本征值的项：\n\\[\n\\begin{array}{c|ccccc}\n&\\psi_{100}&\\psi_{210}&\\psi_{211}&\\psi_{21{-1}}&\\psi_{321}\\\\\\hline\n12|c|^2&4&1&2&3&2\\\\\nE/E_1&1&1/4&1/4&1/4&1/9\\\\\nL^2/\\hbar^2&0&2&2&2&6\\\\\nL_z/\\hbar&0&0&1&-1&1\n\\end{array}\n\\]\n测能量（按 $n$ 合并）：可能值 $-13.6,-3.4,-1.51\\ev$，概率依次为 $4/12=1/3$、$(1+2+3)/12=1/2$、$2/12=1/6$。测角动量大小 $|\\bm L|=\\hbar\\sqrt{l(l+1)}$（按 $l$ 合并）：可能值 $0,\\sqrt2\\,\\hbar,\\sqrt6\\,\\hbar$，概率恰好也是 $1/3,1/2,1/6$。测 $L_z$（按 $m$ 合并）：$0,+\\hbar,-\\hbar$ 的概率依次为 $5/12,4/12,3/12$。\n\\par\n\\textbf{氢原子能级本身的简并度：}固定 $n$ 时 $l=0,\\ldots,n-1$，每个 $l$ 有 $2l+1$ 个 $m$，忽略自旋时\n\\[\nd_n=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\qquad d_1=1,\\quad d_2=4,\\quad d_3=9 .\n\\]\n\\textbf{本题特定初态测后的可能值：}测量只能留下初态里原本就有的项。若测得 $E_2$，初态里没有 $\\psi_{200}$，所以 $l=1$ 已确定，可能的 $m$ 为 $0,+1,-1$（条件概率 $1/6,2/6,3/6$）。若测得 $E_3$，只剩 $\\psi_{321}$，此时 $l=2,m=1$ 都已确定。\n\\pruefen{若测得 $E_2$，测后态为 $(-\\psi_{210}+\\sqrt2\\,\\psi_{211}+\\sqrt3\\,\\psi_{21{-1}})/\\sqrt6$。简并测量会保留该子空间里原有的三项及其相对符号，再重新归一化。}\n\n\\blatt{从概率表到时间演化}\n\\frage{ii}{计算三个期望值}{求 $\\av{\\hat H}$（以 $E_1$ 表示）、$\\av{\\hat{\\bm L}^{\\,2}}$ 和 $\\av{\\hat L_z}$。}\n\\loesung\n在正交归一本征基下，期望值直接等于各项“概率 $\\times$ 本征值”之和。代入上页表格：\n\\[\n\\begin{aligned}\n\\av{\\hat H}&=\\frac{E_1}{12}\\left(4+\\frac64+\\frac29\\right)\n=\\frac{103}{216}E_1\\simeq-6.485\\ev,\\\\\n\\av{\\hat{\\bm L}^{\\,2}}&=\\frac{\\hbar^2}{12}(4\\cdot0+6\\cdot2+2\\cdot6)=2\\hbar^2,\\\\\n\\av{\\hat L_z}&=\\frac{\\hbar}{12}(0+0+2-3+2)=\\frac{\\hbar}{12}.\n\\end{aligned}\n\\]\n\\anmerkung{德文原解第 2 页末行把分数印成了 $103/206$ 且漏了负号。按前一行通分应为 $(72+27+4)/(18\\cdot12)=103/216$，且三个能级都为负，平均值必为负。}\n\\frage{iii}{写出五个分量的时间演化}{已知 $t=0$ 的初态，求任意时刻 $t>0$ 的波函数。}\n\\loesung\n哈密顿量不含时间时，每个能量本征态只需乘上相位因子 $\\ee^{-\\ii E_nt/\\hbar}$。把同属 $n=2$ 的三项合写为 $\\Phi_2=-\\psi_{210}+\\sqrt2\\psi_{211}+\\sqrt3\\psi_{21{-1}}$，得到\n\\[\n\\psi(t)=\\frac1{\\sqrt{12}}\\left(\n2\\psi_{100}\\ee^{-\\ii E_1t/\\hbar}+\\Phi_2\\ee^{-\\ii E_2t/\\hbar}\n+\\sqrt2\\,\\psi_{321}\\ee^{-\\ii E_3t/\\hbar}\\right).\n\\]\n五个分量只需要三个不同的时间因子。各项模平方不变，所以测能量的概率不随时间变；但不同能级之间产生了随时间变化的相对相位，位置密度会随时间变化。代入 $t=0$ 可检验是否还原初态。\n\\frage{iv}{$sp^2$ 杂化态的归一化与联合测量}{对下面给出的 $sp^2$ 杂化态 $\\Psi$，先归一化，再求同时测得 $L^2=2\\hbar^2$ 和 $L_z=\\hbar$ 的概率。}\n\\kontext{\\[\n\\Psi=\\psi_{200}+\\frac{\\sqrt3-1}{\\sqrt2}\\psi_{211}\n-\\frac{\\sqrt3+1}{\\sqrt2}\\psi_{21{-1}} .\n\\]}\n\\loesung\n三项两两正交，模平方和为 $\\|\\Psi\\|^2=1+[(\\sqrt3-1)^2+(\\sqrt3+1)^2]/2=1+4=5$，所以归一化态是 $\\Psi/\\sqrt5$。要求同时测得 $L^2=2\\hbar^2$（即 $l=1$）和 $L_z=\\hbar$（即 $m=1$），只对应 $\\psi_{211}$ 这一项，因此\n\\[\nP=\\left|\\frac{\\sqrt3-1}{\\sqrt{10}}\\right|^2\n=\\frac{2-\\sqrt3}{5}\\simeq0.05359=5.36\\%.\n\\]\n\n\\blatt{用径向分布辨认壳层}\n\\aufgabe{2}{用计算机探索轨道}{Orbitale am Rechner erkunden}\n\\kontext{配套脚本 orbitale.py 左侧画径向概率密度 $P(r)=r^2|R_{nl}(r)|^2$，可用 $r_1,r_2$ 选积分区间；右侧画两个同种轨道相距 $D$ 时的重叠积分（Überlappintegral）。长度以 $a_B\\simeq52.9\\,\\mathrm{pm}$ 为单位。每问都要同时给数值和解释。若 Spyder 无法拖动滑块，在控制台输入 \\texttt{\\%matplotlib qt} 后重启，或把后端改为 Automatic。}\n\\frage{i}{六个轨道的平均半径}{取 $Z=1$，读出 $n\\le3$ 六个轨道的平均半径 $\\av r$ 并画在数轴上，比较同壳层和跨壳层的差异。}\n\\loesung\n类氢原子平均半径公式为 $\\av r/a_B=[3n^2-l(l+1)]/(2Z)$。从小到大排列：\n\\[\n\\begin{array}{c|rrrrrr}\n&1s&2p&2s&3d&3p&3s\\\\\\hline\n\\av r/a_B&1.5&5&6&10.5&12.5&13.5\n\\end{array}\n\\]\n\\begin{schema}{shells}{三组点分别对应 $n=1,2,3$。同一壳层内的平均半径集中在相近区间。}\n\\begin{tikzpicture}[x=.93cm,y=1cm,>=Stealth]\n\\draw[->,slate](0,0)--(15,0)node[right]{$r/a_B$};\n\\foreach \\i in {0,2,...,14}{\\draw[slate](\\i,.06)--(\\i,-.07)node[below]{$\\i$};}\n\\foreach \\r/\\s/\\c in {1.5/1s/redqm,5/2p/lake,6/2s/lake,10.5/3d/ink,12.5/3p/ink,13.5/3s/ink}{\n\\fill[\\c](\\r,0)circle(2.4pt)node[above=4pt]{$\\s$};}\n\\end{tikzpicture}\n\\end{schema}\n主量子数 $n$ 决定轨道尺寸的主要量级。同一 $n$ 内，$l$ 越大平均半径略小。不同壳层的径向分布互相重叠，并没有截然分开的硬边界。\n\\frage{ii}{最概然半径是否平分概率}{读出 $1s$ 的峰值半径 $r_{\\max}$ 和平均半径 $\\av r$，再算 $0\\le r\\le a_B$ 的概率，说明为什么不到一半。}\n\\loesung\n设 $u=r/a_B$，则 $P(r)\\dd r=4u^2\\ee^{-2u}\\dd u$。对 $u$ 求导令导数为零，得峰在 $u=1$，即 $r_{\\max}=a_B$，而 $\\av r=1.5a_B$。对 $[0,1]$ 积分：\n\\[\nP(r\\le a_B)=\\int_0^1 4u^2\\ee^{-2u}\\dd u=1-5\\ee^{-2}\\simeq0.3233 .\n\\]\n曲线向右拖着长尾，不对称：峰值 $r_{\\max}$ 是众数，把面积平分成 $50\\%$ 的是中位数，两者不同。另注意体密度 $|\\psi_{100}|^2$ 在 $r=0$ 最大，乘上球壳面积因子 $r^2$ 后径向密度在原点才变为零。\n\\frage{iii}{比较无径向节点的轨道}{比较 $1s,2p,3d,4f$ 的比值 $\\av r/r_{\\max}$，解释它随 $n$ 变化的规律。}\n\\loesung\n当 $l=n-1$ 时，$P(r)\\propto r^{2n}\\ee^{-2r/(na_B)}$，求极值得 $r_{\\max}=n^2a_B$，而 $\\av r=(n^2+n/2)a_B$。比值 $1+1/(2n)$ 依次为 $1.50,1.25,1.167,1.125$。随着 $n$ 增大，分布相对其平均半径越来越窄，右侧长尾的相对影响变小。\n\n\\blatt{近核穿透、屏蔽与结合能}\n\\frage{iv}{同一壳层里谁离核更近}{取 $n=3,Z=1$，读出 $3s,3p,3d$ 在 $0\\le r\\le2a_B$ 内的概率，结合节点数和小半径行为解释。}\n\\loesung\n对径向函数积分 $\\int_0^{2a_B}r^2|R_{3l}|^2\\dd r$，结果如下：\n\\[\n\\begin{array}{c|ccc}\n&3s&3p&3d\\\\\\hline\nn-l-1&2&1&0\\\\\nP(r\\le2a_B)&1.435\\%&1.692\\%&0.0468\\%\\\\\nP(r\\le0.5a_B)&0.284\\%&0.00601\\%&0.00000678\\%\n\\end{array}\n\\]\n在 $r$ 很小时 $R_{nl}\\propto r^l$，径向密度按 $r^{2l+2}$（即 $r^2,r^4,r^6$）起步，所以极靠近核处 $3s$ 最大、$3d$ 最小。但 $3s$ 有两个径向节点，最内峰很小；$3p$ 只有一个节点，首峰正好落在 $2a_B$ 窗口内贡献较大。因此在 $0\\le r\\le2a_B$ 里 $3p$ 略大于 $3s$，把窗口缩到 $0.5a_B$ 后才变为 $3s$ 领先。\n\\frage{v}{增大核电荷数 $Z$}{选 $1s$，把 $Z$ 从 $1$ 调到 $10$，观察 $r_{\\max}$ 和 $\\av r$，求出 $r\\propto Z^p$ 的指数 $p$。再读出 $Z=6,14,26$ 的结合能，和 C、Si、Fe 的 XPS 实验值 $284,1839,7112\\ev$ 比较并分析误差。}\n\\loesung\n核电荷数增大把半径按 $1/Z$ 压缩：$r_{\\max}=a_B/Z$，$\\av r=3a_B/(2Z)$。$Z$ 从 $1$ 变到 $10$ 时，峰值半径从 $52.9$ 降到 $5.29\\,\\mathrm{pm}$，平均半径从 $79.4$ 降到 $7.94\\,\\mathrm{pm}$，因此\n\\[\np=\\frac{\\ln[r(10)/r(1)]}{\\ln(10/1)}=\\frac{\\ln(0.1)}{\\ln 10}=-1.\n\\]\n结合能大小取 $|E_{1s}|=13.6057 Z^2\\ev$，与实验值对比：\n\\[\n\\begin{array}{c|rrr}\n &\\mathrm C&\\mathrm{Si}&\\mathrm{Fe}\\\\\\hline\nZ&6&14&26\\\\\n|E_{1s}|\\ (\\mathrm{eV})&490&2667&9197\\\\\nE_{\\rm XPS}\\ (\\mathrm{eV})&284&1839&7112\\\\\n|E_{1s}|/E_{\\rm XPS}&1.72&1.45&1.29\n\\end{array}\n\\]\n量级和随 $Z$ 上升的趋势一致，但类氢公式系统偏高：一是其余电子（含另一颗 $1s$ 电子）屏蔽了部分核电荷（例如碳取 $Z_{\\rm eff}=5.7$ 得约 $442\\ev$）；二是打掉一颗电子后剩余电子云会重新弛豫，实验测的是多电子初末态总能量差。$Z$ 越大，屏蔽的相对占比越小。\n\\pruefen{从 C 到 Fe，实验结合能增至约 $25$ 倍，类氢模型给 $(26/6)^2\\simeq18.8$ 倍。铁的 $1s$ 半径仅约 $2\\,\\mathrm{pm}$、结合能达 keV 级，几乎不参与成键，却能准确识别元素种类。}\n\n\\blatt{轨道重叠与原子实近似}\n\\frage{vi}{氢分子与碳内层的轨道重叠}{取 $1s$ 轨道，分别在 $Z=1,D=74\\,\\mathrm{pm}$ 和 $Z=6,D=154\\,\\mathrm{pm}$ 处读取重叠积分 $S$。相差约几个数量级？由哪两个原因共同造成？}\n\\loesung\n两个相同归一化 $1s$ 轨道相距 $D$ 时，令 $x=ZD/a_B$，解析重叠积分为\n\\[\nS=\\int\\psi_A^*\\psi_B\\dd^3r=\\ee^{-x}(1+x+x^2/3).\n\\]\n两组参数分别得 $x\\simeq1.398$ 与 $17.46$，算出 $S\\simeq0.7534$ 和 $3.14\\times10^{-6}$（脚本数值积分给 $0.7530$ 和 $3.13\\times10^{-6}$，界面只显四位小数时会显示 $0.0000$）。两者相差约 $2.4\\times10^5$ 倍，约 $5.4$ 个数量级（原解粗估约 6 个数量级）。\n\\par\n原因有两个：碳的 $Z$ 更大，轨道按 $1/Z$ 收缩得多；同时碳碳键长约是氢分子的两倍。两个因素一起把指数里的 $x=ZD/a_B$ 放大了十多倍，使重叠几乎消失。\n\\frage{vii}{三句话解释原子实近似}{结合 (v) 和 (vi)，说明为什么很多化学问题只需处理价电子，把内层电子看作原子实（Rumpf）。}\n\\loesung\n内层轨道尺寸很小、束缚很强，与邻近原子的轨道重叠几乎为零。成键时内层电子基本不变，可以和原子核一起当成固定的屏蔽原子实。外层价电子（Valenzelektronen）轨道伸展得远、束缚较弱，是决定成键的主要部分。\n\\frage{viii*}{检验 $2p$ 轨道重叠随距离的变化}{选 $2p$ 并改变距离 $D$。原题问重叠在哪个距离最大、为何很小时不是最大，并与 $1s$ 比较。请对照配套程序核查这一说法。}\n\\loesung\n原解认为异号两瓣相消会让最大值落在有限距离。但程序计算的是两个完全相同、同向的 $2p_z$（$m=0$）轨道的带符号重叠积分：当 $D=0$ 时两轨道完全重合，归一化直接给出 $S(0)=\\int|\\psi|^2\\dd^3r=1$，而柯西不等式保证 $|S(D)|\\le1$，所以该程序定义下最大值就在 $D=0$ 处。对 $Z=1$ 复算如下：\n\\[\n\\begin{array}{c|rrrrrr}\nD/a_B&0.1&1&2&4&6&8\\\\\\hline\nS_{2p_z}&0.9989&0.9272&0.7355&0.2255&-0.1592&-0.3186\n\\end{array}\n\\]\n$2p_z$ 两瓣符号相反，拉开后会出现正负抵消甚至变为负值，再从负侧趋于零；$1s$ 没有变号，重叠从 $1$ 单调降到 $0$。\n\\anmerkung{注意区分“轨道重叠最大”和“分子平衡键长”，后者由包含核间排斥在内的总能量最小值决定。滑块不含 $0$ 时最大读数出现在最小可选距离处；网格离散误差使 $D=0$ 数值积分约为 $0.9996$。}\n\n% --- Serie 9 -----------------------------------------------------------\n\\serie{9}{自旋与连续测量}{Spin und Stern-Gerlach-Versuch}{25.11.2026}{对应题库 66–69、72–73 · 算投影内积时别漏复共轭；连续测量要分清有没有记录路径信息。}\n\\aufgabe{1}{一般自旋态与斯特恩–盖拉赫装置}{Allgemeine Spinzustände}\n\\kontext{在 $z$ 基下，$s=1/2$ 电子的三个自旋算符和本征态为}\n\\kontext{\\[\n\\begin{aligned}\n\\hat S_x&=\\tfrac\\hbar2\\mat0110,& \\ket{x,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm1},\\\\\n\\hat S_y&=\\tfrac\\hbar2\\mat0{-\\ii}{\\ii}0,& \\ket{y,\\pm}&=\\tfrac1{\\sqrt2}\\colv1{\\pm\\ii},\\\\\n\\hat S_z&=\\tfrac\\hbar2\\mat100{-1},& \\ket{z,+}&=\\colv10,\\quad\\ket{z,-}=\\colv01 .\n\\end{aligned}\n\\]}\n\\kontext{沿任意方向测量只能读出 $\\pm\\hbar/2$。先研究电子自旋态 $\\ket\\chi=(1,1-\\ii)^T/\\sqrt3$。}\n\\frage{i}{检验归一化}{证明 $\\ket\\chi$ 已经归一化。}\n\\loesung\n把列向量转置并取复共轭，得行向量 $\\bra\\chi=(1,1+\\ii)/\\sqrt3$，再求内积：\n\\[\n\\braket\\chi\\chi=\\frac{1+(1+\\ii)(1-\\ii)}3=\\frac{1+2}3=1 .\n\\]\n第二分量的模平方是 $2/3$。注意不能直接写 $(1-\\ii)^2$，那是复数，不是概率。\n\\frage{ii}{测量 $y$ 分量}{求测得 $+\\hbar/2$ 和 $-\\hbar/2$ 的概率。}\n\\loesung\n先写出左矢（注意共轭变号）：$\\bra{y,+}=(1,-\\ii)/\\sqrt2$，$\\bra{y,-}=(1,\\ii)/\\sqrt2$，再做内积取模平方：\n\\[\n\\begin{aligned}\n\\braket{y,+}\\chi&=\\frac{1-\\ii(1-\\ii)}{\\sqrt6}=-\\frac{\\ii}{\\sqrt6},\n& p(y+)&=\\frac16,\\\\\n\\braket{y,-}\\chi&=\\frac{1+\\ii(1-\\ii)}{\\sqrt6}=\\frac{2+\\ii}{\\sqrt6},\n& p(y-)&=\\frac56.\n\\end{aligned}\n\\]\n两概率之和为 $1$。由此也能直接算出 $\\av{S_y}=(\\hbar/2)(1/6-5/6)=-\\hbar/3$。\n\\frage{iii}{计算 $x$ 分量期望值}{求该自旋态的 $\\av{\\hat S_x}$。}\n\\loesung\n$\\hat S_x$ 作用在列向量上就是把上下两行互换再乘 $\\hbar/2$：\n\\[\n\\av{\\hat S_x}=\\frac\\hbar6(1,1+\\ii)\\colv{1-\\ii}1\n=\\frac\\hbar6[(1-\\ii)+(1+\\ii)]=\\frac\\hbar3.\n\\]\n也可以先算出 $p(x+)=5/6$、$p(x-)=1/6$，加权平均结果相同。\n\n\\blatt{寻找本征方向，追踪四条路径}\n\\frage{iv*}{找自旋指向的本征方向}{$\\ket\\chi$ 不是 $x,y,z$ 任一方向的本征态。用单位矢量 $\\bm n=2\\av{\\hat{\\bm S}}/\\hbar$ 找出方向，证明 $\\ket\\chi$ 是 $\\hat S_n=\\hat{\\bm S}\\cdot\\bm n$ 的本征态。}\n\\loesung\n由上页及 $z$ 基权重得 $\\av{S_z}=(\\hbar/2)(1/3-2/3)=-\\hbar/6$。于是 $\\bm n=(2,-2,-1)/3$，检验模平方 $(4+4+1)/9=1$。代入 $\\hat S_n=n_x\\hat S_x+n_y\\hat S_y+n_z\\hat S_z$：\n\\[\n\\hat S_n=\\frac\\hbar6\\mat{-1}{2(1+\\ii)}{2(1-\\ii)}1,\\qquad\n\\hat S_n\\ket\\chi=\\frac{\\hbar}{6\\sqrt3}\\colv{-1+2(1+\\ii)(1-\\ii)}{2(1-\\ii)+(1-\\ii)}\n=\\tfrac\\hbar2\\ket\\chi.\n\\]\n说明沿 $\\bm n$ 方向测量必定得到 $+\\hbar/2$。\n\\anmerkung{德文题面最后一项笔误重复写了 $\\av{S_y}$，从原解矩阵可知应为 $\\av{S_z}$。换算单位矢量时别漏乘因子 $2/\\hbar$。}\n\\kontext{下面讨论炉子发出的准直钠原子束。价电子磁矩在非均匀磁场中受力，原子沿梯度方向或其反方向偏转。把沿 $i$ 轴分束的斯特恩–盖拉赫装置简记为 $i$-SG。}\n\\frage{v}{为什么原子束分裂成两束}{解释钠原子束分裂的原因。如果价电子是取向连续的经典小磁针，屏上会看到什么？}\n\\loesung\n钠的价电子在 $3s$ 轨道，轨道角动量为零；忽略核自旋时，磁矩只来自自旋 $s=1/2$，沿测量轴只有两种投影。非均匀场产生梯度力 $F_z\\simeq\\mu_z\\,\\partial_z B_z$，把两种投影的原子拉开成两个斑点。如果按经典物理磁矩取向连续分布，屏上只会看到一条连续展宽的带。\n\\frage{vi}{先沿 $y$ 分束，再分别沿 $z$ 分束}{入射态为 $\\ket{z,+}$，先过 $y$-SG，两个出口各接一台 $z$-SG。画示意图并求四个末端出口各占入射束的比例。}\n\\loesung\n$\\ket{z,+}=(\\ket{y,+}+\\ket{y,-})/\\sqrt2$，第一台装置把束流分成各占 $1/2$ 的两支。每一支进入 $z$-SG 时，因 $\\ket{y,\\pm}=(\\ket{z,+}\\pm\\ii\\ket{z,-})/\\sqrt2$，又各平分为 $1/2$，故四个末端各占 $(1/2)(1/2)=1/4$。\n\\begin{schema}{separate}{两条路径保持分开。四个末端各占 $1/4$，合并看 $z+$ 与 $z-$ 则各占一半。}\n\\begin{tikzpicture}[x=1.01cm,y=.74cm,>=Stealth,unit/.style={draw=lake,fill=sky,minimum width=11mm,minimum height=6mm}]\n\\node[unit](y) at (2,0){$y$-SG};\\draw[ink,->](-.45,0)node[left]{$\\ket{z,+}$}--(y);\n\\foreach \\s/\\sign in {1/+,-1/-}{\n\\node[unit](z)at(7,1.23*\\s){$z$-SG};\n\\draw[lake,->](y)--(z)node[midway,fill=white,inner sep=1pt]{$y\\sign:\\ 1/2$};\n\\foreach \\a/\\lab in {1/+,-1/-}{\\draw[ink,->](z)--(10.6,{1.23*\\s+.57*\\a})node[right]{$z\\lab:\\ 1/4$};}}\n\\end{tikzpicture}\n\\end{schema}\n\n\\blatt{分束后是否保留相干性}\n\\frage{vii}{制备两束强度相等的 $y$ 自旋态}{钠原子束的入射自旋未知。设计简单装置，分离出 $\\ket{y,+}$ 和 $\\ket{y,-}$ 两束，并保证两束长期平均强度相等。}\n\\loesung\n直接送进 $y$-SG 只能保证出口的态，不能保证两束一样强，例如入射 $(3\\ket{y,+}+4\\ket{y,-})/5$ 时两束强度比是 $9:16$。\n\\par\n办法是先放一台 $z$-SG 选出已知的 $z$ 本征态：挡掉 $z-$，把强度为 $I_+$ 的 $z+$ 束送进 $y$-SG，则两出口强度必然相等：\n\\[\nI_{y+}=I_+|\\braket{y,+}{z,+}|^2=I_+/2,\\qquad\nI_{y-}=I_+|\\braket{y,-}{z,+}|^2=I_+/2 .\n\\]\n\\pruefen{若入射凑巧是纯 $z-$，挡掉 $z-$ 会什么都不剩；实际操作保留有束流（或较强）的那一支即可，无论用 $z+$ 还是 $z-$，进 $y$-SG 后都是各占一半。}\n\\frage{viii*}{相干合束后再测 $z$}{回到 (vi) 的初态 $\\ket{z,+}$。把第一台 $y$-SG 的两路出射束用磁场重新合到同一路径，再进一台 $z$-SG（假设不改变自旋、不引入相位差且无法区分路径）。画图并求两个出口概率。}\n\\loesung\n\\begin{schema}{rejoin}{先分束再相干合束，中途不记录路径。最后测得 $z+$ 的概率恢复为 $1$。}\n\\begin{tikzpicture}[x=1cm,y=.89cm,>=Stealth,unit/.style={draw=lake,fill=sky,minimum width=11mm,minimum height=7mm}]\n\\node[unit](y)at(1.8,0){$y$-SG};\\node[unit](z)at(9.1,0){$z$-SG};\n\\draw[ink,->](-.1,0)node[left]{$\\ket{z,+}$}--(y);\n\\foreach \\a/\\lab in {1/+,-1/-}{\\draw[lake,thick,->](y.east)--(4,\\a)--(5.6,\\a)node[midway,above]{$\\ket{y,\\lab}$}--(7,0);}\n\\draw[ink,->](7,0)--(z.west);\\draw[ink,->](z.east)--(11.7,.7)node[right]{$z+:\\ 1$};\n\\draw[slate,dashed,->](z.east)--(11.7,-.7)node[right]{$z-:\\ 0$};\n\\end{tikzpicture}\n\\end{schema}\n两路仍是同一个纯态的相干分量，必须先把振幅相加再算概率：\n\\[\n\\ket{\\chi_{\\rm out}}=\\frac{\\ket{y,+}+\\ket{y,-}}{\\sqrt2}\n=\\frac12\\left(\\colv1\\ii+\\colv1{-\\ii}\\right)=\\colv10=\\ket{z,+}.\n\\]\n下分量正好抵消，所以 $p(z+)=1$、$p(z-)=0$。即使一次只放一个原子也是如此，本质和双缝干涉相同。\n\\par\n\\textbf{破坏条件会怎样：}如果第二路多出相对相位 $\\delta$，则 $z+$ 振幅变为 $(1+\\ee^{\\ii\\delta})/2$，概率变为 $\\cos^2(\\delta/2)$。一旦中途记录了路径信息，或者两路相位随机，干涉消失，结果又变回 $z+$ 和 $z-$ 各占一半。\n\n% --- Serie 10 ----------------------------------------------------------\n\\serie{10}{钠 D 线、塞曼分裂与共振}{Zeeman-Effekt und Resonanz}{02.12.2026}{对应题库 66、69–76 · 考试不考自己推光谱项符号，但仍考由题给 $S,L,J$ 算朗德因子和塞曼分裂。}\n\\aufgabe{1}{磁场中的钠 D 双线}{Die Natrium-D-Linien im Magnetfeld}\n\\kontext{钠的价电子组态为 $[\\mathrm{Ne}]\\,3s^1$，激发到 $3p^1$ 后跃迁回基态发出两条黄光谱线：$D_2$（$589.0\\nm$）和 $D_1$（$589.6\\nm$）：}\n\\kontext{\\[\nD_2:\\ {}^2P_{3/2}\\to{}^2S_{1/2},\\qquad\nD_1:\\ {}^2P_{1/2}\\to{}^2S_{1/2}.\n\\]}\n\\kontext{记号 ${}^{2S+1}L_J$ 中，单电子 $S=1/2$，$s,p$ 对应 $L=0,1$，$J=|L-S|,\\ldots,L+S$。弱磁场下有效磁矩 $\\bm\\mu_{\\rm eff}=-g_J\\mu_B\\bm J/\\hbar$，子能级位移 $\\Delta E=g_J\\mu_B Bm_J$。}\n\\frage{i}{算朗德因子 $g_J$}{列出三个能级的 $S,L,J$，代入公式求 $g_J$，解释同一个电子为什么会有不同的 $g_J$。}\n\\loesung\n\\[\ng_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)} .\n\\]\n先算 $S(S+1)=3/4$。以 $P_{1/2}$ 为例，分子是 $3/4+3/4-2=-1/2$，分母是 $3/2$，得 $g_J=1-1/3=2/3$。其余两行同理：\n\\[\n\\begin{array}{c|ccc|c}\n\\text{Term}&S&L&J&g_J\\\\\\hline\n{}^2S_{1/2}&1/2&0&1/2&2\\\\\n{}^2P_{1/2}&1/2&1&1/2&2/3\\\\\n{}^2P_{3/2}&1/2&1&3/2&4/3\n\\end{array}\n\\]\n轨道磁矩和自旋磁矩的 $g$ 因子不同（约为 $1$ 和 $2$）。在不同耦合态里，$\\bm L$ 和 $\\bm S$ 投在总角动量 $\\bm J$ 方向上的比例不同，所以有效 $g_J$ 也不同。$L=0$ 时只有自旋贡献，$g_J=2$。\n\\frage{ii}{求所有分裂子能级}{列出各能级允许的 $m_J$ 和以 $\\mu_B B$ 为单位的能量位移，画出零场与有场能级图。}\n\\loesung\n$m_J$ 从 $-J$ 步进 $+1$ 取到 $+J$，共 $2J+1$ 个值，逐个乘本行的 $g_J$ 即得无量纲位移：\n\\[\n\\begin{array}{c|c|c}\n& m_J & \\Delta E/(\\mu_B B)\\\\\\hline\n{}^2S_{1/2}&-1/2,\\ +1/2&-1,\\ +1\\\\\n{}^2P_{1/2}&-1/2,\\ +1/2&-1/3,\\ +1/3\\\\\n{}^2P_{3/2}&-3/2,\\ -1/2,\\ +1/2,\\ +3/2&-2,\\ -2/3,\\ +2/3,\\ +2\n\\end{array}\n\\]\n同一组相邻子能级间距均为 $g_J\\mu_B B$，不同组的间距不同。下一页画出零场、有场子能级与所有允许跃迁。\n\n\\blatt{从子能级算到光子的位移}\n\\frage{iii}{找所有允许的跃迁谱线}{按电偶极选择定则 $\\Delta m_J=m_{\\rm u}-m_{\\rm l}=0,\\pm1$（u、l 分别代表上、下能级），画出允许跃迁，求 $D_1,D_2$ 的谱线数和相对零场的能量位移。}\n\\loesung\n光子能量等于上能级减下能级，因此谱线相对零场的位移（单位 $\\mu_BB$）是 $g_{\\rm u}m_{\\rm u}-g_{\\rm l}m_{\\rm l}$。下图中左侧短线是零场能级，右侧长线是分裂后的子能级。\n\\begin{schema}{sodium}{所有跃迁从上能级指向下能级。右侧数字是子能级位移，红箭头为 $\\Delta m_J=0$，蓝绿箭头为 $\\Delta m_J=\\pm1$（分裂幅度夸大）。}\n\\begin{tikzpicture}[x=.92cm,y=.76cm,>=Stealth]\n\\foreach \\off/\\D in {0/1,8.5/2}{\n\\begin{scope}[shift={(\\off,0)}]\n\\node[ink,above] at (2.8,6.7){$D_{\\D}$};\n\\draw[ink,very thick](-.15,5.3)--(1,5.3);\\draw[ink,very thick](-.15,1)--(1,1);\n\\node[above]at(.4,1){$S_{1/2}$};\n\\foreach \\y/\\t in {.35/{-1},1.65/{+1}}{\n\\draw[lineqm](1,1)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\ifnum\\D=1\n\\node[above]at(.4,5.3){$P_{1/2}$};\n\\foreach \\y/\\t in {5.083/{-1/3},5.517/{+1/3}}{\n\\draw[lineqm](1,5.3)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\foreach \\x/\\u/\\l/\\c in {2.1/5.083/.35/redqm,3.1/5.083/1.65/lake,4.1/5.517/.35/lake,5.1/5.517/1.65/redqm}{\n\\draw[\\c,thick,->](\\x,\\u)--(\\x,\\l);\\fill[\\c](\\x,\\u)circle(1.45pt);}\n\\else\n\\node[above]at(.4,5.3){$P_{3/2}$};\n\\foreach \\y/\\t in {4/{-2},4.867/{-2/3},5.733/{+2/3},6.6/{+2}}{\n\\draw[lineqm](1,5.3)--(1.6,\\y);\n\\draw[ink,thick](1.6,\\y)--(5.8,\\y)node[right]{$\\t$};}\n\\foreach \\x/\\u/\\l/\\c in {2/4/.35/lake,2.7/4.867/.35/redqm,3.4/4.867/1.65/lake,4.1/5.733/.35/lake,4.8/5.733/1.65/redqm,5.5/6.6/1.65/lake}{\n\\draw[\\c,thick,->](\\x,\\u)--(\\x,\\l);\\fill[\\c](\\x,\\u)circle(1.45pt);}\n\\fi\n\\end{scope}}\n\\end{tikzpicture}\n\\end{schema}\n$D_1$ 的 4 种上下配对全部满足 $|\\Delta m_J|\\le1$；$D_2$ 中 $+3/2\\to-1/2$ 和 $-3/2\\to+1/2$ 因 $|\\Delta m_J|=2$ 被排除。下表列出所有谱线位移（横杠代表禁戒）：\n\\[\n\\begin{array}{c|r|rr}\n& m_{\\rm u}&m_{\\rm l}=-1/2&m_{\\rm l}=+1/2\\\\\\hline\nD_1&-1/2&+2/3&-4/3\\\\\n&+1/2&+4/3&-2/3\\\\\\hline\nD_2&-3/2&-1&\\text{--}\\\\\n&-1/2&+1/3&-5/3\\\\\n&+1/2&+5/3&-1/3\\\\\n&+3/2&\\text{--}&+1\n\\end{array}\n\\]\n例如 $D_2$ 的 $+1/2\\to-1/2$ 为 $2/3-(-1)=+5/3$。汇总得：$D_1$ 有 4 条线（位移 $\\pm2/3,\\pm4/3$）；$D_2$ 有 6 条线（位移 $\\pm1/3,\\pm1,\\pm5/3$，等距 $2/3$）。两组都不含位移为零的谱线。\n\\pruefen{这里算的是能量位移；若问波长，由 $E_\\gamma=hc/\\lambda$ 可知能量升高对应波长变短。算跃迁时上下能级的位移都要相减，别只看上能级。}\n\n\\blatt{弱场模型的边界与共振频率}\n\\frage{iv*}{磁场多强会破坏角动量耦合}{两条钠 D 线零场波长差 $0.6\\nm$，换算成能量差，与 $1\\,\\mathrm T$ 时的 $\\mu_BB$ 比较。多大磁场下两者相当？此时 $\\bm L$ 与 $\\bm S$ 的耦合如何变化？}\n\\loesung\n两条线下能级相同，光子能量差就是两个 $3p$ 上能级的精细结构分裂：\n\\[\n\\Delta E_{\\rm FS}=hc\\left(\\frac1{589.0\\nm}-\\frac1{589.6\\nm}\\right)\n\\simeq2.14\\,\\mathrm{meV}.\n\\]\n查表 $\\mu_B=5.788\\times10^{-5}\\,\\mathrm{eV/T}$，故 $1\\,\\mathrm T$ 下 $\\mu_BB=0.0579\\,\\mathrm{meV}$，比精细结构小约 $37$ 倍。令 $\\mu_BB\\sim\\Delta E_{\\rm FS}$ 得过渡磁场 $B\\sim37\\,\\mathrm T$。超过这个量级后，外磁场压过自旋轨道耦合，$\\bm L$ 和 $\\bm S$ 逐渐解耦，$J$ 不再是好量子数，改用 $m_l,m_s$ 描述，进入帕邢–巴克效应（Paschen-Back-Effekt）区。\n\\aufgabe{2}{电子与质子的自旋共振}{Spinresonanz von Elektronen und Protonen}\n\\kontext{静磁场使磁量子数能级分裂，当交变场满足 $hf=|\\Delta E|=|\\Delta\\mu_z B|$ 时发生共振。对电子 $\\Delta\\mu_z=-\\mu_B(\\Delta m_l+g_s\\Delta m_s)$。核磁共振成像正是利用质子自旋的共振激发和弛豫差异来区分不同组织。}\n\\frage{i}{电子自旋共振频率}{取 $B=1\\,\\mathrm T$、$\\Delta m_l=0$，电子从 $m_s=-1/2$ 跃迁到 $+1/2$，求共振频率。}\n\\loesung\n此时 $\\Delta m_s=1$、$g_s\\simeq2$，能级差为 $2\\mu_BB$。代入 $h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}$：\n\\[\nf_e=\\frac{2\\mu_BB}{h}\n=\\frac{2(9.274\\times10^{-24})(1)}{6.626\\times10^{-34}}\\,\\mathrm{Hz}\n\\simeq2.80\\times10^{10}\\,\\mathrm{Hz}=28.0\\,\\mathrm{GHz}.\n\\]\n\\frage{ii}{质子自旋共振频率}{同样取 $1\\,\\mathrm T$。氢核 $m_I=\\pm1/2$，核磁子 $\\mu_N=e\\hbar/(2m_p)=3.152\\times10^{-8}\\,\\mathrm{eV/T}$，$g_p=5.586$。求质子共振频率并与电子比较。}\n\\loesung\n能级差为 $g_p\\mu_NB$，算普通频率 $f$ 用普朗克常数 $h$（以 $\\mathrm{eV\\,s}$ 计）：\n\\[\nf_p=\\frac{5.586(3.152\\times10^{-8})}{4.13567\\times10^{-15}}\\,\\mathrm{Hz}\n\\simeq4.26\\times10^7\\,\\mathrm{Hz}=42.6\\,\\mathrm{MHz}.\n\\]\n比值 $f_e/f_p=(g_s/g_p)(m_p/m_e)\\simeq657$。质子比电子重得多，核磁子小很多，$g$ 因子的差异部分抵消了质量比。质子磁矩与自旋同向，能级高低顺序与电子相反，求频率时取正的能量差即可。\n\n% --- Serie 11 ----------------------------------------------------------\n\\serie{11}{磁场中自旋的时间演化}{Zeitentwicklung}{09.12.2026}{考试必考大题重点 · 按顺序确定磁场方向、哈密顿矩阵、初值、演化方程和测量基。}\n\\aufgabe{1}{含时自旋波函数}{Zeitabhängige Spinwellenfunktion}\n\\kontext{练习把含时薛定谔方程写成矩阵并求解初值问题，再算含时概率和期望值。前半题设均匀静磁场沿 $x$ 轴 $\\bm B=B\\bm e_x$，只考虑电子自旋，取 $e>0$、$g_s\\simeq2$。}\n\\frage{i}{建立一阶微分方程组}{在 $z$ 基下写出含时薛定谔方程，以及两个展开系数满足的一阶微分方程。}\n\\loesung\n电子带负电，$\\hat{\\bm\\mu}=-g_s\\mu_B\\hat{\\bm S}/\\hbar$；势能 $\\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B$ 又带负号，两负相消。磁场沿 $x$ 轴所以选 $\\hat S_x$：\n\\[\n\\hat H=-\\hat{\\bm\\mu}\\cdot\\bm B\n=\\frac{g_s\\mu_BB}{\\hbar}\\hat S_x\n=\\frac{\\hbar\\omega_L}{2}\\mat0110,\\qquad\n\\omega_L=\\frac{g_s\\mu_BB}{\\hbar}\\simeq\\frac{eB}{m_e}.\n\\]\n设 $\\ket{\\chi(t)}=\\alpha(t)\\ket{z,+}+\\beta(t)\\ket{z,-}$，代入 $\\ii\\hbar\\partial_t\\ket\\chi=\\hat H\\ket\\chi$ 并逐行写出：\n\\[\n\\ii\\hbar\\colv{\\dot\\alpha}{\\dot\\beta}\n=\\frac{\\hbar\\omega_L}{2}\\mat0110\\colv\\alpha\\beta,\\qquad\n\\ii\\dot\\alpha=\\frac{\\omega_L}2\\beta,\\quad\n\\ii\\dot\\beta=\\frac{\\omega_L}2\\alpha.\n\\]\n选 $z$ 基只是规定列向量上下两行的含义，哈密顿量里用哪个矩阵始终由真实磁场方向决定。\n\\frage{ii}{由初态解出 $\\ket{\\chi(t)}$}{已知初态 $\\ket{\\chi(0)}=\\ket{z,+}$，求任意时刻 $t$ 的自旋态。}\n\\loesung\n初值为 $\\alpha(0)=1,\\beta(0)=0$。对第一式再求导，把第二式 $\\dot\\beta=-\\ii\\omega_L\\alpha/2$ 代入消去 $\\beta$：\n\\[\n\\ddot\\alpha=-\\frac{\\ii\\omega_L}{2}\\dot\\beta\n=-\\frac{\\omega_L^2}{4}\\alpha .\n\\]\n通解是 $\\alpha=C\\cos(\\omega_Lt/2)+D\\sin(\\omega_Lt/2)$。由 $\\alpha(0)=1$ 和 $\\dot\\alpha(0)=-\\ii\\omega_L\\beta(0)/2=0$ 定出 $C=1,D=0$。再代回第一式得 $\\beta=2\\ii\\dot\\alpha/\\omega_L$：\n\\[\n\\boxed{\\ket{\\chi(t)}=\\colv{\\cos(\\omega_Lt/2)}{-\\ii\\sin(\\omega_Lt/2)}} .\n\\]\n\\pruefen{初值和归一化查不出 $-\\ii$ 与 $+\\ii$ 的符号错，必须把解代回一阶方程检查 $\\dot\\beta(0)=-\\ii\\omega_L/2$。}\n\n\\blatt{翻转时间与相对相位}\n\\frage{iii}{第一次完全翻转时间}{求测 $S_z$ 得 $-\\hbar/2$ 的概率和首次完全翻转时间 $t_\\pi$。算 $B=1\\,\\mathrm T$ 时的数值，把 $\\omega_L/(2\\pi)$ 与 Serie 10 的电子共振频率对比并解释。}\n\\loesung\n当前正是 $z$ 基，测得 $z-$ 的概率就是下分量 $\\beta(t)$ 的模平方：\n\\[\np(z-,t)=|\\beta|^2=\\sin^2(\\omega_Lt/2),\\qquad\nt_\\pi=\\frac{\\pi}{\\omega_L}=\\frac{1}{2f_L}.\n\\]\n当 $B=1\\,\\mathrm T$ 时，$\\omega_L\\simeq1.76\\times10^{11}\\,\\mathrm{rad/s}$，$f_L=\\omega_L/(2\\pi)\\simeq28.0\\,\\mathrm{GHz}$。进动周期约 $35.7\\,\\mathrm{ps}$，半周期（首次完全翻转）约 $17.9\\,\\mathrm{ps}$。两本征能量为 $\\pm\\hbar\\omega_L/2$，能级差 $\\Delta E=\\hbar\\omega_L=hf_{\\rm res}$，所以共振频率正好等于拉莫尔进动频率 $f_L$。\n\\begin{schema}{spinflip}{横轴为转角 $\\omega_Lt$。红实线是 $p(z-)$，蓝绿虚线是 $p(z+)$，任意时刻之和为 $1$。}\n\\begin{tikzpicture}[x=1.86cm,y=2.22cm,>=Stealth]\n\\draw[slate,->](0,0)--(6.65,0)node[right]{$\\omega_L t$};\n\\draw[slate,->](0,0)--(0,1.24)node[above]{$p$};\n\\foreach \\v/\\lab in {0/0,1.571/{\\pi/2},3.142/{\\pi},4.712/{3\\pi/2},6.283/{2\\pi}}{\\draw[lineqm,dashed](\\v,1)--(\\v,0)node[below,ink]{$\\lab$};}\n\\foreach \\v/\\lab in {.5/{1/2},1/1}{\\draw[lineqm](0,\\v)node[left,ink]{$\\lab$}--(6.283,\\v);}\n\\draw[redqm,very thick,domain=0:6.283,samples=100]plot(\\x,{(1-cos(deg(\\x)))/2});\n\\draw[lake,dashed,thick,domain=0:6.283,samples=100]plot(\\x,{(1+cos(deg(\\x)))/2});\n\\fill[redqm](3.142,1)circle(2pt);\n\\end{tikzpicture}\n\\end{schema}\n\\kontext{后半题换另一个静磁场。给定 $z$ 基下的含时旋量，$\\omega_L=eB/m_e$。简记 $c=\\cos(\\vartheta/2)$、$s=\\sin(\\vartheta/2)$、$\\phi=\\omega_Lt/2$：}\n\\kontext{\\[\\ket{\\chi(t)}=\\colv{\\alpha(t)}{\\beta(t)}=\\colv{c\\,\\ee^{-\\ii\\phi}}{s\\,\\ee^{+\\ii\\phi}}.\\]}\n\\frage{iv}{改在 $x$ 基测量}{求测 $S_x$ 得 $\\ket{x,-}$ 的概率并解释为何振荡。提示：$2\\cos(\\vartheta/2)\\sin(\\vartheta/2)=\\sin\\vartheta$。}\n\\loesung\n左矢 $\\bra{x,-}=(1,-1)/\\sqrt2$，与 $\\ket{\\chi(t)}$ 做内积再取模平方：\n\\[\n\\begin{aligned}\np(x-,t)&=\\frac12|c\\ee^{-\\ii\\phi}-s\\ee^{\\ii\\phi}|^2\\\\\n&=\\frac12(c^2+s^2-2cs\\cos2\\phi)=\\frac{1-\\sin\\vartheta\\cos(\\omega_Lt)}2 .\n\\end{aligned}\n\\]\n上下两项对应不同能量，相对相位 $2\\phi=\\omega_Lt$ 随时间变化，投影到 $\\ket{x,-}$ 时两项发生干涉，产生余弦振荡。若 $\\vartheta=0$，初态只含一项，$p(x-)=1/2$ 恒定不变。\n\n\\blatt{从含时旋量读出进动轴}\n\\frage{v}{求 $y$ 分量期望值}{计算 $\\av{S_y}$。只看旋量和算符矩阵，能否提前判断它是否随时间变化？}\n\\loesung\n在 $z$ 基下 $\\hat S_y$ 只有非对角元，一定会把 $\\alpha^*$ 和 $\\beta$ 交叉乘在一起。先算\n\\[\n\\alpha^*\\beta=cs\\ee^{2\\ii\\phi}\n=\\tfrac12\\sin\\vartheta\\,\\ee^{\\ii\\omega_Lt}.\n\\]\n代入 $\\av{S_y}=\\bra\\chi\\hat S_y\\ket\\chi$：\n\\[\n\\av{S_y}=\\frac{\\hbar}{2}(\\alpha^*,\\beta^*)\\colv{-\\ii\\beta}{\\ii\\alpha}\n=\\hbar\\operatorname{Im}(\\alpha^*\\beta)\n=\\frac{\\hbar}{2}\\sin\\vartheta\\sin(\\omega_Lt).\n\\]\n只要 $\\alpha,\\beta$ 都非零且磁场非零，交叉项的相对相位就随时间变化。代入 $\\vartheta=\\pi/2,\\omega_Lt=\\pi/2$ 得 $+\\hbar/2$，可核对正负号。\n\\frage{vi}{期望值矢量与守恒量}{再求 $\\av{S_x},\\av{S_z}$、矢量 $\\av{\\hat{\\bm S}}$ 的长度和运动轨迹。哪个分量守恒？对应哪条对易关系？}\n\\loesung\n$\\hat S_x$ 取出交叉项实部，$\\hat S_z$ 只比较两个系数的模平方：\n\\[\n\\begin{aligned}\n\\av{S_x}&=\\hbar\\operatorname{Re}(\\alpha^*\\beta)=\\frac{\\hbar}2\\sin\\vartheta\\cos(\\omega_Lt),\\\\\n\\av{S_z}&=\\frac{\\hbar}2(|\\alpha|^2-|\\beta|^2)=\\frac{\\hbar}2\\cos\\vartheta .\n\\end{aligned}\n\\]\n三分量平方和化简得 $|\\av{\\hat{\\bm S}}|=\\hbar/2$。纵向 $\\av{S_z}$ 保持不变，横向分量在 $xy$ 平面匀速画圆，构成拉莫尔进动（Larmorpräzession）。因为 $\\hat H=\\omega_L\\hat S_z$，有 $[\\hat H,\\hat S_z]=0$，所以 $S_z$ 的分布守恒。\n\\frage{vii}{为什么后半题通常不能完全反向}{第二个磁场指向哪里？自旋与磁场夹角多大？对比前半题，解释后半题为何一般不能翻转到完全相反的方向。}\n\\loesung\n对旋量逐行求导：$\\ii\\hbar\\dot\\alpha=(\\hbar\\omega_L/2)\\alpha$，$\\ii\\hbar\\dot\\beta=-(\\hbar\\omega_L/2)\\beta$，可见 $\\hat H=\\omega_L\\hat S_z$，磁场沿 $+z$ 方向。由 $\\av{S_z}/|\\av{\\hat{\\bm S}}|=\\cos\\vartheta$ 知夹角为 $\\vartheta$。\n\\par\n前半题磁场沿 $x$、初态沿 $z$，两者垂直（沿场分量为零），转半圈正好完全反向。后半题里沿场的 $\\av{S_z}$ 守恒不变，转半圈只把横向分量反号，只有当 $\\vartheta=\\pi/2$（垂直于磁场）时才能完全反向。\n\\pruefen{纯自旋态的期望矢量长度是 $\\hbar/2$，而总自旋大小 $\\sqrt{\\av{\\hat{\\bm S}^{\\,2}}}=\\sqrt3\\,\\hbar/2$，两者的平方差等于三个分量的方差之和。静态横场的半周翻转时间也不要和共振交流场的脉冲时间混为一谈。}\n\n% --- Serie 12 ----------------------------------------------------------\n\\serie{12}{交换反对称性与离子磁矩}{Mehrelektronensysteme}{16.12.2026}{对应题库 77–86 · 考纲不考 (iv) 的洪特规则和光谱项符号，此处保留完整解法供参考。}\n\\aufgabe{1}{从泡利原理到离子磁矩}{Vom Pauli-Prinzip zum magnetischen Moment}\n\\kontext{从全同电子的交换反对称出发，理解为什么静电排斥能会让单重态和三重态出现能量差，再结合离子磁矩与谱学实验检验模型。下面粒子编号 1、2 同时包含空间位置和自旋。}\n\\frage{i}{斯莱特行列式与泡利原理}{两电子占据单粒子态 $\\psi_a,\\psi_b$。写出反对称双电子波函数，交换两电子证明它变号，并说明 $\\psi_a=\\psi_b$ 时会发生什么。}\n\\loesung\n对两个正交归一的单电子自旋轨道，斯莱特行列式（Slater-Determinante）展开为\n\\[\n\\begin{aligned}\n\\Psi(1,2)&=\\frac1{\\sqrt2}\\begin{vmatrix}\\psi_a(1)&\\psi_b(1)\\\\ \\psi_a(2)&\\psi_b(2)\\end{vmatrix}\\\\\n&=\\frac{\\psi_a(1)\\psi_b(2)-\\psi_b(1)\\psi_a(2)}{\\sqrt2},\\\\\n\\Psi(2,1)&=\\frac{\\psi_a(2)\\psi_b(1)-\\psi_b(2)\\psi_a(1)}{\\sqrt2}=-\\Psi(1,2).\n\\end{aligned}\n\\]\n交换两个电子相当于交换行列式的两行，所以整体变号。若 $\\psi_a=\\psi_b$，两列完全相同，行列式恒为零，无法归一化，这就是泡利不相容原理（Pauli-Prinzip）。同一空间轨道仍可放两个自旋相反的电子。\n\\frage{ii}{单重态与三重态}{两个 $s=1/2$ 自旋可组成哪四个态？写出各自旋态的交换对称性，推出空间部分的对称性，解释为什么平行自旋电子平均距离更远。}\n\\loesung\n按总自旋 $S$ 和投影 $M$ 列出三个三重态（Triplett）：\n\\[\n\\ket{1,1}=\\ket{\\uparrow\\uparrow},\\qquad\n\\ket{1,0}=\\frac{\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow}}{\\sqrt2},\\qquad\n\\ket{1,-1}=\\ket{\\downarrow\\downarrow}.\n\\]\n它们交换两电子时不变号（自旋对称），为保证总波函数反对称，空间部分必须反对称。单重态（Singulett）只有一个：\n\\[\n\\ket{0,0}=\\frac{\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow}}{\\sqrt2}.\n\\]\n它交换时变号（自旋反对称），因此空间部分必须对称。平行自旋属于三重态，反对称空间波函数在 $\\bm r_1=\\bm r_2$ 处恒为零，两电子不易靠得很近，在同一对轨道比较时库仑排斥能更低。\n\\pruefen{不能只看 $\\ket{\\uparrow\\downarrow}$ 就认为总自旋是 $0$：这个乘积态其实是单重态 $\\ket{0,0}$ 和三重态 $\\ket{1,0}$ 的等权叠加。}\n\n\\blatt{交换能与自由离子量子数}\n\\frage{iii}{从总自旋平方推导自旋点积}{由 $\\hat{\\bm S}=\\hat{\\bm S}_1+\\hat{\\bm S}_2$ 求出 $\\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}$，分别代入单重态和三重态。微观哈密顿量里没有直接耦合自旋的项，为什么还能用 $-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$ 表示能差？}\n\\loesung\n不同电子的自旋算符对易，展开 $\\hat{\\bm S}^{\\,2}=(\\hat{\\bm S}_1+\\hat{\\bm S}_2)^2$ 并移项：\n\\[\n2\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2=\\hat{\\bm S}^{\\,2}-\\hat{\\bm S}_1^{\\,2}-\\hat{\\bm S}_2^{\\,2}.\n\\]\n单个电子 $s(s+1)=3/4$，总自旋 $S$ 可取 $0$ 或 $1$，于是\n\\[\n\\av{\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2}=\n\\frac{\\hbar^2}{2}\\left[S(S+1)-\\frac32\\right]=\n\\begin{cases}\n-3\\hbar^2/4,&S=0,\\\\\n+\\hbar^2/4,&S=1 .\n\\end{cases}\n\\]\n在只涉及这两个能级的子空间里，可构造等效哈密顿量 $\\hat H_{\\rm eff}=C-J_{\\rm xc}\\hat{\\bm S}_1\\cdot\\hat{\\bm S}_2$，使 $E_T-E_S=-J_{\\rm xc}\\hbar^2$（$C$ 定能量零点）。它只是把“交换对称性 + 库仑排斥”带来的能量差改写成方便计算的自旋形式，并未引入新的微观作用力。\n\\frage{iv}{洪特规则与光谱项符号（拓展）}{对 $\\mathrm{Fe}^{3+}(3d^5)$ 和 $\\mathrm{Fe}^{2+}(3d^6)$，按洪特规则求 $S,L,J$、项符号 ${}^{2S+1}L_J$ 和朗德因子 $g_J$。}\n\\loesung\n自由离子高自旋基态先让总自旋 $S$ 最大，再在同 $S$ 下让轨道投影总和最大。下图给出一组最大投影排布：\n\\begin{schema}{ions}{五个方格代表五个 $d$ 轨道。$\\mathrm{Fe}^{2+}$ 的第六个电子必须反平行填入。}\n\\begin{tikzpicture}[x=1.28cm,y=.86cm]\n\\foreach \\m in {-2,-1,0,1,2}{\n\\node[ink] at (\\m,1.03){$\\m$};\n\\foreach \\r in {0,-1}{\\draw[lake,fill=sky!40](\\m-.47,\\r-.44)rectangle(\\m+.47,\\r+.44);\n\\node[ink]at(\\m-.13,\\r){$\\uparrow$};}}\n\\node[redqm] at (2.15,-1){$\\downarrow$};\n\\node[left]at(-2.7,1.03){$m_l$};\n\\node[left]at(-2.7,0){$\\mathrm{Fe}^{3+}$};\\node[left]at(-2.7,-1){$\\mathrm{Fe}^{2+}$};\n\\end{tikzpicture}\n\\end{schema}\n$\\mathrm{Fe}^{3+}$ 恰好半满：$S=5/2$，最高 $M_L=-2-1+0+1+2=0$，故 $L=0$、$J=5/2$，项符号 ${}^6S_{5/2}$，$g_J=2$。\n\\par\n$\\mathrm{Fe}^{2+}$ 第六个电子填入 $m_l=+2$：$S=(5-1)/2=2$，$L=2$；壳层超过半满取 $J=L+S=4$，项符号 ${}^5D_4$，代入朗德公式得 $g_J=1+(20+6-6)/40=3/2$。\n\n\\blatt{用磁矩、光电子谱与吸收谱检验模型}\n\\frage{v}{哪种磁矩模型更贴近实验}{计算上述两种铁离子以及 $\\mathrm{Ni}^{2+}(3d^8,S=1,L=3,J=4)$ 的自由离子有效磁矩和纯自旋磁矩，与实测值 $5.9,5.4,3.2\\,\\mu_B$ 对比。固体里轨道角动量怎么变化？为什么 $\\mathrm{Fe}^{3+}$ 区分不了两种模型？}\n\\loesung\n先算 $\\mathrm{Ni}^{2+}$ 的朗德因子 $g_J=1+(20+2-12)/40=5/4$，再分别代入\n\\[\n\\mu_{\\rm eff}=g_J\\sqrt{J(J+1)}\\,\\mu_B,\\qquad\n\\mu_{\\rm spin}=2\\sqrt{S(S+1)}\\,\\mu_B.\n\\]\n例如 $\\mathrm{Fe}^{2+}$ 分别为 $1.5\\sqrt{20}\\,\\mu_B$ 和 $2\\sqrt6\\,\\mu_B$。结果汇总如下：\n\\[\n\\begin{array}{c|cccc}\n&g_J&\\mu_{\\rm eff}/\\mu_B&\\mu_{\\rm spin}/\\mu_B&\\mu_{\\rm exp}/\\mu_B\\\\\\hline\n\\mathrm{Fe}^{3+}&2&5.92&5.92&5.9\\\\\n\\mathrm{Fe}^{2+}&3/2&6.71&4.90&5.4\\\\\n\\mathrm{Ni}^{2+}&5/4&5.59&2.83&3.2\n\\end{array}\n\\]\n后两行纯自旋值离实测更近：晶体中周围离子的配位场（Ligandenfeld）破坏了球对称性，使电子轨道变成没有净环流的实组合，轨道磁矩被大幅抑制，即轨道淬灭（Quenching）；自旋轨道耦合仍会混入少量轨道贡献，因此实测值略高于纯自旋值。$\\mathrm{Fe}^{3+}$ 本身就有 $L=0$，两种模型给出完全相同的数值，无法借它检验淬灭。\n\\frage{vi}{铁离子的电离顺序}{中性铁为 $[\\mathrm{Ar}]\\,4s^2 3d^6$。周期表里先填 $4s$，为什么 $\\mathrm{Fe}^{2+}$ 却是 $3d^6$ 而不是 $4s^2 3d^4$？}\n\\loesung\n不能把周期表的填充顺序直接倒过来当电离顺序。中性铁填 $4s$ 是因为紧凑的 $3d$ 轨道继续塞电子会增加较强的排斥能；但在已经填好的中性铁原子里，$4s$ 电子能量更高、束缚更弱，所以电离时先失去两个 $4s$ 电子得到 $3d^6$。光电子能谱可以直接测出两者的结合能差别。\n\\frage{vii}{化学位移与单粒子模型的局限}{碳的 $1s$ 电子不参与成键，为什么换了成键对象它的结合能仍会移动几个 $\\mathrm{eV}$？用中心场近似解释，并举出一个单粒子模型无法解释的实验现象。}\n\\loesung\n在中心场近似（Zentralfeldnäherung）中，内层电子感受到核电荷与其他电子屏蔽后的有效势。电负性强的邻原子拉走部分价电子，削弱了对核的屏蔽，碳 $1s$ 电子受核吸引变强、结合能升高，这就是 XPS 中的化学位移。\n\\par\nX 射线吸收谱（XAS）中的多重峰结构是单粒子模型的反例：$2p\\to3d$ 跃迁后同时存在内层空穴和新增的 $3d$ 电子，两者的多体相互作用按不同耦合方式劈出多个终态能级，只算一对单电子轨道的能量差无法解释这些多重谱线。\n\n\\end{document}\n";

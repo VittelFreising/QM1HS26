@@ -1,5 +1,5 @@
-\unitpage{zeit}{Zeitentwicklung\quad 1 / 3}{必考时间演化（一）：定态叠加什么时候会振荡？}{必考大题\quad ·\quad 题库 15、60--65\quad ·\quad Serie 8，Aufgabe 1 (iii)\quad ·\quad Serie 3 势阱叠加变式}
-\stripe{\textbf{起手三步曲}\quad 静态 $\hat H$ 下：（1）先把初态拆到能量本征基；（2）\textbf{每个能量本征项各乘自己的相位因子 $\ee^{-\ii E_nt/\hbar}$}；（3）最后按题目要求投到测量基。一切随时间的振荡，全由不同能量项之间的相对相位差决定！}
+\unitpage{zeit}{Zeitentwicklung\quad 1 / 3}{时间演化（一）：定态叠加与含时振荡}{时间演化\quad ·\quad 题库 15、60--65\quad ·\quad Serie 8，Aufgabe 1 (iii)\quad ·\quad Serie 3 势阱叠加变式}
+\stripe{\textbf{基本步骤}\quad 静态 $\hat H$ 下：（1）将初态展开到能量本征基；（2）\textbf{每个能量本征项各乘对应的相位因子 $\ee^{-\ii E_nt/\hbar}$}；（3）再按要求投影到测量基。随时间的振荡来源于不同能量项之间的相对相位差。}
 \blocktitle{氢原子原题\quad 五个分量一共要挂几个时间因子？}
 沿用第 \pageref{atom} 页的五项初态。中间三项均属 $n=2$，无外场下共享同一能级 $E_2$，打包记为 $\Phi_2=-\psi_{210}+\sqrt2\psi_{211}+\sqrt3\psi_{21{-1}}$ 即可共用一个相位因子：
 \[
@@ -7,7 +7,7 @@
  2\psi_{100}\ee^{-\ii E_1t/\hbar}+\Phi_2\ee^{-\ii E_2t/\hbar}
  +\sqrt2\psi_{321}\ee^{-\ii E_3t/\hbar}\right).
 \]
-切记 $E_n$ 本身为负，别把负号弄丢！任意时刻测得 $E_2$ 的概率恒为 $1/2$。若在 $t_0$ 测得 $E_2$，之后只剩 $\Phi_2/\sqrt6$ 乘单一整体相位，位置概率密度也就此定格不再振荡。
+注意 $E_n$ 本身为负值，代值时不要遗漏负号。任意时刻测得 $E_2$ 的概率恒为 $1/2$。若在 $t_0$ 测得 $E_2$，之后只剩 $\Phi_2/\sqrt6$ 乘单一整体相位，位置概率密度也就此定格不再振荡。
 
 \focus{一般判据}\quad 对不显含时间的算符 $\hat A$，期望值演化为：
 \[
@@ -25,25 +25,25 @@
  =\frac1L\int_0^{L/2}\left[\cos\frac{\pi x}L-\cos\frac{3\pi x}L\right]\dd x
  =\frac4{3\pi}.
 \]
-故左半阱概率 $\displaystyle P_\mathrm{links}(t)=\frac12+\frac4{3\pi}\cos(\Omega t)$（右半阱为 $1-P_\mathrm{links}$）：$t=0$ 时高达 $0.924$ 在左边，半个周期后缩至 $0.076$（晃到了右边），期间测能量却始终是 $E_1,E_2$ 各占 $50\%$！
+故左半阱概率 $\displaystyle P_\mathrm{links}(t)=\frac12+\frac4{3\pi}\cos(\Omega t)$（右半阱为 $1-P_\mathrm{links}$）：$t=0$ 时高达 $0.924$ 在左边，半个周期后缩至 $0.076$（移到了右边），而在此期间测能量始终是 $E_1,E_2$ 各占 $50\%$。
 \checkline{若初态改为 $(\psi_1+\ii\psi_2)/\sqrt2$，交叉项变为 $+\psi_1\psi_2\sin(\Omega t)$：$t=0$ 时左右各半，随后照样来回振荡。若两分量能量相同，则相对相位恒定不振荡。}
 
-\unitpage{xspin}{Zeitentwicklung\quad 2 / 3}{必考时间演化（二）：磁场沿 x 轴，手解旋量微分方程}{Serie 11，Aufgabe 1 (i--iii)\quad ·\quad 题库 69--70、75--76\quad ·\quad Formelblatt 1、7--10}
-\blocktitle{1\quad 盯紧电子负电荷与磁场方向，写出 $z$ 基下的哈密顿矩阵}
+\unitpage{xspin}{Zeitentwicklung\quad 2 / 3}{时间演化（二）：磁场沿 x 轴时的旋量微分方程}{Serie 11，Aufgabe 1 (i--iii)\quad ·\quad 题库 69--70、75--76\quad ·\quad Formelblatt 1、7--10}
+\blocktitle{1\quad 根据电子负电荷与磁场方向，写出 $z$ 基下的哈密顿矩阵}
 电子 $q=-e$（$e>0$），自旋磁矩 $\hat{\bm\mu}=-g_s\mu_B\hat{\bm S}/\hbar$。当静磁场沿 $+x$ 方向 $\bm B=B\bm e_x$ 时：
 \[
  \hat H=-\hat{\bm\mu}\cdot\bm B=\omega_L\hat S_x
  =\frac{\hbar\omega_L}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
  \omega_L=\frac{g_s\mu_BB}{\hbar}\simeq\frac{eB}{m_e}.
 \]
-仪器沿 $z$ 轴测量，仍按标准 $z$ 基展开 $\ket{\chi(t)}=\alpha(t)\ket{z,+}+\beta(t)\ket{z,-}$（选 $z$ 基记账绝不改变 $\hat H$ 中的磁场方向！）。
+仪器沿 $z$ 轴测量，仍按标准 $z$ 基展开 $\ket{\chi(t)}=\alpha(t)\ket{z,+}+\beta(t)\ket{z,-}$（选取 $z$ 基展开并不改变 $\hat H$ 中的磁场方向）。
 \blocktitle{2\quad 拆开矩阵含时薛定谔方程，结合向量初值求解}
 \[
  \ii\hbar\binom{\dot\alpha}{\dot\beta}
  =\frac{\hbar\omega_L}{2}\binom{\beta}{\alpha},\qquad
  \binom{\alpha(0)}{\beta(0)}=\binom10 .
 \]
-拆成两行得 $\dot\alpha=-\ii\omega_L\beta/2$ 与 $\dot\beta=-\ii\omega_L\alpha/2$。对第一式再求导解耦为 $\ddot\alpha+(\omega_L/2)^2\alpha=0$：由 $\alpha(0)=1$ 定出余弦系数为 $1$，由 $\dot\alpha(0)=0$ 砍掉正弦项；再代回第一式直接求 $\beta$（最防错符号！）：
+拆成两行得 $\dot\alpha=-\ii\omega_L\beta/2$ 与 $\dot\beta=-\ii\omega_L\alpha/2$。对第一式再求导解耦为 $\ddot\alpha+(\omega_L/2)^2\alpha=0$：由 $\alpha(0)=1$ 定出余弦系数为 $1$，由 $\dot\alpha(0)=0$ 消去正弦项；再代回第一式直接求 $\beta$（可减少符号出错）：
 \[
  \boxed{\ket{\chi(t)}=\binom{\cos(\omega_Lt/2)}{-\ii\sin(\omega_Lt/2)}}\qquad
  p(z-,t)=|\beta(t)|^2=\sin^2(\omega_Lt/2).
@@ -61,17 +61,17 @@ $2\pi$（转满一圈） & $(-1,0)^T=-\ket{z,+}$ & $0$ & $+\hbar/2$\\\bottomrule
 转满 $2\pi$ 后旋量多一个整体负号，测量概率与初态完全相同。首次 $100\%$ 翻转在 $t_\pi=\pi/\omega_L=1/(2f_L)$：代 $B=1\,\mathrm T$ 得 $\omega_L\simeq1.76\times10^{11}\,\mathrm{rad/s}$，$f_L\simeq28.0\,\mathrm{GHz}$，$t_\pi\simeq17.9\,\mathrm{ps}$。
 
 \focus{与 Serie 10 的联系}\quad 静态横场让垂直于它的初始自旋绕场大幅进动翻转；自旋共振则是静场沿 $z$ 轴时，靠频率对准能隙 $\Delta E=\hbar\omega_L$ 的横向交变场驱动跃迁（翻转快慢取决于交变驱动场幅度）。
-\checkline{若误把 $\beta$ 的 $-\ii$ 写成 $+\ii$，查归一化发现不了，但代回 $t=0$ 一阶导数 $\dot\beta(0)=-\ii\omega_L/2$ 立刻就能抓出符号错误！}
+\checkline{若误把 $\beta$ 的 $-\ii$ 写成 $+\ii$，查归一化发现不了，但代回 $t=0$ 一阶导数 $\dot\beta(0)=-\ii\omega_L/2$ 即可发现符号错误。}
 
-\unitpage{zspin}{Zeitentwicklung\quad 3 / 3}{必考时间演化（三）：由给定含时旋量反推磁场与进动}{Serie 11，Aufgabe 1 (iv--vii)\quad ·\quad Formelblatt 9--12\quad ·\quad 题库 69、73、75}
-题给 $\ket\chi=(\alpha,\beta)^T$，其中 $\alpha=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2}$，$\beta=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}$（两分量模长各自不变）。在 $z$ 基下直接对比 $\ii\hbar\dot\chi$ 与 $\chi$，可读出 $\hat H=(\hbar\omega_L/2)\,\mathrm{diag}(1,-1)=\omega_L\hat S_z$，即静磁场沿 $+z$ 轴！
+\unitpage{zspin}{Zeitentwicklung\quad 3 / 3}{时间演化（三）：由给定含时旋量反推磁场与进动}{Serie 11，Aufgabe 1 (iv--vii)\quad ·\quad Formelblatt 9--12\quad ·\quad 题库 69、73、75}
+题给 $\ket\chi=(\alpha,\beta)^T$，其中 $\alpha=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2}$，$\beta=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}$（两分量模长各自不变）。在 $z$ 基下直接对比 $\ii\hbar\dot\chi$ 与 $\chi$，可读出 $\hat H=(\hbar\omega_L/2)\,\mathrm{diag}(1,-1)=\omega_L\hat S_z$，即静磁场沿 $+z$ 轴。
 \blocktitle{1\quad 测哪个方向能看到相对相位振荡？}
 \[
  \braket{x,-}{\chi}=\frac{\alpha-\beta}{\sqrt2},\quad
  \alpha^*\beta=\tfrac12\sin\vartheta\,\ee^{\ii\omega_Lt},\quad
  P(x-,t)=\frac{1-\sin\vartheta\cos(\omega_Lt)}{2}.
 \]
-若顺着磁场轴改测 $z-$，则 $P(z-,t)=|\beta|^2=\sin^2(\vartheta/2)$ 恒定不变！因为测 $z$ 时各读数只接收单一能量本征项；改测横向 $x$ 时，同一读数把上下两个能量的振幅加在一起，相对相位才通过干涉项显现出来。
+若顺着磁场轴改测 $z-$，则 $P(z-,t)=|\beta|^2=\sin^2(\vartheta/2)$ 恒定不变。因为测 $z$ 时各读数只接收单一能量本征项；改测横向 $x$ 时，同一读数把上下两个能量的振幅加在一起，相对相位才通过干涉项显现出来。
 \blocktitle{2\quad 抓住 $\alpha^*\beta$ 的实部与虚部，一步写出横向分量演化}
 \[
  \begin{aligned}
@@ -95,5 +95,5 @@ $2\pi$（转满一圈） & $(-1,0)^T=-\ket{z,+}$ & $0$ & $+\hbar/2$\\\bottomrule
 \source{初始倾角：\textcolor{sea}{实线 $\vartheta=\pi/2$}\qquad\textcolor{rust}{虚线 $\vartheta=\pi/6$}\qquad 点线 $\vartheta=0$。振荡幅度由初态倾角决定，周期由场强决定。}
 \end{center}
 \blocktitle{3\quad 为什么绕 $z$ 轴进动时一般翻不到初态的正反方向？}
-因 $[\hat H,\hat S_z]=0$，纵向分量 $\av{S_z}$ 严格守恒！模长为 $\hbar/2$ 的 $\av{\bm S}$ 只能保持夹角 $\vartheta$ 不变绕 $z$ 轴在圆锥面上进动。除非初始纵向分量为零（$\vartheta=\pi/2$），否则转半圈后纵向分量仍是原符号，永远拼不出与初态完全反向的矢量（若 $\vartheta=0$ 初态顺着场，则只转整体相位）。
+因 $[\hat H,\hat S_z]=0$，纵向分量 $\av{S_z}$ 严格守恒。模长为 $\hbar/2$ 的 $\av{\bm S}$ 只能保持夹角 $\vartheta$ 不变绕 $z$ 轴在圆锥面上进动。除非初始纵向分量为零（$\vartheta=\pi/2$），否则转半圈后纵向分量仍是原符号，永远拼不出与初态完全反向的矢量（若 $\vartheta=0$ 初态顺着场，则只转整体相位）。
 \checkline{$\vartheta=\pi/6$ 时 $P(x-)$ 在 $1/4\sim3/4$ 间摆动；$\vartheta=\pi/2$、$\omega_Lt=\pi/2$ 时 $\av{S_y}=+\hbar/2$，注意与上一页绕 $x$ 轴进动的转向区分。}

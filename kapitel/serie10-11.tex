@@ -1,7 +1,7 @@
 \clearpage
 \section{Serie 10 实战：钠双线的反常塞曼分裂与磁共振频率}
 \src{Serie 10，Aufg.\,1--2；Skript 12 月版 S.\,169 起；Fragenkatalog，Teil B}
-\term{塞曼大题铁律：先分列上下能级位移表，再用选择定则连线做差！}无外场时，钠原子 $3p$ 激发态已因自旋-轨道耦合裂为 $J=1/2$（$\mathrm D_1$ 上态）和 $J=3/2$（$\mathrm D_2$ 上态）两组。加弱磁场 $B>0$ 后，每组的 $m_J$ 简并进一步解除。电子磁矩带负号，$\hat H_Z=-\bm\mu\cdot\bm B$ 又带负号，负负得正，因此当 $B>0$ 时，$g_J m_J>0$ 的子能级向上移。
+\term{塞曼分裂的标准做法：先分别列出上下能级位移，再按选择定则做差。}无外场时，钠原子 $3p$ 激发态已因自旋-轨道耦合裂为 $J=1/2$（$\mathrm D_1$ 上态）和 $J=3/2$（$\mathrm D_2$ 上态）两组。加弱磁场 $B>0$ 后，每组的 $m_J$ 简并进一步解除。电子磁矩带负号，$\hat H_Z=-\bm\mu\cdot\bm B$ 又带负号，负负得正，因此当 $B>0$ 时，$g_J m_J>0$ 的子能级向上移。
 \begin{core}{给定 $(S,L,J)$ 求弱场塞曼能级位移的标准表格}
 对 $J>0$、电子取 $g_s\simeq2$，先用题给朗德因子公式算出各层 $g_J$，再以 $\mu_B B$ 为单位列出能级位移：
 \[
@@ -15,14 +15,16 @@ $\mathrm D_1$ 上态 $3p_{1/2}$ & $(1/2,1,1/2)$ & $2/3$ & $\pm1/2$ & $\pm1/3$\\
 $\mathrm D_2$ 上态 $3p_{3/2}$ & $(1/2,1,3/2)$ & $4/3$ & $\pm1/2,\ \pm3/2$ & $\pm2/3,\ \pm2$\\\bottomrule
 \end{tabularx}
 \end{core}
-同一颗电子在不同态的 $g_J$ 不同，是因为自旋与轨道的磁矩系数差两倍（$g_s\simeq2,g_l=1$），而两者在不同总角动量 $\bm J$ 上的投影比例不同。遇到 $J=0$ 时不存在线性塞曼分裂，切勿往分母为零的式子里硬套。
+同一颗电子在不同态的 $g_J$ 不同，是因为自旋与轨道的磁矩系数差两倍（$g_s\simeq2,g_l=1$），而两者在不同总角动量 $\bm J$ 上的投影比例不同。遇到 $J=0$ 时不存在线性塞曼分裂，不能往分母为零的式子里代入。
 
 \begin{examplebox}{手算钠 $\mathrm D_1$ 为何裂成 4 条线、$\mathrm D_2$ 为何裂成 6 条线}
-电偶极跃迁只允许 $\Delta m_J=m_{J,\mathrm{o}}-m_{J,\mathrm{u}}=0,\pm1$。光子能量等于上下能级之差，故谱线偏移也等于\textbf{上态位移减下态位移}（单位 $\mu_B B$）：
+\textbf{规则与公式：}电偶极跃迁只允许 $\Delta m_J=m_{J,\mathrm{o}}-m_{J,\mathrm{u}}=0,\pm1$。光子能量等于上下能级之差，故谱线能量偏移等于\textbf{上态位移减下态位移}（以下均以 $\mu_B B$ 为单位）：
 
-\textbf{1) $\mathrm D_1$ 线：}固定下态 $m_{J,\mathrm{u}}=+1/2$（位移 $+1$），上态 $\pm1/2$ 均满足 $|\Delta m_J|\le1$，相减给出 $1/3-1=-2/3$ 和 $-1/3-1=-4/3$；下态取 $-1/2$ 给出对称正值 $+2/3,+4/3$，合计 \textbf{4 条谱线}。
+\textbf{1) $\mathrm D_1$ 线（$3p_{1/2}\to 3s_{1/2}$）：}固定下态 $m_{J,\mathrm{u}}=+1/2$（位移 $+1$），上态 $m_{J,\mathrm{o}}=\pm1/2$（位移 $\pm1/3$）均满足 $|\Delta m_J|\le1$，做差得 $+1/3-1=-2/3$ 和 $-1/3-1=-4/3$；下态取 $-1/2$（位移 $-1$）给出对称正值 $+2/3,\,+4/3$，合计 \textbf{4 条谱线}。
 
-\textbf{2) $\mathrm D_2$ 线：}固定下态 $+1/2$（位移 $+1$），只能连到上态 $+3/2,+1/2,-1/2$（上态 $-3/2$ 因 $|\Delta m_J|=2$ 被禁戒划掉！），相减得 $+1,-1/3,-5/3$；另一支下态给出相反数，合计 \textbf{6 条谱线}。若求频率偏移 $\Delta f$，再乘 $\mu_BB/h$ 即可。
+\textbf{2) $\mathrm D_2$ 线（$3p_{3/2}\to 3s_{1/2}$）：}固定下态 $+1/2$（位移 $+1$），只能跃迁自上态 $+3/2,+1/2,-1/2$（位移 $+2,+2/3,-2/3$；上态 $-3/2$ 因 $|\Delta m_J|=2$ 为禁戒跃迁，不予计入），做差得 $+2-1=+1$、$+2/3-1=-1/3$、$-2/3-1=-5/3$；下态取 $-1/2$ 给出对称相反数，合计 \textbf{6 条谱线}。
+
+\textbf{频率换算：}若题目要求频率偏移 $\Delta f$，将上述无量纲差值再乘以 $\mu_BB/h$ 即可。
 \end{examplebox}
 
 \term{弱场尺度检验。}零场双线 $589.0$ 与 $589.6\,\mathrm{nm}$ 的自旋-轨道能差为 $hc|1/\lambda_1-1/\lambda_2|\simeq2.14\,\mathrm{meV}$；而 $1\,\mathrm T$ 下 $\mu_B B\simeq0.0579\,\mathrm{meV}$，远小于前者。要到约 $37\,\mathrm T$ 极端强场两者才同量级（此时弱场近似开始失效）。
@@ -30,7 +32,7 @@ $\mathrm D_2$ 上态 $3p_{3/2}$ & $(1/2,1,3/2)$ & $4/3$ & $\pm1/2,\ \pm3/2$ & $\
 \term{电子与质子共振频率对比。}电子用玻尔磁子 $\mu_B$，质子用核磁子 $\mu_N=e\hbar/(2m_p)$。在 $1\,\mathrm T$ 下，$f_e\simeq2\mu_BB/h=28.0\,\mathrm{GHz}$，$f_p=5.586\mu_NB/h\simeq42.6\,\mathrm{MHz}$。约 $658$ 倍的差距主要源于质子比电子重 $1836$ 倍（相除前先统一频率单位）。
 
 \clearpage
-\section{Serie 11 实战：在给定基矢下从头解自旋含时演化（必考模板）}
+\section{Serie 11 实战：在给定基矢下求解自旋含时演化}
 \src{Serie 11，Aufg.\,1(i--vii)；QM-Formelblatt 1、7--12；Fragenkatalog，Teil B}
 \term{静磁场沿 $x$ 轴，初态与测量沿 $z$ 轴。}取元电荷大小 $e>0$（电子 $q=-e$）、$g_s=2$，记正的拉莫尔角频率 $\omega_L=eB/m_e>0$。磁场沿 $x$ 轴决定了哈密顿算符为 $\hat H=+\omega_L\hat S_x$；把自旋态写在 $z$ 基下 $\binom{\alpha(t)}{\beta(t)}$，代入含时薛定谔方程与 $\sigma_x$：
 \[
@@ -56,10 +58,18 @@ $\mathrm D_2$ 上态 $3p_{3/2}$ & $(1/2,1,3/2)$ & $4/3$ & $\pm1/2,\ \pm3/2$ & $\
 第一次完全翻转满足 $\omega_Lt_\pi=\pi$，$B=1\,\mathrm T$ 下仅需 $t_\pi\simeq17.9\,\mathrm{ps}$。翻转概率 $P(z-,t)=\frac12(1-\cos\omega_L t)$ 的振荡角频率正是 $\omega_L$，与 Serie 10 共振频率相同（均由能级差决定）。区别在于本题是强静磁场直接垂直于初态自旋引起的自由进动，而磁共振脉冲靠垂直于静场的弱交变场驱动，脉冲长度取决于交变驱动幅值。
 
 \begin{examplebox}{对偶变式（Serie 11 iv--vii）：静场改沿 $z$ 轴，斜向初态改测 $x$ 轴}
-静场沿 $z$ 轴时，$z$ 基即能量基，上下分量直接各自乘本征相位：$\alpha(t)=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2}$，$\beta(t)=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}$。改向 $|x,-\rangle=(1,-1)^T/\sqrt2$ 投影得：
+\textbf{已知与演化：}静场沿 $z$ 轴时，$\hat H=+\omega_L\hat S_z$，$z$ 基即为能量本征基（本征值 $\pm\hbar\omega_L/2$）。设初态为 $|\chi(0)\rangle=(\cos(\vartheta/2),\sin(\vartheta/2))^T$，各分量直接乘以各自的能量相位因子：
 \[
- P(x-,t)=\tfrac12|\alpha-\beta|^2
+ \alpha(t)=\cos(\vartheta/2)\ee^{-\ii\omega_Lt/2},\qquad
+ \beta(t)=\sin(\vartheta/2)\ee^{+\ii\omega_Lt/2}.
+\]
+\textbf{投影与期望值：}向 $|x,-\rangle=(1,-1)^T/\sqrt2$ 投影，得测出 $x-$ 的概率为：
+\[
+ P(x-,t)=|\langle x,-|\chi(t)\rangle|^2
+ =\tfrac12|\alpha-\beta|^2
  =\tfrac12(1-\sin\vartheta\cos\omega_Lt).
 \]
-由 $\alpha^*\beta$ 的实虚部读出期望值矢量 $\langle\bm S(t)\rangle=\frac{\hbar}{2}(\sin\vartheta\cos\omega_Lt,\;\sin\vartheta\sin\omega_Lt,\;\cos\vartheta)$：总模长恒为 $\hbar/2$，$[\hat H,\hat S_z]=0$ 保证纵向分量不变，自旋绕 $z$ 轴扫出圆锥面（仅当 $\vartheta=\pi/2$ 时进动半周才指向初态的正反向）。
+再由 $\alpha^*\beta=\frac12\sin\vartheta\,\ee^{\ii\omega_Lt}$ 的实部与虚部读出期望值矢量 $\langle\bm S(t)\rangle=\frac{\hbar}{2}(\sin\vartheta\cos\omega_Lt,\;\sin\vartheta\sin\omega_Lt,\;\cos\vartheta)$。
+
+\textbf{结论：}总模长恒为 $\hbar/2$，$[\hat H,\hat S_z]=0$ 保证纵向分量不变，自旋绕 $z$ 轴做匀速圆锥进动（仅当 $\vartheta=\pi/2$ 时，进动半周才指向初态的反向）。
 \end{examplebox}

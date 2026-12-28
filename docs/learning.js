@@ -59,8 +59,8 @@ function home() {
     <div class="wrap focus-grid">
       <div class="focus-copy">
         <p class="eyebrow">TEIL B &nbsp; / &nbsp; ZEITENTWICKLUNG</p>
-        <h2>时间演化（笔试必考大题）</h2>
-        <p>同样一个电子自旋，顺着磁场方向测，概率一动不动；横过来垂直于磁场测，概率却随着时间来回翻转。动手拖一下初态角度和演化时间，一眼看懂拉莫尔进动是怎么算出来的。</p>
+        <h2>时间演化</h2>
+        <p>同一个电子自旋，沿磁场方向测，概率不随时间变化；垂直于磁场测，概率会来回振荡。拖动初态角度和时间，直观观察两组概率的变化。</p>
         <a href="#chapter/7/lab" class="btn primary">打开交互实验 ${icon("arrow",19)}</a>
       </div>
       <a href="#chapter/7/lab" class="feature-plot" aria-label="查看自旋测量概率随时间的变化">${spinPreview()}</a>
@@ -88,7 +88,7 @@ function chapterTile(c) {
 }
 function resources() {
   const links = [
-    [SUMMARY,"备考总结","58 页 · Kapitel 1–8"],
+    [SUMMARY,"备考总结","60 页 · Kapitel 1–8"],
     [EXAM,"考试专项与模拟题","20 页 · Prüfungstraining"],
     [FORMULAS,"考试公式表","HS26 · Formelblatt"],
     [BOOK+".pdf","习题全解","44 页 · Serie 0–12"]

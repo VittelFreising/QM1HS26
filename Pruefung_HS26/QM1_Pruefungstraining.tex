@@ -6,7 +6,7 @@
 \newcommand{\ev}{\,\mathrm{eV}}
 \newcommand{\unitpage}[4]{\clearpage\markright{#2}\phantomsection\label{#1}\pdfbookmark[0]{#3}{b#1}\heading{#2}{#3}\source{#4}}
 \newcommand{\focus}[1]{\textcolor{sea}{\textbf{#1}}}
-\newcommand{\checkline}[1]{\par\vfill\stripe{\textbf{防坑自检}\quad #1}}
+\newcommand{\checkline}[1]{\par\vfill\stripe{\textbf{补充与核对}\quad #1}}
 \newcommand{\goto}[2]{\hyperref[#1]{#2}}
 \newcommand{\rowlink}[4]{\goto{#1}{\textbf{#2}} & #3 & #4 & \pageref{#1}\\[4pt]}
 \renewcommand{\arraystretch}{1.23}
@@ -17,9 +17,9 @@
 \markright{Prüfungstraining}\pdfbookmark[0]{考试结构与题号导航}{start}
 \heading{PRÜFUNGSTRAINING\quad / \quad QUANTENMECHANIK}{量子力学考试专项复习}
 \source{对标 HS26 题库（Fragenkatalog）、Serie 1--12 习题解答、课堂小结（Recap）与考场公式表（QM-Formelblatt）}
-\stripe{\textbf{150 分钟闭卷笔试}\quad 第一部分概念短题有一部分直接抽自题库；第二部分三道大题中，有一道必考\textbf{时间演化（Zeitentwicklung）}，另外两道从下表的专题 I--V 里抽。每道大题既要算对数，也要把物理含义讲清楚。考场允许带计算器（Taschenrechner），并随卷发放公式表（Formelblatt）。}
-\blocktitle{哪里卡壳就翻哪一页}
-左栏标题和右侧页码都能直接点击跳转。题库编号对应中文题库，Serie 对应平时作业。想高效刷计算，建议先遮住解析自己推一遍该页母题，再拿底部的“防坑自检”变式验算手感。
+\stripe{\textbf{150 分钟闭卷笔试}\quad 第一部分概念短题有一部分直接抽自题库；第二部分三道大题中，有一道固定考查\textbf{时间演化（Zeitentwicklung）}，另外两道从下表的专题 I--V 中抽取。每道大题既要算对数值，也要讲清物理含义。考场允许带计算器（Taschenrechner），并随卷发放公式表（Formelblatt）。}
+\blocktitle{专题目录}
+左栏标题和右侧页码均可直接点击跳转。题库编号对应中文题库，Serie 对应平时作业。复习计算时，建议先遮住解析自行推导该页例题，再用底部的“补充与核对”变式检验理解。
 \par\begin{tabularx}{\linewidth}{@{}Yllr@{}}
 \toprule
 复习专题 & 题库题号 & 对应平时习题（Serie） & 页\\\midrule
@@ -34,17 +34,17 @@
 \rowlink{feld}{V\quad 塞曼分裂能级图与自旋共振}{66、69--76}{10，题 1--2}
 \rowlink{pauli}{短题\quad 多电子反对称性与能谱应用}{77--86}{12 (i--iii、v--vii)}
 \midrule
-\rowlink{zeit}{必考\quad 定态叠加的含时干涉与振荡}{15、60--65}{8，题 1 (iii)}
-\rowlink{xspin}{必考\quad 横向磁场下的旋量矩阵方程}{69--70、75--76}{11 (i--iii)}
-\rowlink{zspin}{必考\quad 由给定含时旋量反推磁场与进动}{69、73、75}{11 (iv--vii)}
+\rowlink{zeit}{演化\quad 定态叠加的含时干涉与振荡}{15、60--65}{8，题 1 (iii)}
+\rowlink{xspin}{演化\quad 横向磁场下的旋量矩阵方程}{69--70、75--76}{11 (i--iii)}
+\rowlink{zspin}{演化\quad 由给定含时旋量反推磁场与进动}{69、73、75}{11 (iv--vii)}
 \bottomrule
 \end{tabularx}
-\blocktitle{考前最后一次全真模考}
-\goto{form}{公式表逐项拆解}\quad $\longrightarrow$\quad \goto{kurz}{限时短题}\quad $\longrightarrow$\quad
-\goto{lang}{三道限时大题}\quad $\longrightarrow$\quad \goto{antwort}{逐题答案与踩分点核对}
+\blocktitle{公式表与模拟练习}
+\goto{form}{公式表说明}\quad $\longrightarrow$\quad \goto{kurz}{模拟短题}\quad $\longrightarrow$\quad
+\goto{lang}{三道模拟大题}\quad $\longrightarrow$\quad \goto{antwort}{参考答案与要点}
 
-\textbf{明确不考}\quad 第 9 章微扰论（Störungstheorie）、纯公式长推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、光谱项符号（Termsymbole）以及洪特规则（Hundsche Regeln）。注意不考死背推导，不等于不考建模——拿到具体题目仍要会自己列方程、求解并解释物理图像。
-\source{考试范围依据官方题库首页及 Teil B 整理；各页解题套路、防坑自检与全真模拟卷均为助学精编。}
+\textbf{不考内容}\quad 第 9 章微扰论（Störungstheorie）、纯公式长推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、光谱项符号（Termsymbole）以及洪特规则（Hundsche Regeln）。不考纯推导不等于不考建模，遇到具体问题时仍需独立列方程、求解并解释物理图像。
+\source{考试范围依据官方题库首页及 Teil B 整理；各页例题解析、补充核对与模拟练习均按大纲整理。}
 \input{training-grundlagen}
 \input{training-messung}
 \input{training-atome}

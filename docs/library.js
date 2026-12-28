@@ -5,14 +5,14 @@ const sheetCount=s=>s.tasks.flatMap(t=>itemList(t).filter(q=>state.exercises.inc
 function agenda() {
   return `<section class="exam-info">
     <div class="section-head">${sectionTitle("大题范围","Teil B")}</div>
-    <p>HS26 期末笔试 150 分钟，可带计算器，考卷附带官方公式表（Formelblatt）。试卷分两部分：Teil A 是理解与概念短题（不少原题或改编题直接出自题库）；Teil B 共三道计算与解释大题——其中<strong>必有一道考时间演化</strong>，另外两道从其余五个专题里抽考。</p>
-    <p>各道大题的小问里还常顺带考光子能量、德布罗意波长、对波函数求导作用算符、或套已知积分算期望值，先把 Serie 1 和 Serie 2 的基本功练熟最稳妥。</p>
+    <p>HS26 期末笔试 150 分钟，可带计算器，随卷提供公式表（Formelblatt）。第一部分为理解性短题，第二部分共三道大题，其中必有一道考时间演化，另外两道从其余五个专题中选取。</p>
+    <p>大题里常穿插光子能量、德布罗意波长、算符作用和期望值计算，可以先用 Serie 1 和 Serie 2 熟悉基本计算。</p>
     <div class="topic-list">${PART_B.map(([title,de,hint,refs,page],i)=>`<section>
       <h3>${title}<small lang="de">${de}</small></h3>
       <p>${hint}</p>
       <div class="actions">${refs.map(([n,t,f,end])=>`<a href="#series/${n}${t?"/"+t:""}${f?"/"+f:""}" class="text-link">Serie ${n}${t?" · "+t:""}${f?" ("+f+(end?"–"+end:"")+")":""} ${icon("arrow",16)}</a>`).join("")}
       ${pdf(EXAM,"专项第 "+page+" 页",page)}</div></section>`).join("")}</div>
-    <p class="notice">明确不考范围：第 9 章微扰论（Störungstheorie）、纯公式推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、自己推光谱项符号（Termsymbole）以及洪特规则（Hundsche Regeln）。注意：题目直接给出 S、L、J 让你算朗德因子并画塞曼分裂图仍在必考范围内！本站习题全解保留了全部原题与选做题供查阅。</p>
+    <p class="notice">不考范围：第 9 章微扰论（Störungstheorie）、公式推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、光谱项符号（Termsymbole）以及洪特规则（Hundsche Regeln）。题目给出 S、L、J 求塞曼分裂仍在范围内。习题合订本保留了全部题目和选做题。</p>
   </section>`;
 }
 function seriesIndex(tab) {

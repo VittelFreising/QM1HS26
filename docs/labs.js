@@ -27,7 +27,7 @@ function plot({label, x, y, xmarks, ymarks, lines, marker, shade, alt}) {
 const phaseTicks = [[0,"0"],[.5,"π/2"],[1,"π"],[1.5,"3π/2"],[2,"2π"]];
 function spinPlot(f,g,position) {
   return plot({label:["ω_L t","P"],x:[0,2],y:[0,1],xmarks:phaseTicks,ymarks:[0,.25,.5,.75,1],
-    lines:[[g,BLUE,true],[f,RED]], marker:position, alt:"沿测量轴测出负值与正值两种读数的概率随进动转角变化"});
+    lines:[[g,BLUE,true],[f,RED]], marker:position, alt:"沿测量轴测出负值与正值两种读数的概率随转角变化"});
 }
 function spinPreview() {
   return `<div class="preview-key"><span class="legend">P(z−)</span><span class="legend dashed">P(z+)</span>${icon("link",20)}</div>`+
@@ -35,33 +35,33 @@ function spinPreview() {
 }
 const LABS = {
   photo: {
-    title:"波长拉长到多少，铝片就打不出电子了？", de:"Photoeffekt",
-    lead:"铝的逸出功固定为 4.10 eV。拖动下方滑块改变入射光波长，看看光子能量什么时候跌破这道门槛。",
+    title:"铝片在什么波长下能打出电子？", de:"Photoeffekt",
+    lead:"铝的逸出功为 4.10 eV。拖动滑块改变入射波长，观察光子能量何时低于逸出功。",
     controls:[["wave","入射波长",150,600,1,250," nm"]],
     run({wave}) {
       const energy = w=>1239.84/w;
       const ek = w=>Math.max(0,energy(wave)-4.1);
       return [plot({label:["λ / nm","E / eV"],x:[150,600],y:[0,9],xmarks:[150,250,350,450,550,600],ymarks:[0,3,6,9],
-        lines:[[energy,BLUE],[()=>4.1,RED,true]],marker:wave,alt:"光子能量随波长变长而下降，与铝的逸出功红线相交"}),
+        lines:[[energy,BLUE],[()=>4.1,RED,true]],marker:wave,alt:"光子能量随波长增大而下降，与铝的逸出功线相交"}),
         [["光子能量",nfmt(energy(wave),3)+" eV"],["最大动能",energy(wave)<4.1?"无逸出":nfmt(ek(wave),3)+" eV"]],
-        "蓝线是单个光子的能量，红色虚线是 4.10 eV 的逸出功门槛，两条线交在约 302.4 nm。一旦波长超过 302.4 nm，单个光子能量不够交“买路钱”，把光调得再亮也打不出电子。"];
+        "蓝线是单个光子的能量，红虚线是 4.10 eV 的逸出功，两线相交在约 302.4 nm。波长超过 302.4 nm 后，单个光子能量低于逸出功，再提高光强也打不出电子。"];
     }
   },
   gauss: {
-    title:"把波包挤窄，动量不确定度会怎么变？",de:"Gaußsches Wellenpaket",
-    lead:"取自然单位 ℏ = 1。蓝线是归一化后的位置概率密度 |ψ(x)|²，蓝色阴影面积代表粒子落在 [−1, 1] 区间内的概率。",
+    title:"把波包压窄，动量宽度怎么变？",de:"Gaußsches Wellenpaket",
+    lead:"取 ℏ = 1。蓝线是归一化后的位置概率密度 |ψ(x)|²，阴影面积是粒子落在 [−1, 1] 区间内的概率。",
     controls:[["a","波包宽度参数 a",.4,2,.02,1,""]],
     run({a}) {
       const f=x=>Math.exp(-((x/a)**2))/(Math.sqrt(PI)*a);
       const prob=Array.from({length:500},(_,i)=>f(-1+(i+.5)/250)/250).reduce((u,v)=>u+v,0);
       return [plot({label:["x","|ψ(x)|²"],x:[-5,5],y:[0,1.5],xmarks:[-5,-3,-1,0,1,3,5],ymarks:[0,.5,1,1.5],lines:[[f,BLUE]],shade:[f,-1,1]}),
         [["位置 Δx",nfmt(a/Math.SQRT2,3)],["动量 Δp",nfmt(1/(Math.SQRT2*a),3)],["区间概率",pct(prob)]],
-        "把 a 调小，波包在位置上越聚越窄（峰值蹿高，但整条曲线下的总面积永远是 1），动量宽度 Δp 就会成反比暴涨；不管怎么调，Δx·Δp 始终刚好等于海森堡下界 0.5。"];
+        "减小 a 时，位置分布变窄变高（总面积始终为 1），动量标准差 Δp 按反比增大。无论 a 取多少，Δx 与 Δp 的乘积都保持在 0.5。"];
     }
   },
   well: {
-    title:"单个定态一动不动，两个定态一叠加就左右晃荡",de:"Potentialtopf",
-    lead:"横轴是阱内相对位置 x/L，蓝色阴影面积是粒子出现在左半边势阱的概率。切换对比“两态等权叠加”和“单个定态”的区别。",
+    title:"单个定态与两态叠加的对比",de:"Potentialtopf",
+    lead:"横轴是相对位置 x/L，蓝色阴影面积是粒子落在左半势阱的概率。切换两种初态，对比概率密度是否随时间变化。",
     controls:[["mode","初态",["两个能级等权叠加","单个能级"]],["phase","相位差 Ωt",0,2,.01,0,"π",0],["n","量子数 n",1,5,1,2,"",1]],
     run({mode,phase,n}) {
       const f=x=>Math.SQRT2*Math.sin(PI*x), g=x=>Math.SQRT2*Math.sin(2*PI*x);
@@ -69,30 +69,30 @@ const LABS = {
       const left=mode ? .5 : .5+4/(3*PI)*Math.cos(PI*phase);
       return [plot({label:["x / L","L |ψ|²"],x:[0,1],y:[0,3.5],xmarks:[0,.25,.5,.75,1],ymarks:[0,1,2,3],lines:[[h,BLUE]],shade:[h,0,.5]}),
         [["左半阱",pct(left)],["右半阱",pct(1-left)],["测得基态",mode?n===1?"100%":"0%":"50%"]],
-        mode?`第 ${n} 能级在阱内有 ${n-1} 个节点（零点）。单个能量本征态演化只乘整体相位，概率密度丝毫不变，左右两半永远各占 50%。`:
-          "点“播放”或拖动相位差 Ωt：从 0 转到 π 时，粒子出现在左半阱的概率从 92.4% 一路掉到 7.6%！测能量的概率明明一直各占 50%，但两个能级的相位差让位置分布来回摆动。"];
+        mode?`第 ${n} 能级在阱内有 ${n-1} 个节点。单个定态只随时间乘一个整体相位，概率密度保持不变，左右两半始终各占 50%。`:
+          "相位差 Ωt 从 0 变到 π 时，左半阱概率从 92.4% 降到 7.6%。测能量的概率一直各占 50%，但两个能级的相对相位让位置分布随时间左右摆动。"];
     }
   },
   polar: {
-    title:"正交偏振片中间斜插一片，插在几度最透光？",de:"Polarisatoren",
-    lead:"水平偏振光先过倾角为 θ 的中间偏振片，再去撞原本完全挡光的竖直偏振片。红线画出最终穿出两片后的总透光率。",
+    title:"两片垂直偏振片之间插入第三片",de:"Polarisatoren",
+    lead:"水平偏振光先经过角度为 θ 的中间片，再经过竖直片。红线给出穿出两片后的总透射率。",
     controls:[["angle","中间片的角度 θ",0,90,1,45,"°"]],
     run({angle}) {
       const f=x=>Math.pow(Math.sin(x*PI/90),2)/4;
       return [plot({label:["θ / °","P"],x:[0,90],y:[0,.3],xmarks:[0,15,30,45,60,75,90],ymarks:[0,.1,.2,.3],lines:[[f,RED]],marker:angle}),
         [["通过中间片",pct(Math.cos(angle*PI/180)**2)],["最终透射率",pct(f(angle))]],
-        "中间片一旦测过光子并放它过去，就把它的偏振方向刷新成了 θ！θ = 45° 时两步通过率都是 50%，总透射率达到峰值 25%；要是拧到 0° 或 90°，总有相邻两片互相垂直，光线又被彻底挡死。"];
+        "通过中间片后，光子的偏振态变为 θ。角度为 45° 时两步通过率都是 50%，总透射率最大为 25%；角度为 0° 或 90° 时总有相邻两片垂直，透射率为 0。"];
     }
   },
   angular: {
-    title:"角动量的方向量子化：为什么箭头永远没法竖直贴在 z 轴上？",de:"Richtungsquantelung",
-    lead:"每一条横线代表一个允许测出的 z 轴投影 mℏ，灰色虚线圆弧的半径是总角动量长度 √(l(l+1)) ℏ。",
+    title:"角动量大小与 z 轴投影",de:"Richtungsquantelung",
+    lead:"每条横线代表一个允许的 z 轴投影 mℏ，虚线圆弧的半径是角动量总大小 √(l(l+1)) ℏ。",
     controls:[["l","轨道量子数 l",0,5,1,2,""],["m","磁量子数 m",-2,2,1,1,""]],
     run({l,m}) {
       const mag=Math.sqrt(l*(l+1)), unit=103/Math.max(1,mag), radius=mag*unit;
       const rows=Array.from({length:2*l+1},(_,i)=>i-l);
       const width=k=>unit*Math.sqrt(mag**2-k*k);
-      return [`<svg class="physics-plot" viewBox="0 0 490 264" role="img" aria-label="角动量总长度和 ${2*l+1} 种允许的 z 轴投影">
+      return [`<svg class="physics-plot" viewBox="0 0 490 264" role="img" aria-label="角动量总大小和 ${2*l+1} 种允许的 z 轴投影">
         <path d="M160 14V250 M160 132H356" stroke="${GRAY}"/>
         <text x="125" y="18" text-anchor="end">Lz / ℏ</text>
         ${l?`<path d="M160 ${132-radius}a${radius} ${radius} 0 0 1 0 ${2*radius}" fill="none" stroke="${GRAY}" stroke-dasharray="4 3"/>`:""}
@@ -102,35 +102,35 @@ const LABS = {
         <text x="306" y="${122-unit*m}">m = ${m}</text>
         </svg>`,
         [["大小 |L| / ℏ",nfmt(mag,3)],["投影 Lz / ℏ",m],["允许读数",2*l+1]],
-        l?"哪怕把 m 拉到最大值 l，蓝箭头还是斜着的：因为总长度 √(l(l+1)) ℏ 永远比最大投影 lℏ 长，横向的 Lx、Ly 必定存在量子涨落（图中的水平宽度只是 √(⟨Lx²+Ly²⟩)，并不是确定的 Lx 值）。":"l = 0（s 轨道）是唯一特例：此时只有 m = 0，角动量总大小和三个分量全都等于零。"];
+        l?"即使 m 取到最大值 l，箭头也不与 z 轴重合，因为总长度 √(l(l+1)) ℏ 大于最大投影 lℏ，说明横向分量存在涨落。图中水平长度表示 √(⟨Lx²+Ly²⟩)，不是确定的 Lx。":"l = 0 时只有 m = 0，角动量的大小和三个分量都为零。"];
     }
   },
   radial: {
-    title:"氢原子 1s 电子：最容易在哪层球壳找到它？",de:"1s-Orbital",
-    lead:"横轴是以玻尔半径 a_B 为单位的离核距离 r/a_B。蓝线是径向概率密度 P(r) = r²|R(r)|²，阴影面积是半径 r 以内球体里的累计概率。",
+    title:"氢原子 1s 轨道的径向分布",de:"1s-Orbital",
+    lead:"横轴是以玻尔半径 a_B 为单位的离核距离 r/a_B。蓝线是径向概率密度 P(r) = r²|R(r)|²，阴影面积是半径 r 以内找到电子的累计概率。",
     controls:[["radius","球半径 r / a_B",0,6,.05,1,""]],
     run({radius:r}) {
       const f=x=>4*x*x*Math.exp(-2*x);
       return [plot({label:["r / a_B","a_B P(r)"],x:[0,6],y:[0,.6],xmarks:[0,1,2,3,4,5,6],ymarks:[0,.2,.4,.6],lines:[[f,BLUE]],shade:[f,0,r],marker:r}),
         [["径向密度 a_B P(r)",nfmt(f(r),4)],["球内概率",pct(1-(1+2*r+2*r*r)*Math.exp(-2*r))]],
-        "在 r = 1 a_B 处曲线达到最高峰（最概然半径），但此时 1 a_B 球内的总概率其实只有 32.3%！因为右边拖着一条长长的指数尾巴，把平均半径一路拉到了 1.5 a_B。"];
+        "径向概率密度在 r = 1 a_B 处达到峰值，此时半径 1 a_B 球内的累计概率约 32.3%。由于右侧长尾的贡献，电子离核的平均距离是 1.5 a_B。"];
     }
   },
   spin: {
-    title:"磁场里的自旋进动：什么时候概率恒定，什么时候来回翻转？",de:"Spinpräzession",
-    lead:"红实线是测出负投影（−ℏ/2）的概率，蓝虚线是测出正投影（+ℏ/2）的概率。切换对比“磁场垂直于测量轴”和“磁场顺着 z 轴、改测 x 轴”两种考法。",
+    title:"磁场中的自旋进动与测量概率",de:"Spinpräzession",
+    lead:"红实线是测出负投影（−ℏ/2）的概率，蓝虚线是测出正投影（+ℏ/2）的概率。可切换“场沿 x、测 z”和“场沿 z、测 x”两种情况。",
     controls:[["mode","场与测量轴",["场沿 x，测 z","场沿 z，测 x"]],["phase","进动角 ω_L t",0,2,.01,.5,"π"],["theta","初始极角 θ",0,180,1,90,"°",1]],
     run({mode,phase,theta}) {
       const f=x=>(1-(mode?Math.sin(theta*PI/180):1)*Math.cos(PI*x))/2;
       const axis=mode?"x":"z";
       return [spinPlot(f,x=>1-f(x),phase),
         [[`P(${axis}−)`,pct(f(phase))],[`P(${axis}+)`,pct(1-f(phase))],[`⟨S${axis}⟩ / ℏ`,nfmt(.5-f(phase),3)]],
-        mode?"模式二（Serie 11 后半题）：磁场沿 z 轴时，z 分量概率恒定不变，但上下两个分量攒出了相对相位；横过来测 x 轴就能看到振荡，初始极角 θ 越接近 90°（赤道面），振幅越大；θ = 0° 或 180° 时不振荡。":"模式一（Serie 11 前半题）：初态沿 +z，磁场沿 +x。自旋绕 x 轴进动，转过 π（半圈）时 100% 翻到 −z；转满 2π 时旋量虽多一个负号，但测量概率已完全回到初始值。"];
+        mode?"磁场沿 z 轴时，测 z 的概率不变，但上下分量积累了相对相位，因此改测 x 时概率随时间振荡。初始极角 θ 越接近 90° 振幅越大，θ 为 0° 或 180° 时不振荡。":"初态沿 +z、磁场沿 +x 时，自旋绕 x 轴进动。转过 π 时完全翻转到 −z；转过 2π 时旋量多一个负号，但测量概率回到初值。"];
     }
   },
   exchange: {
-    title:"交换反对称的直观威力：三重态的两个电子为什么绝不碰头？",de:"Austauschsymmetrie",
-    lead:"把两个电子放进势阱的前两个轨道（n=1 和 n=2）。先固定第一个电子测在 x₁ 处（竖虚线），看看第二个电子出现在各处 x₂ 的条件概率密度。",
+    title:"单重态与三重态：两个电子在同一点的概率密度",de:"Austauschsymmetrie",
+    lead:"两个电子分别占据势阱的 n=1 和 n=2 轨道。固定第一个电子的位置 x₁（竖虚线），观察第二个电子出现在各处 x₂ 的条件概率密度。",
     controls:[["first","第一个电子位置 x₁ / L",.1,.9,.01,.32,""]],
     run({first:r}) {
       const u=x=>Math.SQRT2*Math.sin(PI*x), v=x=>Math.SQRT2*Math.sin(2*PI*x);
@@ -138,7 +138,7 @@ const LABS = {
       const a=density(-1), s=density(1);
       return [plot({label:["x₂ / L","L P(x₂ | x₁)"],x:[0,1],y:[0,4],xmarks:[0,.25,.5,.75,1],ymarks:[0,1,2,3,4],lines:[[s,BLUE,true],[a,RED]],marker:r}),
         [["同点 · 单重态",nfmt(s(r),3)],["同点 · 三重态","0"]],
-        "盯紧竖虚线（x₂ = x₁ 同一点）：无论把 x₁ 拖到哪儿，空间反对称的三重态（红实线）在重合点永远死死钉在 0，两个电子自动互相躲开，库仑排斥自然更小；而空间对称的单重态（蓝虚线）在同一点反而常常鼓起高峰。"];
+        "在重合点 x₂ = x₁（竖虚线处），空间反对称的三重态（红实线）概率密度恒为 0，两个电子不会出现在同一点，库仑排斥更小；空间对称的单重态（蓝虚线）在同一点可以非零。"];
     }
   }
 };

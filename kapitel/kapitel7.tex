@@ -28,7 +28,21 @@
 \]
 横向本征态为 $|x,\pm\rangle=(1,\pm1)^T/\sqrt2$、$|y,\pm\rangle=(1,\pm\ii)^T/\sqrt2$。记住：仪器朝哪个方向放，就往哪个轴的本征态投影；统一写在 $z$ 基下只是为了方便矩阵运算。
 \begin{examplebox}{Serie 9，Aufg.\,1(i--iv)：左矢取复共轭直接决定概率}
-给定 $|\chi\rangle=(1,1-\ii)^T/\sqrt3$，模方和 $(1+2)/3=1$。注意 $\langle y,+|=(1,-\ii)/\sqrt2$ 左矢虚部变号：$\langle y,+|\chi\rangle=[1-\ii(1-\ii)]/\sqrt6=-\ii/\sqrt6$，故 $p(y+)=1/6$、$p(y-)=5/6$。由 $\langle S_x\rangle=\hbar\operatorname{Re}(a^*b)=\hbar/3$，同理得 $\langle S_y\rangle=-\hbar/3$、$\langle S_z\rangle=-\hbar/6$，拼成单位布洛赫矢量 $\bm n=2\langle\bm S\rangle/\hbar=(2,-2,-1)/3$，沿 $\bm n$ 轴测量必 $100\%$ 得 $+\hbar/2$。（校勘：题面 (iv) 第三项又印成了 $S_y$，由对角矩阵可知实为 $S_z$。）
+\textbf{已知与归一化：}给定自旋态 $|\chi\rangle=(a,b)^T=(1,1-\ii)^T/\sqrt3$，检查归一化得 $|a|^2+|b|^2=(1+2)/3=1$。
+
+\textbf{求 $y$ 轴测量概率：}由 $|y,+\rangle=(1,\ii)^T/\sqrt2$ 取复共轭转置，得左矢 $\langle y,+|=(1,-\ii)/\sqrt2$。代入内积：
+\[
+ \langle y,+|\chi\rangle=\frac{1-\ii(1-\ii)}{\sqrt6}=\frac{1-\ii-1}{\sqrt6}=\frac{-\ii}{\sqrt6}.
+\]
+因此测得 $y+$ 的概率为 $p(y+)=|\langle y,+|\chi\rangle|^2=1/6$，测得 $y-$ 的概率为 $p(y-)=1-1/6=5/6$。
+
+\textbf{求期望值与结论：}利用 $\langle S_x\rangle=\hbar\operatorname{Re}(a^*b)$、$\langle S_y\rangle=\hbar\operatorname{Im}(a^*b)$、$\langle S_z\rangle=\frac{\hbar}{2}(|a|^2-|b|^2)$，代入 $a^*b=(1-\ii)/3$ 得：
+\[
+ \langle S_x\rangle=\frac{\hbar}{3},\qquad
+ \langle S_y\rangle=-\frac{\hbar}{3},\qquad
+ \langle S_z\rangle=-\frac{\hbar}{6}.
+\]
+由此构造单位布洛赫矢量 $\bm n=2\langle\bm S\rangle/\hbar=(2,-2,-1)/3$，沿 $\bm n$ 方向测量自旋必以 $100\%$ 概率得到 $+\hbar/2$。（校勘：题面 (iv) 第三项误印成了 $S_y$，由对角矩阵可知实为 $S_z$。）
 \end{examplebox}
 从 $|z,+\rangle$ 先过 $y$-SG 分束，两支各占 $1/2$：若在两支分别测 $z$（或挡掉一支），每支条件概率又是 $1/2$，四个末端联合概率各占 $1/4$；但若未留下任何路径信息，并用反向场把两路空间模式与相对相位理想合束，振幅会相干加回原始 $|z,+\rangle$，最后测 $z$ 仍只出 $z+$。对未知入射束，先沿 $z$ 选留一支再过 $y$-SG，即可制得等强的 $y+,y-$ 两束。
 
@@ -46,7 +60,7 @@
  \Omega=\sqrt{\delta^2+\omega_1^2},\qquad
  P_{\mathrm{flip}}(t)=\frac{\omega_1^2}{\Omega^2}\sin^2(\Omega t/2).
 \]
-精确共振（$\delta=0$）时，持续 $t_\pi=\pi/\omega_1$ 的 $\pi$ 脉冲可实现 $100\%$ 全翻转；一旦失谐（$\delta\ne0$），最大翻转概率 $\omega_1^2/\Omega^2<1$，等多久也翻不彻底（用线偏振交变场时需取共旋分量，场幅约定差因子 $2$）。
+精确共振（$\delta=0$）时，持续 $t_\pi=\pi/\omega_1$ 的 $\pi$ 脉冲可实现 $100\%$ 全翻转；一旦失谐（$\delta\ne0$），最大翻转概率 $\omega_1^2/\Omega^2<1$，无论作用多久都无法完全翻转（用线偏振交变场时需取共旋分量，场幅约定差因子 $2$）。
 
 \section{实验读谱要点：ESR/EPR、NMR 与弛豫}
 ESR（EPR）测未配对电子，NMR 测有磁矩的原子核。室温下玻尔兹曼布居数差极微小，信号来自低能态的微弱过量。脉冲后纵向磁化恢复热平衡的时间为 $T_1$（自旋-晶格弛豫，Spin-Gitter-Relaxation），横向相位失相干时间为 $T_2$；MRI 用梯度场编码空间位置，靠不同组织的 $T_1,T_2$ 差异成像。邻近自旋会微调局域场：$N$ 个等价独立的邻近自旋-$1/2$ 核在一阶耦合下劈出 $N+1$ 条线（二项式强度比）；课件 EPR 例中一个 $I=1$ 的氮核先等强劈出 $3$ 条线，每条再被一个 $I=1/2$ 的氢核劈成 $2$ 条。读谱前先看清纵轴画的是直接吸收峰还是其一阶导数谱。

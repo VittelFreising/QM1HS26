@@ -5,7 +5,7 @@
 \[
  \ket\psi=\frac{2\ket{100}-\ket{210}+\sqrt2\ket{211}+\sqrt3\ket{21{-1}}+\sqrt2\ket{321}}{\sqrt{12}} .
 \]
-五个正交基矢的模方权重依次为 $(4,1,2,3,2)/12$（已归一）。记住：\textbf{正交基矢对应同一读数时，先各自取模方再把概率相加}（只有两项指向同一个基矢 $\ket{nlm}$ 时，才先合并复振幅再取模方）。
+五个正交基矢的模方权重依次为 $(4,1,2,3,2)/12$（已归一）。注意：\textbf{正交基矢对应同一读数时，应先各自取模方再将概率相加}（只有两项指向同一个基矢 $\ket{nlm}$ 时，才先合并复振幅再取模方）。
 \begin{center}
 \begin{tabularx}{\linewidth}{@{}llYl@{}}\toprule
 测量量 & 可能读数 & 归并后各读数的概率 & 期望值\\\midrule
@@ -14,7 +14,7 @@ $\hat{\bm L}^2$（看 $l$） & $0,\ 2\hbar^2,\ 6\hbar^2$ & $(4,\ 1+2+3=6,\ 2)/12
 $\hat L_z$（看 $m$） & $-\hbar,\ 0,\ +\hbar$ & $(3,\ 4+1=5,\ 2+2=4)/12$ & $+\hbar/12$\\\bottomrule
 \end{tabularx}
 \end{center}
-\stripe{\textbf{原解答勘误（Serie 8 Lösung 第 2 页）}\quad $\av H/E_1=(4+6/4+2/9)/12=103/216$，代公式表 $E_1=-13.6\ev$ 得 $\av H\simeq-6.49\ev$。原解答末行误写为 $+(103/206)\cdot13.6\ev$。束缚能级全为负，平均值必为负！}
+\stripe{\textbf{原解答勘误（Serie 8 Lösung 第 2 页）}\quad $\av H/E_1=(4+6/4+2/9)/12=103/216$，代公式表 $E_1=-13.6\ev$ 得 $\av H\simeq-6.49\ev$。原解答末行误写为 $+(103/206)\cdot13.6\ev$。束缚能级均为负值，期望值也应为负。}
 \blocktitle{简并坍缩：若第一下只测能量且读出 $E_2$，哪些信息还留着？}
 $\Pr(E_2)=6/12=1/2$。投影必须保留初态里所有 $n=2$ 的项及原有相对符号，再除以 $\sqrt{6/12}$：
 \[
@@ -23,7 +23,7 @@ $\Pr(E_2)=6/12=1/2$。投影必须保留初态里所有 $n=2$ 的项及原有相
 虽然 $E_2$ 完整子空间有 $4$ 个态，但初态中 $\ket{200}$ 系数本就为零。故在此末态上接着测 $\bm L^2$ 必得 $2\hbar^2$，接着测 $L_z=+\hbar$ 的条件概率则是 $2/6=1/3$。
 \blocktitle{看轨道图读径向分布：体密度 vs.\ 薄球壳概率}
 角向归一后，半径落在 $r\sim r+\dd r$ 薄球壳内的概率为 $P(r)\dd r=r^2|R_{nl}(r)|^2\dd r$。$1s$ 态单位体积密度在核中心最高，但乘球壳面积因子 $r^2$ 后，$P(r)\propto r^2\ee^{-2r/a_B}$ 在原点为零、在 $a_B$ 达峰（峰值不是死板圆轨道，不同壳层分布可重叠）。
-\checkline{Serie 8 (iv) 的 $sp^2$ 态系数为 $1,(\sqrt3-1)/\sqrt2,-(\sqrt3+1)/\sqrt2$：模方和为 $5$（先归一！），仅第二项符合 $l=1,m=+1$，故测得 $L^2=2\hbar^2,L_z=+\hbar$ 的概率为 $(2-\sqrt3)/5\simeq5.36\%$。}
+\checkline{Serie 8 (iv) 的 $sp^2$ 态系数为 $1,(\sqrt3-1)/\sqrt2,-(\sqrt3+1)/\sqrt2$：模方和为 $5$（需先归一化），仅第二项符合 $l=1,m=+1$，故测得 $L^2=2\hbar^2,L_z=+\hbar$ 的概率为 $(2-\sqrt3)/5\simeq5.36\%$。}
 
 \unitpage{feld}{V\quad Atome im Magnetfeld}{磁场中的原子：塞曼能级劈裂图与自旋共振}{题库 66、69--76\quad ·\quad Serie 10，Aufgabe 1--2\quad ·\quad Formelblatt 7、8、13}
 \blocktitle{由给定 $S,L,J$ 画出钠双线（D$_1$、D$_2$）塞曼能级图（Niveauschema）}
@@ -59,19 +59,19 @@ $\Pr(E_2)=6/12=1/2$。投影必须保留初态里所有 $n=2$ 的项及原有相
 \end{tikzpicture}
 \source{横线旁数字为 $\Delta E/(\mu_BB)$。发射箭头遵守选择定则：\textcolor{sea}{绿线 $\Delta m_J=0$}，\textcolor{rust}{棕线 $|\Delta m_J|=1$}（不按真实能标缩放）。}
 \end{center}
-\blocktitle{算谱线偏移：严守 $\Delta m_J=0,\pm1$，拿“上态位移减下态位移”}
-如 D$_2$ 最高态 $m_J=+3/2$ 只能连向 $+1/2$（差值 $2-1=+1$），连向 $-1/2$ 因 $|\Delta m_J|=2$ 禁戒必须删去！对全部允许箭头做差，得到相对零场谱线的光子能量偏移：
+\blocktitle{算谱线偏移：依据 $\Delta m_J=0,\pm1$，用“上态位移减下态位移”}
+如 D$_2$ 最高态 $m_J=+3/2$ 只能连向 $+1/2$（差值 $2-1=+1$），连向 $-1/2$ 因 $|\Delta m_J|=2$ 禁戒而不允许。对全部允许箭头做差，得到相对零场谱线的光子能量偏移：
 \[
  \mathrm D_1:\quad \left\{\pm\tfrac23,\ \pm\tfrac43\right\}\mu_BB,\qquad
  \mathrm D_2:\quad \left\{\pm\tfrac13,\ \pm1,\ \pm\tfrac53\right\}\mu_BB .
 \]
 \blocktitle{电子与质子的自旋共振（Spinresonanz）对比}
 共振条件 $hf=\Delta E$：电子 $f_e\simeq 2\mu_B B/h$，质子换核磁子 $\mu_N=\mu_Bm_e/m_p$ 得 $f_p=5.586\mu_N B/h$。在 $B=1\,\mathrm T$ 下分别约 $28.0\,\mathrm{GHz}$ 与 $42.6\,\mathrm{MHz}$（比值约 $658$），源于质子重、核磁矩小得多（写角频率要乘 $2\pi$）。
-\focus{算频移防坑}\quad 如 D$_1$ 从上态 $m_J=+1/2$ 跳到下态 $-1/2$，光子能量偏移为 $(\tfrac13+1)\mu_B B$，$1\,\mathrm T$ 下 $\Delta f=\tfrac43\mu_BB/h\simeq18.7\,\mathrm{GHz}$（频率升高对应波长变短；漏减下态会把结果算小四倍！）。
+\focus{频移计算提示}\quad 如 D$_1$ 从上态 $m_J=+1/2$ 跳到下态 $-1/2$，光子能量偏移为 $(\tfrac13+1)\mu_B B$，$1\,\mathrm T$ 下 $\Delta f=\tfrac43\mu_BB/h\simeq18.7\,\mathrm{GHz}$（频率升高对应波长变短；若漏减下态位移，结果会偏小至四分之一）。
 \checkline{由 $hc|(589.0\,\mathrm{nm})^{-1}-(589.6\,\mathrm{nm})^{-1}|$ 知钠零场精细分裂约 $2.14\,\mathrm{meV}$，远大于 $1\,\mathrm T$ 下的 $\mu_BB=0.0579\,\mathrm{meV}$，弱场近似成立。}
 
 \unitpage{pauli}{Kurzfragen\quad 77--86}{多电子体系：把“反对称→空间距离→实验结果”串成因果链}{Serie 12 (i--iii、v--vii)\quad ·\quad Kapitel 8\quad ·\quad Recap 15}
-\stripe{本章在考纲中全属理解解释题。高分作答三步走：\textbf{先点明对称性或屏蔽条件 $\to$ 再说明它如何改变空间分布或束缚强弱 $\to$ 最后落到一个可观测的实验结果上}。（Serie 12 (iv) 洪特规则与光谱项符号明确不考。）}
+\stripe{本章在考纲中均属理解解释题。作答思路：\textbf{先点明对称性或屏蔽条件 $\to$ 再说明它如何改变空间分布或束缚强弱 $\to$ 最后落到一个可观测的实验结果上}。（Serie 12 (iv) 洪特规则与光谱项符号不在考试范围内。）}
 \blocktitle{77--79、82\quad 分清“方程不可分离”与“全同费米子反对称”}
 \focus{为什么氦原子没有精确解析解？}\quad 电子间排斥项 $e^2/(4\pi\varepsilon_0|\bm r_1-\bm r_2|)$ 同时绑住两个坐标，总方程无法拆成两个独立的类氢单电子方程。
 
@@ -86,10 +86,10 @@ $\Pr(E_2)=6/12=1/2$。投影必须保留初态里所有 $n=2$ 的项及原有相
 单重态（Singulett） & $(\ket{\uparrow\downarrow}-\ket{\downarrow\uparrow})/\sqrt2$ & 反对称 & 对称\\[2pt]
 三重态（Triplett） & $\ket{\uparrow\uparrow},\ (\ket{\uparrow\downarrow}+\ket{\downarrow\uparrow})/\sqrt2,\ \ket{\downarrow\downarrow}$ & 对称 & 反对称\\\bottomrule
 \end{tabularx}\par
-三重态自旋对称，被迫搭配反对称空间函数：在 $\bm r_1=\bm r_2$ 处必为零，两电子近距相遇概率减小，平均库仑排斥能随之降低！这种空间交换效应即交换相互作用（Austauschwechselwirkung）。用 $\av{\bm S_1\cdot\bm S_2}=\tfrac{\hbar^2}2[S(S+1)-\tfrac32]$ 可算得单、三重态分别为 $-3\hbar^2/4$ 与 $+\hbar^2/4$。
-\blocktitle{81、84--86\quad 材料表征三大实例：用实验观测量收尾}
+三重态自旋对称，被迫搭配反对称空间函数：在 $\bm r_1=\bm r_2$ 处必为零，两电子近距相遇概率减小，平均库仑排斥能随之降低。这种空间交换效应即交换相互作用（Austauschwechselwirkung）。用 $\av{\bm S_1\cdot\bm S_2}=\tfrac{\hbar^2}2[S(S+1)-\tfrac32]$ 可算得单、三重态分别为 $-3\hbar^2/4$ 与 $+\hbar^2/4$。
+\blocktitle{81、84--86\quad 材料表征三个实例：结合实验观测量说明}
 \begin{itemize}[itemsep=4pt]
-\item \textbf{铁原子电离：} 填充顺序不能倒过来当电离顺序！在铁中 $3d$ 能级低于 $4s$（填 $4s$ 是为缓解紧凑 $3d$ 壳层内的排斥以降低总能量）；电离优先拔最高已占能级 $4s$，得 $\mathrm{Fe}^{2+}:[\mathrm{Ar}]\,3d^6$。
+\item \textbf{铁原子电离：} 填充顺序不能直接逆推为电离顺序。在铁中 $3d$ 能级低于 $4s$（填 $4s$ 是为缓解紧凑 $3d$ 壳层内的排斥以降低总能量）；电离优先移走最高已占能级 $4s$，得 $\mathrm{Fe}^{2+}:[\mathrm{Ar}]\,3d^6$。
 \item \textbf{XPS 碳化学位移：} 强电负性邻原子抽走价电子电荷，对核的静电屏蔽（Abschirmung）减弱，内层碳 $1s$ 受核束缚更紧、结合能升高，故芯层电子虽不成键也能灵敏反映化学环境。
 \item \textbf{XAS 多重吸收峰：} $2p\to3d$ 激发同时留下内层 $2p$ 空穴与额外 $3d$ 电子，强烈的静电与交换耦合劈出多个不同能量的关联终态，单电子轨道能级差不足以解释多峰结构。
 \end{itemize}
