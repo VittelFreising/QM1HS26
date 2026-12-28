@@ -62,86 +62,86 @@
 \vspace{6mm}
 {\LARGE Kapitel 1--8\par}
 \vspace{9mm}
-{\large 中文解释\quad 德语专有名词\quad 公式与解题方法\par}
+{\large 直白中文讲义\quad 考场核心德语术语\quad 公式与解题套路\par}
 \vspace{16mm}
-\begin{core}{这份总结要帮助你做到什么}
-把实验现象与理论联系起来；从一个具体问题写出 Schrödinger-Gleichung；正确使用 Normierung、Operatoren 与 Anschlussbedingungen；算出结果后解释其物理含义，并检查单位和极限。
+\begin{core}{这份总结帮你解决什么问题}
+把实验现象背后的物理图像讲透；拿到具体题目能一步步列出薛定谔方程（Schrödinger-Gleichung）；熟练运用归一化（Normierung）、算符（Operatoren）与边界衔接条件（Anschlussbedingungen）完成求解；算完数值后能检查单位与极限，并用考官期待的物理语言解释结果。
 \end{core}
 \vfill
 \begin{tabularx}{\textwidth}{@{}lY@{}}
-依据 & HS26 的 Folien 1--8、Recap、Skript、Serie 0--12 与 Lösung、Fragenkatalog、QM-Formelblatt。\\[5pt]
-范围 & 从 Kapitel 0 的数学准备到 Kapitel 8 的多电子体系，含三组自测与练习索引。\\[5pt]
-版本 & HS26 考试版，含 12 月版讲义与 Serie 12。\\
+依据 & HS26 学期课件（Folien 1--8）、总复习（Recap）、讲义（Skript）、习题与解答（Serie 0--12 及 Lösung）、官方题库（Fragenkatalog）与随卷公式表（QM-Formelblatt）。\\[5pt]
+范围 & 从 Kapitel 0 数学预备知识到 Kapitel 8 多电子体系，附三套自测题与习题检索表。\\[5pt]
+版本 & HS26 期末备考版，已完整纳入 12 月终版讲义与 Serie 12。\\
 \end{tabularx}
 \end{titlepage}
 \pagenumbering{roman}
 \chapter*{阅读方法与范围}
 \addcontentsline{toc}{chapter}{阅读方法与范围}
-\term{先理解，再计算，再解释。}每章按“物理问题、基本关系、必要推导、题型、易错点”组织。中文负责解释，德语保留课程概念；HOMO、LUMO、STM 等沿用材料中的通用缩写。公式旁的条件也是公式的一部分。
+\term{先抓物理图像，再动笔计算，最后回到物理解释。}每一章都按照“为什么要引入这个概念 → 核心公式与适用前提 → 关键推导脉络 → 考场标准做题步骤 → 高频易错点”展开。正文用通顺直白的中文讲清物理逻辑，在核心概念首次出现时附上考卷使用的德语专有名词；HOMO、LUMO、STM、XPS、XAS 等材料学通用缩写保持原样。请务必把公式旁边的适用前提当成公式的一部分来记——考场上套错前提比算错数更容易丢分。
 
-\begin{core}{考试准备的依据}
-Fragenkatalog 第 1 页列出考试形式。笔试 150 分钟，允许使用 Taschenrechner 和随卷发放的 Formelblatt。第一部分为 Kurzfragen，部分出自题库。第二部分有三道大题，其中一道考 Zeitentwicklung，另外两道从五类专题中选取。每道大题都要求解释物理意义。
+\begin{core}{考试形式与明确不考的范围}
+官方题库（Fragenkatalog）第 1 页给出了期末考试规则：闭卷笔试 150 分钟，允许使用计算器（Taschenrechner）以及考场随卷发放的公式表（Formelblatt）。试卷分为两部分：第一部分是简答题（Kurzfragen），部分直接出自题库；第二部分是三道计算与分析大题，其中必有一道考查时间演化（Zeitentwicklung），另外两道从五类核心专题中选取。每道大题都要求用文字解释计算结果的物理含义。
 
-\term{明确排除。}Kapitel 9（Störungstheorie）、推导（Herleitungen）、Serie 5 从 (ii) 起，以及 Termsymbole 和 Hundsche Regeln。文中保留的推导供理解。给定 $S,L,J$ 求 Zeeman 分裂、写出并求解含时方程仍须掌握。
+\term{明确不考的内容：}Kapitel 9 微扰理论（Störungstheorie）、纯公式推导（Herleitungen）、Serie 5 第 (ii) 问起的小问，以及光谱项符号（Termsymbole）的推求与洪特规则（Hundsche Regeln）。本文保留的简短推导只是为了帮你看懂公式的来龙去脉，无需死背推导过程；但\textbf{给定量子数 $S,L,J$ 求塞曼分裂、列出并求解含时演化方程}依然是必考重点。
 \end{core}
 
-\term{三次复习的用法。}第一次顺序阅读并自己重做灰色例题；第二次遮住推导，按各节方法独立列方程；最后使用附后的公式索引与 Selbsttest，定位仍不会解释的地方。仅能认出公式，还不足以说明会解题。
+\term{三轮复习建议。}第一遍顺着往下读，遇到灰色例题框先盖住解答自己算一遍；第二遍遮住正文推导，试着面对物理情景独立列出方程和边界条件；第三遍用书末的公式速查表与自测题（Selbsttest）查漏补缺，凡是讲不清物理原因的题目立刻翻回对应章节。光看着公式觉得眼熟，到了考场上是写不出完整步骤的。
 
-\term{接着上一版读。}复习到 Kapitel 7 后，从 Serie 10 的钠谱线和 Serie 11 的含时自旋接着读。Kapitel 8 配合 Serie 12 解释 Pauli-Prinzip、交换和材料谱学。临考可用独立的《考试专项复习》按题型练习，再用两份《考试题库》先作答后核对。
+\term{各章衔接路线。}学完 Kapitel 7 的磁场与自旋基础后，紧接着阅读 Serie 10 的钠黄光双线分裂与 Serie 11 的自旋含时演化实战；随后进入 Kapitel 8，结合 Serie 12 把泡利不相容原理（Pauli-Prinzip）、交换相互作用和材料谱学串成整体。考前冲刺阶段，可先用独立的《考试专项复习》按题型练手，再用两份《考试题库》先限时作答、后对照批改。
 
-\term{引用约定。}Kapitel 0--3 引用 10 月 9 日版，Kapitel 4--7 原章节沿用 11 月 27 日版。后续补充和 Kapitel 8 用 12 月 16 日版。“Skript S.\,x”指纸面页码，PDF 页为 $x+5$。课件用 Folie，练习用 Serie、Aufgabe 和小题编号。
+\term{资料页码约定。}Kapitel 0--3 对应 10 月 9 日版讲义，Kapitel 4--7 主体沿用 11 月 27 日版讲义，后续补充与 Kapitel 8 对应 12 月 16 日终版讲义。文中“Skript S.\,x”均指讲义纸面页码（对应 PDF 页码为 $x+5$）。课件按页码标为 Folie，习题按 Serie、Aufgabe 与小题号定位。
 
-\term{符号约定。}$\Psi(x,t)$ 表示完整的 zeitabhängige Wellenfunktion；$\psi(x)$ 或 $\phi(x)$ 表示其空间部分。源材料有时对两者都写 $\psi$。$\Delta x$ 与 $\Delta p$ 一律指 Standardabweichung。$E$ 是 Gesamtenergie，$E-V$ 才是局部 kinetische Energie。散射振幅 $t$ 与时间 $t$ 靠上下文区分。
+\term{符号约定。}$\Psi(x,t)$ 表示完整的含时波函数（zeitabhängige Wellenfunktion），$\psi(x)$ 或 $\phi(x)$ 表示不含时的空间波函数（原课件和讲义有时会把两者都简写为 $\psi$，审题时要看清是否含时间因子）。$\Delta x$ 与 $\Delta p$ 一律表示标准差（Standardabweichung）。$E$ 为总能量（Gesamtenergie），$E-V$ 才是局部动能（kinetische Energie）。透射振幅 $t$ 与时间变量 $t$ 按上下文区分。
 
 \tableofcontents
 \clearpage
 \pagenumbering{arabic}
 \setcounter{chapter}{-1}
-\chapter{必要工具：Mathematische Voraussetzungen}
+\chapter{数学预备知识（Mathematische Voraussetzungen）}
 \src{Skript Kap.\,0，S.\,1--12；Serie 0，Aufg.\,1--2}
 
-\section{Komplexe Zahlen 与 Phase}
+\section{复数与相位（Komplexe Zahlen und Phase）}
 \begin{align}
  z&=a+\ii b=r\ee^{\ii\varphi}, &r&=\sqrt{a^2+b^2},\\
  \ee^{\ii\varphi}&=\cos\varphi+\ii\sin\varphi,
  &z^*&=a-\ii b=r\ee^{-\ii\varphi},\\
  |z|^2&=z^*z=a^2+b^2,&|\ee^{\ii\varphi}|^2&=1.
 \end{align}
-乘法让 Betrag 相乘、Phase 相加。计算 $\varphi$ 时必须判断象限；单独使用 $\arctan(b/a)$ 会漏掉 $\pi$ 的差别，可写作 $\operatorname{atan2}(b,a)$。
+两个复数相乘时，模长（Betrag）相乘，相位（Phase）相加。求相位角 $\varphi$ 时必须先看实部和虚部落在哪个象限：直接按计算器的 $\arctan(b/a)$ 在二、三象限会差一个 $\pi$，标准写法是象限反正切 $\operatorname{atan2}(b,a)$。
 
-\begin{pitfall}{Betragsquadrat 不是普通平方}
-对一般复数 $z$，$z^2\ne |z|^2$。例如 $z=\ii$ 时 $z^2=-1$，但 $|z|^2=1$。同样，Wahrscheinlichkeitsdichte 应写成 $\Psi^*\Psi$，不能直接写 $\Psi^2$。
+\begin{pitfall}{模平方（Betragsquadrat）绝不是普通平方}
+对一般复数 $z$，$z^2\ne |z|^2$。例如 $z=\ii$ 时 $z^2=-1$，但模平方 $|z|^2=z^*z=1$。同样，量子力学中的概率密度（Wahrscheinlichkeitsdichte）必须写成 $\Psi^*\Psi$，绝对不能直接写成 $\Psi^2$。
 \end{pitfall}
 
-\term{globale Phase 与 relative Phase。}整体乘常数 $\ee^{\ii\alpha}$ 不改变物理状态。但只改变 Superposition 中一个分量的 Phase，会改变 Interferenzterm。因而知道 $|\Psi|^2$ 通常不足以重建完整的 $\Psi$。
+\term{全局相位（globale Phase）与相对相位（relative Phase）。}给整个波函数统一乘一个常数相位因子 $\ee^{\ii\alpha}$，所有可观测量的计算结果都丝毫不变，代表同一个物理态。但如果只改变叠加态（Superposition）中某一项的相位，两项之间的干涉项（Interferenzterm）就会发生改变。正因为取模平方会抹去相位信息，仅知道概率密度 $|\Psi|^2$ 通常无法反推出完整的波函数 $\Psi$。
 
-\section{Ebene Welle：导数与传播方向}
-对 $\Psi=A\ee^{\ii(kx-\omega t)}$，
+\section{平面波（Ebene Welle）：求导与传播方向}
+对一维平面波 $\Psi=A\ee^{\ii(kx-\omega t)}$ 求偏导，对时间求导会带出 $-\ii\omega$，对空间求导会带出 $\ii k$：
 \begin{equation}
  \partial_t\Psi=-\ii\omega\Psi,\qquad
  \partial_x\Psi=\ii k\Psi,\qquad
  \partial_x^2\Psi=-k^2\Psi.
 \end{equation}
-固定 Phase $kx-\omega t=\text{const.}$ 得到 $x=(\omega/k)t+\text{const.}$。当 $k,\omega>0$ 时它向右传播；$\ee^{\ii(-kx-\omega t)}$ 向左传播。
+要判断波向哪边传播，只需盯住一个等相位点 $kx-\omega t=\text{const.}$，移项得 $x=(\omega/k)t+\text{const.}$。当 $k,\omega>0$ 时，$t$ 增大则 $x$ 增大，波向右传播；反之 $\ee^{\ii(-kx-\omega t)}$ 向左传播。波数、角频率与相速度（Phasengeschwindigkeit）的关系为
 \begin{equation}
  k=\frac{2\pi}{\lambda},\qquad \omega=2\pi f,\qquad
  v_{\mathrm{ph}}=\frac{\omega}{k}.
 \end{equation}
-代入经典 Wellengleichung $\partial_t^2\Psi/c^2=\partial_x^2\Psi$ 得 $\omega^2=c^2k^2$。Schallwelle 的 Druck 等可测量场取实数值；Materiewelle 的复数 $\Psi$ 则直接用于量子计算，其实部一般不能独立代表同一状态。
+将其代入经典波动方程（Wellengleichung）$\partial_t^2\Psi/c^2=\partial_x^2\Psi$ 可得 $\omega^2=c^2k^2$。要注意经典波与量子波的区别：声波的压强、电磁波的电场等经典可测物理量都取实数值，复数写法只是计算工具；而物质波（Materiewelle）的复波函数 $\Psi$ 本身就承载完整的量子状态，必须直接用复数形式参与运算，单独取其实部一般不再代表原来的量子态。
 
-\section{Eigenwert、Orthogonalität 与积分}
-\term{Eigenwertgleichung} $\op A\phi=a\phi$ 的判断方法是：作用 Operator 后，是否得到原函数乘一个与位置无关的常数？不是看到函数长得像正弦就能判断。
+\section{本征值、正交性与常用积分（Eigenwert und Orthogonalität）}
+检验\term{本征值方程（Eigenwertgleichung）}$\op A\phi=a\phi$ 是否成立，标准只有一条：把算符（Operator）$\op A$ 作用在函数 $\phi$ 上，看结果是否等于“原函数 $\phi$ 乘上一个与位置无关的常数 $a$”。千万不要看到函数长得像正弦或指数就不假思索地当成本征函数。
 
-对于离散 Orthonormalbasis，
+对一组离散的正交归一基（Orthonormalbasis），展开与投影关系为
 \begin{equation}
  \int\phi_m^*(x)\phi_n(x)\dd x=\delta_{mn},\qquad
  \psi=\sum_n c_n\phi_n,\qquad c_n=\int\phi_n^*\psi\dd x.
 \end{equation}
-若 $\psi$ normiert，则 $\sum_n|c_n|^2=1$。这些式子在求时间演化和不同 Energie 的概率时会反复出现。
+若波函数 $\psi$ 已归一化（normiert），则展开系数的模平方和满足 $\sum_n|c_n|^2=1$。这套式子在后面求时间演化和能量测量概率时每章都会用到。
 
-\term{Symmetrie 可以省计算。}在对称区间上，ungerade Funktion 的积分为零；gerade Funktion 的积分可化为正半轴积分的两倍。使用前先检查整个 Integrand，而不只是检查 $\psi$。
+\term{利用奇偶对称性（Symmetrie）省去多余积分。}在对称区间 $[-a,a]$ 上，奇函数（ungerade Funktion）的积分为零；偶函数（gerade Funktion）的积分等于正半轴积分的两倍。下笔前务必检查\emph{整个被积函数}（而不只是波函数 $\psi$ 本身）的奇偶性。
 
-常用积分（$a>0$）：
+考试高频积分与欧拉换算（$a>0$）：
 \begin{align}
  \int_{-\infty}^{\infty}\ee^{-x^2/a^2}\dd x&=a\sqrt\pi, &
  \int_{-\infty}^{\infty}x^2\ee^{-x^2/a^2}\dd x&=\frac{\sqrt\pi a^3}{2},\\
@@ -149,140 +149,141 @@ Fragenkatalog 第 1 页列出考试形式。笔试 150 分钟，允许使用 Tas
  \sin\alpha&=\frac{\ee^{\ii\alpha}-\ee^{-\ii\alpha}}{2\ii}.
 \end{align}
 
-\section{Einheiten 与快速估算}
+\section{单位换算与快速估算}
 \begin{center}
 \begin{tabularx}{\textwidth}{@{}lY@{}}
 \toprule
-关系 & 用途\\\midrule
-$1\ev=1.602\times10^{-19}\,\mathrm J$ & 把 $\mathrm{eV}$ 代入 SI 公式前转换为 J。\\
-$h=6.626\times10^{-34}\,\mathrm{J\,s}$ & $h=2\pi\hbar$，两者不能互换而漏掉 $2\pi$。\\
-$\hbar\simeq1.055\times10^{-34}\,\mathrm{J\,s}$ & 与 $k$、$\omega$ 配对。\\
-$hc\simeq1240\,\mathrm{eV\,nm}$ & $\lambda[\mathrm{nm}]=1240/E_\gamma[\mathrm{eV}]$。\\
-$\hbar^2/(2m_e)\simeq0.03810\,\mathrm{eV\,nm^2}$ & 直接估算 $E=0.03810\,k^2$，$k$ 用 $\mathrm{nm}^{-1}$。\\
-$k_BT\simeq25.9\,\mathrm{meV}$（300 K） & 与 Energieabstand 比较，判断热激发的相对大小。\\
+换算关系 & 考场用途\\\midrule
+$1\ev=1.602\times10^{-19}\,\mathrm J$ & 把电子伏特（$\mathrm{eV}$）代入国际单位制（SI）公式前先换成焦耳。\\
+$h=6.626\times10^{-34}\,\mathrm{J\,s}$ & 注意 $h=2\pi\hbar$，用频率 $f$ 时配 $h$，千万别漏掉 $2\pi$。\\
+$\hbar\simeq1.055\times10^{-34}\,\mathrm{J\,s}$ & 用波数 $k$、角频率 $\omega$ 时一律配 $\hbar$。\\
+$hc\simeq1240\,\mathrm{eV\,nm}$ & 光子波长与能量速算：$\lambda[\mathrm{nm}]\simeq1240/E_\gamma[\mathrm{eV}]$。\\
+$\hbar^2/(2m_e)\simeq0.03810\,\mathrm{eV\,nm^2}$ & 电子动能速算：$E[\mathrm{eV}]\simeq0.03810\,k^2$（$k$ 取 $\mathrm{nm}^{-1}$）。\\
+$k_BT\simeq25.9\,\mathrm{meV}$（300 K） & 室温热能尺度，用来与能级间距比较以判断热激发强弱。\\
 \bottomrule
 \end{tabularx}
 \end{center}
-\term{DGL 的三种局部解。}后面所有分段常数 Potential 都来自：
+\term{二阶常微分方程的三种局部通解。}后面所有分段常数势场都只是在拼接以下三种标准解：
 \begin{equation}
  \psi''=-k^2\psi\Rightarrow A\ee^{\ii kx}+B\ee^{-\ii kx};\quad
  \psi''=\kappa^2\psi\Rightarrow C\ee^{\kappa x}+D\ee^{-\kappa x};\quad
  \psi''=0\Rightarrow A+Bx.
 \end{equation}
-最后一种对应局部 $E=V$，不能硬套 $k\ne0$ 的结果。
+最后一种对应局部总能量恰好等于势能（$E=V$）的临界情形，此时必须写线性函数 $A+Bx$，不能硬套 $k\ne0$ 的公式再去令 $k=0$。
 
-\chapter{Anfänge der Quantenmechanik}
+\chapter{量子力学的起源（Anfänge der Quantenmechanik）}
 \src{Kapitel 1，Folie 1--34；Skript Kap.\,1，S.\,13--26；Serie 1}
 
-\section{为什么需要 Quantenmechanik？}
-经典模型在微观尺度上出现定性错误：带电 Elektron 在核外做 Kreisbewegung 时持续加速，应辐射并坠入核内；Gleichverteilungssatz 无法解释 Festkörper 的低温 Wärmekapazität；经典 Hohlraumstrahlung 在高频发散；Photoeffekt 存在与强度无关的阈值；原子出现离散 Spektrallinien。
+\section{为什么经典物理在微观尺度失效？}
+把经典力学和经典电动力学直接搬到原子尺度，会遇到一连串定性错误：带负电的电子绕原子核做圆周运动时具有向心加速度，按经典电磁学应当不断辐射电磁波并瞬间坠入原子核；经典能量均分定理（Gleichverteilungssatz）解释不了固体在低温下热容的急剧下降；经典空腔辐射（Hohlraumstrahlung）在高频端算出的能量发散到无穷大；光电效应（Photoeffekt）存在一个只看频率、与光强无关的截止阈值；原子发射和吸收的光谱呈现分立的谱线（Spektrallinien），而不是连续谱。
 
-这与 Materialwissenschaft 直接相关：原子稳定性、chemische Bindung、optische Eigenschaften、elektrische Leitfähigkeit 和 Wärmekapazität 都取决于微观状态。Kapitel 1 的目标是解释为什么要改变理论描述，而不只是记历史人物和年份。
+这些问题直接关系到材料科学的核心：原子为什么稳定、化学键（chemische Bindung）如何形成、材料的光学颜色、导电性与热容由什么决定，全都取决于微观量子态。学习第一章不是为了背历史年份，而是要搞清楚哪一个实验逼着我们放弃了哪一条经典假设。
 
 \begin{center}
-\begin{tabularx}{\textwidth}{@{}P{30mm}YY@{}}
+\begin{tabularx}{\textwidth}{@{}P{35mm}YY@{}}
 \toprule
-实验或现象 & 经典困难 & 需要的新认识\\\midrule
-Hohlraum\-strahlung & 高频 Energie 发散 & Energieaustausch 的 Quantelung\\
-Photoeffekt & 强光仍可能没有 Elektron 逸出 & 单个 Photon 的 Energie 为 $hf$\\
-Materiebeugung & 粒子轨迹无法给出 Interferenz & Materiewelle，$p=\hbar k$\\
-Spektrallinien & 连续 Kreisbahnen 无法自然给离散线 & 离散 Energie 与 Übergang\\
+关键实验或现象 & 经典理论的死结 & 必须引入的量子观念\\\midrule
+空腔辐射（Hohlraum\-strahlung） & 高频段辐射能量密度发散 & 电磁场与物质的能量交换是量子化的\\
+光电效应（Photoeffekt） & 频率不够时，光再强也打不出电子 & 光由光子组成，单光子能量为 $hf$\\
+物质波衍射（Materiebeugung） & 经典粒子轨道无法产生干涉条纹 & 微观粒子具有波动性，动量 $p=\hbar k$\\
+原子分立谱线（Spektrallinien） & 连续圆轨道无法解释分立跃迁频率 & 原子能级是分立的，跃迁对应能级差\\
 \bottomrule
 \end{tabularx}
 \end{center}
 
-\section{Hohlraumstrahlung 与 Plancksches Strahlungsgesetz}
-\subsection{Modendichte 乘平均 Energie}
-\term{schwarzer Körper}吸收全部入射 Strahlung。其平衡 Strahlungsspektrum 由 Temperatur 决定；真实物体还受 Emissivität 影响。把 Hohlraum 中的场分解成 Moden，有
+\section{空腔辐射与普朗克辐射定律（Plancksches Strahlungsgesetz）}
+\subsection{模式密度乘上单个模式的平均能量}
+理想的\term{黑体（schwarzer Körper）}能完全吸收所有照射到它上面的电磁辐射。它在热平衡下的辐射频谱完全由温度 $T$ 决定；真实材料表面还要再乘一个与波段有关的发射率（Emissivität）$\varepsilon$。把空腔中的驻波电磁场分解为一个个振动模式（Moden），每单位体积、每单位频率间隔内的\term{模式密度（Modendichte）}以及对应的谱能量密度为
 \begin{equation}
  g(f)=\frac{8\pi f^2}{c^3},\qquad
  u_f(f,T)=g(f)\,\overline E(f,T).
 \end{equation}
-这里 $g$ 是\emph{每单位体积、每单位频率}的 Modendichte。若像 Skript 那样用 $\rho(f)=\dd N/\dd f$ 表示整个 Hohlraum 的 Modenzahl，则 $g=\rho/V$，不要漏掉体积。
+注意这里的 $g(f)$ 已经除以了空腔体积 $V$。如果像讲义里那样用 $\rho(f)=\dd N/\dd f$ 表示整个空腔的总模式数密度，换算时满足 $g=\rho/V$，千万别漏掉体积因子。
 
-经典 Rayleigh-Jeans 使用 $\overline E=k_BT$，得到 $u_f\propto f^2T$。积分 $\int_0^\infty u_f\dd f$ 发散，即 \term{Ultraviolettkatastrophe}。
+经典瑞利-金斯（Rayleigh-Jeans）公式直接套用能量均分定理，令每个模式的平均能量为 $\overline E=k_BT$，结果得出 $u_f\propto f^2T$。把它对全部频率积分 $\int_0^\infty u_f\dd f$ 会直接发散到无穷大，这就是著名的\term{紫外灾难（Ultraviolettkatastrophe）}。
 
-Planck 假定 Energie 以 $hf$ 的整数倍交换，得到
-\begin{core}{Plancksches Strahlungsgesetz}
+普朗克假定频率为 $f$ 的模式只能以 $hf$ 的整数倍交换能量，由此导出：
+\begin{core}{普朗克辐射定律（Plancksches Strahlungsgesetz）}
 \begin{equation}
  \bar n=\frac{1}{\ee^{hf/(k_BT)}-1},\qquad
  \overline E=hf\bar n,\qquad
  u_f(f,T)=\frac{8\pi hf^3}{c^3}\frac{1}{\ee^{hf/(k_BT)}-1}.
 \end{equation}
-$\bar n$ 是 mittlere Besetzungszahl，不是只能处于 $[0,1]$ 的单一事件概率。$u_f\dd f$ 才是该 Frequenzintervall 中的 Energiedichte。
+式中 $\bar n$ 是该模式的\textbf{平均光子占据数（mittlere Besetzungszahl）}，它可以大于 $1$，不是取值在 $[0,1]$ 之间的单事件概率；乘上 $\dd f$ 后的 $u_f\dd f$ 才是落在该频率微元内的能量密度。
 \end{core}
 
-\subsection{用 Grenzfälle 理解公式}
-令 $x=hf/(k_BT)$。当 $x\ll1$，$\ee^x-1\simeq x$，故 $\overline E\simeq k_BT$，恢复 Rayleigh-Jeans。反之 $x\gg1$ 时，$\overline E\simeq hf\ee^{-hf/(k_BT)}$，高频贡献受到指数抑制，对应 Wiensche Näherung。
+\subsection{用高低频极限（Grenzfälle）读懂普朗克公式}
+令无量纲比值 $x=hf/(k_BT)$。在低频或高温极限 $x\ll1$ 下，泰勒展开 $\ee^x-1\simeq x$，于是平均能量 $\overline E\simeq k_BT$，自动退化回经典的瑞利-金斯公式；而在高频或低温极限 $x\gg1$ 下，$\overline E\simeq hf\ee^{-hf/(k_BT)}$，高频模式因为激发门槛 $hf$ 远高于热能 $k_BT$ 而被指数压低，对应维恩近似（Wiensche Näherung），彻底消除了紫外发散。
 
-对全频率积分得到总 Energiedichte $u\propto T^4$。相应的 \term{Stefan-Boltzmann-Gesetz} 为
+把 $u_f(f,T)$ 对所有频率从 $0$ 积到 $\infty$，总能量密度满足 $u\propto T^4$。由此得到物体表面的总辐射功率，即\term{斯特藩-玻尔兹曼定律（Stefan-Boltzmann-Gesetz）}：
 \begin{equation}
  P=\varepsilon\sigma A T^4,\qquad
  \sigma\simeq5.67\times10^{-8}\,\mathrm{W\,m^{-2}\,K^{-4}}.
 \end{equation}
-这是发射 Leistung；考虑 Umgebung 的净辐射交换时，在相应理想条件下用 $T^4-T_{\mathrm{U}}^4$。Pyrometer 依据 Strahlung 推断 Temperatur，使用时须知道相应波段的 Emissivität。
+上式给出的是物体向外辐射的功率；若考虑物体与温度为 $T_{\mathrm{U}}$ 的周围环境之间的净辐射热交换，理想条件下把 $T^4$ 换成 $T^4-T_{\mathrm{U}}^4$。工业上常用的光学高温计（Pyrometer）就是通过测热辐射推算温度的，前提是必须知道待测材料在工作波段的发射率 $\varepsilon$。
 
-\begin{pitfall}{不要把不同 Spektraldichte 直接替换变量}
-$u_f$ 按频率定义。若改写成 $u_\lambda$，必须满足 $u_\lambda\dd\lambda=u_f|\dd f|$，带上 Jacobian $|\dd f/\dd\lambda|=c/\lambda^2$。频谱峰的位置不能简单用 $f=c/\lambda$ 直接转换。
+\begin{pitfall}{频率谱密度与波长谱密度不能直接代换自变量}
+$u_f$ 是按单位频率定义的，若要改写成按单位波长定义的 $u_\lambda$，必须保证同一波段内的能量相等：$u_\lambda\dd\lambda=u_f|\dd f|$，即必须乘上雅可比行列式 $|\dd f/\dd\lambda|=c/\lambda^2$。也正因如此，$u_f$ 的峰值频率与 $u_\lambda$ 的峰值波长之间\textbf{不满足}简单的 $f_{\max}=c/\lambda_{\max}$。
 \end{pitfall}
 
-\subsection{Spezifische Wärme：定性掌握}
-经典 Dulong-Petit 对 $N$ 个原子给 $C_V=3Nk_B$，每 mol 为 $3R$。当 $k_BT$ 远小于某一 Schwingungsquant $hf$，该 Mode 难以被激发，不能再按经典方式贡献 $k_B$。因此低温 Wärmekapazität 降低，高温逐渐恢复经典结果。Einstein-/Debye-Modell 在这里用于解释方向，不展开后续 Festkörpertheorie 的完整推导。
+\subsection{固体的比热容（Spezifische Wärme）：定性图像}
+经典的杜隆-珀替定律（Dulong-Petit）给出 $N$ 个原子的固体定容热容为 $C_V=3Nk_B$（即每摩尔 $3R$）。量子图像下，晶格振动的能量量子为 $hf$：当低温下热能 $k_BT \ll hf$ 时，高频振动模式根本激发不起来（被“冻结”了），没法像经典振子那样贡献 $k_B$ 的热容，所以低温热容随温度降低而趋于零；到高温区 $k_BT \gg hf$ 时所有模式充分激发，又回到经典的 $3R$。爱因斯坦模型与德拜模型（Einstein-/Debye-Modell）在本课只需掌握这一物理趋势，不要求展开固体物理中的完整积分推导。
 \src{Skript S.\,17--22；Kapitel 1，Folie 9--13}
 
-\section{Lichtquanten 与 Photoeffekt}
-\term{Photon}满足 $E_\gamma=hf=hc/\lambda$、$p_\gamma=h/\lambda=E_\gamma/c$。Photoeffekt 中，单个 Photon 把 Energie 传给 Elektron；只有克服 Austrittsarbeit $W_A$ 后才能逸出。
-\begin{core}{Photoeffekt 的计算链}
+\section{光量子与光电效应（Photoeffekt）}
+单个光子（Photon）的能量与动量分别为 $E_\gamma=hf=hc/\lambda$ 和 $p_\gamma=h/\lambda=E_\gamma/c$。在光电效应中，\emph{一个光子一次性把全部能量交给一个电子}；电子至少要克服材料的\term{逸出功（Austrittsarbeit）}$W_A$ 才能脱离金属表面。
+\begin{core}{光电效应的计算公式链}
 \begin{equation}
  E_{\mathrm{kin,max}}=hf-W_A=eU_g,\qquad
  f_g=\frac{W_A}{h},\qquad \lambda_g=\frac{hc}{W_A}.
 \end{equation}
-$U_g$ 表示 Gegenspannung 的大小。只有 $hf\ge W_A$ 才达到阈值；$hf>W_A$ 时有正的最大 kinetische Energie。较高强度在固定频率且高于阈值时主要增加 Photonenzahl 与 Photostrom，不增加每个 Photon 的 Energie。
+其中 $U_g$ 是刚好把最快光电子挡回去所需的\textbf{遏止电压（Gegenspannung）}大小。只有 $hf\ge W_A$（即波长短于截止波长 $\lambda_g$）时才能打出电子。在频率固定且高于阈值的前提下，增大光强只会成比例地增加每秒到达的光子数与光电流（Photostrom），\textbf{不会}提高单个光子的能量，因此最大初动能和遏止电压都不变。
 \end{core}
-已知 Intensität $\mathcal I$ 与照射面积 $A$ 时，先算 Leistung，再算数率：
+题目给出光强（辐照度）$\mathcal I$ 和照射面积 $A$ 时，标准算法是“先算总光功率，再算每秒光子数，最后乘电荷得光电流”：
 \begin{equation}
  P=\mathcal I A,\qquad \dot N_\gamma=\frac{P}{hf},\qquad
  I_e=e\eta\dot N_\gamma.
 \end{equation}
-$\eta$ 是有效的 Quantenausbeute。Serie 1 假设完全吸收且每个足够高能的 Photon 产生一个逸出 Elektron，即 $\eta=1$；这不是所有真实材料的通用值。
+这里 $\eta$ 是有效量子产率（Quantenausbeute）。Serie 1 默认理想情况：光被完全吸收，且每个能量达标的光子都恰好打出一个逸出电子（即取 $\eta=1$）；真实材料中 $\eta$ 往往远小于 $1$。
 
-\begin{examplebox}{Serie 1，Aufg.\,2：先判阈值，再算 Photostrom}
-铝电极 $r=1\,\mathrm{cm}$，$W_A=4.1\ev$，$\mathcal I=1\,\mathrm{W\,m^{-2}}$，$\lambda=250\,\mathrm{nm}$。
+\begin{examplebox}{Serie 1，Aufg.\,2：先核对阈值，再算光电流与辐射力}
+半径 $r=1\,\mathrm{cm}$ 的铝电极，逸出功 $W_A=4.1\ev$，用光强 $\mathcal I=1\,\mathrm{W\,m^{-2}}$、波长 $\lambda=250\,\mathrm{nm}$ 的紫外光照射。
 \begin{align*}
- E_\gamma&=1240/250\ev\simeq4.96\ev>W_A,\\
+ E_\gamma&=1240/250\ev\simeq4.96\ev>W_A\quad\text{（超过阈值，能打出电子）},\\
  P&=\mathcal I\pi r^2=3.14\times10^{-4}\,\mathrm W,\\
  \dot N_e&\simeq3.95\times10^{14}\,\mathrm{s^{-1}},\qquad
- I_e\simeq63\,\mathrm{\mu A}.
+ I_e=e\dot N_e\simeq63\,\mathrm{\mu A}.
 \end{align*}
-源解答约为 $64\,\mathrm{\mu A}$，这里的差别来自舍入。若波长变为 $500\,\mathrm{nm}$ 且强度加倍，$E_\gamma=2.48\ev<W_A$，理想单 Photon 模型给 $I_e=0$。阈值波长约 $302\,\mathrm{nm}$。
+（官方解答约入后写作 $64\,\mathrm{\mu A}$。）若改用波长 $500\,\mathrm{nm}$、光强翻倍的光照射，单光子能量只有 $E_\gamma=2.48\ev<W_A$，理想单光子模型下光电流直接为 $I_e=0$。铝的截止波长为 $\lambda_g\simeq1240/4.1\simeq302\,\mathrm{nm}$。
 
-拓展小题：完全吸收时辐射作用力 $F=P/c\simeq1.05\,\mathrm{pN}$；Strahlungsdruck 为 $p_{\mathrm{rad}}=F/A=\mathcal I/c$。力与压强须区分。
+拓展小问：光被完全吸收时，光束对电极施加的辐射力为 $F=P/c\simeq1.05\,\mathrm{pN}$；单位面积上的\textbf{辐射压强（Strahlungsdruck）}才是 $p_{\mathrm{rad}}=F/A=\mathcal I/c$。答题时务必看清问的是力（单位 $\mathrm N$）还是压强（单位 $\mathrm{Pa}$）。
 \end{examplebox}
 
-\section{Materiewellen 与 de-Broglie-Relation}
+\section{物质波与德布罗意关系（de-Broglie-Relation）}
+实物粒子同样具有波动性，动量与波长的关系由德布罗意公式给出：
 \begin{equation}
  \bm p=\hbar\bm k,\qquad \lambda=\frac hp,
  \qquad E_{\mathrm{kin}}=\frac{p^2}{2m}\quad(v\ll c).
 \end{equation}
-从静止经 Beschleunigungsspannung $U$ 加速的粒子有 $E_{\mathrm{kin}}=|q|U$，因此
+电荷量为 $q$ 的粒子从静止开始经过加速电压（Beschleunigungsspannung）$U$ 加速后，获得动能 $E_{\mathrm{kin}}=|q|U$，代入上式可得：
 \begin{equation}
  \lambda=\frac{h}{\sqrt{2m|q|U}},\qquad
  \lambda_e[\mathrm{nm}]\simeq\frac{1.227}{\sqrt{U[\mathrm V]}}.
 \end{equation}
-同一 kinetische Energie 下 $\lambda\propto m^{-1/2}$，同一 Geschwindigkeit 下 $\lambda\propto m^{-1}$。这两种比较不能混为一谈。电子的非相对论估算不应直接外推到很高加速电压。
+做比较题时要看清固定的是哪个量：\textbf{动能相同}时，动量 $p=\sqrt{2mE_{\mathrm{kin}}}$，所以 $\lambda\propto m^{-1/2}$；\textbf{速度相同}时，$p=mv$，所以 $\lambda\propto m^{-1}$。另外，上式是非相对论公式，不能直接外推到上百千伏的高能电子显微镜电压。
 
-\begin{examplebox}{Serie 1，Aufg.\,1：同 Energie 与同 Wellenlänge}
-$U_e=3\,\mathrm V$ 时，$\lambda_e\simeq0.708\,\mathrm{nm}$。同为 $3\ev$ 的 Proton 有
+\begin{examplebox}{Serie 1，Aufg.\,1：同能量对比与同波长对比}
+电子经 $U_e=3\,\mathrm V$ 加速后，德布罗意波长为 $\lambda_e\simeq0.708\,\mathrm{nm}$。同样具有 $3\ev$ 动能的质子（Proton）质量大得多，波长短得多：
 \[
  \lambda_p=\lambda_e\sqrt{m_e/m_p}\simeq16.5\,\mathrm{pm}.
 \]
-若要 Elektron 也具有此 $\lambda_p$，同一 $p$ 要求 $m_eE_e=m_pE_p$，故 $U_e\simeq1836\times3\,\mathrm V=5.51\,\mathrm{kV}$。
+反过来，若想让电子也缩到 $\lambda_p$ 这么短的波长，两者必须具有相同的动量 $p$，即要求 $m_eE_e=m_pE_p$，电子所需的加速电压高达 $U_e\simeq1836\times3\,\mathrm V=5.51\,\mathrm{kV}$。
 
-同为 $3\ev$ 的 Photon 却有 $\lambda_\gamma\simeq413\,\mathrm{nm}$。原因是 Photon 满足 $E=pc$，非相对论 Materie 满足 $E_{\mathrm{kin}}=p^2/(2m)$。Tennisball（$58\,\mathrm g$、$30\,\mathrm{m/s}$）的 $\lambda\simeq3.81\times10^{-34}\,\mathrm m$，干涉尺度极难分辨。
+同样是 $3\ev$ 能量的光子，波长却是 $\lambda_\gamma\simeq1240/3\simeq413\,\mathrm{nm}$，比 $3\ev$ 电子长了近六百倍！根源在于光子无静止质量、满足 $E=pc$，而非相对论实物粒子满足 $E_{\mathrm{kin}}=p^2/(2m)$。至于宏观网球（$58\,\mathrm g$、$30\,\mathrm{m/s}$），算出的波长只有 $\lambda\simeq3.81\times10^{-34}\,\mathrm m$，远小于任何原子尺度，根本不可能观察到衍射。
 \end{examplebox}
 
-\section{Bohrsches Atommodell 与 Spektrallinien}
-这个模型是历史过渡：用经典 Coulomb-Kreisbahn 加上额外 Quantisierungsbedingung，能够给出 wasserstoffartige Einelektronensysteme 的 Energie，但不是后续 Wellenmechanik 中的真实轨道图像。
+\section{玻尔原子模型与光谱线（Bohrsches Atommodell）}
+玻尔模型是半经典向全量子过渡的桥梁：它一边沿用经典的库仑圆轨道受力平衡，一边强行加上“轨道周长必须容纳整数个德布罗意波长”的驻波量子化条件（Quantisierungsbedingung）。虽然这种“确定轨道”的图像后来被波函数推翻，但它算出的类氢单电子体系（wasserstoffartige Systeme）能级公式依然准确：
 \begin{align}
  2\pi r_n&=n\lambda \quad\Longrightarrow\quad mvr_n=n\hbar,\\
  \frac{mv^2}{r_n}&=\frac{Ze^2}{4\pi\varepsilon_0r_n^2},\\
@@ -290,347 +291,350 @@ $U_e=3\,\mathrm V$ 时，$\lambda_e\simeq0.708\,\mathrm{nm}$。同为 $3\ev$ 的
  E_n=-\frac{Z^2}{n^2}\mathrm{Ry},\\
  a_B&\simeq0.0529\,\mathrm{nm},\qquad\mathrm{Ry}\simeq13.6\ev.
 \end{align}
-以上按 Skript 使用 Elektronenmasse，忽略核运动的修正。把 Elektron 放到无穷远处的 Energie 定为零，所以 gebundene Zustände 的 Energie 为负。
+以上公式按讲义约定直接使用电子质量 $m_e$（忽略原子核跟着微动带来的约化质量修正）。因为把“电子离核无穷远且静止”定为能量零点，所以所有被原子核束缚住的\term{束缚态（gebundene Zustände）}总能量都是负数。
 
-Emission 从 $m>n$ 跃迁到 $n$：
+电子从高能级 $m>n$ 跃迁回低能级 $n$ 时发射光子（Emission）：
 \begin{equation}
  hf=E_m-E_n=Z^2\mathrm{Ry}\left(\frac1{n^2}-\frac1{m^2}\right).
 \end{equation}
-Lyman-Serie 终态 $n=1$，Balmer-Serie $n=2$，Paschen-Serie $n=3$。Absorption 取同样的正 Energieunterschied，但跃迁方向相反。
+氢原子光谱中，跳回终态 $n=1$ 的紫外谱线系叫莱曼系（Lyman-Serie），终态 $n=2$ 的可见光系叫巴耳末系（Balmer-Serie），终态 $n=3$ 的红外系叫帕邢系（Paschen-Serie）。吸收光谱（Absorption）的能级差公式完全一样，只是电子从低能级跳往高能级。
 
-\begin{examplebox}{一个 Spektrallinie 的估算}
-对 Wasserstoff 的 $3\to2$，$\Delta E=13.6(1/4-1/9)\ev\simeq1.89\ev$，故 $\lambda\simeq656\,\mathrm{nm}$。用 $E_3$ 或 $E_2$ 的绝对值代替差值会给错结果。
+\begin{examplebox}{氢原子巴耳末 $\mathrm{H}_\alpha$ 谱线速算}
+氢原子（$Z=1$）从 $n=3$ 跃迁到 $n=2$，能级差为 $\Delta E=13.6\times(1/4-1/9)\ev\simeq1.89\ev$，发射光子波长 $\lambda\simeq1240/1.89\simeq656\,\mathrm{nm}$（红光）。切记光子能量等于\textbf{两个能级的差值}，绝对不能拿单个能级 $|E_3|$ 或 $|E_2|$ 直接去求波长！
 \end{examplebox}
-模型不能可靠描述 Mehrelektronenatome，也不能自行解释为什么允许的状态不会持续辐射。后续用 stationäre Zustände 取代 Kreisbahnen。
+玻尔模型算不准多电子原子，也没法从根本上解释为什么处在特定轨道上的加速电子就不辐射能量。要彻底解决这些问题，必须用第二章的波函数和定态（stationäre Zustände）取代经典圆轨道。
 
-\section{本章应能解释的逻辑}
-Hohlraumstrahlung 要求 Energiequantelung；Photoeffekt 直接关联单 Photon 的 Energie；Materiebeugung 表明 Materie 具有 Wellennatur；Bohr 用 stehende Welle 的条件得到离散 Energie，却缺少统一的演化方程。下一章的任务就是建立这套描述。
+\section{本章知识脉络小结}
+空腔辐射迫使我们承认能量交换的量子化；光电效应直接证实了单光子能量 $E_\gamma=hf$；电子衍射证明实物粒子同样是波（$p=\hbar k$）；玻尔用圆周驻波凑出了分立能级，但还缺一个支配物质波随空间和时间演化的基本动力学方程——这正是下一章的主角。
 
-\chapter{Wellenmechanik 与 Schrödinger-Gleichung}
+\chapter{波动力学与薛定谔方程（Wellenmechanik und Schrödinger-Gleichung）}
 \src{Kapitel 2，Folie 1--41；Skript Kap.\,2，S.\,28--53；Serie 2}
 
-\section{Doppelspalt：相加的是 Amplituden}
-两个不可区分的相干路径对应 $\Psi=\Psi_1+\Psi_2$，所以
+\section{双缝干涉（Doppelspalt）：叠加的是复振幅}
+当微观粒子可以通过两条物理上无法区分的相干路径到达屏幕时，相加的是波函数振幅 $\Psi=\Psi_1+\Psi_2$，因此屏幕上的概率密度为
 \begin{equation}
  |\Psi|^2=|\Psi_1|^2+|\Psi_2|^2+
  2\operatorname{Re}(\Psi_1^*\Psi_2).
 \end{equation}
-最后一项是 Interferenzterm。若两路振幅相等且 Phase 差为 $\Delta\varphi=k\Delta s$，
+最后一项就是产生明暗条纹的干涉项（Interferenzterm）。若两缝传来的波振幅大小均为 $|A|$，路程差引起的相位差为 $\Delta\varphi=k\Delta s$，则合成强度满足
 \begin{equation}
  |\Psi|^2\propto4|A|^2\cos^2\!\frac{\Delta\varphi}{2}.
 \end{equation}
-小角度、远场近似下，Spaltabstand 为 $d$、Schirmabstand 为 $D$，屏上坐标为 $x$，则
+在远场小角度近似（屏幕距离 $D$ 远大于双缝间距 $d$）下，屏幕上位置 $x$ 处的波程差、亮纹中心位置与相邻条纹间距分别为：
 \begin{equation}
  \Delta s\simeq\frac{dx}{D},\qquad
  x_n=\frac{n\lambda D}{d},\qquad \Delta x_{\mathrm{Streifen}}=\frac{\lambda D}{d}.
 \end{equation}
-Maxima 对应 $\Delta s=n\lambda$，Minima 对应 $\Delta s=(n+1/2)\lambda$。真实有限 Spaltbreite 还产生 Einzelspalt 的 Beugungshülle，上式只表示双缝因子。
+亮纹极大值对应波程差 $\Delta s=n\lambda$，暗纹极小值对应 $\Delta s=(n+1/2)\lambda$。实际狭缝总有有限宽度，因此真实图样还会套上一层单缝衍射包络（Beugungshülle），上式描述的是其中的双缝干涉细条纹。
 
-即使一次只有一个 Elektron 在装置中，许多次局部 Treffer 仍能积累出 Interferenzmuster。若装置留下可区分的 Weginformation，干涉会消失或减弱。关键在物理上的信息可区分性，而不是是否有人看屏幕。
+哪怕把电子枪调弱到\emph{每次装置里只有一个电子飞过}，屏幕上起初看似随机的一个个亮点，累积几万次后依然会拼出完整的干涉条纹。反过来，只要实验装置在物理上留下了可区分的路径信息（Weginformation）——哪怕没有任何人去读探测器的屏幕——两路就失去了相干性，干涉项消失，退化成两条单缝强度的简单相加 $|\Psi_1|^2+|\Psi_2|^2$。
 
-\begin{pitfall}{Deutung 与计算结果要区分}
-课程采用 Kopenhagener Deutung：不为自由传播中的单个 Quantenobjekt 指定经典轨迹，只预测 Messwahrscheinlichkeiten。这里沿用该解释。不同 Deutungen 的讨论不改变本总结使用的计算规则；不把“没有任何其他解释”当作额外定理。
+\begin{pitfall}{区分物理诠释（Deutung）与具体的计算法则}
+本课程采用哥本哈根诠释（Kopenhagener Deutung）：不去给自由飞行中的单个微观粒子编造经典轨道，只用波函数预测测量结果的概率分布。无论从哲学上讨论哪种量子力学诠释，都不会改变我们做题用的任何一条数学计算规则。
 \end{pitfall}
 
-\section{Zeitabhängige Schrödinger-Gleichung}
-\subsection{由 Dispersionsrelation 理解其形式}
-对 freies Teilchen，
+\section{含时薛定谔方程（Zeitabhängige Schrödinger-Gleichung）}
+\subsection{从自由粒子的色散关系看方程为什么长这样}
+对势能为零的自由粒子（freies Teilchen），能量与动量的非相对论关系给出色散关系（Dispersionsrelation）：
 \begin{equation}
  E=\hbar\omega=\frac{\hbar^2k^2}{2m}
  \quad\Longrightarrow\quad\omega(k)=\frac{\hbar k^2}{2m}.
 \end{equation}
-一阶 Zeitableitung 给 $-\ii\omega$，二阶 Ortsableitung 给 $-k^2$。对 ebene Welle，
+回顾第 0 章平面波的求导性质：对时间求一阶导会带出 $-\ii\omega$，对空间求二阶导会带出 $-k^2$。要想对平面波自动还原出上面的能量关系，最直接的偏微分方程就是
 \begin{equation}
- \ii\hbar\partial_t\Psi=-\frac{\hbar^2}{2m}\partial_x^2\Psi
+ \ii\hbar\partial_t\Psi=-\frac{\hbar^2}{2m}\partial_x^2\Psi.
 \end{equation}
-恰好实现这个关系。这是合理性说明；Schrödinger-Gleichung 本身作为 Postulat 引入。
+注意这只是帮我们理解方程结构的合理性引导，并不是从经典物理“推导”出了量子力学——加上势能项后的薛定谔方程本身是作为量子力学的基本公设（Postulat）引入的。
 
-\begin{core}{基本方程与 Hamilton-Operator}
+\begin{core}{含时薛定谔方程与哈密顿算符（Hamilton-Operator）}
 \begin{equation}
  \ii\hbar\frac{\partial\Psi(\bm r,t)}{\partial t}=\op H\Psi(\bm r,t),
  \qquad\op H=-\frac{\hbar^2}{2m}\nabla^2+V(\bm r,t).
 \end{equation}
-适用于本课程这里讨论的非相对论、无 Spin 的单粒子标量 Potential 模型。$\nabla^2=\partial_x^2+\partial_y^2+\partial_z^2$。
+适用前提：非相对论、暂不计自旋的单粒子在标量势场 $V(\bm r,t)$ 中运动，其中拉普拉斯算符 $\nabla^2=\partial_x^2+\partial_y^2+\partial_z^2$。
 \end{core}
 
-\term{一阶时间方程。}给定 $\Psi(\bm r,0)$、Hamilton-Operator 和边界条件，即确定后续 $\Psi$。\term{linear 与 homogen。}同一 Hamilton-Operator 下，解的线性组合仍是解，但物理状态还须 Normierung。\term{Zeitumkehr。}对实数且不依赖时间的标量 $V$，若 $\Psi(\bm r,t)$ 是解，则 $\Psi^*(\bm r,-t)$ 也是解。
+方程的三个关键数学性质：\term{对时间是一阶导数}，所以只要给定初始时刻的波函数 $\Psi(\bm r,0)$、哈密顿算符和边界条件，此后任意时刻的 $\Psi(\bm r,t)$ 就唯一确定了；\term{线性且齐次（linear und homogen）}，因此同一个 $\op H$ 的几个解做线性叠加仍然是解（这也是量子叠加原理的数学基础，但叠加完别忘了重新归一化）；\term{时间反演对称性（Zeitumkehr）}，当势能 $V$ 为实函数且不显含时间时，若 $\Psi(\bm r,t)$ 是方程的解，则取复共轭并把 $t$ 换成 $-t$ 得到的 $\Psi^*(\bm r,-t)$ 也是解。
 
-\subsection{Bornsche Wahrscheinlichkeitsdeutung 与 Normierung}
+\subsection{玻恩概率诠释（Bornsche Wahrscheinlichkeitsdeutung）与归一化}
 \begin{align}
  \rho(\bm r,t)&=|\Psi(\bm r,t)|^2, &
  \int_{\mathbb R^3}\rho\dd^3r&=1,\\
  P(\bm r\in\Omega,t)&=\int_\Omega|\Psi|^2\dd^3r,&
  P(a\le x\le b,t)&=\int_a^b|\Psi(x,t)|^2\dd x.
 \end{align}
-在 1D 中 $[\Psi]=\mathrm{m^{-1/2}}$，在 3D 中 $[\Psi]=\mathrm{m^{-3/2}}$。$\rho$ 是 Dichte，可以大于 $1$；无量纲的区间概率必须在 $[0,1]$ 内。连续分布在一个数学点的概率为零，实验测到的是有限分辨率内的事件。
+量纲检查：因为概率无量纲，一维波函数的单位是 $[\Psi]=\mathrm{m^{-1/2}}$，三维波函数的单位是 $[\Psi]=\mathrm{m^{-3/2}}$。要特别注意：\textbf{$\rho=|\Psi|^2$ 是带单位的概率密度，它的数值完全可以大于 $1$}（例如在宽度 $0.1\,\mathrm{nm}$ 的区间内集中分布时，$\rho$ 可达 $10\,\mathrm{nm}^{-1}$）；只有对一段区间积分算出来的无量纲概率 $P$，才必须落在 $[0,1]$ 之间。连续分布中“恰好在某一个几何点 $x=x_0$ 找到粒子”的概率恒为零，实际探测器测到的总是一小段有限空间窗口内的积分概率。
 
-\begin{core}{本章五条 Postulate 的课程表述}
+\begin{core}{课程讲义归纳的五条基本公设（Postulate）}
 \begin{enumerate}
-\item 时间演化遵守 Schrödinger-Gleichung。
-\item $|\Psi(\bm r,t)|^2$ 给出 Ortswahrscheinlichkeitsdichte，并满足 Normierung。
-\item 在本章的纯态描述中，normierte Wellenfunktion 包含状态的完整信息；仅 $|\Psi|^2$ 不够。
-\item Impulswellenfunktion 的 Betragsquadrat 给出 Impulswahrscheinlichkeitsdichte。
-\item 在 Ortsraum 中，$\op{\bm p}=-\ii\hbar\nabla$，$\op{\bm r}$ 为乘以 $\bm r$。
+\item 封闭量子系统的时间演化服从含时薛定谔方程。
+\item $|\Psi(\bm r,t)|^2$ 给出位置空间的概率密度，全空间积分满足归一化条件。
+\item 对纯态而言，归一化波函数包含了该量子态的全部物理信息（光有 $|\Psi|^2$ 不够）。
+\item 动量空间波函数的模平方 $|\widetilde\Psi(\bm p,t)|^2$ 给出动量测量的概率密度。
+\item 在位置表象（Ortsraum）中，位置算符 $\op{\bm r}$ 是直接乘以 $\bm r$，动量算符为 $\op{\bm p}=-\ii\hbar\nabla$。
 \end{enumerate}
 \end{core}
 \src{Skript S.\,35--41}
 
-\section{Operatoren、Erwartungswerte 与 Kommutator}
+\section{算符、期望值与对易子（Operatoren, Erwartungswerte und Kommutator）}
+力学量 $A$ 在状态 $\Psi$ 下的期望值（Erwartungswert）与方差定义为：
 \begin{equation}
  \avg{A}=\int\Psi^*\op A\Psi\dd x,\qquad
  (\Delta A)^2=\avg{A^2}-\avg A^2.
 \end{equation}
-先让 $\op A$ 作用到右侧 $\Psi$，再乘 $\Psi^*$ 并积分。Erwartungswert 是许多同样制备状态的测量平均值，不保证是单次 Messwert。
+书写顺序绝对不能颠倒：\textbf{必须先把算符 $\op A$ 作用在右边的 $\Psi$ 上，算完导数之后，再在左边乘上 $\Psi^*$ 做积分}。期望值物理上指的是“把一大批处于完全相同初态的系统拿来重复测量，所得读数的统计平均值”，它\emph{不一定}等于单次测量可能测出的某一个读数（比如双峰对称分布的平均值正好落在中间概率为零的节点上）。一维位置表象下的常用算符为：
 \begin{align}
  \op x\Psi&=x\Psi,&\op p\Psi&=-\ii\hbar\partial_x\Psi,\\
  \op p^2\Psi&=-\hbar^2\partial_x^2\Psi,&
  \op H&=\frac{\op p^2}{2m}+V(x).
 \end{align}
 
-\begin{examplebox}{Serie 2，Aufg.\,1：检验 Eigenfunktion}
-$\Psi=A\ee^{\ii(\bm k\cdot\bm r-\omega t)}$，其中 $\bm k\cdot\bm r=k_xx+k_yy+k_zz$。
+\begin{examplebox}{Serie 2，Aufg.\,1：驻波有确定动能，却没有确定动量}
+三维平面波 $\Psi=A\ee^{\ii(\bm k\cdot\bm r-\omega t)}$（其中 $\bm k\cdot\bm r=k_xx+k_yy+k_zz$）求导得：
 \[
  \nabla\Psi=\ii\bm k\Psi,\qquad
  \nabla^2\Psi=-(k_x^2+k_y^2+k_z^2)\Psi.
 \]
-所以 $\op{\bm p}\Psi=\hbar\bm k\Psi$，$\op T\Psi=\hbar^2k^2\Psi/(2m)$。
+可见 $\op{\bm p}\Psi=\hbar\bm k\Psi$、动能算符 $\op T\Psi=\hbar^2k^2\Psi/(2m)$，它同时是动量和动能的本征函数。
 
-对 $\sin kx$，$\op p\sin kx=-\ii\hbar k\cos kx$，不是原函数的常数倍；但 $\op p^2\sin kx=\hbar^2k^2\sin kx$。Energie 确定不意味着 Impuls 确定。
+但换成驻波 $\sin kx$ 时，$\op p\sin kx=-\ii\hbar k\cos kx$，函数形状从正弦变成了余弦，不是原函数的常数倍，因此\textbf{不是}动量算符的本征函数；再求一次导，$\op p^2\sin kx=\hbar^2k^2\sin kx$，又变回了原函数的常数倍！这说明粒子处于向右跑（$+\hbar k$）和向左跑（$-\hbar k$）的等权叠加：自由动能大小确定，但运动方向不确定。
 \end{examplebox}
 
-\term{Kommutator}定义为 $[\op A,\op B]=\op A\op B-\op B\op A$。用测试函数 $f(x)$ 检查顺序：
+两个算符的\term{对易子（Kommutator）}定义为 $[\op A,\op B]=\op A\op B-\op B\op A$。判断对易子不能干看算符符号，必须在右边放一个任意测试函数 $f(x)$ 老老实实展开乘积求导法则：
 \begin{align}
- \op p\op x f&=-\ii\hbar(f+xf'),&
+ \op p\op x f&=-\ii\hbar\partial_x(xf)=-\ii\hbar(f+xf'),&
  \op x\op p f&=-\ii\hbar xf',\\
  [\op x,\op p]&=\ii\hbar,&[\op p,\op x]&=-\ii\hbar.
 \end{align}
-非零结果来自 Produktregel。同一坐标与其对应 Impuls 不兼容；不同坐标之间、不同 Impulskomponenten 之间的 Kommutator 为零。
+多出来的那一项 $-\ii\hbar f$ 正是来自对乘积 $xf(x)$ 求导！这表明同一个方向的位置和动量互不对易，无法同时精确确定；而不同方向之间（如 $\op x$ 与 $\op p_y$）、或不同动量分量之间对易子均为零，可以同时精确测量。
 
-\begin{pitfall}{两条常见误用}
-$\avg p$ 不是 $\int(-\ii\hbar\partial_x)|\Psi|^2\dd x$。导数应作用于 $\Psi$，Phase 信息不能提前丢掉。
+\begin{pitfall}{期望值与对易子的两个高频扣分点}
+第一，算平均动量 $\avg p$ 时，绝对不能写成 $\int(-\ii\hbar\partial_x)|\Psi|^2\dd x$！求导算符只能作用在 $\Psi$ 上，如果提前取了模平方，承载运动方向的相位信息就被你亲手抹掉了。
 
-一般的 $[\op A,\op B]\ne0$ 并不排除个别共同 Eigenfunktion；它不能保证一整套 gemeinsame Eigenbasis。对 $[\op x,\op p]=\ii\hbar$ 这个特殊情况，才不存在共同的、具有确定 $x,p$ 的物理状态。
+第二，对一般算符而言，$[\op A,\op B]\ne0$ 的准确含义是“不存在一整套完备的共同本征基（gemeinsame Eigenbasis）”，并不排除在某个特殊子空间里恰好存在个别共同本征态（例如角动量 $l=0$ 态同时是 $L_x,L_y,L_z$ 本征值为 $0$ 的态）；只有像 $[\op x,\op p]=\ii\hbar$ 这种对易子等于非零常数的情形，才连一个共同本征态都不存在。
 \end{pitfall}
 
-\subsection{Fourier-Transformation：Ortsraum 与 Impulsraum}
-用 1D、$p$ 变量的对称约定，
+\subsection{傅里叶变换（Fourier-Transformation）：位置空间与动量空间}
+一维情况下采用对动量 $p$ 对称的傅里叶变换约定：
 \begin{align}
  \widetilde\Psi(p,t)&=\frac1{\sqrt{2\pi\hbar}}
  \int_{-\infty}^{\infty}\Psi(x,t)\ee^{-\ii px/\hbar}\dd x,\\
  \Psi(x,t)&=\frac1{\sqrt{2\pi\hbar}}
  \int_{-\infty}^{\infty}\widetilde\Psi(p,t)\ee^{\ii px/\hbar}\dd p.
 \end{align}
-于是 $\int|\widetilde\Psi|^2\dd p=1$，$|\widetilde\Psi|^2\dd p$ 是 Impulsintervall 的概率。在 Impulsraum 中，$\op p$ 变为乘法，$\op x=\ii\hbar\partial_p$。若改用 $k$ 积分，前因子变为 $1/\sqrt{2\pi}$，并且 $p=\hbar k$，不能把两种 Amplituden 与积分测度混用。
+只要 $\Psi(x,t)$ 已归一化，动量波函数也自动满足 $\int|\widetilde\Psi(p,t)|^2\dd p=1$，且 $|\widetilde\Psi(p,t)|^2\dd p$ 就是测出动量落在 $[p,p+\dd p]$ 内的概率。切到动量空间后，动量算符变成直接乘以 $p$，位置算符则变成 $\op x=\ii\hbar\partial_p$。注意如果改用波数 $k=p/\hbar$ 做积分变量，前面的系数要换成 $1/\sqrt{2\pi}$，两套约定的归一化测度不能混搭。
 
-\section{Stationäre Zustände 与时间演化}
-当 $V$ 不依赖时间，设 $\Psi(x,t)=\phi(x)f(t)$，分离后得
+\section{定态（Stationäre Zustände）与时间演化套路}
+只要势能 $V(x)$ 不显含时间，就可以用分离变量法试探 $\Psi(x,t)=\phi(x)f(t)$，代入含时方程两边同除以 $\phi f$ 得：
 \begin{equation}
  \frac{\ii\hbar f'(t)}{f(t)}=
  \frac{-\hbar^2\phi''(x)/(2m)+V(x)\phi(x)}{\phi(x)}=E.
 \end{equation}
-左右仅依赖不同变量，故等于同一个 Separationskonstante。得到
-\begin{core}{Zeitunabhängige Schrödinger-Gleichung}
+左边只含时间 $t$，右边只含坐标 $x$，要让它们恒相等，两边只能同时等于同一个分离常数 $E$（即总能量）：
+\begin{core}{不含时薛定谔方程与定态演化}
 \begin{equation}
  \op H\phi_n=E_n\phi_n,\qquad
  \Psi_n(x,t)=\phi_n(x)\ee^{-\ii E_nt/\hbar}.
 \end{equation}
-这是 Eigenwertproblem。对单个 Energieeigenzustand，$|\Psi_n(x,t)|^2=|\phi_n(x)|^2$ 不随时间变；对没有显含时间的 Observable，其分布与 Erwartungswert 也不随时间变。
+求解空间部分是一个本征值问题。对\textbf{单个}能量本征态而言，概率密度 $|\Psi_n(x,t)|^2=|\phi_n(x)|^2$ 完全不随时间变化，任何不显含时间的可观测量的概率分布和期望值也都恒定不变，因此称为\textbf{定态（stationärer Zustand）}。
 \end{core}
-stationär 并不表示 $\Psi$ 本身无时间变化，也不表示 kinetische Energie 必为零。
+简答题常考概念辨析：“处于定态”\textbf{不代表}波函数 $\Psi_n$ 本身不随时间转相位，也\textbf{不代表}电子静止不动或动能为零，只代表概率密度和各力学量的统计分布不随时间改变。
 
-一般初态先展开，再分别加上各自 Zeitfaktor：
+考场必考的\term{一般初态时间演化三步法}：先把 $t=0$ 的初态按能量本征基展开求出系数 $c_n$，然后\emph{给每一项各自乘上它自己的能量相位因子 $\ee^{-\ii E_nt/\hbar}$}：
 \begin{equation}
  \Psi(x,0)=\sum_n c_n\phi_n(x)
  \quad\Longrightarrow\quad
  \Psi(x,t)=\sum_n c_n\phi_n(x)\ee^{-\ii E_nt/\hbar}.
 \end{equation}
-在 Orthonormalbasis 中 $P(E_n)=|c_n|^2$、$\avg H=\sum_n|c_n|^2E_n$。对两种不同 Energie，
+在正交归一能量基下，测出能量 $E_n$ 的概率恒为 $P(E_n)=|c_n|^2$，平均能量恒为 $\avg H=\sum_n|c_n|^2E_n$。但只要叠加了两个\emph{不同能量}的本征态，概率密度就会随时间来回摆动：
 \begin{align}
- |\Psi|^2={}&|c_1\phi_1|^2+|c_2\phi_2|^2\\
+ |\Psi(x,t)|^2={}&|c_1\phi_1|^2+|c_2\phi_2|^2\nonumber\\
  &+2\operatorname{Re}\!\left[c_1^*c_2\phi_1^*\phi_2
- \ee^{-\ii(E_2-E_1)t/\hbar}\right].\nonumber
+ \ee^{-\ii(E_2-E_1)t/\hbar}\right].
 \end{align}
-Interferenzterm 通常随时间变化，其 Kreisfrequenz 为 $|E_2-E_1|/\hbar$，周期 $T=h/|E_2-E_1|$。若不同分量具有同一个 Energie（Entartung），整个 Superposition 仍属于该 Energie，也仍 stationär。
+交叉干涉项以角频率 $\omega_{21}=|E_2-E_1|/\hbar$ 振荡，振荡周期为 $T=h/|E_2-E_1|$。特例：如果叠加的几个态恰好具有\emph{相同的能量}（即存在\term{简并，Entartung}），它们共享同一个时间因子，提出来后整个叠加态依然是该能量的定态，概率密度不随时间晃动。
 
-\begin{examplebox}{时间演化的数量级}
-$E_2-E_1=2\ev$，则 $T\simeq2.07\,\mathrm{fs}$；同 Energie 的 Photon 对应 $\lambda=620\,\mathrm{nm}$。这是频率与 Energie 的关系，不能据此认定封闭系统自动发射 Photon。
+\begin{examplebox}{叠加态振荡周期的数量级感受}
+若两能级差 $E_2-E_1=2\ev$，概率密度的拍频周期为 $T=h/\Delta E\simeq2.07\,\mathrm{fs}$（飞秒量级）；若系统向外跃迁发射同能量的光子，对应波长为 $\lambda=1240/2=620\,\mathrm{nm}$。注意：孤立封闭系统里的叠加态只会自己来回振荡，只有在与外部电磁场耦合时才会真正辐射出光子。
 \end{examplebox}
 
-\section{Freie Wellenpakete、Dispersion 与 Unbestimmtheit}
-\subsection{为什么需要 Wellenpaket？}
-单个 ebene Welle 的 $|\Psi|^2=|A|^2$ 在无穷空间不衰减，不能用通常的积分 Normierung 为一个局域粒子。它仍可作为 Streuzustand 的理想化分量。连续叠加得到
+\section{自由波包、色散展宽与不确定性关系}
+\subsection{为什么要构造波包（Wellenpaket）？}
+单一平面波的概率密度 $|\Psi|^2=|A|^2$ 铺满整个无穷大空间，积分发散，没法归一化成一个局域在某处的真实粒子（只能在散射题里当作理想入射束使用）。把一簇波数相近的平面波连续叠加起来，利用波峰相长、远处相消就能拼出局域化的\term{波包（Wellenpaket）}：
 \begin{equation}
  \Psi(x,t)=\frac1{\sqrt{2\pi}}\int c(k)
  \ee^{\ii[kx-\omega(k)t]}\dd k.
 \end{equation}
-在满足适当条件下 $\int|c(k)|^2\dd k=1$。$c(k)$ 集中在 $k_0$ 附近时，包络中心的 Gruppengeschwindigkeit 为
+归一化条件为 $\int|c(k)|^2\dd k=1$。当动量谱 $c(k)$ 集中在中心波数 $k_0$ 附近时，波包整体包络的移动速度由\term{群速度（Gruppengeschwindigkeit）}决定，而非单个波峰的相速度：
 \begin{equation}
  v_g=\left.\frac{\dd\omega}{\dd k}\right|_{k_0}
  =\frac{\hbar k_0}{m}=\frac{p_0}{m},\qquad
  v_{\mathrm{ph}}=\frac{\omega(k_0)}{k_0}=\frac{p_0}{2m}.
 \end{equation}
-此处 $V=0$。$v_g$ 与经典 Teilchengeschwindigkeit 对应。给 Potential 加常数会改变绝对 Phase 与 $v_{\mathrm{ph}}$，却不改变运动的 $v_g$，所以不能用 $v_{\mathrm{ph}}$ 追踪粒子。
+（上式针对 $V=0$ 的自由粒子。）可以看到群速度 $v_g=p_0/m$ 正好对应经典粒子速度！给整个空间的势能统一加一个常数 $V_0$ 会改变频率 $\omega$ 和相速度 $v_{\mathrm{ph}}$，但导数 $v_g$ 完全不变，说明真正代表物质输运的是群速度。
 
-\subsection{Gaußsches Wellenpaket：统一使用\texorpdfstring{$\sigma$}{sigma}}
-先定义 $\sigma=\Delta x(0)$，避免材料中的 $a$ 具有两种含义：
+\subsection{高斯波包（Gaußsches Wellenpaket）：统一用标准差\texorpdfstring{$\sigma$}{sigma}记宽度}
+为了彻底避开讲义和习题集里字母 $a$ 定义不统一的大坑，我们统一令初始位置标准差 $\sigma=\Delta x(0)$：
 \begin{equation}
  \Psi(x,0)=\frac{1}{(2\pi\sigma^2)^{1/4}}
  \exp\!\left[-\frac{(x-x_0)^2}{4\sigma^2}+\ii k_0x\right].
 \end{equation}
-于是 $\avg x=x_0$、$\avg p=\hbar k_0$，并且
+此时初始平均位置为 $\avg x=x_0$，平均动量为 $\avg p=\hbar k_0$，位置与动量的标准差分别为：
 \begin{equation}
  \Delta x(0)=\sigma,\qquad \Delta k=\frac1{2\sigma},\qquad
  \Delta p=\frac{\hbar}{2\sigma}.
 \end{equation}
-对这个初始没有额外二次 Phase 的自由 Gauß-Paket，
+让这个初始时刻没有额外二次相位的自由高斯波包随时间演化，其概率密度始终保持高斯形状：
 \begin{align}
  |\Psi(x,t)|^2&=\frac1{\sqrt{2\pi}\sigma(t)}
  \exp\!\left[-\frac{(x-x_0-v_gt)^2}{2\sigma(t)^2}\right],\\
  \sigma(t)&=\sigma\sqrt{1+\left(\frac{\hbar t}{2m\sigma^2}\right)^2}.
 \end{align}
-包络中心匀速运动，Ortsverteilung 展宽；自由演化的 Impulsverteilung 保持不变。原因是 $\omega\propto k^2$ 的 Dispersion 使分量的相对 Phase 改变。理想 1D、单向传播且 $\omega=ck$ 的波包不发生这种展宽。
+物理图像非常清晰：波包中心以群速度 $v_g$ 匀速前进，动量分布 $|\widetilde\Psi(p)|^2$ 和 $\Delta p$ 在自由演化中\textbf{丝毫不变}，但空间宽度 $\sigma(t)$ 会越铺越宽！展宽的根源是物质波的非线性色散关系 $\omega=\hbar k^2/(2m)$：波包里走得快的短波分量和走得慢的长波分量渐渐拉开了距离（相比之下，真空中满足线性色散 $\omega=ck$ 的一维单向光脉冲就不会发生色散展宽）。
 
-\begin{pitfall}{Skript 的 $a$ 与 Serie 2 的 $a$ 不相同}
-Skript S.\,47 的表达中 $a=\Delta x(0)$。Serie 2，Aufg.\,2 使用
-$\psi=N\exp[-x^2/(2a^2)]$，对应 $|\psi|^2\propto\exp[-x^2/a^2]$，故 $\Delta x=a/\sqrt2$。将 $a$ 原样代入另一份材料的宽度公式会错一个 $\sqrt2$。
+\begin{pitfall}{千万看清题面里的参数 $a$ 是哪种定义！}
+讲义 Skript S.\,47 里的 $a$ 直接定义为标准差 $a=\Delta x(0)$，指数上写的是 $-x^2/(4a^2)$；而习题 Serie 2，Aufg.\,2 给出的波函数是 $\psi=N\exp[-x^2/(2a^2)]$，平方后 $|\psi|^2\propto\exp[-x^2/a^2]$，对应的标准差其实是 $\Delta x=a/\sqrt2$！考场上如果看都不看指数分母是 $2a^2$ 还是 $4a^2$ 就硬套现成公式，结果一定会差一个 $\sqrt2$。
 \end{pitfall}
 
-\begin{examplebox}{Serie 2，Aufg.\,2：从头算 Gauß-Paket}
-对 $\psi(x)=N\ee^{-x^2/(2a^2)}$，
+\begin{examplebox}{Serie 2，Aufg.\,2：从零手算高斯波包的四步标准流程}
+题设 $\psi(x)=N\ee^{-x^2/(2a^2)}$，利用第 0 章的高斯积分公式：
 \begin{align*}
- |N|^2a\sqrt\pi&=1\quad\Rightarrow\quad N=(\pi a^2)^{-1/4},\\
- \avg x&=0,\quad\avg{x^2}=a^2/2,\quad\avg p=0,\\
+ |N|^2\int_{-\infty}^{\infty}\ee^{-x^2/a^2}\dd x=|N|^2a\sqrt\pi&=1
+ \quad\Rightarrow\quad N=(\pi a^2)^{-1/4},\\
+ \avg x&=0\text{（奇函数对称性）},\quad\avg{x^2}=\frac{a^2}{2},\quad\avg p=0,\\
  \psi'&=-\frac{x}{a^2}\psi,\qquad
  \psi''=\left(\frac{x^2}{a^4}-\frac1{a^2}\right)\psi,\\
- \avg{p^2}&=-\hbar^2\int\psi^*\psi''\dd x=\frac{\hbar^2}{2a^2},\\
+ \avg{p^2}&=-\hbar^2\int\psi^*\psi''\dd x
+ =-\hbar^2\left(\frac{\avg{x^2}}{a^4}-\frac1{a^2}\right)=\frac{\hbar^2}{2a^2},\\
  \Delta x&=\frac a{\sqrt2},\qquad\Delta p=\frac{\hbar}{\sqrt2a},\qquad
  \Delta x\Delta p=\frac\hbar2.
 \end{align*}
-解题顺序：Normierung；利用 Symmetrie 求一阶矩；求二阶矩；最后做 Standardabweichung。不要用 $\avg p=0$ 代替 $\avg{p^2}$。
+标准四步：(1) 先归一化求 $N$；(2) 用奇偶对称性秒杀一阶矩 $\avg x,\avg p$；(3) 老实求二阶矩 $\avg{x^2},\avg{p^2}$；(4) 代入 $\sqrt{\avg{A^2}-\avg A^2}$ 开根号。切勿把 $\avg p=0$ 误当成 $\avg{p^2}=0$！
 \end{examplebox}
 
-\subsection{Heisenbergsche Unbestimmtheitsrelation}
-\begin{core}{应当使用的定义与不等式}
+\subsection{海森堡不确定性关系（Heisenbergsche Unbestimmtheitsrelation）}
+\begin{core}{标准差定义与不确定性下界}
 \begin{equation}
  \Delta x=\sqrt{\avg{x^2}-\avg x^2},\qquad
  \Delta p=\sqrt{\avg{p^2}-\avg p^2},\qquad
  \Delta x\Delta p\ge\frac\hbar2.
 \end{equation}
-这是同样制备的状态中 Messwerte 的散布限制，并非单纯由仪器不够精确导致。对这里的最小不确定度 Gauß-Paket，初始取等号；自由展宽后 $\Delta p$ 不变而 $\Delta x$ 增长。
+物理本质：这是量子态自身固有的统计涨落下界（即对一大批同样制备的粒子分别测 $x$ 和测 $p$，两套读数标准差的乘积不可能小于 $\hbar/2$），\textbf{绝不是}因为测量仪器不够精密或人为干扰造成的误差。无附加相位的初始高斯波包刚好取到等号（最小不确定度波包）；自由演化展宽后 $\Delta p$ 不变而 $\Delta x(t)$ 增大，乘积随之大于 $\hbar/2$。
 \end{core}
-更一般、在有关期望值与方差均存在的条件下，
+推广到任意两个可观测量 $\op A,\op B$（在相关期望值与方差均良定义的前提下）：
 \begin{equation}
  \Delta A\Delta B\ge\frac12\left|\avg{[\op A,\op B]}\right|.
 \end{equation}
-右侧是 Kommutator 的\emph{Erwartungswert}的绝对值，不是直接对 Operator 取绝对值。
+注意不等式右边是\textbf{先算对易子在当前量子态下的期望值，再取绝对值}，因此下界大小往往依赖于系统处于什么态。
 
-\begin{examplebox}{定位一个 Elektron 的代价（Serie 2，Aufg.\,2 vii）}
-若 $\Delta x=1\,\mathrm{nm}$ 且取最小不确定度，
+\begin{examplebox}{把电子限制在 $1\,\mathrm{nm}$ 内的动能代价（Serie 2，Aufg.\,2 vii）}
+若电子波包满足 $\Delta x=1\,\mathrm{nm}$ 且处于最小不确定度态，则动量与速度涨落至少为：
 \[
- \Delta p=5.27\times10^{-26}\,\mathrm{kg\,m/s},\qquad
+ \Delta p=\frac{\hbar}{2\Delta x}\simeq5.27\times10^{-26}\,\mathrm{kg\,m/s},\qquad
  \Delta v=\frac{\Delta p}{m_e}\simeq5.79\times10^4\,\mathrm{m/s}.
 \]
-若 $\avg p=0$，则 $\avg{E_{\mathrm{kin}}}=(\Delta p)^2/(2m_e)\simeq9.52\,\mathrm{meV}$，约为 300 K 下 $k_BT$ 的 $0.37$ 倍。这是该自由 Gauß-Paket 的动能，不是任意 Quantentopf 的精确 Grundzustandsenergie。
+即便波包整体静止（$\avg p=0$），它的平均动能也有 $\avg{E_{\mathrm{kin}}}=\avg{p^2}/(2m_e)=(\Delta p)^2/(2m_e)\simeq9.52\,\mathrm{meV}$，大约相当于室温（$300\,\mathrm K$）热能 $k_BT$ 的 $0.37$ 倍。注意这是自由高斯波包的局域化动能，和下一章硬壁势阱的精确基态零点能数值不同（势阱边界更陡，动能更高）。
 \end{examplebox}
 
-特征时间 $\tau=2m\sigma^2/\hbar$ 对应宽度增为 $\sqrt2\sigma$；真正加倍需要 $t_{\times2}=\sqrt3\tau$。对 $\sigma=1\,\mathrm{nm}$ 的 Elektron，$\tau\simeq17.3\,\mathrm{fs}$，$t_{\times2}\simeq29.9\,\mathrm{fs}$。
+展宽特征时间提醒：讲义定义的特征时间 $\tau=2m\sigma^2/\hbar$ 对应波包宽度增长到初始值的 $\sqrt2$ 倍；若题目问宽度\textbf{翻倍}（变成 $2\sigma$）所需的时间，解 $\sqrt{1+(t/\tau)^2}=2$ 得 $t_{\times2}=\sqrt3\tau$。对 $\sigma=1\,\mathrm{nm}$ 的电子，$\tau\simeq17.3\,\mathrm{fs}$，$t_{\times2}\simeq29.9\,\mathrm{fs}$。
 
-\subsection{Ehrenfest-Theorem 与经典极限（补充理解）}
+\subsection{埃伦费斯特定理（Ehrenfest-Theorem）与经典极限（补充理解）}
+期望值随时间的演化满足类似牛顿定律的形式：
 \begin{equation}
  \frac{\dd\avg x}{\dd t}=\frac{\avg p}{m},\qquad
  \frac{\dd\avg p}{\dd t}=-\avg{V'(x)}.
 \end{equation}
-只有当 Kraft 在波包范围内变化很小，才可用 $\avg{V'(x)}\simeq V'(\avg x)$，令平均运动近似经典轨迹。这描述 Erwartungswerte；不能用它预测每个 Elektron 的 Treffer。Stufe 附近 Potential 急剧变化，不能作此近似。
+要特别留神：右边是“力的平均值” $-\avg{V'(x)}$，只有当势场在波包宽度范围内变化非常平缓时，才能近似换成“平均位置处的力” $-V'(\avg x)$，此时波包中心的运动才近似沿着经典轨道走。一旦遇到像下一章那样的陡峭势阶或势垒，波包直接分裂成反射和透射两团，平均位置就不再对应任何单颗粒子的经典轨迹了。
 \src{Skript S.\,49--51}
 
-\chapter{Einfache Potentiale}
+\chapter{一维简单势场（Einfache Potentiale）}
 \src{Kapitel 3，Folie 1--88；Skript Kap.\,3，S.\,54--93；Serie 3--4}
 
-\section{通用解法：先分区，再接合}
-从 zeitunabhängige Schrödinger-Gleichung 出发：
+\section{分段常数势场的万能解法：先分区写通解，再在界面衔接}
+本章所有模型都从一维不含时薛定谔方程出发，移项写成标准二阶微分方程：
 \begin{equation}
  \psi''(x)=\frac{2m}{\hbar^2}[V(x)-E]\psi(x).
 \end{equation}
-对于分段常数 $V_j$，应看每个 Gebiet 的 $E-V_j$，而不是只看 Gesamtenergie 的正负。
+面对分段常数势能 $V_j$，决定每个区域内波函数长什么样的\textbf{不是总能量 $E$ 本身的正负，而是局部动能 $E-V_j$ 的正负}！
 
-\begin{core}{分区解题的固定步骤}
+\begin{core}{考场解一维分段势场的六步固定流程}
 \begin{enumerate}
-\item 画出 $V(x)$，标 Energie 的零点、$E$、每个界面及 Gebiet。
-\item $E>V_j$ 时写 $A_j\ee^{\ii k_jx}+B_j\ee^{-\ii k_jx}$，其中 $k_j=\sqrt{2m(E-V_j)}/\hbar$。
-\item $E<V_j$ 时写 $C_j\ee^{\kappa_jx}+D_j\ee^{-\kappa_jx}$，其中 $\kappa_j=\sqrt{2m(V_j-E)}/\hbar$。$E=V_j$ 时写 $A_j+B_jx$。
-\item 删去无穷远处指数发散的项。Streuung 从左入射时，最右侧不保留向左的入射波；有限 Gebiet 内的增长指数通常必须保留。
-\item 在每个有限 Sprung 处令 $\psi$ 与 $\psi'$ 连续。无限高壁使用 $\psi=0$，不额外要求 $\psi'$ 连续。
-\item gebundener Zustand：求允许 Energie，再 Normierung。Streuzustand：求振幅比，再由 Strom 得到 $R,T$。
+\item \textbf{画势能图：}标清能量零点、总能量 $E$ 的水平线、每个分界点坐标与区域编号 $j$。
+\item \textbf{经典允许区（$E>V_j$）：}局部动能为正，写传播振荡解 $A_j\ee^{\ii k_jx}+B_j\ee^{-\ii k_jx}$（束缚态也可用 $\sin/\cos$），其中实波数 $k_j=\sqrt{2m(E-V_j)}/\hbar$。
+\item \textbf{经典禁阻区（$E<V_j$）：}局部动能为负，写实指数衰减/增长解 $C_j\ee^{\kappa_jx}+D_j\ee^{-\kappa_jx}$，其中衰减常数 $\kappa_j=\sqrt{2m(V_j-E)}/\hbar$。（若恰好 $E=V_j$，写线性解 $A_j+B_jx$。）
+\item \textbf{先用无穷远物理条件砍掉废项：}在延伸到 $x\to\pm\infty$ 的最外侧区域，直接删掉会指数发散到无穷大的项；散射题若指明粒子从左往右入射，最右侧区域不能有向左跑的入射波 $\ee^{-\ii kx}$。\textbf{切记：夹在中间的有限宽区域内，两个实指数项都不会发散，必须同时保留！}
+\item \textbf{列界面衔接条件（Anschlussbedingungen）：}在势能发生\emph{有限大小跳变}的每个交界处，令波函数 $\psi$ 和一阶导数 $\psi'$ 同时连续。遇到势能无穷大的硬壁（$V=\infty$），直接令壁上 $\psi=0$，此时\textbf{不能}再要求 $\psi'$ 连续（硬壁处导数有折角跳变）。
+\item \textbf{收尾求解：}若是束缚态（gebundener Zustand），由齐次方程组有非零解定出分立能级，再做全空间归一化；若是散射态（Streuzustand），把所有振幅表成入射振幅 $A$ 的倍数，再通过概率流算出反射率 $R$ 和透射率 $T$。
 \end{enumerate}
 \end{core}
 
-\term{Anschlussbedingungen 的来源。}对有限 Sprung 周围积分：
+\term{为什么有限势阶处 $\psi'$ 必须连续？}把薛定谔方程在交界点 $x_0$ 左右极小邻域 $[x_0-\epsilon,x_0+\epsilon]$ 上积分：
 \begin{equation}
  \psi'(x_0+\epsilon)-\psi'(x_0-\epsilon)
- =\frac{2m}{\hbar^2}\int_{x_0-\epsilon}^{x_0+\epsilon}(V-E)\psi\dd x.
+ =\frac{2m}{\hbar^2}\int_{x_0-\epsilon}^{x_0+\epsilon}[V(x)-E]\psi(x)\dd x.
 \end{equation}
-若 $V$ 有限、$\psi$ 正常，右侧在 $\epsilon\to0$ 时消失，故 $\psi'$ 连续，同时 $\psi$ 也连续。以下界面计算假定相同、恒定的 Masse。有效 Masse 在界面变化时，需要另行建立适当的 Hamilton-Operator 与连接条件。
+只要势能 $V(x)$ 的跳变是有限值且 $\psi$ 有界，当区间宽度 $\epsilon\to0$ 时右边积分必趋于零，因此一阶导数 $\psi'$ 连续（而保证导数存在的波函数 $\psi$ 本身当然更得连续）。注意以上衔接条件默认粒子质量 $m$ 在界面两侧相同；半导体异质结中若两侧有效质量不同，则需要改用保流衔接条件（本课不作要求）。
 
-\term{拓展：}$V(x)=\alpha\delta(x-x_0)$ 时，$\psi$ 连续，但 $\psi'(x_0^+)-\psi'(x_0^-)=2m\alpha\psi(x_0)/\hbar^2$。本总结的四个主要模型均不使用这种 Sprung。
+\term{补充对比：}如果势能含有无穷尖锐的狄拉克 $\delta$ 函数 $V(x)=\alpha\delta(x-x_0)$，上式右边积分不再为零，$\psi$ 依然连续，但导数会发生跳变 $\psi'(x_0^+)-\psi'(x_0^-)=2m\alpha\psi(x_0)/\hbar^2$。本章重点考查的下面四种标准矩形势场都不含 $\delta$ 势。
 
 \begin{center}
 \begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
 \begin{scope}
 \draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
 \draw[thick,ink] (0.5,1.7)--(0.5,0.12)--(4.4,0.12)--(4.4,1.7);
-\node at (2.45,2.05){unendlich tiefer Topf};
+\node at (2.45,2.05){无限深势阱（unendl.\ Topf）};
 \node[below] at (0.5,0){$0$};\node[below] at (4.4,0){$L$};
 \node[left] at (0.5,1.55){$\infty$};\node[right] at (4.4,1.55){$\infty$};
 \end{scope}
 \begin{scope}[xshift=7cm]
 \draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
 \draw[thick,ink] (0,0.12)--(2.3,0.12)--(2.3,1.45)--(5,1.45);
-\node at (2.45,2.05){Potentialstufe};
+\node at (2.45,2.05){势阶（Potentialstufe）};
 \node[below] at (2.3,0){$0$};\node[right] at (5,1.45){$V_0$};
 \end{scope}
 \begin{scope}[yshift=-3.5cm]
 \draw[->,gray] (-0.2,0)--(5.3,0) node[right]{$x$};
 \draw[thick,ink] (0,0.12)--(1.2,0.12)--(1.2,1.45)--(3.6,1.45)--(3.6,0.12)--(5,0.12);
-\node at (2.45,2.05){Potentialwall};
+\node at (2.45,2.05){势垒（Potentialwall）};
 \node[below] at (1.2,0){$0$};\node[below] at (3.6,0){$L$};
 \node[above] at (2.4,1.45){$V_0$};
 \end{scope}
 \begin{scope}[xshift=7cm,yshift=-3.5cm]
 \draw[->,gray] (-0.2,1.45)--(5.3,1.45) node[right]{$x$};
 \draw[thick,ink] (0,1.45)--(1.2,1.45)--(1.2,0.12)--(3.6,0.12)--(3.6,1.45)--(5,1.45);
-\node at (2.45,2.05){endlich tiefer Topf};
+\node at (2.45,2.05){有限深势阱（endl.\ Topf）};
 \node[above] at (1.2,1.45){$-a$};\node[above] at (3.6,1.45){$a$};
 \node[below] at (2.4,0.12){$-V_0$};
 \end{scope}
 \end{tikzpicture}
 \end{center}
-\begin{center}\small 四种模型的 Energie 零点按后文定义；示意图不按同一比例绘制。\end{center}
+\begin{center}\small 本章四大标准势场模型（各模型的能量零点按对应小节的约定标出）。\end{center}
 
-\section{Unendlich tiefer Potentialtopf}
+\section{一维无限深势阱（Unendlich tiefer Potentialtopf）}
 \src{Kapitel 3，Folie 6--27；Skript S.\,55--64；Serie 3，Aufg.\,1}
-\subsection{从 Randbedingungen 得到 Quantisierung}
+\subsection{硬壁边界条件如何卡出能量量子化}
 \begin{equation}
- V(x)=\begin{cases}0,&0<x<L,\\\infty,&\text{sonst.}\end{cases}
+ V(x)=\begin{cases}0,&0<x<L,\\\infty,&\text{其他区域.}\end{cases}
 \end{equation}
-壁外 $\psi=0$；壁内 $\psi''=-k^2\psi$，一般解为 $A\sin kx+B\cos kx$。$\psi(0)=0$ 给 $B=0$，$\psi(L)=0$ 给 $\sin kL=0$，因此
+硬壁外部势能无穷大，粒子绝对进不去，故壁外 $\psi=0$；阱内 $V=0$，方程 $\psi''=-k^2\psi$ 的实通解写成 $A\sin kx+B\cos kx$ 最省事。左壁边界条件 $\psi(0)=0$ 立刻逼出 $B=0$；右壁边界条件 $\psi(L)=0$ 要求 $\sin kL=0$，即阱宽 $L$ 必须正好容纳整数个半波长：
 \begin{equation}
  k_n=\frac{n\pi}{L},\qquad\lambda_n=\frac{2L}{n},\qquad n=1,2,3,\ldots
 \end{equation}
-由 $\int_0^L\sin^2(n\pi x/L)\dd x=L/2$ 完成 Normierung：
-\begin{core}{1D Potentialtopf 的核心结果}
+再利用第 0 章积分 $\int_0^L\sin^2(n\pi x/L)\dd x=L/2$ 定出归一化系数 $\sqrt{2/L}$：
+\begin{core}{一维无限深势阱的本征态与能级}
 \begin{equation}
  \psi_n(x)=\sqrt{\frac2L}\sin\!\frac{n\pi x}{L},\qquad
  E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}=\frac{h^2n^2}{8mL^2}=n^2E_1.
 \end{equation}
-空间式仅在 $0<x<L$ 使用，外部取零。完整状态再乘 $\ee^{-\ii E_nt/\hbar}$。$n=0$ 只给出零函数，不能 Normierung；$-n$ 与 $n$ 相差整体符号，不产生新状态。
+注意上式仅在阱内 $0<x<L$ 成立，阱外恒为零；若求含时定态还须乘上 $\ee^{-\ii E_nt/\hbar}$。为什么量子数 $n$ 不能取 $0$ 或负整数？因为 $n=0$ 会让 $\psi_0(x)\equiv0$（全空间找不到粒子，无法归一化），而 $-n$ 只让波函数整体反个号，与 $+n$ 描述的是完全相同的物理态。
 \end{core}
 
-内部 Knoten 数为 $n-1$，位置 $x=jL/n$，$j=1,\ldots,n-1$。对 $n=2$，中心是 Knoten，Dichte 的两个 Maxima 位于 $L/4$ 与 $3L/4$。
+阱内（不含左右两堵墙的端点）的\term{节点（Knoten）}个数为 $n-1$，位于 $x=jL/n$（$j=1,\ldots,n-1$）。比如第一激发态 $n=2$ 在正中间 $x=L/2$ 处恰好是个节点（找到粒子的概率密度为零），概率密度的两个波峰落在 $L/4$ 和 $3L/4$。
 
 \begin{center}
 \begin{tikzpicture}
 \begin{axis}[width=.47\textwidth,height=51mm,xmin=0,xmax=1,ymin=-1.15,ymax=1.15,
- xlabel={$x/L$},ylabel={$\psi_n\sqrt{L/2}$},title={Wellenfunktion},
+ xlabel={$x/L$},ylabel={$\psi_n\sqrt{L/2}$},title={波函数 $\psi_n(x)$},
  tick label style={font=\small},label style={font=\small},title style={font=\small},
  legend style={font=\scriptsize,at={(0.5,-.35)},anchor=north,legend columns=3,column sep=3pt}]
 \addplot[ink,thick,domain=0:1,samples=150]{sin(deg(pi*x))};\addlegendentry{$n=1$}
@@ -640,7 +644,7 @@ $\psi=N\exp[-x^2/(2a^2)]$，对应 $|\psi|^2\propto\exp[-x^2/a^2]$，故 $\Delta
 \end{tikzpicture}\hfill
 \begin{tikzpicture}
 \begin{axis}[width=.47\textwidth,height=51mm,xmin=0,xmax=1,ymin=0,ymax=2.2,
- xlabel={$x/L$},ylabel={$L|\psi_n|^2$},title={Wahrscheinlichkeitsdichte},
+ xlabel={$x/L$},ylabel={$L|\psi_n|^2$},title={概率密度 $|\psi_n(x)|^2$},
  tick label style={font=\small},label style={font=\small},title style={font=\small},
  legend style={font=\scriptsize,at={(0.5,-.35)},anchor=north,legend columns=3,column sep=3pt}]
 \addplot[ink,thick,domain=0:1,samples=150]{2*sin(deg(pi*x))^2};\addlegendentry{$n=1$}
@@ -650,24 +654,24 @@ $\psi=N\exp[-x^2/(2a^2)]$，对应 $|\psi|^2\propto\exp[-x^2/a^2]$，故 $\Delta
 \end{tikzpicture}
 \end{center}
 \vspace{9mm}
-图中的坐标已无量纲化。$\psi$ 有正负，$|\psi|^2$ 非负；不同 $n$ 的状态都必须单独满足总概率为一。
+图中纵横坐标均已做无量纲化处理：波函数 $\psi_n$ 有正有负，平方后的概率密度 $|\psi_n|^2$ 处处非负，每条曲线下方的面积都等于 $1$。
 
-\subsection{Nullpunktsenergie 与 Skalierung}
-$E_1>0=V_{\min}$ 称为 Nullpunktsenergie。$\avg p=0$ 只说明平均 Impuls 消失，不能推出 $\avg{p^2}=0$。受限的 Ortsverteilung 意味着有限 $\Delta p$，因此需要 kinetische Energie。
+\subsection{零点能（Nullpunktsenergie）与尺度标度律}
+最低的基态能量 $E_1>0=V_{\min}$ 称为\term{零点能（Nullpunktsenergie）}：微观粒子一旦被关进有限宽度的盒子里，就绝对不可能像经典小球那样静静躺在盒底不动！原因正是海森堡不确定性原理：空间位置被限制在宽度 $L$ 内（$\Delta x$ 有限），动量涨落 $\Delta p$ 就必定非零；虽然往左往右抵消后平均动量 $\avg p=0$，但动量平方的平均值 $\avg{p^2}=(\Delta p)^2>0$，必然带有非零动能。能级与相邻能级间距的标度关系为：
 \begin{equation}
  E_n\propto\frac{n^2}{mL^2},\qquad
  E_{n+1}-E_n=(2n+1)E_1.
 \end{equation}
-固定 $n$，$L$ 加倍使 Energie 与 Energieabstand 都变成原来的 $1/4$；Masse 增大使它们按 $1/m$ 降低。固定 $L$，绝对 Energieabstand 随 $n$ 增大而增大，但相对间隔
+考场比例速算：固定量子数 $n$ 时，\textbf{阱宽 $L$ 扩大一倍，所有能级和能级差都缩为原来的 $1/4$}；粒子质量 $m$ 越大，能级按 $1/m$ 成反比变密。如果固定阱宽 $L$ 让量子数 $n$ 变大，相邻能级的\emph{绝对间距} $(2n+1)E_1$ 其实是越来越大的，但\emph{相对间距}
 \begin{equation}
  \frac{E_{n+1}-E_n}{E_n}=\frac{2n+1}{n^2}\simeq\frac2n
 \end{equation}
-逐渐变小。“大 Quantenzahl 时趋于经典”不能解释成固定 $L$ 下绝对间隔趋于零。
+随 $1/n$ 趋于零！所以答“大量子数趋向经典连续谱”时，一定要指明是\textbf{相对能级间距}趋于零（或者宏观尺寸 $L$ 极大导致 $E_1$ 极小），绝不能说“固定 $L$ 时相邻能级差随 $n\to\infty$ 趋于零”。
 
-用 $\Delta x\le L/2$ 与 $\Delta x\Delta p\ge\hbar/2$ 可估算 $E_{\mathrm{kin}}\ge\hbar^2/(2mL^2)$，得到正确 Skalierung，但没有精确解中的 $\pi^2$ 因子。
+（小技巧：若粗糙估计 $\Delta x\le L/2$ 并代入 $\Delta x\Delta p\ge\hbar/2$，可估出 $E_{\mathrm{kin}}\ge\hbar^2/(2mL^2)$，量纲和 $1/(mL^2)$ 标度完全正确，只是比精确解少了因子 $\pi^2$。）
 
-\subsection{Erwartungswerte 与 Unbestimmtheit：Serie 3 的主线}
-对任意 $n\ge1$，
+\subsection{期望值与不确定度：Serie 3 计算主线}
+对任意第 $n$ 个本征态（$n\ge1$），位置与动量的一、二阶矩和标准差结果为：
 \begin{align}
  \avg x&=\frac L2,&
  \avg{x^2}&=L^2\left(\frac13-\frac1{2n^2\pi^2}\right),\\
@@ -677,403 +681,398 @@ $E_1>0=V_{\min}$ 称为 Nullpunktsenergie。$\avg p=0$ 只说明平均 Impuls �
  \Delta p&=\frac{n\pi\hbar}{L},\\
  \Delta x\Delta p&=\hbar\sqrt{\frac{n^2\pi^2}{12}-\frac12}.&&
 \end{align}
-计算 $\avg{x^2}$ 时应给 Serie 3 提供的积分乘上 Normierungsfaktor $2/L$。$\avg p=0$ 可由
+做题省时窍门：(1) 算 $\avg{x^2}$ 用题面给的定积分公式时，别忘了乘上归一化系数的平方 $2/L$；(2) 算 $\avg p$ 不用硬积三角函数，直接化成全微分最干净：
 \begin{equation}
- -\ii\hbar\int_0^L\psi_n\psi_n'\dd x
- =-\frac{\ii\hbar}{2}[\psi_n^2]_0^L=0
+ \avg p=-\ii\hbar\int_0^L\psi_n\psi_n'\dd x
+ =-\frac{\ii\hbar}{2}\big[\psi_n^2(x)\big]_0^L=0;
 \end{equation}
-得到。对 $\avg{p^2}$ 直接用 Eigenwertgleichung，比重复求二阶导更简洁。
+(3) 算 $\avg{p^2}$ 更不用求两次导，因为阱内 $V=0$、$\op p^2\psi_n=2mE_n\psi_n$，直接得出 $\avg{p^2}=2mE_n$！
 
 \begin{center}
 \begin{tabular}{@{}cccc@{}}
 \toprule
-$n$ & $\Delta x/L$ & $\Delta x\Delta p/\hbar$ & 判断\\\midrule
-1 & 0.181 & 0.568 & 大于 $1/2$，接近下界\\
-2 & 0.266 & 1.670 & 大于 $1/2$\\
-3 & 0.279 & 2.627 & 大于 $1/2$\\\bottomrule
+量子数 $n$ & $\Delta x/L$ & $\Delta x\Delta p/\hbar$ & 对照海森堡下界\\\midrule
+1 & 0.181 & 0.568 & 大于 $0.5$，很接近最小不确定度下界\\
+2 & 0.266 & 1.670 & 大于 $0.5$，随 $n$ 增大\\
+3 & 0.279 & 2.627 & 大于 $0.5$，随 $n$ 近似线性增长\\\bottomrule
 \end{tabular}
 \end{center}
-Grundzustand 的积不是恰好 $\hbar/2$，因为它不是最小不确定度 Gauß-Paket。由于 $\psi_n$ 的空间部分为实数，各 Energieeigenzustand 的净 $j=0$，但 $E_n>0$。这两件事相容。
+基态 $n=1$ 的不确定度乘积是 $0.568\hbar$，略大于 $\hbar/2$，因为正弦波不是高斯波包。此外，$\psi_n(x)$ 是纯实函数，后面会看到它的净概率流 $j=0$（左右往返完全抵消），但这和动能 $E_n>0$ 完全相容。
 
-\subsection{Korrespondenzprinzip}
-经典粒子匀速往返时的 Dichte 为 $1/L$。当 $n$ 很大且测量的 Ortsauflösung 无法分辨快速振荡，$\sin^2$ 的局部平均为 $1/2$，于是 $|\psi_n|^2$ 的粗粒化平均趋于 $1/L$；并非函数逐点变成常数。
+\subsection{玻尔对应原理（Korrespondenzprinzip）}
+经典小球在两堵刚性墙之间匀速来回弹跳时，在每个位置停留的时间相同，位置概率密度是均匀常数 $1/L$。量子图像下，当 $n\gg1$ 时，$|\psi_n(x)|^2=(2/L)\sin^2(n\pi x/L)$ 振荡得极其密集；任何实际探测器的空间分辨率（Ortsauflösung）都是有限的，在一个小探测窗口内对高速振荡的 $\sin^2$ 取平均正好等于 $1/2$，于是\textbf{粗粒化平均后的概率密度趋于经典常数 $1/L$}（注意不是函数逐点变成常数，节点依然存在！）。同时位置标准差 $\Delta x\to L/\sqrt{12}\simeq0.289L$，也与 $[0,L]$ 上均匀分布（Gleichverteilung）的统计标准差完全吻合。
 
-相应地，$\Delta x\to L/\sqrt{12}\simeq0.289L$，与 Gleichverteilung 的结果一致。
-
-\begin{examplebox}{Serie 3 的 Energieskalen}
-对 Elektron、$L=1\,\mathrm{nm}$：
+\begin{examplebox}{Serie 3：纳米尺度电子与宏观尘埃的数量级对比}
+把电子关进宽度 $L=1\,\mathrm{nm}$ 的一维势阱：
 \[
- E_1=0.376\ev,\quad E_2-E_1=1.128\ev,\quad
- \lambda_{1\to2}\simeq1100\,\mathrm{nm}\quad\text{（nahes Infrarot）}.
+ E_1\simeq0.376\ev,\quad E_2-E_1=3E_1\simeq1.128\ev,\quad
+ \lambda_{1\to2}\simeq\frac{1240}{1.128}\simeq1100\,\mathrm{nm}\quad\text{（近红外区）}.
 \]
-若要求 $\lambda=550\,\mathrm{nm}$，由 $hc/\lambda=3h^2/(8m_eL^2)$ 得 $L\simeq0.707\,\mathrm{nm}$。因此不能把 $1\,\mathrm{nm}$ 的这个具体跃迁写成可见光。
+若想让 $1\to2$ 跃迁发出波长 $\lambda=550\,\mathrm{nm}$ 的可见绿光，由 $hc/\lambda=3h^2/(8m_eL^2)$ 反解出阱宽需缩小到 $L\simeq0.707\,\mathrm{nm}$。（提醒：千万不要看到习题解答末尾一句笼统的“纳米结构对应可见光”，就把 $L=1\,\mathrm{nm}$ 这个 $1100\,\mathrm{nm}$ 的近红外结果误答成可见光！）
 
-对 $1\,\mathrm{\mu g}=10^{-9}\,\mathrm{kg}$ 的 Staubkorn，$L=1\,\mathrm{cm}$、$v=1\,\mathrm{mm/s}$：
+换成质量 $m=1\,\mathrm{\mu g}=10^{-9}\,\mathrm{kg}$ 的微尘颗粒，在 $L=1\,\mathrm{cm}$ 盒子里以 $v=1\,\mathrm{mm/s}$ 运动：
 \[
  E_1\simeq5.49\times10^{-55}\,\mathrm J,\quad
- E_{\mathrm{kin}}=5.00\times10^{-16}\,\mathrm J,\quad
- n\simeq3.02\times10^{19}.
+ E_{\mathrm{kin}}=\tfrac12mv^2=5.00\times10^{-16}\,\mathrm J,\quad
+ n=\sqrt{E_{\mathrm{kin}}/E_1}\simeq3.02\times10^{19}.
 \]
-相对 Energieabstand 约 $6.6\times10^{-20}$，宏观尺度上看起来连续。
+相邻能级的相对间距只有 $2/n\simeq6.6\times10^{-20}$，在宏观实验上根本不可能分辨出分立能级。
 \end{examplebox}
 
-\subsection{3D Kastenpotential 与 Entartung}
-长方体内 $V=0$，外部 $V=\infty$。Produktansatz 使三个方向分离：
+\subsection{三维长方体势阱（3D Kastenpotential）与能级简并}
+三维长方体盒内 $V=0$、盒外 $V=\infty$ 时，哈密顿算符是 $x,y,z$ 三个方向动能之和，用乘积试探解 $\psi(x,y,z)=\psi_x(x)\psi_y(y)\psi_z(z)$ 即可分离成三个独立的一维无限深势阱：
 \begin{align}
  \psi_{n_xn_yn_z}(x,y,z)&=\sqrt{\frac8{L_xL_yL_z}}
  \sin\frac{n_x\pi x}{L_x}\sin\frac{n_y\pi y}{L_y}\sin\frac{n_z\pi z}{L_z},\\
  E_{n_xn_yn_z}&=\frac{\pi^2\hbar^2}{2m}
  \left(\frac{n_x^2}{L_x^2}+\frac{n_y^2}{L_y^2}+\frac{n_z^2}{L_z^2}\right).
 \end{align}
-全部 $n_i\ge1$。若 $L_x=L_y=L_z=L$，Energie 只与平方和有关。例如 $(2,2,1)$、$(2,1,2)$、$(1,2,2)$ 均有 $E=9E_1$，因此此 Energie 是 dreifach entartet。任意归一化的线性组合仍有同一 Energie，但可以具有不同 Ortsverteilung。
+注意三个量子数都必须从 $1$ 开始取（$n_x,n_y,n_z\ge1$），所以立方体盒（$L_x=L_y=L_z=L$）的基态是 $(1,1,1)$，能量为 $3E_1$！在高度对称的立方体盒中，能量只取决于平方和 $n_x^2+n_y^2+n_z^2$：例如 $(2,2,1)$、$(2,1,2)$、$(1,2,2)$ 是三个空间朝向完全不同的线性独立波函数，却具有完全相同的能量 $9E_1$，这就叫\term{三重简并（dreifach entartet）}。同一简并能级下各本征态的任意归一化线性组合，依然是该能量的本征态，只是空间形状变了。
 
-\subsection{Farbstoffe 与 Quantenpunkte}
-\term{Farbstoffe。}对离域 $\pi$-Elektronen 的简单 Kastenmodell，假设偶数 $N$ 个 Elektronen、每个 Niveau 放两个（Pauli-Prinzip 的提前应用），HOMO 有 $n=N/2$，LUMO 有 $n=N/2+1$，所以
+\subsection{材料学应用：共轭有机染料（Farbstoffe）与量子点（Quantenpunkte）}
+\term{共轭染料分子。}含有交替单双键的共轭碳链中，离域的 $\pi$ 电子可以在整条链长 $L$ 上自由移动，可用一维无限深势阱近似。提前借用泡利不相容原理：每个空间能级最多放自旋相反的 $2$ 个电子。若有偶数 $N$ 个 $\pi$ 电子，最高占据轨道（HOMO）是第 $n=N/2$ 层，最低未占轨道（LUMO）是第 $n=N/2+1$ 层，最低吸收跃迁能隙为：
 \begin{equation}
  \Delta E=E_{N/2+1}-E_{N/2}=\frac{h^2}{8mL^2}(N+1),\qquad
  \lambda=\frac{8mcL^2}{h(N+1)}.
 \end{equation}
-延长共轭链时 $N$ 也变化，不能仅说 $\Delta E\propto L^{-2}$。课程模型中 $L$ 与链长、$N$ 大致成正比，整体趋势仍是链更长、吸收向长波移动。这个模型与“一个 Elektron 的 $1\to2$ 跃迁”要分开。
+易错提醒：把共轭碳链加长时，链长 $L$ 和 $\pi$ 电子数 $N$ 是\textbf{同步成比例增加}的，所以不能只盯着分母里的 $L^2$ 说 $\Delta E\propto L^{-2}$！因为 $L\propto N$，实际上 $\Delta E\propto 1/L$，总体趋势依然是：\textbf{共轭链越长，能隙越小，吸收波长越往红光方向移动}。做题时要把这种多电子 HOMO$\to$LUMO 跃迁与单电子的 $1\to2$ 跃迁区分开。
 
-\term{Quantenpunkte。}尺寸越小，受限产生的 Energie 越大，通常 Emission 向短波移动。课件给出球形近似
+\term{半导体量子点。}纳米晶粒半径 $R$ 缩小时，空间限域效应增强，发光波长向短波（蓝光）移动。课件给出的球形量子点发光光子能量近似式为：
 \begin{equation}
  E_\gamma(R)\simeq E_g+
  \frac{\pi^2\hbar^2}{2R^2}\left(\frac1{m_e^*}+\frac1{m_h^*}\right)
  -\frac{1.8e^2}{4\pi\varepsilon_0\varepsilon_rR}.
 \end{equation}
-三项分别是 Bandlücke、电子与 Loch 的受限贡献、吸引的 Coulomb-Korrektur。这里只要求理解 $1/R^2$ 与 $-1/R$ 的竞争；$m^*$ 与完整 Bandstruktur 属后续内容。不能把单一 1D Niveauabstand 当作真实 Halbleiter 的完整发光 Energie。
+物理意义一目了然：第一项 $E_g$ 是体材料带隙（Bandlücke）；第二项是电子和空穴（Loch）在半径 $R$ 的球盒子里受到的量子限域动能（随 $1/R^2$ 剧增）；第三项是电子与空穴之间的库仑吸引修正（随 $-1/R$ 变化）。小尺寸下 $1/R^2$ 项占绝对主导，所以颗粒越小发光能量越高。
 
-\section{Wahrscheinlichkeitsstrom 与守恒}
+\section{概率流密度（Wahrscheinlichkeitsstrom）与粒子数守恒}
 \src{Kapitel 3，Folie 40--42；Skript S.\,69--71；Serie 4，Aufg.\,1 i--iv}
-\begin{core}{Dichte 与 Strom 是不同量}
+\begin{core}{概率密度 $\rho$ 与概率流密度 $j$ 的定义及连续性方程}
 \begin{equation}
  \rho=|\Psi|^2,\qquad
  j=\frac{\hbar}{2m\ii}(\Psi^*\partial_x\Psi-\Psi\partial_x\Psi^*)
  =\frac{\hbar}{m}\operatorname{Im}(\Psi^*\partial_x\Psi).
 \end{equation}
-对实数 Potential，Schrödinger-Gleichung 给出 Kontinuitätsgleichung：
+只要势能 $V(x,t)$ 是实函数，对 $\rho$ 求时间导数并代入含时薛定谔方程，立刻推出局域概率守恒的\textbf{连续性方程（Kontinuitätsgleichung）}：
 \begin{equation}
  \partial_t\rho+\partial_xj=0.
 \end{equation}
-在 1D 的单粒子 Normierung 下 $[\rho]=\mathrm{m^{-1}}$、$[j]=\mathrm{s^{-1}}$；在 3D 中 $[\rho]=\mathrm{m^{-3}}$、$[\bm j]=\mathrm{m^{-2}s^{-1}}$。对束流解释，要乘相应粒子数密度的尺度。
+量纲区分：一维单粒子归一化下，$[\rho]=\mathrm{m^{-1}}$，而 $[j]=\mathrm{s^{-1}}$（即每秒钟向右穿过某一点的概率通量）；三维情况下 $[\rho]=\mathrm{m^{-3}}$，$[\bm j]=\mathrm{m^{-2}s^{-1}}$。在定态（$\partial_t\rho=0$）下，$\partial_x j=0$，说明\textbf{一维定态的概率流 $j$ 在全空间处处是同一个常数}！
 \end{core}
 
-\subsection{几类必须会算的\texorpdfstring{$j$}{j}}
+\subsection{考场必背的三类概率流计算结果}
 \begin{align}
- \psi=A\ee^{\ii kx}&\quad\Rightarrow\quad j=\frac{\hbar k}{m}|A|^2,\\
+ \psi=A\ee^{\ii kx}&\quad\Rightarrow\quad j=\frac{\hbar k}{m}|A|^2=v|A|^2,\\
  \psi=A\ee^{\ii kx}+B\ee^{-\ii kx}&\quad\Rightarrow\quad
  j=\frac{\hbar k}{m}(|A|^2-|B|^2),\\
- \psi=\ee^{\ii\alpha}f(x),\quad f\in\mathbb R
+ \psi=\ee^{\ii\alpha}f(x)\text{（$f$ 为实函数，$\alpha$ 为常数）}
  &\quad\Rightarrow\quad j=0.
 \end{align}
-对第二式，令 $z=A^*B\ee^{-2\ii kx}$，有
+为什么第二式里向右波和向左波的交叉项没有出现在净通量 $j$ 中？动手算一下就明白：令 $z=A^*B\ee^{-2\ii kx}$，则
 \begin{equation}
  \psi^*\psi'=\ii k\left(|A|^2-|B|^2+z^*-z\right).
 \end{equation}
-$z^*-z$ 是纯虚数，再乘 $\ii$ 后是实数，故混合项不贡献 $\operatorname{Im}(\psi^*\psi')$。这解释了为什么 Dichte 可以随位置干涉，而净 Strom 保持常数。
+因为 $z^*-z$ 本身是纯虚数，乘上前面的 $\ii k$ 之后反而变成了纯实数，取虚部 $\operatorname{Im}(\psi^*\psi')$ 时直接归零！这解释了一个极重要的物理现象：入射波与反射波叠加会让局部概率密度 $|\psi|^2$ 形成驻波起伏，但向右与向左的净概率流 $j$ 依然处处恒定。
 
-\begin{examplebox}{Serie 4 的拓展：指数解也能共同携带 Strom}
-若 $\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$，则
+\begin{examplebox}{Serie 4 重点辨析：两个实指数衰减/增长项合起来能不能有概率流？}
+对经典禁阻区内的通解 $\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$，代入流公式可得：
 \begin{equation}
  j=\frac{2\hbar\kappa}{m}\operatorname{Im}(C^*D).
 \end{equation}
-单独衰减项（$D=0$）没有 Strom；两项都有且 relative Phase 满足 $\sin(\arg D-\arg C)\ne0$ 时，可有非零 Strom。仅说“Phase 不同”不够，相差 $\pi$ 时也仍为零。这个结果是理解有限 Barriere 内 Tunnelstrom 的关键。
+结论非常关键：(1) 如果只有单独一项衰减波（$D=0$），则 $j=0$，绝对不传输净粒子流；(2) 如果\textbf{衰减项和增长项同时存在}，且复系数 $C,D$ 之间的相对相位既不是 $0$ 也不是 $\pi$（使得 $\operatorname{Im}(C^*D)\ne0$），那么禁阻区内部就能携带非零的恒定概率流！这正是粒子能够穿过有限宽势垒形成隧穿电流的数学根源。
 \end{examplebox}
 
-\subsection{Reflexionskoeffizient 与 Transmissionskoeffizient}
-最左侧 $A\ee^{\ii k_1x}+B\ee^{-\ii k_1x}$，最右侧 $F\ee^{\ii k_3x}$，同 Masse 时
+\subsection{反射系数（Reflexionskoeffizient）与透射系数（Transmissionskoeffizient）}
+散射问题中，设最左侧入射区为 $A\ee^{\ii k_1x}+B\ee^{-\ii k_1x}$，最右侧出射区为 $F\ee^{\ii k_3x}$（两侧粒子质量相同）。反射振幅比 $r$、透射振幅比 $t$ 以及对应的\textbf{概率流之比} $R,T$ 定义为：
 \begin{equation}
  r=\frac BA,\quad t=\frac FA,\qquad
  R=\frac{|j_{\mathrm{ref}}|}{j_{\mathrm{ein}}}=|r|^2,\qquad
  T=\frac{j_{\mathrm{trans}}}{j_{\mathrm{ein}}}
  =\frac{k_3}{k_1}|t|^2.
 \end{equation}
-对这里的实数、无吸收、stationär 模型，$R+T=1$。反射波的带符号 Strom 为负，定义非负 $R$ 时取其大小。只有 $k_3=k_1$ 时才可直接用 $T=|t|^2$。
+考场头号杀手就在最后一个式子里：\textbf{透射率 $T$ 定义为透射概率流与入射概率流的比值，必须乘上两侧的速度比（波数比）$k_3/k_1$！}只有当最右边和最左边的势能相同（从而 $k_3=k_1$，例如对称势垒）时，才能简写成 $T=|t|^2$；在左右势能不同的势阶（Potentialstufe）问题里漏掉 $k_2/k_1$，算出来的 $R+T$ 甚至会大于 $1$！在无吸收的实势场定态中，由流守恒必有 $R+T=1$（反射流方向向左带负号，定义非负反射率 $R$ 时取绝对值）。
 
-\section{Potentialstufe 与 Potentialklippe}
+\section{势阶与势崖（Potentialstufe und Potentialklippe）}
 \src{Kapitel 3，Folie 28--54；Skript S.\,64--75；Serie 4}
 \begin{equation}
  V(x)=\begin{cases}0,&x<0,\\ V_0,&x\ge0.\end{cases}
 \end{equation}
-先取 $E>0$、从左入射。若 $V_0<0$，称为 Potentialklippe。这个模型适用于界面过渡长度相对 de-Broglie-Wellenlänge 很短的情况。
+约定粒子总能量 $E>0$ 且从左侧（$x<0$）向右入射。$V_0>0$ 称为上坡势阶（Potentialstufe），$V_0<0$ 称为下坡势崖（Potentialklippe）。该理想突变模型适用于界面实际过渡层厚度远小于粒子德布罗意波长的情形。
 
-\subsection{Fall 1：\texorpdfstring{$E>V_0$}{E > V0}，两侧均可传播}
-定义 $k_1=\sqrt{2mE}/\hbar$、$k_2=\sqrt{2m(E-V_0)}/\hbar$，写
+\subsection{情形 1：\texorpdfstring{$E>V_0$}{E > V0}，界面两侧均为传播波}
+令左侧波数 $k_1=\sqrt{2mE}/\hbar$，右侧波数 $k_2=\sqrt{2m(E-V_0)}/\hbar$。因粒子从左入射，右侧没有向左跑的回波：
 \begin{equation}
- \psi_1=A\ee^{\ii k_1x}+B\ee^{-\ii k_1x},\qquad
- \psi_2=C\ee^{\ii k_2x}.
+ \psi_1(x)=A\ee^{\ii k_1x}+B\ee^{-\ii k_1x},\qquad
+ \psi_2(x)=C\ee^{\ii k_2x}.
 \end{equation}
-没有从右入射的项。在 $x=0$ 连接：
+在界面 $x=0$ 处列 $\psi$ 和 $\psi'$ 连续两个方程：
 \begin{equation}
  A+B=C,\qquad k_1(A-B)=k_2C.
 \end{equation}
-令 $r=B/A$、$t=C/A$，得到
+定义反射振幅 $r=B/A$、透射振幅 $t=C/A$，联立立得：
 \begin{align}
  r&=\frac{k_1-k_2}{k_1+k_2},&t&=\frac{2k_1}{k_1+k_2},\\
- R&=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2,&
- T&=\frac{4k_1k_2}{(k_1+k_2)^2}.
+ R&=|r|^2=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2,&
+ T&=\frac{k_2}{k_1}|t|^2=\frac{4k_1k_2}{(k_1+k_2)^2}.
 \end{align}
-直接把分子相加可检验 $R+T=1$。即使 Energie 足够，也有 Quantenreflexion。
-
+把分子通分相加：$(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$，立刻验证流守恒 $R+T=1$！对比经典小球只要动能够大就 $100\%$ 冲上台阶，微观粒子只要遇到波数突变（阻抗失配），就会发生\term{量子反射（Quantenreflexion）}：
 \begin{itemize}
-\item $V_0>0$：$k_1>k_2$，$r>0$，Reflexion 的振幅不发生 $\pi$ 跳变。
-\item $V_0<0$：$k_2>k_1$，$r<0$，Reflexion 多出 $\pi$ 的 Phasensprung。下坡仍然可反射。
-\item 对上升 Stufe，$E\gg V_0$ 时 $R\to0,T\to1$；$E\to V_0^+$ 时 $R\to1,T\to0$，即使 $t\to2$。
+\item \textbf{上坡（$V_0>0$）：}$k_1>k_2$，反射振幅 $r>0$，反射波在界面处没有额外的相位突变。
+\item \textbf{下坡（$V_0<0$）：}$k_2>k_1$，反射振幅 $r<0=\ee^{\ii\pi}|r|$，反射波反相（多出 $\pi$ 的相位跳变）。更反直觉的是：\textbf{哪怕顺着悬崖往下跳，量子粒子照样有一定概率被界面弹回来！}
+\item \textbf{高低能极限（对 $V_0>0$）：}当 $E\gg V_0$ 时 $k_2\approx k_1$，故 $R\to0,T\to1$，回到经典极限；当能量刚擦着台阶顶 $E\to V_0^+$ 时，$k_2\to0$，此时尽管透射振幅 $t\to2$，但乘上速度比 $k_2/k_1$ 后透射率依然满足 $T\to0,R\to1$！振幅大只说明慢速粒子在界面右侧堆得密，绝不等于每秒流过去的通量大。
 \end{itemize}
-最后一点不矛盾：$T=(k_2/k_1)|t|^2$，$k_2\to0$。振幅大不等于 Strom 大。
 
-左侧的 Dichte 为
+左侧区域的概率密度为
 \begin{equation}
- |\psi_1|^2=|A|^2\left(1+|r|^2+2\operatorname{Re}[r\ee^{-2\ii k_1x}]\right),
+ |\psi_1(x)|^2=|A|^2\left(1+|r|^2+2\operatorname{Re}[r\ee^{-2\ii k_1x}]\right),
 \end{equation}
-因入射与反射干涉而振荡；右侧 $|\psi_2|^2=|C|^2$ 为常数。金属表面的 stehende Elektronenwellen 可用此图像理解，实际 2D 几何与 Kohärenz 会影响图样。
+因为入射波与反射波干涉而呈现波长为 $\lambda_1/2$ 的驻波条纹；右侧只有单向透射波，概率密度 $|\psi_2(x)|^2=|C|^2$ 是均匀常数。用 STM 在金属表面台阶或杂质旁拍到的表面电子驻波涟漪，物理根源正是这种台阶反射干涉。
 
-\begin{examplebox}{Serie 4，Aufg.\,1 vii--x：Al--Cu Kontakt 的模型}
-$E=11.7\ev$、$V_0=4.7\ev$，所以 Cu 侧 $E_{\mathrm{kin}}=7.0\ev$。用 $k[\mathrm{nm^{-1}}]\simeq5.12\sqrt{E_{\mathrm{kin}}[\mathrm{eV}]}$：
+\begin{examplebox}{Serie 4，Aufg.\,1 vii--x：铝-铜接触界面的电子反射}
+模型给定电子总能量 $E=11.7\ev$（铝侧 $V=0$），铜侧势阶高度 $V_0=4.7\ev$，故铜侧动能为 $E-V_0=7.0\ev$。利用电子波数速算式 $k[\mathrm{nm^{-1}}]\simeq5.12\sqrt{E_{\mathrm{kin}}[\mathrm{eV}]}$：
 \begin{align*}
  k_1&\simeq17.5\,\mathrm{nm^{-1}},&k_2&\simeq13.6\,\mathrm{nm^{-1}},\\
- v_1&\simeq2.03\times10^6\,\mathrm{m/s},&v_2&\simeq1.57\times10^6\,\mathrm{m/s},\\
- R&\simeq0.0163,&T&\simeq0.9837.
+ v_1&=\frac{\hbar k_1}{m_e}\simeq2.03\times10^6\,\mathrm{m/s},&
+ v_2&\simeq1.57\times10^6\,\mathrm{m/s},\\
+ R&=\left(\frac{17.5-13.6}{17.5+13.6}\right)^2\simeq0.0163,&
+ T&=1-R\simeq0.9837.
 \end{align*}
-这些是给定 Energie 的速度，不是导线中的 Driftgeschwindigkeit。在同一 Gesamtenergie 下反向入射只交换两边的 $k$，因此 $R,T$ 不变，Reflexionsamplitude 的符号反转。若两次实验的 Gesamtenergie 不同，不能直接说 $R$ 一定相同。
-
-这里的 Kontaktpotential 和自由 Elektronen 是题设模型，不应把其数值当作任意真实 Al--Cu 界面的固定材料常数。
+注意这里的百万米每秒是费米面附近高能电子的量子群速度，不是宏观导线加电压后的微小漂移速度。如果在\textbf{相同的总能量 $E$} 下改让电子从铜侧往铝侧入射，只是把公式里的 $k_1$ 和 $k_2$ 互换位置，$R$ 和 $T$ 的数值完全不变（仅反射振幅 $r$ 变号）。（注：这里的自由电子势阶是教学简化模型，不宜直接当作一切真实 Al--Cu 界面的固定工程参数。）
 \end{examplebox}
 
-\subsection{Fall 2：\texorpdfstring{$0<E<V_0$}{0 < E < V0}，右侧为 evaneszente Welle}
-定义 $k=\sqrt{2mE}/\hbar$、$\kappa=\sqrt{2m(V_0-E)}/\hbar$，
+\subsection{情形 2：\texorpdfstring{$0<E<V_0$}{0 < E < V0}，全反射与倏逝波（evaneszente Welle）}
+当入射能量低于台阶高度时，左侧用实波数 $k=\sqrt{2mE}/\hbar$，右侧禁阻区用实衰减常数 $\kappa=\sqrt{2m(V_0-E)}/\hbar$。因为右侧一直延伸到 $x\to+\infty$，发散项 $\ee^{+\kappa x}$ 必须砍掉：
 \begin{equation}
- \psi_1=A\ee^{\ii kx}+B\ee^{-\ii kx},\qquad
- \psi_2=C\ee^{-\kappa x}.
+ \psi_1(x)=A\ee^{\ii kx}+B\ee^{-\ii kx},\qquad
+ \psi_2(x)=C\ee^{-\kappa x}.
 \end{equation}
-右侧增长项会在 $x\to\infty$ 发散，必须删去。连接给
+在 $x=0$ 处衔接 $\psi$ 与 $\psi'$（注意右侧求导掉下的是实数 $-\kappa$，左侧是虚数 $\ii k$）：
 \begin{equation}
  r=\frac{k-\ii\kappa}{k+\ii\kappa}
  =\ee^{-2\ii\arctan(\kappa/k)},\qquad
  \frac CA=\frac{2k}{k+\ii\kappa}.
 \end{equation}
-因此 $R=|r|^2=1$、$T=0$，但 $\psi_2\ne0$。在右侧找到粒子的概率可以非零，却没有向 $+\infty$ 的传播 Strom。单一无穷长 Stufe 的穿入不同于有限厚度 Barriere 的 Tunneln。
+分子与分母互为复共轭，模长严格相等，所以\textbf{反射率 $R=|r|^2=1$，透射率 $T=0$}！但与此同时右侧波函数 $\psi_2(x)\ne0$。考场简答题必考这两句话的辨析：粒子以指数衰减的\term{倏逝波（evaneszente Welle）}形式渗入经典禁阻区，因此在台阶内侧表层找到粒子的概率非零；但单一实指数函数的概率流 $j_2=0$，没有任何粒子能够源源不断地流向 $x\to+\infty$，最终 $100\%$ 被弹回左侧。这种“渗入半无穷长台阶后全反射”不要和下一节“穿透有限厚薄墙跑出去”的隧穿混为一谈。
 
-\begin{core}{两种 Eindringtiefe}
+\begin{core}{穿透深度（Eindringtiefe）的两种定义——答题务必写明用哪一种！}
 \begin{equation}
  \psi_2\propto\ee^{-\kappa x}\Rightarrow\ell_\psi=\frac1\kappa,
  \qquad |\psi_2|^2\propto\ee^{-2\kappa x}\Rightarrow\ell_\rho=\frac1{2\kappa}.
 \end{equation}
-二者分别是振幅与 Dichte 降至 $1/\mathrm e$ 的距离。写答案时说明采用哪个定义。
+$\ell_\psi$ 是波函数振幅降到界面处 $1/\mathrm e$ 的距离，$\ell_\rho$ 是概率密度降到 $1/\mathrm e$ 的距离，两者正好相差 $2$ 倍。考场上只要写清公式定义就不会产生歧义。
 \end{core}
 
-\begin{examplebox}{Serie 4，Aufg.\,1 v--vi：Metalloberfläche}
-题设 $E_M=5.5\ev$，Austrittsarbeit $\Phi=V_0-E_M=4.5\ev$，故 $V_0=10\ev$。衰减由 $\Phi$ 决定，而非单独由 $V_0$ 决定：
+\begin{examplebox}{Serie 4，Aufg.\,1 v--vi：金属表面的电子云外溢（spill-out）}
+金属内部费米能级处的电子动能 $E_M=5.5\ev$，材料的功函数（逸出功）$\Phi=V_0-E_M=4.5\ev$，故真空势阶总高 $V_0=10\ev$。决定电子往真空渗出多远的是势垒高出电子能量的差值 $V_0-E_M=\Phi$，而不是 $V_0$ 本身：
 \[
- \kappa\simeq5.12\sqrt{4.5}\,\mathrm{nm^{-1}}=10.9\,\mathrm{nm^{-1}},\quad
- \ell_\rho\simeq0.0460\,\mathrm{nm}=46.0\,\mathrm{pm}.
+ \kappa\simeq5.12\sqrt{4.5}\,\mathrm{nm^{-1}}\simeq10.9\,\mathrm{nm^{-1}},\quad
+ \ell_\rho=\frac1{2\kappa}\simeq0.0460\,\mathrm{nm}=46.0\,\mathrm{pm}.
 \]
-拓展解释：负电荷分布可向 Vakuum 延伸（电子 spill-out），表面形成 Dipolschicht，并影响 Austrittsarbeit；平衡下仍可没有净 Strom。
+物理后果：金属最外层传导电子的概率云会向真空外溢约半个埃的距离，使表面外侧带微弱负电、内侧离子实带微弱正电，形成表面电偶极层（Dipolschicht），直接影响金属功函数的大小；而热平衡下净概率流依然为零。
 \end{examplebox}
 
-\subsection{边界情况\texorpdfstring{$E=V_0$}{E = V0}}
-此时右侧 $\psi''=0$，用 $C+Dx$。标准有界的阈值散射解取 $D=0$，右侧 $j=0$，也可由 $E\to V_0^+$ 的 $R\to1$、$T\to0$ 得到。不要在含 $1/k_2$ 的中间表达中直接代 $k_2=0$。
+\subsection{临界边界情形\texorpdfstring{$E=V_0$}{E = V0}}
+此时右侧微分方程变成 $\psi_2''=0$，通解为 $C+Dx$。物理上有界的阈值散射态要求去掉随 $x$ 线性发散的 $Dx$ 项（取 $D=0$），右侧为常数波函数、概率流 $j_2=0$，与从 $E\to V_0^+$ 取极限得到的 $R=1,T=0$ 完全衔接。切勿在含有 $1/k_2$ 的中间步骤里直接代 $k_2=0$。
 
-\section{Potentialwall 与 Tunneleffekt}
+\section{矩形势垒与量子隧穿效应（Potentialwall und Tunneleffekt）}
 \src{Kapitel 3，Folie 55--79；Skript S.\,75--86}
 \begin{equation}
- V(x)=\begin{cases}V_0,&0\le x\le L,\\0,&\text{sonst.}\end{cases}
+ V(x)=\begin{cases}V_0,&0\le x\le L,\\0,&\text{其他区域,}\end{cases}
  \qquad V_0>0.
 \end{equation}
-这次高 Potential 只占有限区间，右侧重新存在传播通道。两侧为同样 Potential、同样 Masse，故 $k_3=k_1$，最终 $T=|F/A|^2$。
+与半无穷势阶的关键区别在于：高势能区只占有限厚度 $L$，跨过 $x=L$ 之后势能又降回 $0$，重新打开了自由传播的通道！因为左右两侧势能同为 $0$ 且质量相同，两侧波数相等 $k_3=k_1=k$，此时透射率直接就是 $T=|F/A|^2$。
 
-\subsection{Fall 1：\texorpdfstring{$0<E<V_0$}{0 < E < V0} 的 Tunneltransmission}
+\subsection{情形 1：\texorpdfstring{$0<E<V_0$}{0 < E < V0}，穿墙而过的量子隧穿}
+分三个区域写出通解：
 \begin{align}
- \psi_1&=A\ee^{\ii kx}+B\ee^{-\ii kx},&&x<0,\\
- \psi_2&=C\ee^{\kappa x}+D\ee^{-\kappa x},&&0\le x\le L,\\
- \psi_3&=F\ee^{\ii kx},&&x>L,
+ \psi_1(x)&=A\ee^{\ii kx}+B\ee^{-\ii kx},&&x<0,\\
+ \psi_2(x)&=C\ee^{\kappa x}+D\ee^{-\kappa x},&&0\le x\le L,\\
+ \psi_3(x)&=F\ee^{\ii kx},&&x>L,
 \end{align}
-其中 $k=\sqrt{2mE}/\hbar$，$\kappa=\sqrt{2m(V_0-E)}/\hbar$。有限区间内 $\ee^{\kappa x}$ 不会在无穷远发散，不能凭“增长”删掉。四个 Anschlussbedingungen 为
+其中 $k=\sqrt{2mE}/\hbar$，$\kappa=\sqrt{2m(V_0-E)}/\hbar$。\textbf{再次强调：墙内 $0\le x\le L$ 是有限区间，$\ee^{+\kappa x}$ 不会发散，绝对不能删掉！}在 $x=0$ 和 $x=L$ 两个界面分别列 $\psi$ 与 $\psi'$ 连续，共得到四个线性方程：
 \begin{align}
  A+B&=C+D,&\ii k(A-B)&=\kappa(C-D),\\
  C\ee^{\kappa L}+D\ee^{-\kappa L}&=F\ee^{\ii kL},&
  \kappa(C\ee^{\kappa L}-D\ee^{-\kappa L})&=\ii kF\ee^{\ii kL}.
 \end{align}
-给定 $A$ 后，解其余四个振幅；不必为了记住最终式而背诵全部消元。
+已知入射振幅 $A$，四个方程正好解出 $B,C,D,F$ 四个未知数（考试明确不考冗长的消元推导，会列这四条衔接方程并掌握下面结果即可）：
 
-\begin{core}{矩形 Barriere 的精确结果与 dicke Barriere Näherung}
+\begin{core}{矩形势垒隧穿率精确解与宽势垒近似（dicke Barriere）}
 \begin{equation}
  T=\left[1+\frac{V_0^2}{4E(V_0-E)}\sinh^2(\kappa L)\right]^{-1}.
 \end{equation}
-当 $\kappa L\gg1$ 时 $\sinh(\kappa L)\simeq\ee^{\kappa L}/2$，得到
+当势垒既宽又高，满足 $\kappa L\gg1$ 时，双曲正弦近似为 $\sinh(\kappa L)\simeq\ee^{\kappa L}/2$，透射率化为指数衰减形式：
 \begin{equation}
  T\simeq\underbrace{\frac{16E(V_0-E)}{V_0^2}}_{\mathcal A}
  \ee^{-2\kappa L}.
 \end{equation}
-精确结果始终满足 $0\le T\le1$，$R=1-T$。近似式只有在给定条件下使用；不能在 $L\to0$ 时仍套用。
+精确解始终满足 $0\le T\le1$ 且 $R=1-T$。宽势垒近似式（考卷大题通常会直接印在题面上）只能在 $\kappa L\gg1$ 时用；如果拿近似式去套薄墙极限 $L\to0$，算出来的 $T\to\mathcal A$ 甚至可能超过 $1$，显然违法！
 \end{core}
 
-\term{物理含义。}Tunneln 过程中 Gesamtenergie 守恒。模型给出两侧相同的 kinetische Energie；不能解释成粒子穿过后“付出 Barrierenhöhe，损失 Energie”，也不需要假设它临时借用 Energie。
+\term{考场高频概念辨析：穿墙之后粒子的能量变少了吗？}\textbf{完全没有！}隧穿是弹性定态散射，全过程总能量 $E$ 严格守恒。因为墙左和墙右的势能都是 $0$，穿过去的粒子在右侧具有\emph{与入射时一模一样的动能和波长}！变小的只是波函数的振幅 $|F|$（即穿过去的概率很低，大多数粒子被弹回去了），绝不能解释成“粒子翻墙消耗了能量”或“跟不确定性关系借了能量再还回去”。
 
-对 Elektron，方便的 Abklingkonstante 为
+做电子隧穿数值题时，最顺手的衰减常数公式是：
 \begin{equation}
  \kappa\simeq5.12\,\mathrm{nm^{-1}}
  \sqrt{\frac{V_0-E}{1\ev}}.
 \end{equation}
-固定 $E,V_0,m$，改变厚度 $\Delta L$ 时，在厚壁近似下
+在固定 $E,V_0,m$ 的宽势垒近似下，只要厚度增加 $\Delta L$，透射率就按指数暴跌：
 \begin{equation}
  \frac{T(L+\Delta L)}{T(L)}\simeq\ee^{-2\kappa\Delta L}.
 \end{equation}
-若把 $L$ 加倍，$T(2L)\simeq T(L)^2/\mathcal A$，不应总把它写成严格的 $T(L)^2$。
+（小细节：若把墙厚翻倍 $L\to2L$，带前因子的近似式满足 $T(2L)\simeq T(L)^2/\mathcal A$；只有当前因子 $\mathcal A$ 被题面省略、只写 $T\approx\ee^{-2\kappa L}$ 时，才近似等于 $T(L)^2$。）
 
-\begin{examplebox}{自编训练：一层亚纳米 Barriere}
-Elektron 的 $E=1\ev$、$V_0=5\ev$、$L=0.50\,\mathrm{nm}$，则 $\kappa\simeq10.25\,\mathrm{nm^{-1}}$、$\kappa L\simeq5.12$，可用厚壁近似：
+\begin{examplebox}{亚纳米氧化层隧穿速算训练}
+电子能量 $E=1\ev$，遇到高 $V_0=5\ev$、厚 $L=0.50\,\mathrm{nm}$ 的矩形势垒。先算 $\kappa\simeq5.12\sqrt{5-1}=10.24\,\mathrm{nm^{-1}}$，无量纲乘积 $\kappa L\simeq5.12\gg1$，宽势垒近似完全适用：
 \[
  T\simeq\frac{16\times1\times4}{25}\ee^{-10.25}\simeq9.1\times10^{-5}.
 \]
-厚度再增 $0.10\,\mathrm{nm}$，$T$ 约乘 $\ee^{-2.05}\simeq0.129$，即降低约 $7.8$ 倍。
+若势垒仅仅再加厚 $0.10\,\mathrm{nm}$（约一个原子层），透射率就会再乘上 $\ee^{-2.05}\simeq0.129$，直接跌到原来的近八分之一！
 \end{examplebox}
 
-\term{Masse 的作用。}$\kappa\propto\sqrt m$。同一 $E,V_0,L$ 下，Proton 的指数约为 Elektron 的 $\sqrt{1836}\simeq42.8$ 倍。准确保留相同前因子 $\mathcal A$ 时，$T_p\simeq\mathcal A(T_e/\mathcal A)^{42.8}$；“$T_p\sim T_e^{43}$”只表示指数主导的数量级关系。
+\term{质量对隧穿的压倒性影响。}由于 $\kappa\propto\sqrt m$，在同样的能量差和势垒厚度下，质子的衰减常数 $\kappa_p$ 是电子的 $\sqrt{1836}\simeq42.8$ 倍！若电子隧穿概率是 $10^{-2}$，同条件下质子的隧穿概率大约是 $(10^{-2})^{43}=10^{-86}$，几乎彻底归零。所以在化学和材料物理中，电子隧穿随处可见，而原子核隧穿只有在氢原子（最轻的核）且距离极短时才勉强看得到。
 
-\subsection{Fall 2：\texorpdfstring{$E>V_0$}{E > V0}，Quantenreflexion 与 Resonanzen}
-Barriere 内变为传播解 $C\ee^{\ii qx}+D\ee^{-\ii qx}$，其中 $q=\sqrt{2m(E-V_0)}/\hbar$。连接之后
+\subsection{情形 2：\texorpdfstring{$E>V_0$}{E > V0}，越垒反射与透射共振（Resonanzen）}
+当入射能量超过势垒高度时，墙内也变成了实波数传播解 $C\ee^{\ii qx}+D\ee^{-\ii qx}$，其中墙内波数 $q=\sqrt{2m(E-V_0)}/\hbar$。数学上只需把前面公式里的 $\kappa$ 换成 $-\ii q$（利用 $\sinh(\ii qL)=\ii\sin(qL)$），立即得到：
 \begin{equation}
  T=\left[1+\frac{V_0^2}{4E(E-V_0)}\sin^2(qL)\right]^{-1}.
 \end{equation}
-反射仍可存在；但若
+一般能量下 $\sin(qL)\ne0$，所以 $T<1$，依然存在越垒量子反射；但只要墙宽 $L$ 恰好等于\textbf{势垒内部波长 $\lambda_2=2\pi/q$ 的半整数倍}：
 \begin{equation}
  qL=n\pi\quad\Longleftrightarrow\quad L=\frac{n\lambda_2}{2},
  \qquad n=1,2,\ldots,
 \end{equation}
-则 $T=1$，称为 Transmissionsresonanz。来自两界面及其多次反射的 Interferenz，类似 Fabry-Pérot-Resonanz。应使用 Barriere \emph{内部}的 Wellenlänge $\lambda_2$。
+就有 $\sin(qL)=0\Rightarrow T=1,R=0$，粒子 $100\%$ 无反射穿过势垒！这叫\term{透射共振（Transmissionsresonanz）}，物理机理与光学镀膜、法布里-珀罗干涉仪（Fabry-Pérot）完全相同：前后两个界面反射回来的波正好反相相消。做题时切记公式里用的是\textbf{墙内波数 $q$（墙内波长 $\lambda_2$）}，别误代墙外的入射波长！
 
-在阈值 $E=V_0$，两侧极限一致：
+在刚好擦过墙顶的临界能量 $E=V_0$ 处，高低能两套公式取极限汇合于同一个值：
 \begin{equation}
- T(E=V_0)=\left(1+\frac{mV_0L^2}{2\hbar^2}\right)^{-1}.
+ T(E=V_0)=\left(1+\frac{mV_0L^2}{2\hbar^2}\right)^{-1}<1.
 \end{equation}
-$qL=0$ 的阈值不能当作 $n=0$ 的完全透射 Resonanz。
+可见 $qL=0$（对应 $E=V_0$）并不是 $T=1$ 的共振点，共振编号只能从 $n=1$ 开始数。
 
-\begin{examplebox}{为什么一个 Wellenpaket 能近乎完全透射？}
-对相同外部 Potential、从一侧入射且归一化的谱分布，长时间后的概率为
+\begin{examplebox}{真实波包遇到共振势垒时为什么也能几乎全透射？}
+真实粒子是一个具有一定动量宽度的波包，长时间后的总透射概率是对各平面波分量加权积分：
 \begin{equation}
  T_{\mathrm{Paket}}=\int |c(k)|^2T(k)\dd k.
 \end{equation}
-单个 Resonanz-Energie 处 $T=1$，不表示整个 Paket 的所有分量都恰好共振。若其 Energiebreite 相对 Resonanz 的变化尺度很窄，谱主要落在 $T\simeq1$ 的附近，仍可几乎全部透射。空间更窄的 Paket 往往具有更宽的 Impulsspektrum，因此不能保证同样透射。
+虽然严格满足 $T(k)=1$ 的只是离散的几个共振波数点，但如果入射波包在空间上足够宽，它的动量谱 $|c(k)|^2$ 就会非常窄；只要整个窄峰都稳稳落在共振峰顶 $T(k)\approx1$ 的平顶区内，整个波包就能近乎 $100\%$ 穿过去。反之，如果把空间波包压得太窄，动量谱展得太宽，偏离共振点的分量就会被大量反射回来。
 \end{examplebox}
 
-\subsection{Anwendungen：把现象联系到 Barriere}
-\term{Rastertunnelmikroskop（STM）。}Spitze 靠近 leitfähige Probe，外加小 Spannung 打开 Energie 窗口，电子穿越间隙。近似有
+\subsection{五大材料与核物理应用：把实验现象对号入座}
+\term{扫描隧道显微镜（Rastertunnelmikroskop, STM）。}金属针尖逼近导电样品表面至亚纳米距离，外加微小偏压 $V_{\mathrm{bias}}$ 打开能量窗口，电子穿过真空势垒形成隧穿电流：
 \begin{equation}
  I\propto V_{\mathrm{bias}}\,\rho_{\mathrm{Probe}}(E_F)\ee^{-2\kappa d}.
 \end{equation}
-这里 $\rho_{\mathrm{Probe}}$ 表示局部电子 Zustandsdichte，不是前面的单粒子 $|\Psi|^2$。对 $\Phi\simeq4.5\ev$，$\kappa\simeq10.9\,\mathrm{nm^{-1}}$；距离减小 $0.1\,\mathrm{nm}$，Strom 增约 $8.8$ 倍。
+注意式中的 $\rho_{\mathrm{Probe}}(E_F)$ 是样品在费米能级处的\textbf{局域电子态密度（Zustandsdichte）}，不是单粒子波函数的模平方。对典型功函数 $\Phi\simeq4.5\ev$，$\kappa\simeq10.9\,\mathrm{nm^{-1}}$，针尖与样品间距 $d$ 每缩小 $0.1\,\mathrm{nm}$（$1\,\mathrm{\AA}$），电流就暴涨约 $\ee^{2.18}\simeq8.8$ 倍！在恒电流模式（Konstantstrom-Modus）下，反馈电路实时升降针尖以保持电流不变，记录下的针尖轨迹 $z(x,y)$ 同时反映了表面原子起伏和局域电子态密度，因此 STM 图像并不总是纯粹的几何地形图。
 
-Konstantstrom-Modus 中反馈调节 Spitze 高度使 Strom 恒定，记录 $z(x,y)$ 成像。图像同时受几何与电子结构影响，不能自动理解为纯几何高度图。
+\term{场致发射（Feldemission）。}在冷阴极针尖施加极强外电场 $F$，原本平顶的真空势垒被拉斜成三角形窄势垒，有效隧穿厚度缩为 $d\sim\Phi/(eF)$，电子无需加热就能大量隧穿射出（Fowler-Nordheim 隧穿指数正比于 $-\Phi^{3/2}/F$，常用于高分辨电子显微镜冷场发射枪）。
 
-\term{Feldemission。}尖端增强局部 Feld，使表面 Barriere 变窄。三角 Barriere 的典型宽度 $d\sim\Phi/(eF)$，因此强 Feld 大幅提高 Transmission；Fowler-Nordheim 型指数随 $-\Phi^{3/2}/F$ 变化。此处真实 Potential 不再是精确矩形，不能直接照搬矩形的所有前因子。
+\term{闪存芯片（Flash-Speicher）。}浮栅晶体管平时靠二氧化硅绝缘层充当宽势垒，把电荷锁在浮栅里保存十年不漏；写入或擦除时加高电压把氧化层势垒压斜变薄，让电子快速隧穿进出浮栅，通过改变晶体管的开启阈值电压来读写 $0$ 和 $1$。
 
-\term{Flash-Speicher。}在无写入 Spannung 时，Oxidbarriere 使电荷难以泄漏；高 Feld 改变形状与有效宽度，使 Elektronen 能进入或离开存储区域。存储电荷改变 Schwellspannung，再由读出 Strom 区分状态。长期保存与快速写入使用的是不同 Feld 下的 Barriere。
+\term{原子核 $\alpha$ 衰变（$\alpha$-Zerfall）。}核内 $\alpha$ 粒子的能量低于核外库仑排斥势垒峰值，经典上永远出不来，但靠量子隧穿可以漏出核外。因为透射率对能量呈指数敏感，不同核素衰变能只差一两倍，半衰期（Halbwertszeit）就能横跨十几个数量级。
 
-\term{$\alpha$-Zerfall。}$\alpha$-Teilchen 的 Energie 低于 Coulomb-Barriere，仍可穿出；指数依赖解释 Halbwertszeit 对 Energie 的强敏感性。无需把真实核势近似成精确矩形才能理解趋势。
+\term{恒星核聚变与伽莫夫窗口（Gamow-Fenster）。}两个带正电的质子要克服库仑排斥靠近到核力作用范围，能量越高越容易隧穿，但麦克斯韦-玻尔兹曼热分布中高能粒子又呈指数减少。把“热分布因子”与“隧穿概率因子”相乘，会在远高于平均热能 $k_BT$ 的中间能量处鼓出一个狭窄的反应峰，即伽莫夫窗口（太阳核心 $k_BT\sim1.3\,\mathrm{keV}$，伽莫夫峰约在 $6\,\mathrm{keV}$；此外质子-质子链反应极慢还受弱相互作用制约，使太阳得以平稳燃烧数十亿年）。
 
-\term{Kernfusion 与 Gamow-Fenster。}较高 Energie 有利于穿过 Coulomb-Abstoßung，但热分布中高能粒子少。Boltzmann-Faktor 与 Tunnelwahrscheinlichkeit 的乘积在一个中间 Energie 区域最大。课件中的太阳数量级为 $k_BT\sim1.3\,\mathrm{keV}$，Gamow-Fenster 约 $6\,\mathrm{keV}$。pp-Reaktion 的缓慢还受 schwache Wechselwirkung 控制，不能全部归因于 Tunneln。
-
-\section{Endlich tiefer Potentialtopf（Potentialmulde）}
+\section{一维有限深势阱（Endlich tiefer Potentialtopf）}
 \src{Kapitel 3，Folie 80--87；Skript S.\,86--91}
-\subsection{先明确 Energie 零点}
-选择 Topf 外部的 Potential 为零：
+\subsection{第一步：看清能量零点与对称坐标}
+按照讲义约定，把\textbf{阱外无穷远处的势能定为零}，势阱关于原点左右对称，总宽度 $L=2a$（注意 $a$ 是\textbf{半宽}！）：
 \begin{equation}
  V(x)=\begin{cases}-V_0,&|x|<a,\\0,&|x|\ge a,\end{cases}
  \qquad V_0>0,\quad L=2a.
 \end{equation}
-Gebundene Zustände 满足 $-V_0<E<0$；对应 Topfboden 之上的 Energie 为 $\epsilon=E+V_0>0$。$E>0$ 时是 Streuzustände。
+在这个零点约定下：\term{束缚态（gebundene Zustände）}被关在阱里，总能量必为负数且高于阱底，即 $-V_0<E<0$（相对于阱底的动能为 $\epsilon=E+V_0>0$）；而 $E>0$ 时粒子在阱外也能自由跑远，属于连续谱散射态。对束缚态，阱内振荡波数 $k$ 与阱外衰减常数 $\kappa$ 分别为：
 \begin{equation}
  k=\frac{\sqrt{2m(E+V_0)}}{\hbar},\qquad
  \kappa=\frac{\sqrt{-2mE}}{\hbar},\qquad
  k^2+\kappa^2=\frac{2mV_0}{\hbar^2}.
 \end{equation}
-内区用 $A\cos kx+B\sin kx$，左右外区分别只保留向无穷远衰减的项。
+左右两侧阱外区域分别只保留向 $x\to\pm\infty$ 衰减的指数项（右侧 $\ee^{-\kappa x}$，左侧 $\ee^{+\kappa x}$）。
 
-\subsection{用 Parität 简化四个 Anschlussbedingungen}
-因为 $V(x)=V(-x)$，束缚 Energieeigenfunktionen 可按 gerade 与 ungerade 分类。
+\subsection{利用空间宇称（Parität）把四个方程砍成两个}
+因为势能关于原点偶对称 $V(-x)=V(x)$，所有非简并的一维束缚本征态必定具有确定的奇偶对称性（宇称，Parität）：要么是偶宇称态（gerade），要么是奇宇称态（ungerade）。这样只需在右边界 $x=a$ 一处做衔接即可！
 
-\term{Gerader Zustand。}内区 $\psi=A\cos kx$，右侧写成 $C\ee^{-\kappa(x-a)}$。在 $x=a$ 处
+\term{偶宇称态（gerade）：}阱内取 $\psi(x)=A\cos(kx)$，右侧阱外写为 $C\ee^{-\kappa(x-a)}$。在 $x=a$ 处令 $\psi$ 与 $\psi'$ 连续，两式相除消去振幅 $A,C$：
 \begin{equation}
- A\cos ka=C,\qquad -Ak\sin ka=-\kappa C
- \quad\Rightarrow\quad k\tan(ka)=\kappa.
+ A\cos(ka)=C,\qquad -Ak\sin(ka)=-\kappa C
+ \quad\Longrightarrow\quad k\tan(ka)=\kappa.
 \end{equation}
-左侧由偶对称确定。\term{Ungerader Zustand。}内区 $\psi=A\sin kx$，右侧同样衰减：
+\term{奇宇称态（ungerade）：}阱内取 $\psi(x)=A\sin(kx)$，右侧同样接 $C\ee^{-\kappa(x-a)}$，在 $x=a$ 处相除得：
 \begin{equation}
- A\sin ka=C,\qquad Ak\cos ka=-\kappa C
- \quad\Rightarrow\quad-k\cot(ka)=\kappa.
+ A\sin(ka)=C,\qquad Ak\cos(ka)=-\kappa C
+ \quad\Longrightarrow\quad -k\cot(ka)=\kappa.
 \end{equation}
-这两个条件决定 Energie，一般需图解或数值求根。
+这两个方程都是超越方程，没有初等解析解，必须化成无量纲形式后用图解法或数值求根：
 
-\begin{core}{无量纲求根形式}
+\begin{core}{有限深势阱的无量纲图解求根公式}
+引入无量纲变量 $z=ka$ 与代表“势阱既深又宽程度”的无量纲强度参数 $z_0$：
 \begin{equation}
  z=ka,\qquad z_0=\frac{a\sqrt{2mV_0}}{\hbar},\qquad
  \kappa a=\sqrt{z_0^2-z^2},\quad 0<z<z_0.
 \end{equation}
+超越方程化为圆弧 $\sqrt{z_0^2-z^2}$ 与正切/负余切曲线在第一象限求交点：
 \begin{align}
- z\tan z&=\sqrt{z_0^2-z^2}&&\text{（gerade）},\\
- -z\cot z&=\sqrt{z_0^2-z^2}&&\text{（ungerade）},\\
+ z\tan z&=\sqrt{z_0^2-z^2}&&\text{（偶宇称态 gerade）},\\
+ -z\cot z&=\sqrt{z_0^2-z^2}&&\text{（奇宇称态 ungerade）},\\
  E&=-V_0+\frac{\hbar^2z^2}{2ma^2}
  =-V_0\left(1-\frac{z^2}{z_0^2}\right).&&
 \end{align}
-只在对应函数的正分支找交点，并剔除极点。得到根后，先由 $E$ 检查 $-V_0<E<0$，最后再对全空间的 $|\psi|^2$ 做 Normierung。
+作图求根纪律：因为 $\kappa a>0$，\textbf{只能在正切或负余切函数取正值的分支上找交点}，并避开渐近线极点；算出根 $z$ 代回求 $E$ 后，先核对是否满足 $-V_0<E<0$，最后如需完整波函数，对阱内+两侧阱外三段积分统一做归一化。
 \end{core}
 
-\subsection{物理结论与易错比较}
+\subsection{必考物理结论与无限深势阱对比}
 \begin{itemize}
-\item Gebundene Zustände 的数量有限；Topf 更深、更宽或 Masse 更大时，通常可容纳更多状态。
-\item 1D 的这个非零吸引矩形 Topf 总有至少一个 gebundener Zustand，Grundzustand 为 gerade；后续 Energie 升高时 Parität 交替。该结论不能直接推广到 3D 的球形 Topf。
-\item 外区 $\psi$ 不为零，而是指数衰减。$E\to0^-$ 时 $\kappa\to0$，穿入范围增大。
-\item 两种 Topf 比较时，必须固定同样宽度、Masse 和 \emph{Topfboden}：有限壁更易向外延伸，所以同序状态相对底部的 Energie 低于无限壁的结果。
+\item \textbf{束缚态个数有限：}势阱越深（$V_0$ 越大）、越宽（$a$ 越大）或粒子质量 $m$ 越大，$z_0$ 半径就越大，圆弧扫过的正切/负余切分支越多，容纳的束缚态就越多。
+\item \textbf{一维对称吸引阱至少有一个束缚态：}无论 $V_0$ 多浅、$a$ 多窄，$z\tan z$ 从原点 $(0,0)$ 出发总能与半径 $z_0>0$ 的圆弧交出一个根，因此\textbf{基态永远存在且必为无节点的偶宇称态}；往上能级按“偶、奇、偶、奇……”严格交替，第 $n$ 个态仍有 $n-1$ 个节点。（注：三维球形有限深势阱因为径向波函数在原点强迫为零，太浅时可能一个束缚态都没有！）
+\item \textbf{波函数向壁外渗出：}阱外波函数不为零，而是按 $\ee^{-\kappa|x|}$ 指数衰减；越靠近阱口顶部的浅束缚态（$E\to0^-$），$\kappa$ 越小，波函数往墙外拖出的尾巴越长。
+\item \textbf{与同宽度的无限深势阱比谁的能量高？}比较前必须把两者的\textbf{阱底（Topfboden）对齐到同一高度}！因为有限深势阱允许波函数往墙外渗出一段距离，等效活动宽度比 $2a$ 更宽、有效波长更长，所以\textbf{同一序号 $n$ 的状态相对于阱底的能量 $E_n+V_0$，一定低于同宽度 $L=2a$ 无限深势阱的 $\hbar^2\pi^2n^2/[2m(2a)^2]$}。
 \end{itemize}
 
-\begin{pitfall}{负 Energie 不等于负 kinetische Energie}
-Gebundener Zustand 的总 $E<0$ 是因为外部被定为零。Topf 内 $E-V=E+V_0>0$，所以仍有正的 kinetische Energie。比较无限 Topf 时应比较 $E+V_0$ 与 $\hbar^2\pi^2n^2/[2m(2a)^2]$；不要把不同零点下的原始 Energie 直接比较。
+\begin{pitfall}{总能量 $E<0$ 绝不等于动能为负！}
+束缚态总能量 $E<0$ 只是因为我们人为把阱外势能定成了 $0$（阱底在 $-V_0$）。在阱内，局部动能是 $E-V(x)=E+V_0>0$，实打实为正数！跟无限深势阱比高低时，必须拿相对阱底的能量 $\epsilon=E+V_0$ 去比，绝对不能因为“一边写的是负数、一边写的是正数”就草率下结论。
 \end{pitfall}
 
-\term{拓展：状态计数。}本 1D 矩形 Topf 的正规束缚态数为
+\term{束缚态计数速算公式（拓展）：}一维对称矩形势阱容纳的正规束缚态总数为
 \begin{equation}
- N_{\mathrm b}=\left\lceil\frac{2z_0}{\pi}\right\rceil.
+ N_{\mathrm b}=\left\lceil\frac{2z_0}{\pi}\right\rceil
+ \quad\text{（向上取整，当 $2z_0/\pi$ 恰好为整数时取该整数）}.
 \end{equation}
-例如 $z_0=5$ 给四个状态。若参数刚好处于新态的 $E=0$ 阈值，该阈值态在无限空间不能按通常方式 Normierung，不计作 gebundener Zustand。注意 $a$ 是半宽，不能误用整个 $L$。
+例如 $z_0=5$ 时，$10/\pi\simeq3.18$，向上取整得 $4$ 个束缚态（2 偶 2 奇）。计算 $z_0$ 时务必确认用的是\textbf{半宽 $a=L/2$}，把全宽 $L$ 代进去会让态数直接翻倍！
 
-\subsection{\texorpdfstring{$E>0$}{E > 0} 时：Streuung 也可能反射}
-外部出现连续 Energie 的传播解，Topf 内的波长更短。虽然经典图像只会暂时加速并离开，量子模型仍可发生 Reflexion。
-
-作为与 Potentialwall 的对应关系，在这个同 Masse、矩形模型中，
+\subsection{\texorpdfstring{$E>0$}{E > 0} 的散射态：路过深坑也会被弹回}
+当入射粒子能量 $E>0$ 时，阱外是自由传播波，飞越势阱上方时局部动能增大为 $E+V_0$、波长变短。经典小球滚过坑只会先加速再减速、$100\%$ 滚过去；量子波遇到波数突变照样会发生量子反射！把前面矩形势垒 $E>V_0$ 透射公式里的 $+V_0$ 直接换成 $-V_0$、厚度换成 $2a$，就得到同质量矩形势阱的透射率：
 \begin{equation}
  T=\left[1+\frac{V_0^2}{4E(E+V_0)}\sin^2(2ak)\right]^{-1},
  \qquad k=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
 \end{equation}
-Resonanzen 为 $2ak=n\pi$。这条式子用于理解课件 Streuzustände 的图像，课件对末段主要要求定性分析。通常 $E\to0^+$ 时 $T\to0$，但特殊的零 Energie Resonanz 参数会例外，不能把该极限当作无条件定理。
+当阱宽 $2a$ 恰好容纳整数个阱内半波长（$2ak=n\pi$）时发生 $T=1$ 的透射共振（电子在稀有气体原子上的拉姆绍尔-汤森效应就是这一机理的三维体现）。
 
-\subsection{Anwendungen 与后续联系}
-\term{Halbleiter-Quantentopf。}不同 Bandlücke 的材料组成 Heterostruktur，Bandversatz 给出有限深度，较薄层产生更大的受限 Energie。LED 或 Laserdiode 中的 Photonenergie 需要同时考虑 Bandlücke 与 Elektron、Loch 的受限 Energie。
+\subsection{材料学延伸：半导体量子阱与能带的雏形}
+\term{半导体异质结量子阱（Halbleiter-Quantentopf）。}把窄带隙半导体薄层夹在两层宽带隙半导体中间，导带与价带的能带偏移（Bandversatz）就构成了电子和空穴的有限深势阱。调节中间薄层的纳米厚度就能精确调控限域能级，这正是现代半导体量子阱激光器（Laserdiode）和高亮度 LED 定制发光波长的核心手段。
 
-\term{Doppeltopf 与 Energieband（拓展）。}两个 Topf 通过 Barriere 耦合时，局域状态可形成较低的对称组合和较高的反对称组合。很多 Topf 排列时，离散态分裂成密集的 Energieband。这里仅建立与后续 Festkörperphysik 的联系，不展开 Kronig-Penney-Modell。
+\term{从双势阱到固体能带（定性桥梁）。}当两个相同的有限深势阱靠得很近、中间隔着薄势垒时，两侧波函数的倏逝尾巴发生交叠耦合，原本简并的单个能级会劈裂成一个能量较低的对称成键态和一个能量较高的反对称反键态；如果把成千上万个原子势阱周期性排列成晶体，每一个原子能级就会劈裂展宽成一条密集准连续的\term{能带（Energieband）}，能带之间夹着没有态的禁带——这就自然接上了后续固体物理的能带论。
 
-\section{四种模型的最终对照}
+\section{本章四大势场模型考前总对照}
 \begin{center}
 \small
-\begin{tabularx}{\textwidth}{@{}P{29mm}YYY@{}}
+\begin{tabularx}{\textwidth}{@{}P{31mm}YYY@{}}
 \toprule
-模型 & 主要条件 & 结果 & 首要检查\\\midrule
-Unendlich tiefer Topf & 两壁 $\psi=0$ & 离散 $E_n\propto n^2/(mL^2)$ & $n\ge1$；全区 Normierung\\[3pt]
-Potentialstufe & 单一有限 Sprung & $E>V_0$ 有 $R,T$；$E<V_0$ 仅穿入 & $T$ 中的 $k_2/k_1$\\[3pt]
-Potentialwall & 两个有限 Sprünge & 低能 Tunneln，高能 Resonanzen & 有限区间保留两个指数项\\[3pt]
-Endlich tiefer Topf & 对称吸引区，外部衰减 & 有限个 gebundene Zustände，另有连续谱 & Energie 零点、半宽 $a$、Parität\\
+势场模型 & 关键边界条件 & 核心物理结果 & 考场头号检查项\\\midrule
+无限深势阱（unendl.\ Topf） & 两堵硬壁处 $\psi=0$（不要求 $\psi'$ 连续） & 纯分立谱 $E_n\propto n^2/(mL^2)$，基态有零点能 & $n$ 从 $1$ 起取；立方盒基态为 $3E_1$\\[3pt]
+势阶（Potential\-stufe） & 单个有限跳变处 $\psi,\psi'$ 均连续 & $E>V_0$ 部分反射；$E<V_0$ 倏逝渗入但 $R=1,T=0$ & 算 $T$ 必须乘速度比 $k_2/k_1$；看清 $\ell_\psi$ 与 $\ell_\rho$\\[3pt]
+矩形势垒（Potential\-wall） & 两个界面 $\psi,\psi'$ 均连续 & $E<V_0$ 指数隧穿；$E>V_0$ 有 $qL=n\pi$ 透射共振 & 有限宽墙内必须同时保留 $\ee^{+\kappa x}$ 和 $\ee^{-\kappa x}$\\[3pt]
+有限深势阱（endl.\ Topf） & 奇偶宇称简化，阱外指数衰减 & 有限个束缚态（$-V_0<E<0$），$E>0$ 为散射谱 & 能量零点在阱外；用半宽 $a=L/2$ 算 $z_0$\\
 \bottomrule
 \end{tabularx}
 \end{center}
 
+\section{Serie 5 实战：势垒只加宽 1 Å，隧穿电流掉多少？}
+\src{Serie 5，Aufg.\,1(i)；原题注明第 (ii) 问起不属期末考试范围}
+题面给出省略前因子的纯指数隧穿近似 $T\simeq\exp(-2\kappa d)$。对电子而言，若用 $\mathrm{eV}$ 作势垒高出电子能量的差值 $V_0-E$ 的单位，用埃（$1\,\mathrm{\AA}=0.1\,\mathrm{nm}$）作势垒厚度 $d$ 的单位，衰减常数可速算为：
+\[\kappa\simeq0.512\sqrt{(V_0-E)/\mathrm{eV}}\,\mathrm{\AA}^{-1}.\]
+代入 $V_0-E=4\ev$ 得 $\kappa\simeq1.024\,\mathrm{\AA}^{-1}$：当间距 $d=0.5\,\mathrm{nm}=5\,\mathrm{\AA}$ 时，$T\simeq\exp(-10.24)\simeq3.6\times10^{-5}$；拉宽到 $d=1\,\mathrm{nm}=10\,\mathrm{\AA}$ 时，$T\simeq1.3\times10^{-9}$。哪怕间距仅仅增加 $1\,\mathrm{\AA}$，前后透射率之比也是 $\exp(-2.048)\simeq0.129$，隧穿电流直接掉到原来的约八分之一！正因如此，STM 针尖最前端哪怕只比周围突出一个原子的高度，几乎全部隧穿电流都会从这颗最尖端的原子流过，从而实现原子级横向分辨率。（若需完整前因子 $\mathcal A$，见上节矩形势垒公式。）
 
-\section{Serie 5：用一个 Ångström 检验 Tunneleffekt}
-\src{Serie 5，Aufg.\,1(i)；原题说明 (ii) 起不属考试范围}
-题给只保留指数的近似 $T\simeq\exp(-2\kappa d)$。对电子，用 eV 表示势垒能差，用 Å 表示宽度：
-\[\kappa\simeq0.512\sqrt{(V_0-E)/\mathrm{eV}}\,\text{Å}^{-1}.\]
-在 $V_0-E=4\ev$ 时，$d=0.5\,\mathrm{nm}$ 给 $T\simeq3.6\times10^{-5}$；$d=1\,\mathrm{nm}$ 则约 $1.3\times10^{-9}$。只加宽 $1\,\text{Å}$，两次结果之比为 $\exp(-2.048)\simeq0.129$，即电流约降到原来的八分之一。STM 针尖最突出的原子因而能主导信号。此题省略的前因子在本章的矩形壁精确解中可查。
-
-\term{题面指定的拓展。}从 (ii) 开始，先对不同形状的势垒作分片累积，得到\[T\simeq\exp\left[-\frac{2}{\hbar}\int_{x_1}^{x_2}\sqrt{2m(V(x)-E)}\,\dd x\right].\]积分取经典禁阻区。后面用同一思路解释 Feldemission 与 Alphazerfall 的能量敏感性。这一考试范围说明仅针对本题的相应小问。
+\term{题面不考部分的背景了解：}从第 (ii) 问起，习题把任意弯曲势垒 $V(x)$ 切成无数薄矩形片累加指数，引出 WKB 隧穿近似 $T\simeq\exp\big[-\frac{2}{\hbar}\int_{x_1}^{x_2}\sqrt{2m(V(x)-E)}\,\dd x\big]$（积分区间为 $V(x)>E$ 的经典禁阻区），并用它定量讨论场致发射和 $\alpha$ 衰变。按题库与原题说明，这部分积分推导不列入本次期末考试。
 
 \input{kapitel/kapitel4}
 \input{kapitel/kapitel5}
@@ -1085,188 +1084,186 @@ Endlich tiefer Topf & 对称吸引区，外部衰减 & 有限个 gebundene Zust�
 \IfFileExists{kapitel9.tex}{\input{kapitel9}}{}
 \IfFileExists{ergaenzung.tex}{\input{ergaenzung}}{}
 
-\chapter*{复习路径与 Formelübersicht}
-\addcontentsline{toc}{chapter}{复习路径与 Formelübersicht}
+\chapter*{复习路径与公式速查表（Formelübersicht）}
+\addcontentsline{toc}{chapter}{复习路径与公式速查表}
 
-\section*{怎样用 Serie 0--4 检查自己会不会}
+\section*{怎样用 Serie 0--4 检验前四章真会了没有}
 \begin{longtable}{@{}P{24mm}P{61mm}P{63mm}@{}}
 \toprule
-材料 & 应能独立完成 & 做完后解释什么\\\midrule
+对应习题 & 合上解答应能独立算出 & 算完后必须能用嘴讲清\\\midrule
 \endhead
-Serie 0 & 复数极坐标、共轭与 Betragsquadrat；ebene Welle 的导数；由相位判断方向 & 为什么经典可测场取实值，而 Materiewelle 使用复数 Wellenfunktion\\[5pt]
-Serie 1，Aufg.\,1 & Elektron、Proton、Photon 的 $\lambda$；固定 Energie 与固定 $\lambda$ 比较 & 为什么相同 Energie 的 Photon 与 Elektron 波长差很多\\[5pt]
-Serie 1，Aufg.\,2 & 先判 Photoeffekt 阈值，再算入射 Leistung、Photonenrate 和 Photostrom & 提高 Intensität 为什么不能弥补单 Photon Energie 不够\\[5pt]
-Serie 2，Aufg.\,1 & 把 $\op{\bm p}$ 与 $\op T$ 作用于 1D/3D ebene Welle & Eigenfunktion 与普通函数的区别；为什么动能 Eigenwert 为正\\[5pt]
-Serie 2，Aufg.\,2 & Gauß 的 Normierung、矩、导数、Unbestimmtheit 与数量级 & $a$ 与 $\Delta x$ 的区别；$\avg p=0$ 为何不等于动能为零\\[5pt]
-Serie 3 & Quantentopf 的 Energie、Spektralbereich、Knoten、所有一二阶矩 & Korrespondenzprinzip 如何体现在 Dichte、方差与相对 Energieabstand 中\\[5pt]
-Serie 4 & 传播/指数叠加的 $j$；Stufe 的 $R,T$；Metalloberfläche 的衰减长度 & 为什么 Dichte 大不代表通量大；$T=0$ 为何仍有外部尾部\\
+Serie 0 & 复数极坐标转换、复共轭与模平方；平面波偏导数；由等相位点判传播方向 & 为什么经典声波/电磁场取实部，而量子物质波必须用完整复波函数运算\\[5pt]
+Serie 1，Aufg.\,1 & 电子、质子、光子的波长计算；固定能量与固定波长两类对比 & 为什么同为 $3\ev$ 的光子与电子，波长会相差近六百倍\\[5pt]
+Serie 1，Aufg.\,2 & 先核对光电效应阈值，再算光功率、每秒光子数、光电流与辐射压强 & 频率不够高时，为什么把光强加得再大也打不出一个光电子\\[5pt]
+Serie 2，Aufg.\,1 & 把动量算符 $\op{\bm p}$ 与动能算符 $\op T$ 作用在平面波和正弦驻波上 & 本征函数与普通函数的判别标准；为什么驻波有确定动能却无确定动量\\[5pt]
+Serie 2，Aufg.\,2 & 高斯波包归一化、一二阶矩、求导算 $\avg{p^2}$、验证最小不确定度与数量级 & 题设参数 $a$ 与标准差 $\Delta x$ 的换算；为什么 $\avg p=0$ 不代表动能为零\\[5pt]
+Serie 3 & 无限深势阱能级、跃迁波段、节点位置，以及 $x,p$ 的全部一二阶矩 & 对应原理如何同时体现在粗粒化概率密度、位置标准差与相对能级间距上\\[5pt]
+Serie 4 & 传播波与实指数叠加的概率流 $j$；势阶 $R,T$；金属表面倏逝波穿透深度 & 为什么界面振幅大不等于通量大；为什么 $T=0$ 时禁阻区里仍有非零波函数尾巴\\
 \bottomrule
 \end{longtable}
-带星号的小题在原练习中作为较深入的部分出现，本文保留其核心方法。星号不是本总结自行判定的考试排除标记。
+注：原习题中带星号（$*$）的小问属于拓展加深环节，本文已提炼其核心物理思想；星号本身不是考纲排除标记，明确不考的内容一律以卷首《考试形式与明确不考的范围》为准。
 
-\section*{Formelblatt 已给什么，还要自己会什么}
-请用新版 \nolinkurl{QM_Formelblatt_HS26.pdf}。第 1--6 项含含时方程、动量、概率流 $j$、de Broglie、光子关系与氢能级。第 7--10 项给磁矩、Zeeman 哈密顿量、$\mu_B$、自旋矩阵和三轴本征矢。第 11--13 项给指数与三角恒等式、常数。
+\section*{随卷公式表（Formelblatt）已给什么、考场还要自己背什么}
+备考请一律对照新版 \nolinkurl{QM_Formelblatt_HS26.pdf}：第 1--6 项印有含时薛定谔方程、动量算符、概率流 $j$、德布罗意关系、光子公式与类氢原子能级；第 7--10 项印有轨道/自旋磁矩、塞曼哈密顿量、玻尔磁子 $\mu_B$、泡利自旋矩阵以及 $x,y,z$ 三轴自旋本征态；第 11--13 项印有欧拉公式、常用三角恒等式与基本物理常数。
 
-自己须会选基、归一化、投影、期望值、守恒判断、定态叠加的时间因子，以及势阱与势垒的边界条件。题纲另说明，相应大题会给出宽势垒近似和 $g_J$ 公式。先判断适用条件，再代数值。
+\textbf{公式表上没有、必须自己烂熟于心的核心操作：}选基展开与投影测量更新态、归一化、期望值与标准差计算、由对易子判断守恒量、定态叠加的时间相位因子写法，以及无限深势阱、势阶、势垒、有限深势阱的分区通解与边界衔接条件。（题库另注明：若大题考到宽势垒隧穿或朗德因子 $g_J$，对应公式会在题干中给出，但适用条件得自己把握。）
 
-\begin{longtable}{@{}P{31mm}P{82mm}P{35mm}@{}}
+\begin{longtable}{@{}P{31mm}P{81mm}P{36mm}@{}}
 \toprule
-主题 & 工作公式 & 条件或提醒\\\midrule
+考点主题 & 核心工作公式 & 适用前提与避坑提醒\\\midrule
 \endhead
-Photon & $E_\gamma=hf=hc/\lambda=pc$ & Vakuum 中\\[5pt]
-Materiewelle & $p=h/\lambda=\hbar k$，$E_{\mathrm{kin}}=p^2/(2m)$ & 非相对论\\[5pt]
-Photoeffekt & $E_{\mathrm{kin,max}}=hf-W_A$，$\dot N_e=\eta P/(hf)$ & 先检查阈值\\[5pt]
-Normierung & $\int|\Psi|^2\dd x=1$ & 概率应积分\\[5pt]
-Erwartungswert & $\avg A=\int\Psi^*\op A\Psi\dd x$ & 先作用，再积分\\[5pt]
-Standard\-abweichung & $\Delta A=\sqrt{\avg{A^2}-\avg A^2}$ & 不能漏平方根\\[5pt]
-Operatoren & $\op p=-\ii\hbar\partial_x$，$\op H=-\hbar^2\partial_x^2/(2m)+V$ & Ortsraum\\[5pt]
-Kommutator & $[\op x,\op p]=\ii\hbar$ & 顺序决定符号\\[5pt]
-Stationärer Zustand & $\op H\phi_n=E_n\phi_n$，$\Psi_n=\phi_n\ee^{-\ii E_nt/\hbar}$ & $V$ 不依赖时间\\[5pt]
-Superposition & $\Psi=\sum c_n\phi_n\ee^{-\ii E_nt/\hbar}$ & 每项用自己的 $E_n$\\[5pt]
-Unbestimmtheit & $\Delta x\Delta p\ge\hbar/2$ & Standard\-abweichungen\\[5pt]
-Freies Gauß-Paket & $\sigma(t)=\sigma\sqrt{1+[\hbar t/(2m\sigma^2)]^2}$ & $\sigma=\Delta x(0)$，无初始二次 Phase\\[5pt]
-Potentialtopf & $\psi_n=\sqrt{2/L}\sin(n\pi x/L)$，$E_n=h^2n^2/(8mL^2)$ & 壁内 $V=0$\\[5pt]
-Wahrschein\-lichkeits\-strom & $j=(\hbar/m)\operatorname{Im}(\psi^*\psi')$ & 同一 Masse\\[5pt]
-Streuung & $R=|B/A|^2$，$T=(k_3/k_1)|F/A|^2$ & 外区为传播波\\[5pt]
-Stufe，$E>V_0$ & $r=(k_1-k_2)/(k_1+k_2)$ & $R=r^2$，非 $r$\\[5pt]
-Stufe，$E<V_0$ & $\kappa=\sqrt{2m(V_0-E)}/\hbar$，$R=1$、$T=0$ & $\ell_\rho=1/(2\kappa)$\\[5pt]
-Dicke Barriere & $T\simeq[16E(V_0-E)/V_0^2]\ee^{-2\kappa L}$ & $0<E<V_0$，$\kappa L\gg1$\\[5pt]
-Resonanz & $qL=n\pi$，$T=1$ & Barriere 内的 $q$，$E>V_0$\\[5pt]
-Endlicher Topf & $k\tan ka=\kappa$ 或 $-k\cot ka=\kappa$ & $-V_0<E<0$，$L=2a$\\
+光子关系 & $E_\gamma=hf=hc/\lambda=pc$ & 真空中传播\\[5pt]
+物质波 & $p=h/\lambda=\hbar k$，$E_{\mathrm{kin}}=p^2/(2m)$ & 非相对论（$v\ll c$）\\[5pt]
+光电效应 & $E_{\mathrm{kin,max}}=hf-W_A=eU_g$，$\dot N_e=\eta P/(hf)$ & 先查 $hf\ge W_A$\\[5pt]
+归一化条件 & $\int|\Psi|^2\dd x=1$ & 密度可大于 $1$，积分概率 $\le1$\\[5pt]
+期望值 & $\avg A=\int\Psi^*\op A\Psi\dd x$ & 算符先向右作用再积分\\[5pt]
+标准差 & $\Delta A=\sqrt{\avg{A^2}-\avg A^2}$ & 最后别忘开平方根\\[5pt]
+位置表象算符 & $\op p=-\ii\hbar\partial_x$，$\op H=-\hbar^2\partial_x^2/(2m)+V(x)$ & 位置空间（Ortsraum）\\[5pt]
+基本对易子 & $[\op x,\op p]=\ii\hbar$ & 交换顺序反号\\[5pt]
+定态方程 & $\op H\phi_n=E_n\phi_n$，$\Psi_n=\phi_n\ee^{-\ii E_nt/\hbar}$ & 势能 $V$ 不显含时间\\[5pt]
+一般含时演化 & $\Psi(x,t)=\sum_n c_n\phi_n(x)\ee^{-\ii E_nt/\hbar}$ & 每项各乘自己的 $E_n$ 相位\\[5pt]
+不确定性关系 & $\Delta x\Delta p\ge\hbar/2$ & $\Delta x,\Delta p$ 均为标准差\\[5pt]
+自由高斯波包 & $\sigma(t)=\sigma\sqrt{1+[\hbar t/(2m\sigma^2)]^2}$ & $\sigma=\Delta x(0)$，无初始二次相位\\[5pt]
+无限深势阱 & $\psi_n=\sqrt{2/L}\sin(n\pi x/L)$，$E_n=h^2n^2/(8mL^2)$ & 阱内 $V=0$，$n=1,2,\ldots$\\[5pt]
+概率流密度 & $j=(\hbar/m)\operatorname{Im}(\psi^*\psi')$ & 质量 $m$ 恒定\\[5pt]
+一维散射系数 & $R=|B/A|^2$，$T=(k_3/k_1)|F/A|^2$ & 外区传播波，别漏 $k_3/k_1$\\[5pt]
+势阶（$E>V_0$） & $r=(k_1-k_2)/(k_1+k_2)$，$t=2k_1/(k_1+k_2)$ & $R=|r|^2$，$R+T=1$\\[5pt]
+势阶（$E<V_0$） & $\kappa=\sqrt{2m(V_0-E)}/\hbar$，$R=1$，$T=0$ & 密度穿透深度 $\ell_\rho=1/(2\kappa)$\\[5pt]
+宽势垒隧穿 & $T\simeq[16E(V_0-E)/V_0^2]\ee^{-2\kappa L}$ & $0<E<V_0$ 且 $\kappa L\gg1$\\[5pt]
+越垒透射共振 & $qL=n\pi\Rightarrow T=1$（$n=1,2,\ldots$） & 用墙内波数 $q$（$E>V_0$）\\[5pt]
+有限深势阱 & 偶态 $k\tan(ka)=\kappa$；奇态 $-k\cot(ka)=\kappa$ & $-V_0<E<0$，半宽 $a=L/2$\\
 \bottomrule
 \end{longtable}
 
-\section*{交卷前的五项检查}
+\section*{交卷前最后五分钟的五项必查清单}
 \begin{enumerate}
-\item \term{Energie 零点：}使用的是总 $E$、局部 $E-V$ 还是 Energieunterschied？
-\item \term{Einheiten：}$\mathrm{eV}$ 是否已按需转成 J？指数 $kx$、$\kappa L$、$Et/\hbar$ 必须无量纲。
-\item \term{Randbedingungen：}有限 Sprung 是否连接了 $\psi,\psi'$？是否误删了有限区间中的指数项？
-\item \term{Normierung 与守恒：}区间概率是否在 $[0,1]$？$R+T$ 是否为一？是否漏掉速度比？
-\item \term{物理解释：}$\avg p=0$、$j=0$、$T=0$ 分别说的是什么？改变 $L,m,E$ 时趋势是否合理？
+\item \term{查能量基准：}公式里该代总能量 $E$、局部动能 $E-V$，还是两个能级的差值 $\Delta E$？
+\item \term{查单位与无量纲指数：}$\mathrm{eV}$ 代入 SI 公式前转成 $\mathrm J$ 了吗？所有指数上的 $kx$、$\kappa L$、$Et/\hbar$ 算出来是不是纯无量纲数？
+\item \term{查边界与废项：}有限势跳变处是否同时连了 $\psi$ 和 $\psi'$？有没有手滑删掉有限宽势垒内部的增长指数项 $\ee^{+\kappa x}$？
+\item \term{查归一化与流守恒：}算出的概率是不是都在 $[0,1]$ 内？散射题 $R+T$ 加起来等于 $1$ 吗？势阶的 $T$ 乘上波数比 $k_2/k_1$ 了吗？
+\item \term{查物理解释语言：}$\avg p=0$、$j=0$、$T=0$ 各自代表什么物理含义写清楚了吗？参数 $L,m,E$ 增大或减小时的变化趋势合乎物理直觉吗？
 \end{enumerate}
 
-\chapter*{Selbsttest：遮住答案独立完成}
-\addcontentsline{toc}{chapter}{Selbsttest：题目与答案}
-以下为依据本次材料整理的自测与自编变式，不是官方预测试题。建议先限时独立做，再核对答案。无法解释的题回到对应 Kapitel，而不是只记住数值。
+\chapter*{自测题（Selbsttest）：先遮住答案独立完成}
+\addcontentsline{toc}{chapter}{自测题（Kapitel 0--3）：题目与答案}
+以下自测题依据 Kapitel 0--3 讲义与 Serie 0--4 考点编写（后续章节自测紧接其后）。建议先拿草稿纸限时独立做完，再翻页核对答案；凡是靠猜或讲不出物理理由的题，立刻翻回对应小节补牢。
 
-\section*{A. Begriffe 与判断}
+\section*{A. 概念辨析与快速判断}
 \begin{enumerate}[label=\textbf{\arabic*.}]
-\item $\Psi$ 与 $\ee^{\ii\alpha}\Psi$ 是否表示同一状态？$\Psi_1+\Psi_2$ 与 $\Psi_1-\Psi_2$ 是否总一样？
-\item 在 1D 中，$|\Psi|^2=2\,\mathrm{nm^{-1}}$ 是否违反概率不超过一？应怎样计算某区间的概率？
-\item Schrödinger-Gleichung 的演化是确定的，为什么单次测量仍不能确定？
-\item $\sin kx$ 是否是 $\op p$、$\op p^2$ 的 Eigenfunktion？在 Topf 内它为什么可以具有确定的 Energie？
-\item stationär 是否表示 Elektron 静止、$\Psi$ 不随时间变？
-\item 在 $0<E<V_0$ 的无穷长 Stufe，右侧 $\psi\ne0$ 是否意味着 $T>0$？
-\item Barriere 中一项指数解没有 Strom，两项组合为什么可以有 Strom？
-\item 有限 Topf 的 Energie 为什么为负？它的 kinetische Energie 是否为负？
+\item 波函数 $\Psi$ 与乘上常数相位的 $\ee^{\ii\alpha}\Psi$ 描述的是同一个量子态吗？那叠加态 $\Psi_1+\Psi_2$ 与 $\Psi_1-\Psi_2$ 也是同一个态吗？
+\item 一维体系在某点算出 $|\Psi(x_0)|^2=2\,\mathrm{nm^{-1}}$，这违反“概率不能大于 $1$”吗？某一段区间上的概率该怎么算？
+\item 含时薛定谔方程的演化是完全确定性的，为什么单次实验测量的读数依然具有随机性？
+\item $\sin(kx)$ 是动量算符 $\op p$ 的本征函数吗？是 $\op p^2$ 的本征函数吗？为什么它在无限深势阱里能具有确定的总能量？
+\item “定态（stationärer Zustand）”是不是指电子静止不动、或者波函数 $\Psi(x,t)$ 完全不随时间变化？
+\item 在 $0<E<V_0$ 的半无穷宽势阶中，台阶右侧 $\psi_2(x)\ne0$，这是否意味着透射系数 $T>0$？
+\item 单个实指数衰减波的概率流恒为零，为什么有限宽势垒内部由两个实指数拼成的波函数却能传输非零的隧穿流？
+\item 有限深势阱束缚态的总能量 $E$ 为什么是负数？这说明粒子在阱里的动能也是负数吗？
 \end{enumerate}
 
-\section*{B. 计算与建模}
+\section*{B. 定量计算与物理建模}
 \begin{enumerate}[resume,label=\textbf{\arabic*.}]
-\item $W_A=2.5\ev$ 的电极被 $400\,\mathrm{nm}$ 光照射。求 $E_{\mathrm{kin,max}}$、Gegenspannung 大小与 Grenzwellenlänge。若强度加倍，哪些量变？
-\item 对 $\psi=N\ee^{-x^2/(2a^2)}$，写出 $N$、$\Delta x$、$\Delta p$。若题目直接给 $\Delta x=2\,\mathrm{nm}$，参数 $a$ 是多少？
-\item Elektron 在 $L=2\,\mathrm{nm}$ 的无限 Topf 中。求 $E_1$、$E_2-E_1$ 与相应 $\lambda$。
-\item 处于 $n=1$ 的粒子在区间 $[L/4,3L/4]$ 被找到的概率是多少？
-\item 对 $n=2$，求 $\avg x$、中心的 Dichte 与 $\avg p$。为什么平均位置可以位于零概率密度的点？
-\item 初态为 $[\phi_1+\phi_2]/\sqrt2$。写完整时间演化，求两个 Energie 的概率、$\avg H$ 和干涉周期。
-\item Stufe 的 $k_2=k_1/2$，求 $r,t,R,T$。为什么 $t>1$ 仍物理合理？
-\item 对 $\Phi=4\ev$ 的 Elektron，求振幅与 Dichte 的 $1/\mathrm e$ Eindringtiefe。
-\item 在厚壁近似下，$\kappa=10\,\mathrm{nm^{-1}}$ 的 Barriere 增厚 $0.20\,\mathrm{nm}$。$T$ 变化几倍？
-\item $\hbar^2/(2m_e)=0.03810\,\mathrm{eV\,nm^2}$。Elektron 遇到 $V_0=1\ev$、$L=1\,\mathrm{nm}$ 的 Barriere，求第一条 $E>V_0$ Resonanz 的 Energie。
-\item 3D 立方 Topf 的 $(1,1,2)$、$(1,2,1)$、$(2,1,1)$ 的 Energie 与 Entartungsgrad 是多少？
-\item 给出半宽 $a$、深度 $V_0$ 的有限 Topf。无需解出数值根，完整写出寻找 gebundene Energien 的方程与允许区间。
+\item 逸出功 $W_A=2.5\ev$ 的金属电极被波长 $400\,\mathrm{nm}$ 的光照射。求光电子最大初动能 $E_{\mathrm{kin,max}}$、遏止电压 $U_g$ 与截止波长 $\lambda_g$。若光强翻倍而波长不变，哪些物理量会变、哪些不变？
+\item 对高斯波函数 $\psi(x)=N\ee^{-x^2/(2a^2)}$，写出归一化系数 $N$、$\Delta x$ 与 $\Delta p$。若题目直接告诉你位置标准差 $\Delta x=2\,\mathrm{nm}$，式中的参数 $a$ 应该取多少？
+\item 电子处于宽度 $L=2\,\mathrm{nm}$ 的一维无限深势阱中。求基态能量 $E_1$、第一跃迁能差 $E_2-E_1$ 以及对应光子的波长 $\lambda$。
+\item 处于一维无限深势阱基态（$n=1$）的粒子，在中间半段区间 $[L/4,3L/4]$ 内被测到的概率是多少？
+\item 对无限深势阱的 $n=2$ 态，求平均位置 $\avg x$、中心点 $x=L/2$ 处的概率密度以及平均动量 $\avg p$。为什么平均位置恰好落在一个永远找不到粒子的节点上？
+\item 设势阱初态为 $\Psi(x,0)=[\phi_1(x)+\phi_2(x)]/\sqrt2$。写出 $t$ 时刻的完整波函数，求测出各能量的概率、平均能量 $\avg H$ 以及概率密度摆动的周期。
+\item 粒子遇到一维上坡势阶，右侧波数降为左侧的一半（$k_2=k_1/2$）。求 $r,t,R,T$。为什么算出来的透射振幅 $t>1$ 在物理上依然完全合理？
+\item 金属中某电子距真空能级的功函数差值为 $\Phi=4\ev$，求真空外倏逝波振幅与概率密度的 $1/\mathrm e$ 穿透深度 $\ell_\psi$ 和 $\ell_\rho$。
+\item 在宽势垒近似下，衰减常数为 $\kappa=10\,\mathrm{nm^{-1}}$ 的隧穿势垒厚度增加了 $0.20\,\mathrm{nm}$，透射率 $T$ 变为原来的多少？
+\item 已知 $\hbar^2/(2m_e)=0.03810\,\mathrm{eV\,nm^2}$。电子射向高 $V_0=1\ev$、宽 $L=1\,\mathrm{nm}$ 的矩形势垒，求第一条越垒透射共振（$E>V_0$）对应的入射电子总能量 $E$。
+\item 三维立方体无限深势阱中，量子数组合 $(1,1,2)$、$(1,2,1)$、$(2,1,1)$ 的能量是多少（用一维基态尺度 $E_1$ 表示）？该能级的简并度是多少？
+\item 给定半宽 $a$、阱深 $V_0$ 的一维对称有限深势阱（阱外 $V=0$）。无需解出具体数值，请完整写出求束缚态能级的无量纲超越方程及自变量取值范围。
 \end{enumerate}
 
 \clearpage
-\section*{答案与核对理由}
+\section*{自测题参考答案与得分要点}
 \begin{enumerate}[label=\textbf{\arabic*.},itemsep=7pt]
-\item 对常数 $\alpha$，整体 Phase 不影响状态。后两个 Superposition 的 relative Phase 相差 $\pi$，通常干涉不同。
-\item 不违反，它是带单位的 Dichte。$P=\int_a^b|\Psi|^2\dd x$。若一段中 Dichte 近似常数，则该段概率近似为 Dichte 乘长度；还应满足全局 Normierung。
-\item 给定初态后 $\Psi(t)$ 确定；Bornsche Regel 给出各测量结果的概率，而非单个事件的必然结果。
-\item 不是 $\op p$ 的 Eigenfunktion，是 $\op p^2$ 的 Eigenfunktion，Eigenwert 为 $\hbar^2k^2$。无限 Topf 内 $\op H=\op p^2/(2m)$ 且边界限制 $k=n\pi/L$，故有确定 $E_n$。
-\item 否。$\Psi$ 有 $\ee^{-\ii Et/\hbar}$，但 Dichte 不随时间变；kinetische Energie 可以为正。
-\item 否。衰减尾部的 Dichte 非零，但单一指数解的 $j=0$，没有通向右侧无穷远的 Transmission。
-\item 两项的复系数可带 relative Phase，形成 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)$（按 $C\ee^{-\kappa x}+D\ee^{\kappa x}$ 的约定）。若该 Imaginärteil 为零，Strom 仍为零。
-\item 外部设为零，束缚总 $E<0$；Topf 内局部 $E-V=E+V_0>0$。$E$ 的正负依赖零点，kinetische Energie 的非负性不依赖它。
-\item $E_\gamma=3.10\ev$，$E_{\mathrm{kin,max}}=0.60\ev$，$U_g=0.60\,\mathrm V$，$\lambda_g=496\,\mathrm{nm}$。同一频率下增加强度主要增加 Photostrom，不改变上述最大 Energie、Gegenspannung 和阈值。
-\item $N=(\pi a^2)^{-1/4}$，$\Delta x=a/\sqrt2$，$\Delta p=\hbar/(\sqrt2a)$。此题 $a=2\sqrt2\,\mathrm{nm}$。
-\item $E_1=0.376/4\ev\simeq0.0940\ev$，$\Delta E=0.282\ev$，$\lambda\simeq4.40\,\mathrm{\mu m}$。
-\item $P=\int_{L/4}^{3L/4}(2/L)\sin^2(\pi x/L)\dd x=1/2+1/\pi\simeq0.818$。检查它大于均匀分布的 $1/2$，符合 Grundzustand 向中心集中的图像。
-\item $\avg x=L/2$，$|\psi_2(L/2)|^2=0$，$\avg p=0$。Erwartungswert 是平均值，不必等于高概率位置，也不必是某次测量实际出现的结果。
-\item $\Psi=[\phi_1\ee^{-\ii E_1t/\hbar}+\phi_2\ee^{-\ii E_2t/\hbar}]/\sqrt2$，两个概率各 $1/2$。对无限 Topf，$E_2=4E_1$，故 $\avg H=2.5E_1$，$T=h/(3E_1)$。
-\item $r=1/3$，$t=4/3$，$R=1/9$，$T=(1/2)(16/9)=8/9$。传播速度下降，Dichte 可较高而 Strom 仍守恒。
-\item $\kappa=5.12\sqrt4=10.24\,\mathrm{nm^{-1}}$，$\ell_\psi\simeq97.7\,\mathrm{pm}$，$\ell_\rho\simeq48.8\,\mathrm{pm}$。
-\item $T_{\mathrm{neu}}/T_{\mathrm{alt}}=\ee^{-4}\simeq0.0183$，降低约 $54.6$ 倍。
-\item 第一条共振 $qL=\pi$，$E=V_0+\pi^2\hbar^2/(2m_eL^2)\simeq1.376\ev$。
-\item 平方和为 $6$，故 $E=6E_1$，dreifach entartet；这里 $E_1=\pi^2\hbar^2/(2mL^2)$ 表示单方向尺度，3D Grundzustand 的 Energie 为 $3E_1$。
-\item 令 $z_0=a\sqrt{2mV_0}/\hbar$，在 $0<z<z_0$ 中分别解 $z\tan z=\sqrt{z_0^2-z^2}$ 与 $-z\cot z=\sqrt{z_0^2-z^2}$，排除极点。代入 $E=-V_0+\hbar^2z^2/(2ma^2)$，检查 $-V_0<E<0$ 后求完整空间解并 Normierung。
+\item 常数全局相位 $\ee^{\ii\alpha}$ 不改变任何物理测量结果，是同一个态。但 $\Psi_1+\Psi_2$ 与 $\Psi_1-\Psi_2$ 两项之间的\textbf{相对相位}相差 $\pi$，干涉项正负颠倒，只要 $\Psi_1,\Psi_2$ 有空间交叠就代表不同的物理态。
+\item 完全不违反！$|\Psi|^2$ 是带单位（$\mathrm{nm}^{-1}$）的概率密度，不是概率本身。区间 $[a,b]$ 上的无量纲概率由积分 $P=\int_a^b|\Psi|^2\dd x$ 给出（在极窄区间 $\delta x$ 上近似为 $|\Psi(x_0)|^2\delta x$），只要全空间总积分为 $1$ 即可。
+\item 给定初态后，波函数 $\Psi(x,t)$ 随时间的演化确实由薛定谔方程唯一确定；但波函数通过玻恩规则给出的只是各个本征值在测量中出现的\textbf{概率分布}，除本征态外单次测量具体坍缩到哪个读数本质上是随机的。
+\item $\op p\sin(kx)=-\ii\hbar k\cos(kx)$，函数变了，故不是 $\op p$ 的本征函数；$\op p^2\sin(kx)=\hbar^2k^2\sin(kx)$，是 $\op p^2$ 的本征函数（本征值 $\hbar^2k^2$）。无限深势阱内部 $V=0$，哈密顿算符就是 $\op H=\op p^2/(2m)$，配合两端硬壁卡出 $k=n\pi/L$，因而具有确定的能量 $E_n$。
+\item 都不对。定态波函数带有随时间旋转的相位因子 $\ee^{-\ii Et/\hbar}$，只是取模平方后 $|\Psi|^2$ 不随时间变；定态动能完全可以为正（如势阱零点能）。
+\item 不意味 $T>0$！半无穷宽势阶右侧虽然有指数衰减的概率密度尾巴，但单支实指数解的概率流 $j_2=0$，没有粒子能传到 $+\infty$，因此 $R=1,T=0$。
+\item 势垒内部同时保留 $\psi_2=C\ee^{-\kappa x}+D\ee^{+\kappa x}$ 时，概率流为 $j=(2\hbar\kappa/m)\operatorname{Im}(C^*D)$。只要复系数 $C$ 和 $D$ 存在非 $0$ 且非 $\pi$ 的相对相位使得 $\operatorname{Im}(C^*D)\ne0$，两项就能配合传输恒定的隧穿概率流。
+\item 能量为负仅仅因为把阱外势能人为选作了零点（阱底为 $-V_0$）。阱内粒子的局部动能为 $E-(-V_0)=E+V_0>0$，恒为正值；能量正负依赖零点选取，动能非负则与零点无关。
+\item 光子能量 $E_\gamma=1240/400=3.10\ev$，最大初动能 $E_{\mathrm{kin,max}}=3.10-2.5=0.60\ev$，遏止电压 $U_g=0.60\,\mathrm V$，截止波长 $\lambda_g=1240/2.5=496\,\mathrm{nm}$。波长不变、光强翻倍时，每秒光子数与饱和光电流翻倍，而 $E_{\mathrm{kin,max}}$、$U_g$、$\lambda_g$ 全部保持不变。
+\item $N=(\pi a^2)^{-1/4}$，$\Delta x=a/\sqrt2$，$\Delta p=\hbar/(\sqrt2a)$。若已知 $\Delta x=2\,\mathrm{nm}$，则 $a=\sqrt2\Delta x=2\sqrt2\,\mathrm{nm}\simeq2.83\,\mathrm{nm}$。
+\item 由 $L=1\,\mathrm{nm}$ 时的 $0.376\ev$ 按 $1/L^2$ 缩放：$E_1=0.376/4\simeq0.0940\ev$，$\Delta E=3E_1\simeq0.282\ev$，跃迁波长 $\lambda\simeq1240/0.282\simeq4.40\times10^3\,\mathrm{nm}=4.40\,\mathrm{\mu m}$（中红外）。
+\item $P=\int_{L/4}^{3L/4}(2/L)\sin^2(\pi x/L)\dd x=1/2+1/\pi\simeq0.818$（合理性自检：基态波包集中在势阱中央，结果理应明显大于均匀分布的 $0.5$）。
+\item 由对称性 $\avg x=L/2$，中心节点处 $|\psi_2(L/2)|^2=0$，$\avg p=0$。期望值是左右对称双峰概率分布的统计重心，并不要求重心处本身概率密度很大，也不要求单次测量一定能测出期望值。
+\item $\Psi(x,t)=[\phi_1(x)\ee^{-\ii E_1t/\hbar}+\phi_2(x)\ee^{-\ii E_2t/\hbar}]/\sqrt2$；测得 $E_1$ 与 $E_2$ 的概率各为 $1/2$。若为一维无限深势阱（$E_2=4E_1$），则 $\avg H=(E_1+4E_1)/2=2.5E_1$，干涉摆动周期 $T=h/(E_2-E_1)=h/(3E_1)$。
+\item 代入 $k_2=k_1/2$ 得：$r=(1-1/2)/(1+1/2)=1/3$，$t=2/(1+1/2)=4/3$；反射率 $R=r^2=1/9$，透射率 $T=(k_2/k_1)t^2=(1/2)(16/9)=8/9$（满足 $R+T=1$）。粒子冲上台阶后群速度减半，就像车流减速时车距变密一样，右侧振幅 $t>1$ 恰好补偿了速度降低，保证粒子流守恒。
+\item $\kappa\simeq5.12\sqrt4=10.24\,\mathrm{nm^{-1}}$；振幅穿透深度 $\ell_\psi=1/\kappa\simeq0.0977\,\mathrm{nm}=97.7\,\mathrm{pm}$，概率密度穿透深度 $\ell_\rho=1/(2\kappa)\simeq48.8\,\mathrm{pm}$。
+\item $T_{\mathrm{neu}}/T_{\mathrm{alt}}\simeq\ee^{-2\kappa\Delta L}=\ee^{-2\times10\times0.20}=\ee^{-4}\simeq0.0183$，即降为原来的约 $1/54.6$。
+\item 第一条透射共振要求墙内波数满足 $qL=\pi\Rightarrow q=\pi\,\mathrm{nm^{-1}}$，故总能量 $E=V_0+\hbar^2q^2/(2m_e)=1+0.03810\times\pi^2\simeq1.376\ev$。
+\item 量子数平方和为 $1^2+1^2+2^2=6$，故总能量为 $E=6E_1$（其中 $E_1=\pi^2\hbar^2/(2mL^2)$ 为单方向一维基态尺度，注意三维立方盒基态是 $3E_1$），该能级至少是三重简并（dreifach entartet）。
+\item 令无量纲参数 $z=ka$、$z_0=a\sqrt{2mV_0}/\hbar$，在区间 $0<z<z_0$ 内分别求解偶态方程 $z\tan z=\sqrt{z_0^2-z^2}$ 与奇态方程 $-z\cot z=\sqrt{z_0^2-z^2}$（只取左端为正的分支并剔除渐近线极点）。解出根 $z$ 后由 $E=-V_0+\hbar^2z^2/(2ma^2)$ 算能量，核对 $-V_0<E<0$。
 \end{enumerate}
 
 \input{wiederholung}
 \input{kapitel/abschluss}
 
-\chapter*{材料索引与符号核对}
-\addcontentsline{toc}{chapter}{材料索引与符号核对}
-\section*{本地来源}
+\chapter*{课程资料索引与原文校勘说明}
+\addcontentsline{toc}{chapter}{课程资料索引与原文校勘说明}
+\section*{Kapitel 0--3 本地原始资料定位}
 \begin{longtable}{@{}P{73mm}P{75mm}@{}}
 \toprule
-文件 & 本总结的使用范围\\\midrule
+原始文件名 & 本总结对应的整理范围\\\midrule
 \endhead
-\nolinkurl{Vorlesung 1 Vorbesprechung - HS26.pdf} & Folie 2--5、8、12--15：Lernziele、学习方法、考试表述。\\[5pt]
-\nolinkurl{Kapitel 1 - HS26.pdf} & Folie 1--34：实验动机、Strahlung、Photoeffekt、Bohr、Doppelspalt。\\[5pt]
-\nolinkurl{Kapitel 2 - HS26.pdf} & Folie 1--41：Schrödinger-Gleichung、概率、Operatoren、stationäre Zustände、Wellenpakete。\\[5pt]
-\nolinkurl{Kapitel 3 - HS26.pdf} & Folie 1--88：四个 Potential、Strom、材料应用与总结。\\[5pt]
-\nolinkurl{Skript_QM_20261009.pdf} & Kap.\,0--3：印刷 S.\,1--93；PDF 页码 6--98。Kap.\,1.3 的书目没有另行作为外部来源使用。\\[5pt]
-\nolinkurl{QM_Serie_0_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：复数与 ebene Welle。\\[5pt]
-\nolinkurl{QM_Serie_1_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：de Broglie 与 Photoeffekt。\\[5pt]
-\nolinkurl{QM_Serie_2_Lösung.pdf} & Aufg.\,1--2，S.\,1--5：Operatoren 与 Gauß-Paket。\\[5pt]
-\nolinkurl{QM_Serie_3_Lösung.pdf} & Aufg.\,1，S.\,1--4：Quantentopf 的 Energieskalen、矩与方差。\\[5pt]
-\nolinkurl{QM_Serie_4_Lösung.pdf} & Aufg.\,1，S.\,1--4：Strom、衰减、Metallkontakt。\\[5pt]
-\nolinkurl{Formelblatt_HS26.pdf} & 早期版本。备考以文件名前有 QM 的新版为准。\\
+\nolinkurl{Vorlesung 1 Vorbesprechung - HS26.pdf} & Folie 2--5、8、12--15：课程培养目标、学习建议与考试框架。\\[5pt]
+\nolinkurl{Kapitel 1 - HS26.pdf} & Folie 1--34：实验背景、黑体辐射、光电效应、玻尔模型与双缝实验。\\[5pt]
+\nolinkurl{Kapitel 2 - HS26.pdf} & Folie 1--41：薛定谔方程、概率诠释、算符、定态演化与高斯波包。\\[5pt]
+\nolinkurl{Kapitel 3 - HS26.pdf} & Folie 1--88：四类分段常数势场、概率流以及材料与核物理应用。\\[5pt]
+\nolinkurl{Skript_QM_20261009.pdf} & Kap.\,0--3：纸面页码 S.\,1--93（对应 PDF 页码 6--98）。\\[5pt]
+\nolinkurl{QM_Serie_0_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：复数运算与平面波求导、传播方向。\\[5pt]
+\nolinkurl{QM_Serie_1_Lösung.pdf} & Aufg.\,1--2，S.\,1--4：德布罗意波长对比与光电效应、辐射力。\\[5pt]
+\nolinkurl{QM_Serie_2_Lösung.pdf} & Aufg.\,1--2，S.\,1--5：本征函数检验与高斯波包不确定度手算。\\[5pt]
+\nolinkurl{QM_Serie_3_Lösung.pdf} & Aufg.\,1，S.\,1--4：无限深势阱能量尺度、一二阶矩与对应原理。\\[5pt]
+\nolinkurl{QM_Serie_4_Lösung.pdf} & Aufg.\,1，S.\,1--4：概率流密度、金属表面衰减深度与铝-铜接触势阶。\\[5pt]
+\nolinkurl{Formelblatt_HS26.pdf} & 学期初旧版公式表；期末备考请一律以带 \texttt{QM\_} 前缀的新版为准。\\
 \bottomrule
 \end{longtable}
-练习文件名中的“ö”在文件系统中可能由字母与组合音标组成，上表为便于阅读使用正常德语拼写。定位以 Serie 编号为准。
+说明：练习解答文件名中的德语变音字母“ö”在不同操作系统中可能存储为组合音标形式，上表采用标准德语拼写展示，检索时以 Serie 编号为准。
 
-
-\section*{Kapitel 4--7 材料定位}
+\section*{Kapitel 4--7 资料定位}
 \begin{tabularx}{\textwidth}{@{}lY@{}}\toprule
-来源 & 复习定位\\\midrule
-Folien Kapitel 4 & 1--17：表示与换基；18--36：投影测量、守恒、Verschränkung。\\
-Folien Kapitel 5 & 1--10：Drehimpuls；11--21：Ring、Rotor、Kugeltopf。\\
-Folien Kapitel 6 & 1--12：Coulomb 解与半径分布；13--23：Orbitale、Schalen 与 Spektrallinien。\\
-Folien Kapitel 7 & 1--19：磁矩与 Spin；20--34：Zeeman、Präzession 与 Resonanz；35--41：Relaxation 与读谱。\\
-Skript，27.11.2026 & 印刷 S.\,94--189 对应第 4--7 章。新旧页码对照见讲义中文译稿附录。\\
-Serie 5--9 & 各有题面与 Lösung。Serie 8 配有 \nolinkurl{Moodle/Serie8/orbitale.py}。\\
-Notizen (Ira) & Woche 01--04：复数、Photoeffekt、Operatoren、Wellenpakete；05--06：散射与穿隧；07--08：Dirac-Notation 与 Messung；09--11：Drehimpuls、Wasserstoffatom 与 Spin。\\
-Animationen & 七个本地视频，比较自由展宽、势阶上下、势垒宽度及势垒与势阱的 Resonanz。ATR 的光学类比见 \href{https://youtu.be/q0evGXCK-sY}{课程所链接的视频}。\\\bottomrule
+资料来源 & 核心复习分段\\\midrule
+Folien Kapitel 4 & 1--17：狄拉克符号、矩阵表象与换基；18--36：投影测量、守恒量与纠缠。\\
+Folien Kapitel 5 & 1--10：角动量对易关系与球谐函数；11--21：圆环、刚性转子与球形势阱。\\
+Folien Kapitel 6 & 1--12：库仑势径向方程与径向分布；13--23：原子轨道形状、壳层与选择定则。\\
+Folien Kapitel 7 & 1--19：轨道磁矩与电子自旋；20--34：塞曼分裂、拉莫尔进动与磁共振；35--41：弛豫与读谱。\\
+Skript（27.11.2026） & 纸面页码 S.\,94--189 对应 Kapitel 4--7（新旧版页码对照详见讲义中文译稿附录）。\\
+Serie 5--9 & 各套题面与官方 Lösung；Serie 8 另配数值绘图脚本 \nolinkurl{Moodle/Serie8/orbitale.py}。\\
+课堂笔记（Ira） & Woche 01--04：复数、光电效应、算符与波包；05--06：散射与隧穿；07--08：狄拉克符号与测量；09--11：角动量、氢原子与自旋。\\
+教学动画（Animationen） & 7 个本地波包演化视频（对比自由色散展宽、上下势阶、不同壁厚隧穿及势垒/势阱共振）；全反射倏逝波的光学类比见\href{https://youtu.be/q0evGXCK-sY}{课程推荐演示视频}。\\\bottomrule
 \end{tabularx}
 
 \clearpage
-\section*{Kapitel 8 与考试材料定位}
+\section*{Kapitel 8 与期末总复习资料定位}
 \begin{tabularx}{\textwidth}{@{}lY@{}}\toprule
-来源 & 复习定位\\\midrule
-Folien Kapitel 8 & 按 PDF 页。1--13 为能级、XPS、XAS。14--26 为交换对称性和双电子态。27--38 为中心场、组态与磁性。\\[3pt]
-Skript，16.12.2026 & 印刷 S.\,155--187 为第 7 章，188--212 为第 8 章。第 9 章不列入本次考试。\\[3pt]
-Serie 10--12 & 10 为钠谱线与自旋共振，11 为时间演化，12 为反对称性和磁矩。第 12 套 (iv) 中排除的内容见卷首。\\[3pt]
-Recap & PDF 2--5 波与量子，6--7 简单势，8--10 测量，11--13 角动量和氢，14--15 自旋及多电子。\\[3pt]
-Fragenkatalog & 两版第 1 页给考试说明。A 部分共 86 题。B 部分见无解版末两页及带解版末两页。\\[3pt]
-QM-Formelblatt & 第 1--13 项。独立《考试专项复习》按计算任务列出对照。\\\bottomrule
+资料来源 & 核心复习分段\\\midrule
+Folien Kapitel 8 & 按 PDF 页码：1--13 为多电子能级、XPS 与 XAS；14--26 为全同粒子交换对称性与双电子自旋态；27--38 为中心场近似、电子组态与固体磁性。\\[3pt]
+Skript（16.12.2026） & 纸面页码 S.\,155--187 为第 7 章，S.\,188--212 为第 8 章（第 9 章微扰论本次不考）。\\[3pt]
+Serie 10--12 & Serie 10：钠 D 线塞曼分裂与磁共振频率；Serie 11：自旋含时演化方程求解；Serie 12：斯莱特行列式、交换积分与离子磁矩（第 (iv) 问光谱项推求已排除）。\\[3pt]
+Recap 总复习课件 & PDF 2--5：波与量子公设；6--7：一维简单势；8--10：表象与测量；11--13：角动量与氢原子；14--15：自旋与多电子体系。\\[3pt]
+Fragenkatalog 题库 & 无解版与带解版第 1 页均为考试规则与排除范围；Teil A 共 86 道概念简答题，Teil B（卷末两页）为综合大题样题。\\[3pt]
+QM-Formelblatt & 共 13 项随卷公式与常数；独立的《考试专项复习》按考场计算任务列出了逐项用法。\\\bottomrule
 \end{tabularx}
 
-\section*{阅读原材料时需要保留的精确性}
+\section*{读原版讲义与官方题解时的校勘避坑提醒}
 \begin{itemize}[itemsep=5pt]
-\item Skript 与 Serie 2 的 Gauß 参数 $a$ 约定不同。本总结统一用 $\sigma=\Delta x(0)$ 描述自由展宽，只在对应练习中保留其 $a$。
-\item Skript S.\,48 的 $2a^2m/\hbar$ 对应宽度增至 $\sqrt2$ 倍，不是两倍；本总结分别列出这两种时间。
-\item Kapitel 3 的最后汇总页中，$\kappa$ 一栏混入了宽度 $L$，且缺少 $\hbar$ 所需的量纲。本总结始终使用 $\kappa=\sqrt{2m(V_0-E)}/\hbar$，指数为 $2\kappa L$。
-\item Serie 1 最后将 $F=\mathcal I A/c$ 称作 Strahlungsdruck。该量的单位是 N，本总结将其记为作用力；Strahlungsdruck 为 $F/A$。
-\item Serie 3 的 $L=1\,\mathrm{nm}$、$1\to2$ 的数值结果是近红外；不能由紧接的概括句把这一具体结果归为可见光。
-\item 无限壁与有限壁的 Energie 比较均使用同一 Topfboden。仅凭一边负、一边正的书写形式，不能说明物理上的降低。
-\item $j=0$ 说明没有净 Wahrscheinlichkeitsstrom，不足以推出所有 kinetische Energie 为零。一般 Kommutator 不为零，也不能无条件排除个别共同 Eigenfunktion。
+\item \textbf{高斯波包参数 $a$ 的两套写法：}讲义 Skript S.\,47 中 $a=\Delta x(0)$，而 Serie 2 中 $\Delta x=a/\sqrt2$。本总结在正文中统一用 $\sigma=\Delta x(0)$，仅在 Serie 2 例题中保留原题的 $a$ 并注明换算。
+\item \textbf{波包展宽时间的两种倍数：}讲义 S.\,48 给出的特征时间 $2a^2m/\hbar$ 对应宽度展宽到初始值的 $\sqrt2$ 倍，并非翻倍（翻倍成 $2\sigma$ 需乘 $\sqrt3$），本文已将两者明确区分。
+\item \textbf{课件第 3 章末页表格笔误：}Kapitel 3 课件最后一页汇总表里，$\kappa$ 一栏误把势垒宽度 $L$ 写了进去且漏掉了分母的 $\hbar$（量纲不对）。请一律以 $\kappa=\sqrt{2m(V_0-E)}/\hbar$、隧穿指数 $2\kappa L$ 为准。
+\item \textbf{辐射力与辐射压强的名称：}Serie 1 解答末尾把 $F=\mathcal I A/c$（单位为牛顿 $\mathrm N$）直接称作 Strahlungsdruck。严格来说 $F$ 是总辐射作用力，除以面积后的 $p_{\mathrm{rad}}=F/A=\mathcal I/c$ 才是辐射压强。
+\item \textbf{$1\,\mathrm{nm}$ 势阱的跃迁波段：}Serie 3 中 $L=1\,\mathrm{nm}$ 电子势阱 $1\to2$ 跃迁算出来是 $1100\,\mathrm{nm}$，属于近红外光；不要被题解后面那句泛泛的“纳米限制对应可见光区”误导而在考卷上把 $1100\,\mathrm{nm}$ 写成可见光。
+\item \textbf{有限深与无限深势阱的能量对比基准：}对比两者同序号能级高低时，必须以同一个阱底为基准（即拿有限深势阱的 $E_n+V_0$ 去比无限深势阱的 $E_n$），不能仅凭能量零点不同导致的一负一正下结论。
+\item \textbf{零概率流与对易子的严谨表述：}$j=0$ 只说明向左与向右的概率通量相抵（无净流），绝不代表粒子动能为零；一般算符满足 $[\op A,\op B]\ne0$ 说明不存在完备的共同本征基，但不能不加条件地断言连单个共同本征态都不可能存在。
 \end{itemize}
-这些处理用于避免符号混用、印刷疏漏或过度简化进入解题过程；原始材料没有被改动。本文的示意图与自编题由所列模型公式生成，不是新的实验数据。
+以上校勘仅用于帮你在做题时避开原材料的符号混用与印刷笔误，本地原始课件与题解文件均原封未动。本文配图与自测变式题均由对应理论公式精确生成。
 
-
-\section*{后续章节的开放接口}
-\addcontentsline{toc}{chapter}{后续章节的开放接口}
-主文件在 Kapitel 8 与复习部分之间保留两个入口。若后续课程需要第九章，可在根目录新建 \nolinkurl{kapitel9.tex}。一般补充题或勘误写入 \nolinkurl{ergaenzung.tex}。文件存在时自动载入。考试范围仍按当期题纲判断。
+\section*{后续扩展开放接口}
+\addcontentsline{toc}{chapter}{后续扩展开放接口}
+主文件在 Kapitel 8 与总复习附录之间预留了两个自动加载入口：若日后延伸学习第九章微扰理论，只需在根目录新建 \nolinkurl{kapitel9.tex}；若有额外补充题或个人笔记，可写入 \nolinkurl{ergaenzung.tex}，编译时会自动载入，无需改动主文件结构。
 \end{document}

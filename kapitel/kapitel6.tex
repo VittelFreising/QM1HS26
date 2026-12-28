@@ -1,31 +1,31 @@
-\chapter{Wasserstoffatom 与 Atomorbitale}
+\chapter{氢原子与原子轨道（Wasserstoffatom und Atomorbitale）}
 \src{Folien 6，1--23；Skript S.\,138--156；Serie 8，Aufg.\,1--2}
-把上章的角度解保留，令 $V(r)=-Ze^2/(4\pi\varepsilon_0r)$，就得到只有一个电子的 wasserstoffähnliches Ion。$Z$ 为 Kernladungszahl。以下数值取核质量远大于 $m_e$；高精度计算可将 $m_e$ 换为电子与核的 reduzierte Masse $\mu$。
+保留上章的球谐函数角度解，代入吸引库仑势 $V(r)=-Ze^2/(4\pi\varepsilon_0r)$，即可精确求解所有单电子\term{类氢离子（wasserstoffähnliches Ion）}（$Z$ 为核电荷数）。以下数值默认核质量远大于 $m_e$；精密计算只需把 $m_e$ 换成电子与核的约化质量 $\mu$。
 
-\section{为什么需要三个轨道 Quantenzahlen}
-分离 $\psi_{nlm}=R_{nl}(r)Y_l^m(\theta,\phi)$，再取 $u(r)=rR_{nl}(r)$，径向方程为
+\section{有效径向势与三个轨道量子数}
+令 $\psi_{nlm}(r,\theta,\phi)=R_{nl}(r)Y_l^m(\theta,\phi)$ 并代换 $u(r)=rR_{nl}(r)$，径向方程化为一维形式：
 \[
  -\frac{\hbar^2}{2\mu}u''+
  \underbrace{\left[-\frac{Ze^2}{4\pi\varepsilon_0 r}+
  \frac{\hbar^2l(l+1)}{2\mu r^2}\right]}_{V_{\mathrm{eff}}(r)}u=Eu .
 \]
-第二项称 Zentrifugalbarriere。对较大的 $l$，它尤其强地抑制靠近核的概率。束缚态满足 $u(0)=0$ 且远处可归一化。指数衰减的径向解还须在两端满足边界条件，使径向级数截断；允许的能量和计数为
+第二项 $+l(l+1)/r^2$ 称为\term{离心势垒（Zentrifugalbarriere）}，对 $l\ge1$ 强烈排斥电子靠近原子核（故仅 $l=0$ 的 $s$ 态在核处有非零点密度）。原点规则性 $u(0)=0$ 与远处可归一化强迫径向级数截断，定出能级与量子数取值范围：
 \[
  E_n=-13.6\ev\,\frac{Z^2}{n^2},\quad
  n=1,2,\ldots,\quad l=0,\ldots,n-1,\quad m=-l,\ldots,l .
 \]
-对纯 Coulomb-Potential，能量只依赖 $n$。忽略 Spin 时每层有 $\sum_{l=0}^{n-1}(2l+1)=n^2$ 个轨道态。$l=0,1,2,3$ 的字母依次为 $s,p,d,f$。每个轨道可结合两种电子 Spin，得到每层 $2n^2$ 个单电子状态。跃迁光子的能量为 $hf=|E_f-E_i|$；对电偶极跃迁 $\Delta l=\pm1$，$\Delta m=0,\pm1$，具体分量与光的 Polarisation 有关。
+纯库仑势下能量只取决于主量子数 $n$！不计自旋时每壳层有 $\sum_{l=0}^{n-1}(2l+1)=n^2$ 个空间轨道（$l=0,1,2,3$ 依次记作 $s,p,d,f$）；计入两种电子自旋后每壳层容纳 $2n^2$ 个单电子态。跃迁光子能量为 $hf=|E_f-E_i|$，电偶极允许跃迁遵守选择定则 $\Delta l=\pm1$、$\Delta m=0,\pm1$。
 
-\section{读懂 Orbitale 图与半径分布}
-$\dd^3 r=r^2\dd r\,\dd\Omega$。问“在位置 $\bm r$ 附近”看 $|\psi|^2$，问“离核半径在 $r_1,r_2$ 之间”则先对角度积分，
+\section{看懂轨道花瓣图与径向概率分布}
+由球坐标体积元 $\dd^3 r=r^2\dd r\,\dd\Omega$，务必分清两类问题：问“空间某点 $\bm r$ 附近的体密度”直接看 $|\psi(\bm r)|^2$；问“离核半径在 $r_1$ 到 $r_2$ 整层球壳内的概率”，必须先对角度积分并乘上球壳面积因子 $r^2$，使用\term{径向概率密度} $P_{nl}(r)$：
 \[
  P_{nl}(r)=r^2|R_{nl}(r)|^2=|u(r)|^2,\qquad
  p(r_1<r<r_2)=\int_{r_1}^{r_2}P_{nl}(r)\dd r .
 \]
-以 $Z=1$ 的 $1s$ 为例，$a_B=52.9\,\mathrm{pm}$，$\psi_{100}=\ee^{-r/a_B}/\sqrt{\pi a_B^3}$。点密度在核处最大，而 $P_{10}(0)=0$，因为很小的球壳几乎没有体积。下图中 $x=r/a_B$。
+以氢原子（$Z=1$，$a_B=52.9\,\mathrm{pm}$）$1s$ 基态 $\psi_{100}=\ee^{-r/a_B}/\sqrt{\pi a_B^3}$ 为例：\textbf{空间点密度在原子核 $r=0$ 处最大，但径向分布 $P_{10}(0)=0$}，因为半径趋于零的球壳表面积为零！下图中 $x=r/a_B$：
 \begin{center}
 \begin{tikzpicture}
-\begin{axis}[width=.82\linewidth,height=45mm,xmin=0,xmax=5,ymin=0,ymax=.63,
+\begin{axis}[width=.82\linewidth,height=42mm,xmin=0,xmax=5,ymin=0,ymax=.63,
  xlabel={$r/a_B$},ylabel={$a_B P_{10}(r)$},axis lines=left,tick label style={font=\small}]
  \addplot[accent,very thick,domain=0:5,samples=101]{4*x^2*exp(-2*x)};
  \addplot[warm,densely dashed] coordinates {(1,0)(1,.5413)};
@@ -33,27 +33,24 @@ $\dd^3 r=r^2\dd r\,\dd\Omega$。问“在位置 $\bm r$ 附近”看 $|\psi|^2$�
 \end{axis}
 \end{tikzpicture}
 \end{center}
-曲线峰值在 $a_B$，而 $\langle r\rangle=1.5a_B$。长尾将平均值向右拉。积分给 $p(r<a_B)=1-5\ee^{-2}\simeq0.323$。这是 Serie 8，Aufg.\,2 要求区分的三个量。
+Serie 8，Aufg.\,2 要求严格区分三个量：曲线最高峰（最概然半径）在 $r_{\max}=a_B$；长指数尾巴把平均半径往右拉到 $\langle r\rangle=1.5a_B$；而落在 $a_B$ 以内的积分概率为 $p(r<a_B)=1-5\ee^{-2}\simeq0.323$。
 
-\term{Knoten 与形状。}径向 Knoten 数为 $n-l-1$（只数 $r>0$ 的有限零点）。$2s$ 有一个径向 Knoten，$2p$ 没有。将 $m=\pm1$ 的 $p$-Zustände 作线性组合可得实 $p_x,p_y$；图上的两种颜色常表示相反 Vorzeichen，两瓣都有正的概率。对固定 $l$ 将全部 $m$ 的密度相加，有 $\sum_m|Y_l^m|^2=(2l+1)/(4\pi)$，填满的 Unterschale 可呈球对称。
+\term{节点与轨道形状。}有限正半径（$r>0$）处的径向节点数为 $n-l-1$（故 $2s$ 有 $1$ 个径向球壳节点，$2p$ 为 $0$）。将 $m=\pm1$ 线性组合可得实轨道 $p_x,p_y$；图上红蓝两色表示波函数正负号相反，两瓣的概率密度均为正。因 $\sum_m|Y_l^m|^2=(2l+1)/(4\pi)$，任何填满的亚层（Unterschale）总电子云严格球对称。
 
-\section{Serie 8：从 Superposition 读出三种测量}
-Aufg.\,1 给出 $100,210,211,21{-1},321$ 五个态，其概率依次为 $(4,1,2,3,2)/12$。先按被测的 Eigenwert 分组，可同时避开能量简并和负号错误。
+\section{Serie 8 实战：简并叠加态测量与\texttt{orbitale.py}解读}
+Aufg.\,1 给出 $100,210,211,21{-1},321$ 五态叠加，模方权重依次为 $(4,1,2,3,2)/12$。先按所测力学量的本征值合并权重，可同时避开简并漏项与负号错误：
 \begin{center}
 \begin{tabularx}{\textwidth}{@{}lYY@{}}\toprule
-Observable & 如何分组 & Kontrollwert\\\midrule
-$H$ & 按 $n$；三层权重 $4/12,6/12,2/12$ & $\langle H\rangle=(103/216)E_1\simeq-6.49\ev$\\
-$L^2$ & 按 $l$；权重同上 & $\langle L^2\rangle=2\hbar^2$\\
-$L_z$ & 按 $m$；$m=-1,0,1$ 权重 $3,5,4$ 除以 12 & $\langle L_z\rangle=\hbar/12$\\\bottomrule
+所测力学量 & 按哪个量子数分组累加权重 & 期望值核对\\\midrule
+能量 $H$ & 按 $n$：$n=1,2,3$ 权重为 $4/12,\;6/12,\;2/12$ & $\langle H\rangle=(103/216)E_1\simeq-6.49\ev$\\
+角动量平方 $L^2$ & 按 $l$：$l=0,1,2$ 权重同上 & $\langle L^2\rangle=2\hbar^2$\\
+投影 $L_z$ & 按 $m$：$m=-1,0,1$ 权重为 $3/12,\;5/12,\;4/12$ & $\langle L_z\rangle=\hbar/12$\\\bottomrule
 \end{tabularx}
 \end{center}
-例如 $\langle H\rangle/E_1=(4+6/4+2/9)/12$，这里明确取 $E_1=-13.6\ev$。官方 Lösung 中这一步最后印出的分数与上一行不符。若测得 $E_2$，投影只保留三个 $2p$ 分量并重新归一化。同层分量共享时间因子 $\ee^{-\ii E_2t/\hbar}$。Aufg.\,1(iv) 的 $sp^2$ 态给定三个振幅，先求模方和 $5$，再得 $P(l=1,m=1)=(2-\sqrt3)/5\simeq5.36\%$。
+注：$\langle H\rangle/E_1=(4+6/4+2/9)/12=103/216$（取 $E_1=-13.6\ev$；官方 Lösung 末行通分有印刷笔误）。若单次测得 $E_2$，投影只保留三个 $2p$ 分量并重新归一化，后续共享时间因子 $\ee^{-\ii E_2t/\hbar}$。Aufg.\,1(iv) 的 $sp^2$ 态先求三项模方和为 $5$，立得 $P(l=1,m=1)=(2-\sqrt3)/5\simeq5.36\%$。
 
-\term{用 \nolinkurl{orbitale.py} 解释数值。}固定 $Z$ 时，
-$\langle r\rangle_{nl}=a_B[3n^2-l(l+1)]/(2Z)$。$3s,3p,3d$ 平均半径依次为 $13.5,12.5,10.5\,a_B$（$Z=1$）。但很靠近核时 $P(r)\propto r^{2l+2}$，所以比较“谁更靠核”必须说明看平均半径还是小窗积分。Aufg.\,2(iv) 在 $0$ 到 $2a_B$ 的窗口中，$3p$ 的积分略大于 $3s$；缩到足够小则由 $3s$ 领先。
+\term{读懂 \nolinkurl{orbitale.py} 数值规律。}由 $\langle r\rangle_{nl}=a_B[3n^2-l(l+1)]/(2Z)$，$Z=1$ 时 $3s,3p,3d$ 平均半径依次为 $13.5,12.5,10.5\,a_B$；但紧靠核处 $P(r)\propto r^{2l+2}$（在 $0\sim2a_B$ 窗口内 $3p$ 积分略大于 $3s$，缩到极近核小窗则由无离心势垒的 $3s$ 领先），故答“谁更靠核”须指明看平均半径还是近核小窗积分。增大 $Z$ 会按 $1/Z$ 压缩轨道并按 $Z^2$ 提高结合能：单电子 $1s$ 公式给 $\mathrm{C,Si,Fe}$ 约 $490,2667,9197\ev$，均高于实测 XPS 值，差值源于多电子屏蔽（Abschirmung）与电离弛豫。两相同 $1s$ 轨道相距 $D$ 时交叠积分为 $S=(1+x+x^2/3)\ee^{-x}$（$x=ZD/a_B$）：$\mathrm H_2$ 在 $74\,\mathrm{pm}$ 时 $S\simeq0.75$，而碳的 $1s$ 内芯在 $154\,\mathrm{pm}$ 时仅约 $10^{-6}$，说明化学成键主要由伸展在外侧的价电子承担。
 
-对 $l=n-1$，$r_{\max}=n^2a_B/Z$，$\langle r\rangle/r_{\max}=1+1/(2n)$。增大 $Z$ 会压缩 Orbitale 并增大 Bindungsenergie。$1s$ 的单电子模型给 C、Si、Fe 约 $490,2667,9197\ev$，均高于题给 XPS 数值；真实多电子原子存在 Abschirmung 与电离后的 Relaxation。两个相同 $1s$ 轨道相距 $D$ 时，令 $x=ZD/a_B$，Überlapp $S=(1+x+x^2/3)\ee^{-x}$。H 在 $74\,\mathrm{pm}$ 时 $S\simeq0.75$；C 的氢样 $1s$ 在 $154\,\mathrm{pm}$ 时只有数个 $10^{-6}$。内壳尺寸小、束缚强，邻原子间的 Bindung 主要涉及 Valenzelektronen。
-
-\begin{pitfall}{Serie 8，Aufg.\,2(viii)：用零距离极限检查图}
-程序对两个同向、同形的 $2p$ 轨道计算带符号的 Überlappintegral。在 $D=0$ 两轨道重合，所以 $S(0)=\int|\psi|^2\dd^3r=1$；由 Cauchy-Schwarz 有 $|S(D)|\le1$。随距离改变，不同符号的叶瓣能造成抵消与局部极值。题面与 Lösung 关于有限间距取得最大值的说法，不能作为该程序定义下的全局最大值；Bindungslänge 应由总能量决定。
+\begin{pitfall}{Serie 8，Aufg.\,2(viii) 校勘：用 $D=0$ 极限检验 $2p$ 交叠曲线}
+脚本计算两个同向归一化 $2p$ 轨道的带符号交叠积分 $S(D)$。$D=0$ 时两轨道完全重合，必有 $S(0)=\int|\psi|^2\dd^3r=1$，且由柯西-施瓦茨不等式恒有 $|S(D)|\le1$。拉开距离时正负花瓣错位可产生局部极值，但原题解称“有限间距处取得最大值”不符合该脚本定义；真实平衡键长应由总能量最低点决定。
 \end{pitfall}

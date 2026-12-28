@@ -78,7 +78,7 @@ pdfauthor={QM1 HS26 学习整理},pdfsubject={ETH Zürich · Quantenmechanik fü
 {\huge\bfseries\color{ink}量子力学习题全解}\par
 {\large\color{slate}题目中译与中文详解\quad 13 套习题\enspace ·\enspace 21 道大题\enspace ·\enspace 116 个小问}\par
 \vspace{3mm}
-{\small\color{ink}原题及解答来自 ETH Zürich 材料科学量子力学课程 HS 2026，署名 Dr. Sebastian Stepanow、Ira Schweizer 与 Mark Canavan。中文按题意重述，保留题设、数据、提示和原编号。解答按原解组织，补充中间步骤、重绘示意图并另注校勘。此为个人学习整理。}\par
+{\small\color{ink}本资料整理自 ETH Zürich 材料科学专业《量子力学 I》（HS 2026）的课后习题与官方解答，原题署名 Dr. Sebastian Stepanow、Ira Schweizer 与 Mark Canavan。题面全部按原意改写成通顺好读的中文，完整保留题设条件、数值、提示与题号；解析像助教讲题一样补齐了中间推导和物理含义，重绘了全部示意图，并逐处标出德文原解中的笔误。仅供个人学习复习使用。}\par
 \vspace{3mm}
 {\renewcommand{\arraystretch}{1.29}
 \begin{tabularx}{\linewidth}{@{}lYlrr@{}}
@@ -100,22 +100,22 @@ pdfauthor={QM1 HS26 学习整理},pdfsubject={ETH Zürich · Quantenmechanik fü
 \bottomrule
 \end{tabularx}}
 \vspace{2mm}
-\pruefen{点击目录跳转，页眉可随时返回。每题先读条件，遮住解析独立写下第一行方程。做完后核对量纲、归一化、极限和物理解释。星号沿用习题标记。}
-{\small\textbf{考试范围}\quad HS26 题纲明确有一道时间演化大题，重点看 Serie 8 的 1(iii) 与 Serie 11。Serie 5 从 (ii) 起、光谱项符号与洪特规则不考，仍保留完整解法。给定 $S,L,J$ 后的塞曼分裂仍需掌握。\par
-\textbf{常用换算}\quad $e>0$，电子电荷 $-e$。$1\ev=1.602\,176\,634\times10^{-19}\,\mathrm{J}$，$hc\simeq1239.84\ev\,\mathrm{nm}$，$\hbar=h/(2\pi)$。数值按显示位数取近似，和原解末位有差异时以公式为准。}
+\pruefen{点击上方目录即可跳到对应习题，点每页右上角可随时返回目录。做题时建议先读题面，盖住解析自己动笔写出第一行式子；算完再检查一下量纲对不对、有没有归一化、极端情况合不合理、算出的数字在物理上是什么意思。题号带星号（*）的是原习题里的选做拓展题。}
+{\small\textbf{考试范围}\quad HS26 期末大题必考一道时间演化，重点练熟 Serie 8 的第 1(iii) 问和整套 Serie 11。Serie 5 从第 (ii) 问起、自己推光谱项符号与洪特规则明确不考，但本册仍保留完整解法供查阅；直接给出 $S,L,J$ 求塞曼分裂仍在必考范围内。\par
+\textbf{常用换算}\quad 基本电荷取 $e>0$，电子电荷为 $-e$；$1\ev=1.602\,176\,634\times10^{-19}\,\mathrm{J}$，$hc\simeq1239.84\ev\,\mathrm{nm}$，$\hbar=h/(2\pi)$。中间数值按有效位数四舍五入，若与德文原解末位差一两个数，一律以代数公式为准。}
 
 % --- Serie 0 -----------------------------------------------------------
-\serie{0}{复数与平面波}{Mathematische Grundlagen}{16.09.2026}{准备工具 · 复平面、相位、复共轭与波动方程。对应备考总结第 6–7 页。}
+\serie{0}{复数与平面波}{Mathematische Grundlagen}{16.09.2026}{热身工具 · 复平面、相位、复共轭与波动方程。对应中文总结第 6–7 页。}
 \aufgabe{1}{复数及其性质}{Komplexe Zahlen und ihre Eigenschaften}
-\kontext{量子力学的基本方程会用复值函数描述物质波（Materiewelle）。同一个复数可以写成代数形式 $z=a+\ii b$，也可以写成极坐标形式 $z=r\ee^{\ii\varphi}$。这里 $a,b,r,\varphi$ 为实数，约定半径 $r\ge0$。}
-\frage{i}{从直角坐标切换到极坐标}{在复平面标出 $z$ 与 $a,b,r,\varphi$，并用 $a,b$ 表示 $r$ 和 $\varphi$。}
+\kontext{量子力学用复值函数来描写物质波（Materiewelle）。同一个复数既可以写成直角坐标（代数）形式 $z=a+\ii b$，也可以写成极坐标形式 $z=r\ee^{\ii\varphi}$，其中 $a,b,r,\varphi$ 都是实数，并约定模长 $r\ge0$。}
+\frage{i}{从直角坐标换到极坐标}{在复平面上标出复数 $z$ 以及 $a,b,r,\varphi$ 的几何意义，并用 $a,b$ 表示 $r$ 和 $\varphi$。}
 \loesung
-横坐标是实部（Realteil）$a$，纵坐标是虚部（Imaginärteil）$b$。从实轴正向逆时针量得辐角（Argument）$\varphi$，原点到该点的距离是模（Betrag）$r$。将欧拉公式代入极坐标表示，比较实部和虚部得
+复平面的横轴画实部（Realteil）$a$，纵轴画虚部（Imaginärteil）$b$。原点到点 $z$ 的距离就是模（Betrag）$r$，从实轴正方向逆时针转到该向量的有向角就是辐角（Argument）$\varphi$。把欧拉公式 $\ee^{\ii\varphi}=\cos\varphi+\ii\sin\varphi$ 代入 $z=r\ee^{\ii\varphi}$，再同 $a+\ii b$ 逐项对比实部和虚部，就得到
 \[
 a=r\cos\varphi,\quad b=r\sin\varphi,\quad
 r=\sqrt{a^2+b^2},\quad \varphi=\operatorname{atan2}(b,a)\pmod{2\pi}.
 \]
-\begin{schema}{complex}{复共轭把点关于实轴反射，半径不变，辐角变号。}
+\begin{schema}{complex}{取复共轭相当于把点沿实轴上下翻折：到原点的距离 $r$ 不变，辐角 $\varphi$ 变号。}
 \begin{tikzpicture}[x=1.24cm,y=.79cm,>=Stealth]
 \draw[->,slate](-1.2,0)--(4.5,0) node[right]{$\operatorname{Re} z$};
 \draw[->,slate](0,-2.6)--(0,2.7) node[above]{$\operatorname{Im} z$};
@@ -127,31 +127,31 @@ r=\sqrt{a^2+b^2},\quad \varphi=\operatorname{atan2}(b,a)\pmod{2\pi}.
 \node[below left] at (0,0){$0$};\node[below right] at (3,0){$a$};
 \end{tikzpicture}
 \end{schema}
-\anmerkung{原解的 $\arctan(b/a)$ 需要结合象限。例如 $z=-1+\ii$ 的辐角为 $3\pi/4$，只取反正切会得到 $-\pi/4$。$z=0$ 的辐角没有唯一的定义。}
-\frage{ii}{证明模平方为实数}{已知 $z_1z_2=r_1r_2\ee^{\ii(\varphi_1+\varphi_2)}$。用该乘法法则证明 $zz^*\in\mathbb R$，其中 $z^*$ 为 $z$ 的复共轭。}
+\anmerkung{德文原解直接写了 $\arctan(b/a)$，实际算角度时必须看点落在第几象限。比如 $z=-1+\ii$ 位于第二象限，真正的辐角是 $3\pi/4$，单按计算器算 $\arctan(-1)$ 只会给出 $-\pi/4$。另外原点 $z=0$ 处辐角没有唯一定义。}
+\frage{ii}{为什么复数乘自己的共轭一定是实数}{已知极坐标乘法法则 $z_1z_2=r_1r_2\ee^{\ii(\varphi_1+\varphi_2)}$。请用它证明 $zz^*\in\mathbb R$，其中 $z^*$ 是 $z$ 的复共轭。}
 \loesung
-取共轭之后 $\ii\mapsto-\ii$，故 $z^*=r\ee^{-\ii\varphi}$。相乘使两个辐角恰好抵消。直接展开代数形式也能看到相同结果。
+取复共轭就是把所有的 $\ii$ 换成 $-\ii$，所以在极坐标下 $z^*=r\ee^{-\ii\varphi}$。套用题给的乘法法则，两个复数相乘时模长相乘、指数上的相位相加，$+\varphi$ 和 $-\varphi$ 正好抵消为零；用直角坐标直接展开，虚部交叉项同样一正一负抵消：
 \[
 zz^*=r^2\ee^{\ii(\varphi-\varphi)}=r^2,\qquad
 (a+\ii b)(a-\ii b)=a^2-\ii^2 b^2=a^2+b^2\ge0.
 \]
-\pruefen{概率密度用 $\psi^*\psi$。例如 $\psi=\ii$ 时，$\psi^2=-1$，而 $|\psi|^2=1$。}
+\pruefen{量子力学算概率密度必须写 $|\psi|^2=\psi^*\psi$，千万不能直接写 $\psi^2$。比如当 $\psi=\ii$ 时，$\psi^2=-1$ 根本没法当概率，而 $|\psi|^2=(-\ii)\ii=1$ 才是正实数。}
 
-\blatt{平面波的图像与相位}
+\blatt{平面波的图像与传播}
 \aufgabe{2}{画出一维平面波}{Graphische Darstellung der ebenen Welle}
-\kontext{物质波与声波、电磁波有不同的物理意义，但可共用复指数工具。这里先研究经典波动方程 $c^{-2}\partial_t^2 f=\partial_x^2 f$，传播速率 $c$ 为常数。}
-\frage{i}{代回波动方程}{验证 $f(x,t)=A\ee^{\ii(kx-\omega t)}$（$A\in\mathbb C$）为解。用 $k,\omega$ 表示 $c$，说明两者与波长、频率的关系。}
+\kontext{物质波和声波、电磁波的物理含义虽然不同，但数学上都爱用复指数来写。这里先拿一维经典波动方程 $c^{-2}\partial_t^2 f=\partial_x^2 f$ 练手，其中波速 $c$ 是正常数。}
+\frage{i}{代回波动方程验算}{验证复平面波 $f(x,t)=A\ee^{\ii(kx-\omega t)}$（振幅 $A\in\mathbb C$）满足上述波动方程。用 $k$ 和 $\omega$ 表示波速 $c$，并说明它们与波长、频率的换算关系。}
 \loesung
-对时间求导时 $x$ 固定，每次带出 $-\ii\omega$。对位置求导时 $t$ 固定，每次带出 $\ii k$。因此
+求偏导时把另一个变量当常数：对时间 $t$ 每求一次导，指数上就会掉下来一个因子 $-\ii\omega$；对位置 $x$ 每求一次导，则会掉下来一个因子 $\ii k$。连求两次偏导就有
 \[
 \partial_t f=-\ii\omega f,\quad \partial_t^2 f=-\omega^2 f,\qquad
 \partial_x f=\ii k f,\quad \partial_x^2 f=-k^2 f.
 \]
-消去非零波函数，得 $\omega^2=c^2 k^2$。取 $k,\omega>0$，相位每隔一个周期 $T$ 或一个波长 $\lambda$ 变化 $2\pi$，所以波数 $k=2\pi/\lambda$，角频率 $\omega=2\pi/T=2\pi\nu$，$c=\omega/k=\lambda\nu$。这里用 $\nu$ 表示频率，避免与函数 $f$ 混淆。
-\frage{ii}{实部和虚部如何移动}{取 $A$ 为实数，写出并画出 $t=0$ 和某个 $t>0$ 时的实部、虚部。完整的复数 $f$ 能否直接表示声波的测量值？}
+代回波动方程后，因为波本身不全为零，两边约去公因子 $f(x,t)$ 就得到 $\omega^2=c^2 k^2$。约定 $k,\omega>0$，空间每走一个波长 $\lambda$、时间每过一个周期 $T$，相位都刚好转过一圈 $2\pi$，所以波数 $k=2\pi/\lambda$，角频率 $\omega=2\pi/T=2\pi\nu$，波速就是 $c=\omega/k=\lambda\nu$（这里用 $\nu$ 记频率，免得和波函数 $f$ 混淆）。
+\frage{ii}{实部和虚部随时间怎么动}{取振幅 $A$ 为正实数，写出并画出 $t=0$ 与某个 $t>0$ 时刻 $f(x,t)$ 的实部和虚部。完整的复数 $f(x,t)$ 能不能直接拿来表示声波的实际测量值？}
 \loesung
-令 $\eta=kx-\omega t$，用欧拉公式得 $\operatorname{Re} f=A\cos\eta$，$\operatorname{Im} f=A\sin\eta$。两者相差四分之一周期。保持相位不变要求 $x(t)=x(0)+\omega t/k$，故波向右平移。若相位改成 $kx+\omega t$ 就向左传播。
-\begin{schema}{plane}{实线为实部，虚线为虚部。右图比左图晚四分之一周期，整条曲线向右移了 $\lambda/4$。}
+记相位 $\eta=kx-\omega t$，按欧拉公式拆开得 $\operatorname{Re} f=A\cos\eta$、$\operatorname{Im} f=A\sin\eta$，虚部比实部滞后四分之一个周期。想看波形往哪边跑，可以盯住同一个波峰（即让相位 $\eta$ 保持不变）：由 $kx-\omega t=\text{常数}$ 解出 $x(t)=x(0)+(\omega/k)t$，可见整列波以速率 $\omega/k$ 向右平移；要是把指数改成 $kx+\omega t$，波就反过来向左跑。
+\begin{schema}{plane}{实线是实部，虚线是虚部。右图过了四分之一周期 $t=T/4$，整条波形向右平移了 $\lambda/4$。}
 \begin{tikzpicture}[x=.96cm,y=.95cm,>=Stealth]
 \foreach \s/\p/\lab in {0/0/{t=0},8/90/{t=T/4}}{
 \begin{scope}[shift={(\s,0)}]
@@ -163,130 +163,130 @@ zz^*=r^2\ee^{\ii(\varphi-\varphi)}=r^2,\qquad
 \end{scope}}
 \end{tikzpicture}
 \end{schema}
-空气的压强起伏、固体的位移均须取实数。复指数便于计算，选定初相后用其实部或相移后的实部表示实际声波。
-\frage{iii}{模平方随时间怎样变化}{求 $|f(x,t)|^2$，讨论其时间演化。}
+不能直接拿复数 $f$ 当声波测量值，因为空气的压强涨落、固体的位移在实验室里测出来都必须是实数。经典波动里借用复指数只是为了求导方便，最后算真实声波时只取它的实部即可。
+\frage{iii}{模平方会不会随时间变化}{求 $|f(x,t)|^2$，看看它随位置和时间怎样变化。}
 \loesung
 \[
 |f|^2=A^*\ee^{-\ii(kx-\omega t)}A\ee^{\ii(kx-\omega t)}=|A|^2.
 \]
-相位在变，模长不变。此结果也说明在整条实轴上无法把非零平面波归一化为单粒子态。
+复共轭把指数上的 $\ii$ 变成 $-\ii$，一乘起来整个含时含位置的相位因子全约掉了，只剩常数 $|A|^2$。也就是说平面波的相位在不停往前跑，但各处的模长始终拉平不变。这也顺带说明：非零平面波在整条实轴上积分会发散，没法归一化成单个粒子的物理态。
 
 % --- Serie 1 -----------------------------------------------------------
-\serie{1}{物质波与光电效应}{Welle und Teilchen}{23.09.2026}{对应题库 1–6、11 · 先判断题目给的是相同动能、相同动量，还是相同波长。}
+\serie{1}{物质波与光电效应}{Welle und Teilchen}{23.09.2026}{对应题库 1–6、11 · 算波长前先看清：题目锁定的到底是相同动能、相同动量，还是相同波长。}
 \aufgabe{1}{波粒二象性}{Welle-Teilchen-Dualismus}
-\kontext{光波的光子携带能量 $E=hf$、动量大小 $p=\hbar k=h/\lambda$。德布罗意将后一关系推广到电子、质子、分子与宏观物体。本题对有质量粒子使用非相对论关系 $p=mv$、$E_{\rm kin}=p^2/(2m)$，比较不同粒子的波长。}
-\frage{i}{电子从静止加速}{电子由静止经过 $3\,\mathrm V$ 电压加速，求德布罗意波长（de-Broglie-Wellenlänge）。}
+\kontext{一束光里的每个光子带有能量 $E=hf$ 和动量 $p=\hbar k=h/\lambda$。德布罗意把“动量决定波长”这条关系 $\lambda=h/p$ 推广到了电子、质子、分子乃至宏观物体。下面对有质量的粒子均采用非相对论公式 $p=mv$ 和 $E_{\rm kin}=p^2/(2m)$，对比不同粒子的物质波波长。}
+\frage{i}{电子从静止开始加速}{电子由静止经过 $3\,\mathrm V$ 电压加速，求它的德布罗意波长（de-Broglie-Wellenlänge）。}
 \loesung
-取加速电压的大小 $U$。电场做功转化为动能，故 $E_{\rm kin}=eU=3\ev=4.81\times10^{-19}\,\mathrm J$。用 $p^2=2m_e eU$ 消去动量，
+设加速电压大小为 $U=3\,\mathrm V$。电场做的功全部转化为电子动能，即 $E_{\rm kin}=eU=3\ev=4.81\times10^{-19}\,\mathrm J$。由 $E_{\rm kin}=p^2/(2m_e)$ 反解出动量 $p=\sqrt{2m_e eU}$，再代进 $\lambda=h/p$：
 \[
 \lambda_e=\frac{h}{\sqrt{2m_e eU}}=
 \frac{6.626\times10^{-34}}{\sqrt{2(9.109\times10^{-31})(4.807\times10^{-19})}}\,\mathrm m
 \simeq 0.708\nm .
 \]
-\frage{ii}{相同动能的质子}{质子与上题电子的动能相等，求其德布罗意波长。}
+\frage{ii}{动能相同的质子}{一个质子的动能与第 (i) 问中的电子相同，求这个质子的德布罗意波长。}
 \loesung
-在固定动能下，$p\propto\sqrt{m}$，故 $\lambda_p/\lambda_e=\sqrt{m_e/m_p}\simeq1/\sqrt{1836}$。得到 $\lambda_p=0.0165\nm=16.5\,\mathrm{pm}$。此时质量大的粒子虽然更慢，却有更大的动量。
-\frage{iii}{匹配波长与观测干涉}{把电子加速到与 (ii) 中质子相同的波长，需要多少电压？这对观测粒子干涉有何意义？}
+动能 $E_{\rm kin}$ 固定时，由 $p=\sqrt{2mE_{\rm kin}}$ 可知动量正比于 $\sqrt{m}$，波长 $\lambda=h/p$ 就反比于 $\sqrt{m}$。直接按质量比缩放：$\lambda_p/\lambda_e=\sqrt{m_e/m_p}\simeq1/\sqrt{1836}$，算得 $\lambda_p=0.0165\nm=16.5\,\mathrm{pm}$。同样带 $3\ev$ 动能，质子虽然飞得慢得多，但因为质量大，动量反而比电子大 $\sqrt{1836}\simeq43$ 倍，波长也就短了 43 倍。
+\frage{iii}{调到相同波长与观测干涉}{如果想把电子加速到和第 (ii) 问中质子一样的波长，需要多高的加速电压？这对做粒子干涉实验有什么启示？}
 \loesung
-同波长要求同动量大小。由 $2m_e eU_e=2m_p(3\ev)$ 得
+波长相同就要求动量大小相同（$p_e=p_p$）。两边平方并用 $p^2=2mE_{\rm kin}$ 展开，由 $2m_e eU_e=2m_p(3\ev)$ 解得
 \[
 U_e=\frac{m_p}{m_e}\,3\,\mathrm V\simeq5.51\,\mathrm{kV}.
 \]
-远场双缝条纹间距近似 $\lambda D/d$，其中 $D$ 是屏距，$d$ 是缝间距。若同一装置改用更重、动量更大的粒子，条纹会更密。必须相应改变几何尺度、提高分辨率并保持相干。
-\frage{iv}{网球也有物质波吗}{取 $m=58\,\mathrm g$、$v=30\,\mathrm{m/s}$，求网球的波长。}
+双缝干涉在远处屏上的条纹间距近似为 $\lambda D/d$（$D$ 是缝到屏的距离，$d$ 是双缝间距）。同一套装置要是改用质量更大、动量更大的粒子，波长变短会让干涉条纹挤得非常密；想看清条纹就得把狭缝做得更精细、提高探测器空间分辨率，并维持整束粒子的相干性。
+\frage{iv}{飞行的网球也有物质波吗}{网球质量 $m=58\,\mathrm g$、飞行速率 $v=30\,\mathrm{m/s}$，算算它的德布罗意波长。}
 \loesung
-先把质量写成 $0.058\,\mathrm{kg}$。动量是 $1.74\,\mathrm{kg\,m/s}$，故 $\lambda=h/(mv)\simeq3.81\times10^{-34}\,\mathrm m$。这个尺度使日常装置无法分辨干涉。
-\frage{v}{能量为 3 eV 的光子}{求光子波长，与 (i) 的电子比较。差异从哪里来？}
+先把质量换算成 $0.058\,\mathrm{kg}$，算出动量 $p=mv=1.74\,\mathrm{kg\,m/s}$，代入得 $\lambda=h/(mv)\simeq3.81\times10^{-34}\,\mathrm m$。这个波长比原子核还小近二十个数量级，没有任何狭缝或仪器能分辨出这么密的干涉条纹，所以宏观网球看上去完全按经典轨迹运动。
+\frage{v}{能量同样是 3 eV 的光子}{求能量为 $3\ev$ 的光子波长，并和第 (i) 问中带 $3\ev$ 动能的电子对比。为什么差这么多？}
 \loesung
-光子满足 $E=pc=hc/\lambda$，所以 $\lambda_\gamma=1239.84\nm/3\simeq413\nm$，远大于电子的 $0.708\nm$。两者都满足 $p=h/\lambda$，但能量与动量的关系不同。光子的能量正比于 $1/\lambda$，非相对论电子的动能正比于 $1/\lambda^2$。
+光子没有静止质量，能量和动量满足相对论关系 $E=pc=hc/\lambda$，因此 $\lambda_\gamma=1239.84\nm/3\simeq413\nm$（紫光），比 $3\ev$ 电子的 $0.708\nm$ 长了近六百倍。根源在于两者的能量–动量关系不同：虽然都遵守 $p=h/\lambda$，但光子能量正比于 $1/\lambda$，而非相对论电子的动能 $p^2/(2m_e)$ 正比于 $1/\lambda^2$。
 
-\blatt{从入射功率到光电子数}
+\blatt{从入射光功率算到每秒打出的电子数}
 \aufgabe{2}{光电效应}{Photoeffekt}
-\kontext{真空玻璃泡内有半径 $r=1\,\mathrm{cm}$ 的圆形铝电极，已接地，逸出功（Austrittsarbeit）$W_A=4.1\ev$。以强度 $I=1\,\mathrm{W/m^2}$ 的单色光正入射。假定电极吸收全部光，每个能量足够的光子恰好打出一个电子。}
-\frage{i}{波长为 250 nm}{每秒有多少电子逸出？}
+\kontext{真空玻璃泡里装有一块半径 $r=1\,\mathrm{cm}$ 的圆形铝电极并接地，铝的逸出功（Austrittsarbeit）为 $W_A=4.1\ev$。现在用光强 $I=1\,\mathrm{W/m^2}$ 的单色光垂直照在电极上。假设照射到的光被电极全部吸收，且只要单个光子能量够大，就必定一对一打出一个光电子。}
+\frage{i}{波长 250 nm 的紫外光照射}{当入射波长为 $\lambda=250\nm$ 时，每秒钟有多少个电子从电极逸出？}
 \loesung
-先比较单个光子的能量与逸出功。$E_\gamma=hc/\lambda\simeq4.96\ev>4.1\ev$，可以发射电子，最大动能约为 $0.86\ev$。光强乘照射面积才是总功率，
+第一步先看单个光子够不够把电子敲出来：$E_\gamma=hc/\lambda\simeq4.96\ev>4.1\ev$，超过逸出功，能打出电子（逸出电子的最大初动能约为 $0.86\ev$）。第二步算电极每秒接收的总光能，即光强乘照射面积得到总功率：
 \[
 A=\pi r^2=3.142\times10^{-4}\,\mathrm{m^2},\qquad
 P=IA=3.142\times10^{-4}\,\mathrm W.
 \]
-每秒光子数等于总功率除以单个光子的能量。按题设理想效率，每秒电子数相同。
+第三步用总功率除以单个光子的能量，就得到每秒打上来的光子数；按题设“一个达标光子打出一个电子”的理想效率，每秒逸出的电子数就是
 \[
 \dot N_e=\frac{P}{E_\gamma}=\frac{\pi r^2I\lambda}{hc}
 \simeq\frac{3.142\times10^{-4}\,\mathrm{J/s}}{7.95\times10^{-19}\,\mathrm J}
 =3.95\times10^{14}\,\mathrm{s^{-1}}.
 \]
-对应电流大小 $e\dot N_e\simeq63.3\,\mu\mathrm A$，原解粗略取 $64\,\mu\mathrm A$。实际电极会反射部分入射光，吸收也有多种途径，量子效率往往小于一。
-\frage{ii}{波长和光强同时加倍}{改用 $\lambda=500\nm$ 且把光强加倍，每秒逸出多少电子？}
+换算成光电流约为 $e\dot N_e\simeq63.3\,\mu\mathrm A$（德文原解中间粗略舍入取了 $64\,\mu\mathrm A$）。真实金属表面会反射相当一部分光，被吸收的光子能量也可能耗散成晶格热振动，实际量子效率远低于 $100\%$。
+\frage{ii}{波长拉长一倍、光强也加倍}{改用波长 $\lambda=500\nm$ 的绿光，同时把光强加倍，每秒能打出多少个电子？}
 \loesung
-由 $\dot N_\gamma\propto I\lambda$ 可知入射光子数率变为原先的四倍。但单个光子只有 $2.48\ev<W_A$，在题设单光子模型下 $\dot N_e=0$。光子数率增加不能补足单个光子的能量缺口。
-\frage{iii}{求截止波长}{从多长的波长开始，电极不再发射光电子？}
+由 $\dot N_\gamma\propto I\lambda$ 可知，每秒飞来的光子数确实变成了原来的 4 倍；但此时单个光子的能量只有 $E_\gamma\simeq2.48\ev<W_A$，连逸出功门槛都够不着。按“一个电子一次吸收一个光子”的规则，单个光子能量不够就一个电子也逃不出来，故 $\dot N_e=0$——光强再大也只是光子变多，填不上单个光子的能量缺口。
+\frage{iii}{算出光电效应的截止波长}{入射光波长最长到多少时，这块电极就不再发射光电子了？}
 \loesung
-阈值满足 $hc/\lambda_{\max}=W_A$，所以
+临界情况就是单个光子的能量刚好够克服逸出功，即 $hc/\lambda_{\max}=W_A$，由此解得
 \[
 \lambda_{\max}=\frac{1239.84\ev\,\mathrm{nm}}{4.1\ev}\simeq302.4\nm.
 \]
-波长大于此值时不发生单光子发射。理想阈值处刚好克服逸出功，最大动能为零。
-\frage{iv*}{光的动量转移}{若电极完全吸收光，光对电极施加多大的力？}
+波长一旦超过 $302.4\nm$，单个光子能量就低于 $4.1\ev$，光电发射随即停止；刚好卡在阈值波长时，电子勉强脱离金属表面，逃出时的最大初动能为零。
+\frage{iv*}{光照射在电极上产生的推力}{如果电极把照射过来的光全部吸收，这束光会对电极施加多大的力？}
 \loesung
-每个光子转移动量 $p_\gamma=h/\lambda=E_\gamma/c$，单位时间的动量转移等于力。回到原强度，
+每个光子带有动量 $p_\gamma=h/\lambda=E_\gamma/c$，光被完全吸收时，每秒钟传给电极的总动量就等于推力。回到题干最初的光强 $I=1\,\mathrm{W/m^2}$，
 \[
 F=\dot N_\gamma p_\gamma=\frac{P}{E_\gamma}\frac{E_\gamma}{c}
 =\frac{I\pi r^2}{c}=1.05\times10^{-12}\,\mathrm N=1.05\,\mathrm{pN}.
 \]
-\pruefen{力的单位是 N，辐射压（Strahlungsdruck）为 $F/A=I/c$，单位是 Pa。若沿用 (ii) 的双倍强度，力也加倍，即使不发射电子，吸光仍传递动量。}
+\pruefen{力的单位是 $\mathrm N$，除以面积就是辐射压（Strahlungsdruck）$F/A=I/c$，单位是 $\mathrm{Pa}$。要是按第 (ii) 问的双倍光强来算，推力也翻倍——哪怕打不出光电子，金属吸收光子照样会实打实地接收动量。}
 
 % --- Serie 2 -----------------------------------------------------------
-\serie{2}{本征函数与高斯波包}{Operatoren und Wellenpakete}{30.09.2026}{对应题库 7–15 · 把“算符作用于函数”与“对测量结果取平均”分开计算。}
+\serie{2}{本征函数与高斯波包}{Operatoren und Wellenpakete}{30.09.2026}{对应题库 7–15 · 分清两件事：“算符作用在函数上”（验本征态）和“对测量结果取平均”（夹在积分里算）。}
 \aufgabe{1}{平面波作为本征函数}{Ebene Wellen als Eigenfunktionen}
-\kontext{位置表象中的动量算符为 $\hat{\bm p}=-\ii\hbar\nabla$，动能算符为 $\hat T=\hat{\bm p}^{\,2}/(2m)=-\hbar^2\nabla^2/(2m)$。以下用一维和三维平面波练习梯度（Gradient）与拉普拉斯算符（Laplace-Operator）。}
-\frage{i}{一维动量}{给定 $\psi(x,t)=A\ee^{\ii(kx-\omega t)}$。施加 $\hat p_x=-\ii\hbar\partial_x$，证明 $\psi$ 是本征函数并求本征值。}
+\kontext{在位置表象中，动量算符写作 $\hat{\bm p}=-\ii\hbar\nabla$，动能算符写作 $\hat T=\hat{\bm p}^{\,2}/(2m)=-\hbar^2\nabla^2/(2m)$。下面借一维和三维平面波来练熟梯度（Gradient）与拉普拉斯算符（Laplace-Operator）的求导运算。}
+\frage{i}{一维平面波的动量}{给定一维波函数 $\psi(x,t)=A\ee^{\ii(kx-\omega t)}$。把动量算符 $\hat p_x=-\ii\hbar\partial_x$ 作用上去，证明 $\psi$ 是它的本征函数并求出本征值。}
 \loesung
-对 $x$ 求偏导时，$A\ee^{-\ii\omega t}$ 为常数。链式法则使指数中的 $\ii k$ 成为乘子，
+对 $x$ 求偏导时，$A\ee^{-\ii\omega t}$ 不含 $x$，直接当常数提出来；指数函数求导按链式法则掉下一个因子 $\ii k$，于是
 \[
 \partial_x\psi=\ii k\psi,\qquad
 \hat p_x\psi=(-\ii\hbar)(\ii k)\psi=\hbar k\psi.
 \]
-结果等于原函数乘以常数，正是本征方程的形式。动量的本征值（Eigenwert）是 $\hbar k$，其符号包含传播方向。若指数中是 $-\ii kx$，答案会变成 $-\hbar k$。
-\frage{ii}{三维动量}{对于 $\psi(\bm r,t)=A\ee^{\ii(\bm k\cdot\bm r-\omega t)}$，先把点积写成分量，再求 $\nabla\psi$ 和动量本征值。}
+算符作用完等于“常数 $\hbar k$ 乘回原函数 $\psi$”，这正是本征方程的标准形式。因此动量的本征值（Eigenwert）是 $\hbar k$，其正负号直接代表传播方向（若指数中改成 $-\ii kx$，算出来的本征值就是 $-\hbar k$）。
+\frage{ii}{推广到三维平面波}{对三维平面波 $\psi(\bm r,t)=A\ee^{\ii(\bm k\cdot\bm r-\omega t)}$，先把指数里的点积展开成分量，再求 $\nabla\psi$ 和动量矢量的本征值。}
 \loesung
-点积为 $k_xx+k_yy+k_zz$。取 $\partial_x$ 时，含 $y,z$ 的两项为常数，故结果只带出 $\ii k_x$。另外两分量同理。
+先把点积展开为 $\bm k\cdot\bm r=k_xx+k_yy+k_zz$。对 $x$ 求偏导时，$y,z$ 两项都像常数一样留在指数里，只从 $k_xx$ 掉下因子 $\ii k_x$；对 $y$ 和 $z$ 求偏导同理，合写成列向量就是
 \[
 \nabla\psi=
 \begin{pmatrix}\partial_x\psi\\\partial_y\psi\\\partial_z\psi\end{pmatrix}
 =\ii\begin{pmatrix}k_x\\k_y\\k_z\end{pmatrix}\psi=\ii\bm k\psi,
 \qquad \hat{\bm p}\psi=\hbar\bm k\psi.
 \]
-这条矢量方程同时给出了三个分量的本征值，动量大小是 $\hbar\sqrt{k_x^2+k_y^2+k_z^2}$。
-\frage{iii}{动能与色散关系}{对同一个平面波求 $\Delta\psi$，再求动能本征值，并与物质波的色散关系（Dispersionsrelation）比较。}
+这一条矢量方程同时表明 $\psi$ 是三个动量分量的共同本征函数，动量矢量本征值为 $\hbar\bm k$，动量大小为 $\hbar\sqrt{k_x^2+k_y^2+k_z^2}$。
+\frage{iii}{自由粒子的动能与色散关系}{对同一个三维平面波求 $\Delta\psi=\nabla^2\psi$ 和动能本征值，再与自由粒子物质波的色散关系（Dispersionsrelation）对比。}
 \loesung
-拉普拉斯算符是三个二阶导数之和。每个分量求两次导数给出 $(\ii k_j)^2=-k_j^2$，因此
+拉普拉斯算符就是把 $x,y,z$ 三个方向的二阶偏导加起来。每个方向连求两次导都会掉下 $(\ii k_j)^2=-k_j^2$，三项相加得
 \[
 \nabla^2\psi=-(k_x^2+k_y^2+k_z^2)\psi=-k^2\psi,\qquad
 \hat T\psi=\frac{\hbar^2 k^2}{2m}\psi.
 \]
-对自由粒子，$\hat H=\hat T$。另一方面 $\ii\hbar\partial_t\psi=\hbar\omega\psi$。两边相等得到 $\hbar\omega=\hbar^2k^2/(2m)$，即 $\omega=\hbar k^2/(2m)$，和非相对论关系 $E=p^2/(2m)$ 一致。
-\pruefen{同一色散关系中，相速度 $\omega/k=\hbar k/(2m)$，群速度 $\dd\omega/\dd k=\hbar k/m$。后一项对应波包中心的运动速度。}
+自由粒子不受外力，$\hat H=\hat T$；另一方面含时薛定谔方程左边给出 $\ii\hbar\partial_t\psi=\hbar\omega\psi$。两边对比本征值立得 $\hbar\omega=\hbar^2k^2/(2m)$，即色散关系 $\omega=\hbar k^2/(2m)$，与经典非相对论动能公式 $E=p^2/(2m)$ 完全一致。
+\pruefen{由 $\omega=\hbar k^2/(2m)$ 要分清两个速度：单列波相位推进的相速度是 $\omega/k=\hbar k/(2m)$，而波包中心整体移动的群速度才是 $\dd\omega/\dd k=\hbar k/m=p/m$，后者才对应粒子的真实运动速度。}
 
-\blatt{从振幅得到位置分布}
+\blatt{从波函数振幅到位置概率分布}
 \aufgabe{2}{高斯波包中的粒子}{Ein Teilchen im gaußschen Wellenpaket}
-\kontext{物理波函数应满足相应微分方程和边界条件。全空间的非零平面波平方不可积，而高斯函数能描述局域粒子，也会在谐振子的基态中出现。设质量为 $m$ 的粒子在 $t=0$ 时满足 $\psi(x)=N\ee^{-x^2/(2a^2)}$，其中 $a>0$ 为长度。题给两个积分，$b>0$。}
+\kontext{物理上合理的单粒子波函数必须在全空间平方可积。平面波处处等高、积分发散，而向两端快速衰减的高斯函数既能描写局域在某处附近的粒子，也是量子谐振子的基态形状。设质量为 $m$ 的粒子在 $t=0$ 时满足 $\psi(x)=N\ee^{-x^2/(2a^2)}$（长度参数 $a>0$）。已知 $b>0$ 时的两个积分：}
 \kontext{\[
 \int_{-\infty}^{\infty}\ee^{-x^2/b^2}\dd x=b\sqrt\pi,\qquad
 \int_{-\infty}^{\infty}x^2\ee^{-x^2/b^2}\dd x=\frac{\sqrt\pi}{2}b^3.
 \]}
-\frage{i}{归一化}{求使 $\psi$ 归一化的 $N$。}
+\frage{i}{求归一化系数}{求使 $\psi(x)$ 满足全空间归一化的系数 $N$。}
 \loesung
-取模平方时两个指数相加，分母中的 2 消失。用第一个积分并取 $b=a$，
+取模平方时指数翻倍，$|\psi|^2=|N|^2\ee^{-x^2/a^2}$，分母里的 2 刚好消掉。套用第一个积分公式并取 $b=a$：
 \[
 1=\int_{\mathbb R}|\psi|^2\dd x=|N|^2a\sqrt\pi
 \quad\Longrightarrow\quad N=(\pi a^2)^{-1/4}.
 \]
-这里选实正值。乘任意整体相位 $\ee^{\ii\phi}$ 仍满足归一化。$N$ 的量纲为长度的 $-1/2$ 次方。
-\frage{ii}{画出振幅与概率密度}{画出 $\psi(x)$ 和 $|\psi(x)|^2$，比较二者的物理意义。}
+按惯例取正实数解（再乘任意常数相位 $\ee^{\ii\phi}$ 也照样归一化）。一维下 $N$ 的量纲是长度的 $-1/2$ 次方。
+\frage{ii}{对比波函数与概率密度曲线}{画出 $\psi(x)$ 和 $|\psi(x)|^2$，说明两者的物理含义有什么区别。}
 \loesung
-波函数是概率幅，通常为复数。概率密度为非负实数 $|N|^2\ee^{-x^2/a^2}$，要对区间积分才得到概率。两条曲线都以零为中心，按各自峰值缩放后，密度曲线的宽度是振幅曲线的 $1/\sqrt2$。
-\begin{schema}{gauss}{以峰值为单位比较宽度。实线表示 $\psi/N$，虚线表示 $|\psi|^2/|N|^2$。}
+$\psi(x)$ 是概率幅（一般可取复数）；$|\psi(x)|^2=|N|^2\ee^{-x^2/a^2}$ 才是位置概率密度，处处非负，对区间积分才给出找到粒子的概率。两条曲线都以原点为中心，按各自峰值归一化后，密度曲线的宽度缩为振幅曲线的 $1/\sqrt2$。
+\begin{schema}{gauss}{按各自峰值缩放后的宽度对比：实线为 $\psi/N$，虚线为更窄的 $|\psi|^2/|N|^2$。}
 \begin{tikzpicture}[x=1.84cm,y=2.3cm,>=Stealth]
 \draw[slate,->](-3.3,0)--(3.4,0)node[right]{$x/a$};
 \draw[slate,->](0,0)--(0,1.17) node[left]{$1$};
@@ -295,97 +295,97 @@ F=\dot N_\gamma p_\gamma=\frac{P}{E_\gamma}\frac{E_\gamma}{c}
 \draw[redqm,thick,dashed,samples=100,domain=-3.1:3.1]plot(\x,{exp(-\x*\x)});
 \end{tikzpicture}
 \end{schema}
-\frage{iii}{位置的平均值}{计算 $\av{x}$，并给出无需积分的理由。}
+\frage{iii}{位置的平均值}{计算 $\av{x}$，并说明为什么不用动手算积分就能直接看出答案。}
 \loesung
-$\av{x}=|N|^2\int_{\mathbb R}x\ee^{-x^2/a^2}\dd x=0$。密度为偶函数，乘以 $x$ 后为奇函数，原点两侧等距的贡献成对抵消。对称性给出平均位置，单次测量仍有散布。
-\frage{iv}{位置的标准差}{求 $\av{x^2}$，再由方差求 $\Delta x$。}
+$\av{x}=|N|^2\int_{\mathbb R}x\ee^{-x^2/a^2}\dd x=0$。不用算积分的理由是对称性：概率密度 $\ee^{-x^2/a^2}$ 是偶函数，乘上 $x$ 后变成奇函数，原点左右等距处的正负贡献成对抵消。注意平均位置在原点，单次测量落点仍有散布。
+\frage{iv}{位置的标准差}{先求 $\av{x^2}$，再由方差求出位置标准差 $\Delta x$。}
 \loesung
-代入第二个积分得 $\av{x^2}=(a\sqrt\pi)^{-1}(\sqrt\pi\,a^3/2)=a^2/2$。由 (iii)，
+套第二个积分（取 $b=a$）得 $\av{x^2}=(a\sqrt\pi)^{-1}(\sqrt\pi\,a^3/2)=a^2/2$。结合第 (iii) 问的 $\av{x}=0$，
 \[
 \Delta x=\sqrt{\av{x^2}-\av{x}^2}=\frac{a}{\sqrt2}.
 \]
-若总结用位置标准差 $\sigma$ 表示波包宽度，这里的参数就是 $a=\sqrt2\,\sigma$。
+若公式表用标准差 $\sigma$ 记高斯分布宽度，跟本题参数的换算关系就是 $a=\sqrt2\,\sigma$。
 
-\blatt{从实波函数得到动量分布的宽度}
-\frage{v*}{实波函数的平均动量}{证明对于任意满足动量算符定义域和无穷远边界条件的实归一化波函数，$\av{p}=0$。}
+\blatt{从实波函数算动量涨落与不确定性下界}
+\frage{v*}{为什么实波函数的平均动量一定为零}{证明：只要实值归一化波函数 $\psi(x)$ 满足动量算符定义域并在无穷远处衰减为零，就必有 $\av{p}=0$。}
 \loesung
-在实函数条件下 $\psi^*=\psi$，因此 $\psi^*\psi'=(\psi^2)'/2$。将积分变成边界项，
+因为 $\psi(x)$ 是实函数，$\psi^*=\psi$，被积函数里的 $\psi\psi'$ 逆用复合函数求导法则正好写成 $\frac12(\psi^2)'$。积分直接化成无穷远处的边界项：
 \[
 \av{p}=-\ii\hbar\int_{-\infty}^{\infty}\psi\frac{\dd\psi}{\dd x}\dd x
 =-\frac{\ii\hbar}{2}\big[\psi^2(x)\big]_{-\infty}^{+\infty}=0.
 \]
-同样的论证适用于只差一个常相位的实函数。若乘上随位置变化的 $\ee^{\ii kx}$，求导将多出 $\ii k$，平均动量就会平移 $\hbar k$。平均动量为零仍允许非零的动量涨落。
-\frage{vi*}{动量方差与不确定性下界}{计算高斯波包的 $\av{p^2}$、$\Delta p$ 与 $\Delta x\,\Delta p$，解释对位置和动量测量的意义。}
+由于可归一化的物理波函数在 $x\to\pm\infty$ 时趋于零，上下限相减即为零（整体再乘一个固定常数相位结论也一样）。想让波包带着非零平均动量往一边跑，必须乘上随位置变化的相位因子 $\ee^{\ii kx}$，求导时多掉下一项 $\ii k$，平均动量才会平移 $\hbar k$。当然，$\av{p}=0$ 只说明正负动量对称抵消，绝不代表动量没有涨落。
+\frage{vi*}{动量标准差与不确定性下界}{计算该高斯波包的 $\av{p^2}$、$\Delta p$ 与 $\Delta x\,\Delta p$，并解释它对位置和动量测量的物理意义。}
 \loesung
-先求一次导数，再用乘积法则求二阶导数。第二次求导还要对 $-x/a^2$ 求导。
+要算 $\av{p^2}=\int\psi^*(-\hbar^2\partial_x^2\psi)\dd x$，先把 $\psi$ 连求两次导（第二次对乘积 $(-x/a^2)\psi$ 用乘法求导法则）：
 \[
 \psi'=-\frac{x}{a^2}\psi,\qquad
 \psi''=\left(-\frac1{a^2}+\frac{x^2}{a^4}\right)\psi .
 \]
-把 $\hat p^2=-\hbar^2\partial_x^2$ 作用到右边的波函数上，利用归一化和 (iv) 消去积分，
+代进 $\av{p^2}$ 的积分后拆成两项：第一项提常数后就是归一化积分 $1$，第二项正好凑出第 (iv) 问算过的 $\av{x^2}=a^2/2$，不用重算任何积分：
 \[
 \av{p^2}=-\hbar^2\left(-\frac{1}{a^2}+\frac{\av{x^2}}{a^4}\right)
 =\frac{\hbar^2}{2a^2},\quad
 \Delta p=\frac{\hbar}{\sqrt2\,a},\quad
 \Delta x\,\Delta p=\frac{\hbar}{2}.
 \]
-此高斯态达到海森堡下界。若把 $a$ 缩成一半，在相同制备下反复测得的位置分布会变窄一半，动量分布却会宽一倍。这是统计分布固有的限制。
-\frage{vii*}{电子被局域在一纳米内}{令 $\Delta x=1\nm$，求电子的 $\Delta p$、$\Delta v$ 与相应动能。和室温下的 $k_BT$ 比较。}
+可见高斯波包刚好达到海森堡不确定性关系的最小值 $\hbar/2$。物理上，若把波包宽度 $a$ 压缩一半，按同样方式制备大批粒子去测位置，落点分布确实收窄一半；但去测动量时的读数散布就会被迫撑宽一倍——这是量子态本身固有的统计限制，与仪器精度无关。
+\frage{vii*}{把电子关在 1 nm 范围内会有多大动能}{令电子的位置不确定度 $\Delta x=1\nm$，求对应的 $\Delta p$、速度涨落 $\Delta v$ 与平均动能，并与室温（$300\,\mathrm K$）下的 $k_BT$ 对比。}
 \loesung
-用本题达到等号的高斯态，并注意给定的是 $\Delta x$，
+沿用上面取等号的高斯态（注意题干直接给的是 $\Delta x=1\nm$ 而不是 $a$），由 $\Delta x\,\Delta p=\hbar/2$ 解得
 \[
 \Delta p=\frac{\hbar}{2\Delta x}\simeq5.27\times10^{-26}\,\mathrm{kg\,m/s},\qquad
 \Delta v=\frac{\Delta p}{m_e}\simeq5.79\times10^4\,\mathrm{m/s}.
 \]
-因为 $\av{p}=0$，平均动能可直接写为 $(\Delta p)^2/(2m_e)$，
+因为 $\av{p}=0$，方差就等于二阶矩 $\av{p^2}=(\Delta p)^2$，电子光靠局域在 $1\nm$ 内就不得不带有的平均动能为
 \[
 \av T\simeq1.53\times10^{-21}\,\mathrm J=9.53\,\mathrm{meV},\qquad
 k_B(300\,\mathrm K)\simeq25.9\,\mathrm{meV}.
 \]
-室温热能约为此值的 $2.7$ 倍。两者在同一量级，所以当实际能级间距只有数至数十毫电子伏时，热激发可能影响光谱分辨，降低温度常有帮助。
-\pruefen{一般量子态只保证 $\Delta p\ge\hbar/(2\Delta x)$。若平均动量不为零，还要计入 $\av p^2/(2m)$。质量 $1\,\mathrm g$、位置宽度 $1\,\mu\mathrm m$ 的物体，其速度标准差下界仅约 $5.3\times10^{-26}\,\mathrm{m/s}$。}
+室温热能大约是它的 $2.7$ 倍，两者处在同一个量级。这意味着如果纳米结构里的能级间距只有几到几十 $\mathrm{meV}$，室温热涨落就会把电子到处激发、模糊光谱，所以这类实验常需要降温来做。
+\pruefen{一般量子态只保证不等式 $\Delta p\ge\hbar/(2\Delta x)$；若平均动量 $\av p\ne0$，总平均动能还得加上 $\av p^2/(2m)$。宏观上拿一颗质量 $1\,\mathrm g$、位置定准到 $1\,\mu\mathrm m$ 的微粒来算，速度标准差下界仅约 $5.3\times10^{-26}\,\mathrm{m/s}$，量子涨落完全觉察不到。}
 
 % --- Serie 3 -----------------------------------------------------------
-\serie{3}{无限深势阱与不确定度}{Quantentopf}{07.10.2026}{对应题库 16–18、23–27 · 从能级的尺度推断颜色，再用同一组本征函数验证不确定性关系。}
+\serie{3}{无限深势阱与不确定度}{Quantentopf}{07.10.2026}{对应题库 16–18、23–27 · 先看势阱尺寸怎样决定发光颜色，再用势阱定态一步步验算海森堡不确定性关系。}
 \aufgabe{1}{量子阱中的期望值与不确定度}{Erwartungswerte und Unbestimmtheit}
-\kontext{纳米半导体量子点的光学性质取决于尺寸。2023 年诺贝尔化学奖表彰了量子点的发现和合成。以 QLED 为例，用蓝光激发后，量子点可通过从激发态到基态的跃迁发光。这里用宽度为 $L$ 的一维无限深势阱作最简模型，$0<x<L$ 内 $V=0$，外部为无穷大。}
+\kontext{纳米半导体量子点的发光颜色直接由尺寸决定（2023 年诺贝尔化学奖即表彰了量子点的发现与合成）。比如 QLED 屏幕里，蓝光把电子激发到高能级，电子跳回基态时就会发出特定颜色的光。这里用宽为 $L$ 的一维无限深势阱做最简模型：阱内 $0<x<L$ 势能 $V=0$，阱外势能无穷大，定态波函数与能级为}
 \kontext{\[
 \psi_n(x)=\sqrt{\frac2L}\sin\frac{n\pi x}{L},\qquad
 E_n=\frac{\hbar^2\pi^2 n^2}{2mL^2}=\frac{h^2n^2}{8mL^2},\qquad n=1,2,\ldots
 \]}
-\frage{i}{分子大小的势阱}{电子被限制在 $L=1\nm$ 内。求 $E_1$、$E_2-E_1$（单位 eV），以及 $1\to2$ 吸收光的波长和光谱范围。若改成吸收 $550\nm$ 的绿光，阱宽应是多少？}
+\frage{i}{分子尺度的势阱与量子点调色}{电子被限制在宽 $L=1\nm$ 的势阱内。求基态能量 $E_1$、能级差 $E_2-E_1$（单位 $\mathrm{eV}$），以及 $1\to2$ 跃迁吸收光的波长和所在光谱区。若想改成吸收 $550\nm$ 的绿光，阱宽 $L$ 应调为多少？}
 \loesung
-将 $L=10^{-9}\,\mathrm m$ 与电子质量代入，再把焦耳换成电子伏特，
+把 $L=10^{-9}\,\mathrm m$ 和电子质量 $m_e$ 代入 $n=1$ 的能级公式，算出焦耳后再换算成电子伏特：
 \[
 E_1=\frac{(6.626\times10^{-34})^2}{8(9.109\times10^{-31})(10^{-9})^2}\,\mathrm J
 =6.02\times10^{-20}\,\mathrm J=0.376\ev .
 \]
-第二能级为 $4E_1$。光子只需补足能量差 $\Delta E=3E_1\simeq1.13\ev$，故 $\lambda=hc/\Delta E\simeq1100\nm$，落在近红外（nahes Infrarot）。
+第二能级为 $E_2=4E_1$，跃迁要补足的能量差为 $\Delta E=3E_1\simeq1.13\ev$，对应光子波长 $\lambda=hc/\Delta E\simeq1100\nm$，落在近红外（nahes Infrarot）波段。反过来指定吸收 $\lambda=550\nm$ 的绿光，由 $\Delta E=hc/\lambda$ 解出阱宽：
 \[
 \frac{hc}{\lambda}=\frac{3h^2}{8m_eL^2}
 \quad\Longrightarrow\quad
 L=\sqrt{\frac{3h\lambda}{8m_ec}}\simeq0.707\nm .
 \]
-波长减半时阱宽缩短为原来的 $1/\sqrt2$。这说明尺寸较小的量子点通常发出更短波长的光。实际材料还要考虑带隙、有效质量与电子空穴相互作用。
-\frage{ii}{盒中尘埃}{尘粒质量 $1\,\mu\mathrm g$，速率 $1\,\mathrm{mm/s}$，盒宽 $1\,\mathrm{cm}$。求基态能量、相应量子数和相邻能级的相对间隔。日常为什么看不到能量量子化？}
+波长减半时，因为 $\Delta E\propto1/L^2$，阱宽只需缩为原来的 $1/\sqrt2$。可见量子点尺寸越小，能级间距越大，发出的光波长就越短。真实材料当然还要考虑带隙、有效质量与电子–空穴库仑吸引。
+\frage{ii}{关在盒子里的宏观尘埃}{一颗尘埃质量 $1\,\mu\mathrm g$，速率 $1\,\mathrm{mm/s}$，盒宽 $1\,\mathrm{cm}$。求基态能量 $E_1$、当前运动对应的量子数 $n$ 和相邻能级的相对间隔。日常世界为什么看不出能量是量子化的？}
 \loesung
-$1\,\mu\mathrm g=10^{-9}\,\mathrm{kg}$，$L=10^{-2}\,\mathrm m$，$v=10^{-3}\,\mathrm{m/s}$。故
+先把数据都换成国际单位：$m=10^{-9}\,\mathrm{kg}$，$L=10^{-2}\,\mathrm m$，$v=10^{-3}\,\mathrm{m/s}$。代入公式算出基态能量与尘埃当前的经典动能，再由 $E=n^2E_1$ 反推量子数 $n$：
 \[
 E_1=5.49\times10^{-55}\,\mathrm J,\qquad
 E=\tfrac12mv^2=5.0\times10^{-16}\,\mathrm J,\qquad n\simeq\sqrt{E/E_1}=3.02\times10^{19}.
 \]
-取最接近的允许整数。相邻能级的相对距离为
+取最接近的正整数即可。再看往上跳一级时能量的相对变化：
 \[
 \frac{E_{n+1}-E_n}{E_n}=\frac{(n+1)^2-n^2}{n^2}
 =\frac2n+\frac1{n^2}\simeq6.6\times10^{-20}.
 \]
-离散能级仍然存在，但相对间隔远小于可分辨尺度，因此宏观能谱看起来近乎连续。
+能级在数学上依然是离散的，但相邻两级的相对差距只有 $10^{-20}$ 量级，远小于任何测量手段的分辨率，所以宏观物体的能谱看起来完全连续。
 
-\blatt{先画波函数，再读概率}
-\frage{iii}{节点与概率峰}{对 $n=1,2,3$ 分别画 $\psi_n$ 和 $|\psi_n|^2$。节点在哪里？$n=2$ 的概率密度在何处最大？}
+\blatt{先画定态波函数，再读概率与期望值}
+\frage{iii}{波函数的节点与概率峰值}{对 $n=1,2,3$ 分别画出 $\psi_n(x)$ 和 $|\psi_n(x)|^2$。节点在哪里？$n=2$ 时电子在何处出现的概率密度最大？}
 \loesung
-令正弦的相位等于整数倍 $\pi$，得到 $x=jL/n$。两壁总是零点，阱内的节点（Knoten）取 $j=1,\ldots,n-1$，共有 $n-1$ 个。平方后负半波翻到上方，零点不动。
-\begin{schema}{box}{横坐标为 $x/L$。左列把振幅除以 $\sqrt{2/L}$，右列把密度除以 $2/L$。红点标记第二态的两个峰。}
+令正弦相位 $n\pi x/L=j\pi$，得零点位置 $x=jL/n$。两端硬壁 $x=0,L$ 永远为零；严格落在势阱内部的零点才算节点（Knoten），对应 $j=1,\ldots,n-1$，共 $n-1$ 个。取平方后，负半波翻折到横轴上方变成正峰，零点位置不变。
+\begin{schema}{box}{横轴为 $x/L$。左列画 $\psi_n/\sqrt{2/L}$，右列画 $|\psi_n|^2/(2/L)$；红点标出 $n=2$ 的两个概率密度最高峰。}
 \begin{tikzpicture}[x=1cm,y=.94cm]
 \node[ink] at (3,1.41){$\psi_n$};\node[ink] at (10.5,1.41){$|\psi_n|^2$};
 \foreach \n in {1,2,3}{
@@ -403,10 +403,10 @@ E=\tfrac12mv^2=5.0\times10^{-16}\,\mathrm J,\qquad n\simeq\sqrt{E/E_1}=3.02\time
 \foreach \k/\nmbr in {0/0,1.5/{1/4},3/{1/2},4.5/{3/4},6/1}{\node[below] at ({\s+\k},-5.24){$\nmbr$};}}
 \end{tikzpicture}
 \end{schema}
-当 $n=2$ 时，阱内唯一节点为 $L/2$。满足 $|\sin(2\pi x/L)|=1$ 的两点为 $L/4$ 与 $3L/4$。概率密度峰值为 $2/L$，仍须积分才能得到区间概率。
-\frage{iv}{位置的一阶矩与二阶矩}{计算 $\av x,\av{x^2}$ 和 $\Delta x$。题给 $n\ge1$ 为整数时的两个积分。}
+当 $n=2$ 时，阱内唯一的节点在正中央 $L/2$；让 $|\sin(2\pi x/L)|=1$ 的位置在 $L/4$ 与 $3L/4$，这两处的概率密度最大（峰值为 $2/L$，对一段区间积分才得到概率）。
+\frage{iv}{位置的一阶矩与二阶矩}{利用题给的两个定积分（$n\ge1$ 为正整数），计算 $\av x$、$\av{x^2}$ 和位置标准差 $\Delta x$。}
 \loesung
-记 $u=n\pi x/L$。下式第一行是给定积分，第二行把归一化因子平方 $2/L$ 乘回去。
+记 $u=n\pi x/L$。下式第一行是题目给好的定积分，第二行把归一化系数的平方 $2/L$ 乘上去即得期望值：
 \[
 \begin{aligned}
 \int_0^L x\sin^2u\,\dd x&=\frac{L^2}4,&
@@ -415,25 +415,25 @@ E=\tfrac12mv^2=5.0\times10^{-16}\,\mathrm J,\qquad n\simeq\sqrt{E/E_1}=3.02\time
 \av{x^2}&=L^2\left(\frac13-\frac1{2n^2\pi^2}\right).
 \end{aligned}
 \]
-所以 $\Delta x=\sqrt{\av{x^2}-\av{x}^2}=L\sqrt{1/12-1/(2n^2\pi^2)}$。关于阱中心的对称性可直接检验 $\av x=L/2$。在第二态，平均位置恰是节点，密度为零。
+代入标准差定义得 $\Delta x=\sqrt{\av{x^2}-\av{x}^2}=L\sqrt{1/12-1/(2n^2\pi^2)}$。因为 $|\psi_n|^2$ 关于阱中心 $L/2$ 左右对称，不用积分也能直接看出 $\av x=L/2$。注意在 $n=2$ 态中，平均位置 $L/2$ 偏偏是个节点，电子在平均值位置出现的概率密度反而是零。
 
-\blatt{动量涨落与经典极限}
-\frage{v}{平均动量为零，动能为什么非零}{证明 $\av{\hat p}=0$ 并计算 $\av{\hat p^2}$。提示：在阱内用 $\hat p^2=2m\hat H$ 和能量本征方程。}
+\blatt{势阱里的动量涨落与经典极限}
+\frage{v}{平均动量明明为零，为什么动能不为零}{证明 $\av{\hat p}=0$ 并计算 $\av{\hat p^2}$。提示：在阱内直接利用 $\hat p^2=2m\hat H$ 和能量本征方程。}
 \loesung
-$\psi_n$ 是实函数，在 $0,L$ 两端消失。用与高斯波包相同的分部思路，
+$\psi_n$ 是实函数，且在两端硬壁 $0,L$ 处均为零。沿用高斯波包那题的分部凑微分做法：
 \[
 \av{\hat p}=-\ii\hbar\int_0^L\psi_n\psi_n'\dd x
 =-\frac{\ii\hbar}{2}\big[\psi_n^2\big]_0^L=0.
 \]
-正弦可分解为两个相反传播方向的等幅波，合成驻波（stehende Welle）。二阶导数却与原正弦成正比，带来的动能不会相消。
+物理上，正弦波可拆成两列振幅相等、分别向左和向右跑的行波，迎头叠加合成驻波（stehende Welle），正反动量平均下来正好抵消。但动能看的是 $\hat p^2$，往左和往右跑动能都是正的，绝不会抵消；按提示在阱内把 $\hat p^2$ 换成 $2m\hat H$，一步就能算出：
 \[
 \av{\hat p^2}=2m\int_0^L\psi_n^*\hat H\psi_n\dd x
 =2mE_n\int_0^L|\psi_n|^2\dd x=\frac{n^2\pi^2\hbar^2}{L^2}.
 \]
-因此 $\Delta p=n\pi\hbar/L=nh/(2L)$。平均动量为零和每次动量测量都得零是两种不同的物理情况。
-\frage{vi}{验证前三态的不确定性关系}{求 $\Delta x\,\Delta p$，在 $n=1,2,3$ 时分别检验下界。哪一态的乘积最小？}
+结合 $\av{\hat p}=0$ 得 $\Delta p=n\pi\hbar/L=nh/(2L)$。记住：“动量的统计平均值为零”和“每次去测动量都测出零”完全是两回事。
+\frage{vi}{检验前三态的不确定性关系}{求乘积 $\Delta x\,\Delta p$ 的通式，在 $n=1,2,3$ 时分别检验海森堡下界。哪一态的乘积最小？}
 \loesung
-乘上 (iv) 中的 $\Delta x$ 后，$L$ 消去，
+把第 (iv) 问的 $\Delta x$ 与第 (v) 问的 $\Delta p$ 相乘，阱宽 $L$ 恰好约掉：
 \[
 \Delta x\,\Delta p=\hbar\sqrt{\frac{n^2\pi^2}{12}-\frac12},\qquad
 \begin{array}{c|ccc}
@@ -441,85 +441,85 @@ n&1&2&3\\\hline
 \Delta x\,\Delta p/\hbar&0.568&1.670&2.627
 \end{array}
 \]
-三者均大于 $1/2$。根号内随 $n$ 增长，故基态最小。无限深势阱的基态波函数受硬壁约束，形状与上套达到下界的高斯态不同。
-\frage{vii}{大颗粒如何恢复经典结果}{取 $n\to\infty$，比较量子力学求出的 $\Delta x$ 与在阱内均匀分布的经典粒子。}
+三者全都大于下界 $0.5$。根号内随 $n$ 单调增大，因此基态 $n=1$ 的乘积最小。无限深势阱的两堵硬墙强行把波函数在边界压成零，不是高斯波形，所以基态也比 $0.5\hbar$ 略大一点。
+\frage{vii}{高量子数下如何回到经典结果}{取 $n\to\infty$ 的极限，把量子力学算出的 $\Delta x$ 与在阱内均匀往返的经典粒子做对比。}
 \loesung
-令 (iv) 中的 $1/n^2$ 项趋零，$\Delta x\to L/\sqrt{12}\simeq0.289L$。经典粒子匀速反复往返，在等长区间停留时间相等，故密度 $\rho_{\rm cl}=1/L$。直接积分得
+当 $n\to\infty$ 时，第 (iv) 问根号里的 $1/(2n^2\pi^2)$ 趋于零，得 $\Delta x\to L/\sqrt{12}\simeq0.289L$。再看经典粒子：它在两壁间匀速来回反弹，在等长区间内停留的时间相等，故经典概率密度是均匀常数 $\rho_{\rm cl}=1/L$。直接积分算一阶矩和二阶矩：
 \[
 \av x_{\rm cl}=\frac1L\int_0^Lx\dd x=\frac L2,\qquad
 \av{x^2}_{\rm cl}=\frac1L\int_0^Lx^2\dd x=\frac{L^2}3.
 \]
-两者给出了相同的标准差。高量子数下节点仍然存在，但有限分辨率的区间测量会平均掉越来越密的振荡，这正是对应原理（Korrespondenzprinzip）在此处的表现。
-\pruefen{任意区间 $0\le a<b\le L$ 的概率为 $(b-a)/L-[\sin(2n\pi b/L)-\sin(2n\pi a/L)]/(2n\pi)$。第二项的幅度随 $n$ 增大而减小。}
+算出来的经典标准差 $\sqrt{L^2/3-L^2/4}=L/\sqrt{12}$ 与量子极限分毫不差。高量子数下节点虽然还在，但任何实际探测器的空间分辨率都有限，对小区间积分时会自动把极密的振荡平均掉，这正是对应原理（Korrespondenzprinzip）在此处的体现。
+\pruefen{电子落在任意区间 $0\le a<b\le L$ 内的精确概率为 $(b-a)/L-[\sin(2n\pi b/L)-\sin(2n\pi a/L)]/(2n\pi)$。当 $n$ 很大时，分母里的 $2n\pi$ 直接把第二项量子振荡压到了零。}
 
 % --- Serie 4 -----------------------------------------------------------
-\serie{4}{势阶、概率流与金属接触}{Potentialstufe und Strom}{14.10.2026}{对应题库 19–22、28–34 · 电子能出现在某处，与它能否形成净流，是两个独立的问题。}
+\serie{4}{势阶、概率流与金属接触}{Potentialstufe und Strom}{14.10.2026}{对应题库 19–22、28–34 · 抓住一个核心区分：“某处能找到电子”（密度非零）不等于“电子在往那边净流动”（概率流非零）。}
 \aufgabe{1}{势阶与概率流}{Potentialstufe und Wahrscheinlichkeitsstrom}
-\kontext{在金属与真空、两种材料或不同晶粒的界面，若势能变化距离远小于电子的德布罗意波长（金属中约半纳米），就可近似为势阶。电子在足以越过势阶时也会部分反射，在经典禁区中则可能有非零密度而无净流。题给一维概率流密度}
+\kontext{在金属与真空的表面、异种金属接触面或晶粒界面处，如果势能跳变的过渡区厚度远小于电子的德布罗意波长（金属中约 $0.5\nm$），就可把界面理想化为突变势阶。能量高于势阶的电子撞上去也会部分反射；能量低于势阶时，电子在经典禁区里虽无净电流，概率密度却不为零。题目给出一维概率流密度（Wahrscheinlichkeitsstromdichte）：}
 \kontext{\[
 j(x)=\frac{\hbar}{2m\ii}(\psi^*\psi'-\psi\psi^{*\prime})
 =\frac{\hbar}{m}\operatorname{Im}(\psi^*\psi').
 \]}
-\kontext{势阶位于 $x=0$，左区 $V=0$，右区 $V=V_0$。左侧入射振幅为 $A$，反射振幅为 $B$，右侧振幅为 $C$。取 $k_1=\sqrt{2mE}/\hbar$，$k_2=\sqrt{2m(E-V_0)}/\hbar$ 或 $\kappa=\sqrt{2m(V_0-E)}/\hbar$。匹配 $\psi,\psi'$ 得题给的振幅比}
+\kontext{势阶位于 $x=0$：左区 $x<0$ 势能 $V=0$，入射振幅为 $A$、反射振幅为 $B$；右区 $x\ge0$ 势能为 $V_0$，透射（或衰减）振幅为 $C$。记 $k_1=\sqrt{2mE}/\hbar$，右区取 $k_2=\sqrt{2m(E-V_0)}/\hbar$（$E>V_0$）或 $\kappa=\sqrt{2m(V_0-E)}/\hbar$（$E<V_0$）。在 $x=0$ 处匹配 $\psi$ 和 $\psi'$ 连续，得到题给振幅比：}
 \kontext{\[
 \begin{aligned}
  E>V_0:\quad & B/A=(k_1-k_2)/(k_1+k_2),& C/A&=2k_1/(k_1+k_2),\\
  E<V_0:\quad & B/A=(k_1-\ii\kappa)/(k_1+\ii\kappa),& C/A&=2k_1/(k_1+\ii\kappa).
 \end{aligned}
 \]}
-\frage{i}{单个行波的流}{计算 $\psi=A\ee^{\ii kx}$ 的 $j$，证明其等于 $|A|^2v$，其中 $v=\hbar k/m$。一维时单位是什么？如何理解 $|A|^2$？}
+\frage{i}{单列平面行波的概率流}{计算 $\psi=A\ee^{\ii kx}$ 的概率流密度 $j$，证明 $j=|A|^2v$（其中 $v=\hbar k/m$）。一维时 $j$ 的单位是什么？怎么理解 $|A|^2$ 和 $j$？}
 \loesung
-$\psi^*\psi'=A^*\ee^{-\ii kx}\ii kA\ee^{\ii kx}=\ii k|A|^2$，所以 $j=(\hbar k/m)|A|^2=v|A|^2$。一维密度的单位为 $\mathrm{m^{-1}}$，乘速度得 $\mathrm{s^{-1}}$。对均匀粒子束，$|A|^2$ 表示单位长度内的粒子数，$j$ 是每秒通过一点的有向粒子数。三维时改用单位体积内的密度，流密度的单位为 $\mathrm{m^{-2}s^{-1}}$。
-\frage{ii}{两个反向行波}{令 $\psi=A\ee^{\ii kx}+B\ee^{-\ii kx}$，计算流。展开时的交叉项去了哪里？}
+先求导得 $\psi'=\ii kA\ee^{\ii kx}$，乘上共轭 $\psi^*=A^*\ee^{-\ii kx}$ 后指数相位消掉，剩下 $\psi^*\psi'=\ii k|A|^2$，取虚部即得 $j=(\hbar k/m)|A|^2=|A|^2v$。一维概率密度 $|\psi|^2$ 的单位是 $\mathrm{m^{-1}}$，乘速度后 $j$ 的单位是 $\mathrm{s^{-1}}$。对一束均匀飞行的粒子流，$|A|^2$ 代表每米长度上的粒子数，$j$ 就是每秒钟穿过某一点的有向粒子数（三维粒子束则按单位体积算密度，$j$ 的单位变为 $\mathrm{m^{-2}s^{-1}}$）。
+\frage{ii}{入射波与反射波叠加时的净流}{令 $\psi=A\ee^{\ii kx}+B\ee^{-\ii kx}$，计算净概率流 $j$。展开相乘时的交叉干涉项去了哪里？}
 \loesung
-取 $z=B^*A\ee^{2\ii kx}$，则
+把 $\psi^*$ 和 $\psi'=\ii k(A\ee^{\ii kx}-B\ee^{-\ii kx})$ 乘开，将带空间相位的交叉项记作 $z=B^*A\ee^{2\ii kx}$，整理得
 \[
 \psi^*\psi'=\ii k\big(|A|^2-|B|^2+z-z^*\big).
 \]
-$z-z^*=2\ii\operatorname{Im}z$ 是纯虚数，乘 $\ii k$ 后成为实数，对流没有贡献。于是
+关键在于：$z-z^*=2\ii\operatorname{Im}z$ 本身是纯虚数，再乘外面的 $\ii k$ 就变成了纯实数！算概率流只取 $\psi^*\psi'$ 的虚部，所以交叉项对流毫无贡献，直接只剩
 \[
 j=\frac{\hbar k}{m}(|A|^2-|B|^2)=j_{\rm in}-|j_{\rm ref}|.
 \]
-密度中仍有干涉条纹。两列波等强时净流为零，即使局部密度很大。
-\frage{iii}{常相位乘实函数}{证明若 $\psi=\ee^{\ii\alpha}f(x)$，$\alpha$ 是实常数且 $f$ 为实函数，则 $j=0$。举例。}
+总净流就是向右的入射流减去向左的反射流。概率密度 $|\psi|^2$ 里虽然照样有干涉条纹，但只要入射与反射等强（$|A|=|B|$），来回流量相抵，净流就处处为零。
+\frage{iii}{实函数乘固定常数相位为什么没有流}{证明：若 $\psi(x)=\ee^{\ii\alpha}f(x)$，其中 $\alpha$ 是实常数、$f(x)$ 是实函数，则必有 $j=0$，并举例说明。}
 \loesung
-$\psi^*\psi'=ff'$ 完全为实数。无限深势阱的驻波、低于势阶时的全反射驻波，以及阶后单独的 $C\ee^{-\kappa x}$ 都满足这一点。
+常相位 $\ee^{\ii\alpha}$ 求导时原样提出，与 $\psi^*$ 里的 $\ee^{-\ii\alpha}$ 相乘抵消，剩下 $\psi^*\psi'=f(x)f'(x)$ 全是实数，虚部为零，故 $j=0$。无限深势阱里的正弦驻波、$E<V_0$ 时左区的全反射驻波，以及势阶后单独一项实指数衰减波 $C\ee^{-\kappa x}$ 都属于这种情况。
 
-\blatt{经典禁区与金属表面}
-\frage{iv*}{两个指数解能不能输运概率}{令 $\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$，其中 $C,D$ 允许为复数。计算 $j$ 并给出非零流的条件。}
+\blatt{渗入经典禁区的指数尾与金属表面偶极层}
+\frage{iv*}{经典禁区里的实指数解什么情况下才能传出概率流}{令禁区波函数为 $\psi=C\ee^{-\kappa x}+D\ee^{\kappa x}$（系数 $C,D$ 允许为复数）。计算 $j$ 并给出产生非零概率流的条件。}
 \loesung
-求导时两项的符号相反，$\psi'=-\kappa C\ee^{-\kappa x}+\kappa D\ee^{\kappa x}$。与共轭相乘得
+求导时衰减项与增长项差一个负号：$\psi'=-\kappa C\ee^{-\kappa x}+\kappa D\ee^{\kappa x}$。同共轭 $\psi^*$ 乘开得
 \[
 \psi^*\psi'=-\kappa|C|^2\ee^{-2\kappa x}
 +\kappa|D|^2\ee^{2\kappa x}
 +\kappa(C^*D-D^*C).
 \]
-前两项总为实数。将 $C,D$ 写成带辐角的形式，交叉项给出
+前两项全为实数，取虚部自动归零；只有最后那组与 $x$ 无关的交叉项能留下虚部。把 $C,D$ 写成极坐标 $C=|C|\ee^{\ii\varphi_C}$、$D=|D|\ee^{\ii\varphi_D}$，利用 $C^*D-D^*C=2\ii\operatorname{Im}(C^*D)$ 得
 \[
 j=\frac{2\hbar\kappa}{m}\operatorname{Im}(C^*D)
 =\frac{2\hbar\kappa}{m}|C||D|\sin(\varphi_D-\varphi_C).
 \]
-非零流要求两项都存在，且相位差不能是 $\pi$ 的整数倍。半无限高势阶的右区延伸到无穷远，发散项必须舍去，即 $D=0$。有限宽势垒在另一端还要匹配透射波，通常两项都在，因而可以产生隧穿流。
-\kontext{现在考虑垂直冲向金属表面的自由电子。金属内 $x<0$ 时 $V=0$，真空中 $x\ge0$ 时 $V=V_0$。电子在金属内的动能为 $E_M=5.5\ev$，逸出功为 $\Phi=V_0-E_M=4.5\ev$。题给电子换算系数 $\sqrt{2m_e(1\ev)}/\hbar\simeq5.12\,\mathrm{nm^{-1}}$。}
-\frage{v}{密度衰减长度}{真空中传播多远后，电子的概率密度降为界面值的 $1/\ee$？}
+要想在禁区里传出非零流，衰减项 $C$ 和增长项 $D$ 必须同时存在，而且两者的相位差不能是 $\pi$ 的整数倍。单个半无限长势阶的右区一直延伸到 $+\infty$，为防发散必须令 $D=0$，因此绝无透射流；但**有限宽势垒**的禁区只占中间一段，右端还要衔接透射波，通常 $C,D$ 两项都在且带有复相位差，电子就能穿过禁区形成隧穿流。
+\kontext{现在看垂直冲向金属表面的自由电子：金属内 $x<0$ 势能 $V=0$，真空侧 $x\ge0$ 势能为 $V_0$。电子在金属内的动能为 $E_M=5.5\ev$，逸出功为 $\Phi=V_0-E_M=4.5\ev$。题给电子波数速算系数 $\sqrt{2m_e(1\ev)}/\hbar\simeq5.12\,\mathrm{nm^{-1}}$。}
+\frage{v}{电子渗入真空的概率衰减长度}{往真空外走出多远后，电子的概率密度会降到界面处（$x=0$）的 $1/\ee$？}
 \loesung
-势阶高 $V_0=10.0\ev$。右侧只有衰减项，故
+势阶总高度为 $V_0=E_M+\Phi=10.0\ev$，能量缺口正是 $V_0-E_M=4.5\ev$。真空侧只留衰减项 $C\ee^{-\kappa x}$，套速算系数得
 \[
 \kappa=5.12\sqrt{4.5}\,\mathrm{nm^{-1}}=10.86\,\mathrm{nm^{-1}},\qquad
 \frac{|\psi(x)|^2}{|\psi(0)|^2}=\ee^{-2\kappa x}.
 \]
-令 $2\kappa x=1$，得 $x=1/(2\kappa)=0.0460\nm=46.0\,\mathrm{pm}$。若问波函数振幅降为原来的 $1/\ee$，距离才是 $1/\kappa$。
-\frage{vi*}{为何没有流仍有表面效应}{电子以一定概率出现在金属外，即使净流为零，这对表面电荷分布有何后果？}
+注意概率密度带平方，指数上是 $2\kappa x$！令 $2\kappa x=1$，解得 $x=1/(2\kappa)=0.0460\nm=46.0\,\mathrm{pm}$。要是题目改问波函数振幅 $|\psi|$ 降为界面值的 $1/\ee$，距离才是 $1/\kappa$。
+\frage{vi*}{没有净电流跑出去，为什么还会有表面电学效应}{电子无法逃离金属（净流 $j=0$），但仍有一定概率出现在金属表面外，这对表面电荷分布和逸出功有什么影响？}
 \loesung
-负电荷密度的尾部伸入真空，离子实仍停留在金属中，所以界面内侧相对偏正，外侧偏负。两层电荷形成表面偶极层（Dipolschicht），其电势差会影响逸出功。不同晶面有不同的原子排列，表面偶极与逸出功也可能不同。
-\pruefen{在 $E<V_0$ 的单个势阶上，$B/A$ 的分子与分母互为共轭，故 $R=|B/A|^2=1$。阶后非零的密度与完全反射相容。}
+带负电的电子云把尾巴往真空外探出了几十皮米，而带正电的离子实仍留在金属边界内，导致界面外侧略偏负、内侧略偏正，形成一层微观的表面偶极层（Dipolschicht）。内部电子要想逃出金属，就得穿过这层偶极电势差，从而直接影响逸出功的大小。不同晶面的表层原子排列疏密不同，表面偶极层强弱与逸出功也会随之改变。
+\pruefen{在 $E<V_0$ 的单个势阶上，$B/A=(k_1-\ii\kappa)/(k_1+\ii\kappa)$ 的分子与分母互为复共轭，模长相等，故反射率 $R=|B/A|^2=1$。势阶后留着一截静态电子云尾巴，与入射流百分百全反射完全相容。}
 
-\blatt{铝与铜的界面}
-\kontext{一根铝导线接到铜触点。题设铜侧势能比铝侧高 $V_0=4.7\ev$，铝中入射电子的动能为 $11.7\ev$。假定弹性、垂直入射，且两边质量均取 $m_e$。给定 $\hbar/m_e=1.158\times10^{-4}\,\mathrm{m^2/s}$，$e=1.602\times10^{-19}\,\mathrm C$。}
-\frage{vii}{画势阶与能量线}{画出界面附近的势能和铝侧入射电子的总能量。进入铜后动能多大？属于哪种情形？}
+\blatt{铝导线与铜触点的界面反射}
+\kontext{把一根铝导线接到铜触点上。题设铜侧势能比铝侧高 $V_0=4.7\ev$，铝中射向界面的电子动能为 $11.7\ev$。假设碰撞弹性、垂直入射，且两侧质量均取 $m_e$。已知 $\hbar/m_e=1.158\times10^{-4}\,\mathrm{m^2/s}$，$e=1.602\times10^{-19}\,\mathrm C$。}
+\frage{vii}{画出界面势阶与电子能量线}{画出界面两侧的势能与入射电子的总能量线。进入铜侧后电子动能还剩多少？属于哪种散射情形？}
 \loesung
-取铝侧势能为零。总能量 $E=11.7\ev$ 不变，铜侧动能为 $E-V_0=7.0\ev>0$，所以两侧都有传播解。
-\begin{schema}{contact}{横线表示守恒的总能量。竖直箭头表示各侧动能，势能上升时动能减小。}
+取铝侧势能为零基准。总能量 $E=11.7\ev$ 守恒不变，跨进铜侧后动能降为 $E-V_0=7.0\ev>0$，因此两侧都是振荡传播的行波，属于部分反射、部分透射情形。
+\begin{schema}{contact}{红虚线为守恒的总能量 $E$，竖直箭头标出各侧动能：爬上势阶 $V_0$ 后动能减小。}
 \begin{tikzpicture}[x=1.2cm,y=.25cm,>=Stealth]
 \draw[slate,->](-4.5,-.8)--(4.8,-.8)node[right]{$x$};
 \draw[very thick,lake](-4,0)--(0,0)--(0,4.7)--(4,4.7) node[right]{$V_0$};
@@ -529,9 +529,9 @@ j=\frac{2\hbar\kappa}{m}\operatorname{Im}(C^*D)
 \node[below] at (-2,-1){Al};\node[below] at (2,-1){Cu};
 \end{tikzpicture}
 \end{schema}
-\frage{viii}{两种金属中的波数和速度}{从铝侧入射，求 $k_1,k_2$ 和两侧的 $v_1,v_2$。}
+\frage{viii}{两侧金属中的波数与速率}{电子从铝侧入射，求两侧的波数 $k_1,k_2$ 和运动速率 $v_1,v_2$。}
 \loesung
-代入各自的动能而非统一使用总能量。速度公式中的波数须从 $\mathrm{nm^{-1}}$ 换到 $\mathrm{m^{-1}}$。
+每侧波数必须代入电子在该侧的实际动能（铝侧 $11.7\ev$、铜侧 $7.0\ev$）；算速率 $v=\hbar k/m_e$ 时记得把 $\mathrm{nm^{-1}}$ 乘 $10^9$ 换成 $\mathrm{m^{-1}}$：
 \[
 \begin{aligned}
 k_1&=5.12\sqrt{11.7}\,\mathrm{nm^{-1}}\simeq17.5\,\mathrm{nm^{-1}},&
@@ -540,31 +540,31 @@ k_2&=5.12\sqrt{7.0}\,\mathrm{nm^{-1}}\simeq13.5\,\mathrm{nm^{-1}},&
 v_2&=\hbar k_2/m_e\simeq1.57\times10^6\,\mathrm{m/s}.
 \end{aligned}
 \]
-这是给定动能下的电子速率。传导电流中的平均漂移速度（Driftgeschwindigkeit）小得多。
-\frage{ix}{反射率与透射率}{计算 $R,T$ 并验证概率流守恒。}
+这是费米面附近单个电子的微观速率；日常通电导线里大量电子整体的平均漂移速度（Driftgeschwindigkeit）要慢得多。
+\frage{ix}{反射率与透射率}{计算反射率 $R$ 与透射率 $T$，并验证概率流守恒。}
 \loesung
-取反射流的绝对值。透射率须乘上速度比 $v_2/v_1=k_2/k_1$，
+反射波仍在铝侧（速率同为 $v_1$），直接取 $|B/A|^2$；透射波进了铜侧，流速慢成了 $v_2$，算透射流占比 $T=j_{\rm trans}/j_{\rm in}$ 时千万别漏乘速度比 $v_2/v_1=k_2/k_1$：
 \[
 R=\left|\frac BA\right|^2=\frac{(k_1-k_2)^2}{(k_1+k_2)^2}\simeq0.0163,\qquad
 T=\frac{k_2}{k_1}\left|\frac CA\right|^2=\frac{4k_1k_2}{(k_1+k_2)^2}\simeq0.984.
 \]
-分子相加等于 $(k_1+k_2)^2$，故 $R+T=1$。约 $1.6\%$ 的流发生反射。
-\frage{x}{反向入射}{若同一总能量的电子从铜射向铝，振幅推导要改哪里？$R,T$ 是否改变？}
+两项分子相加 $(k_1-k_2)^2+4k_1k_2=(k_1+k_2)^2$ 恰等于分母，严格满足 $R+T=1$。界面处约有 $1.6\%$ 的电子流被弹回。
+\frage{x}{反过来从铜射向铝}{若同样总能量的电子反过来从铜射向铝，振幅公式要改哪里？$R$ 和 $T$ 会变吗？}
 \loesung
-交换入射侧与透射侧，即交换 $k_1,k_2$。反射振幅变号，透射振幅改为 $2k_2/(k_1+k_2)$，速度比也反转。最终两个流比都不变。下降势阶照样会反射。实际接触电阻还受入射角、能带与有效质量、界面粗糙或氧化，以及势能变化是否平滑等因素影响。
+把入射侧与透射侧对调，即把 $k_1$ 和 $k_2$ 互换：反射振幅比变号，透射振幅比改成 $2k_2/(k_1+k_2)$，同时透射流要乘的速度比也反过来变成 $k_1/k_2$。代进去一算，$R$ 和 $T$ 的公式与数值跟正向入射完全相同——哪怕是走“下坡”势阶，波数突变照样会引起约 $1.6\%$ 的量子反射。真实接头的接触电阻还受入射角、能带与有效质量、表面氧化粗糙及势能过渡平缓程度的影响。
 
 % --- Serie 5 -----------------------------------------------------------
-\serie{5}{隧穿、场发射与阿尔法衰变}{Tunneleffekt}{21.10.2026}{题纲范围 · 仅 (i) 属考试范围。本套从 (ii) 起为拓展，原题将 (iv)–(vi) 列为自愿附加题。}
+\serie{5}{隧穿、场发射与阿尔法衰变}{Tunneleffekt}{21.10.2026}{考试范围提示 · 本套仅第 (i) 问属于考试范围；从第 (ii) 问起为拓展内容，原题将 (iv)–(vi) 列为自愿附加题。}
 \aufgabe{1}{从矩形势垒到两类应用}{Feldemission und Alphazerfall}
-\kontext{高而宽的矩形势垒满足 $\kappa d\gg1$。按题目给定的指数近似，忽略前因子，透射率为 $T\simeq\ee^{-2\kappa d}$，其中 $\kappa=\sqrt{2m(V_0-E)}/\hbar$，$d$ 为势垒宽度。}
-\frage{i}{一埃的距离变化}{将电子的衰减常数写成以 eV 和埃为单位的便用公式。对 $V_0-E=4\ev$，求 $d=0.5\nm$ 和 $1\nm$ 时的 $T$。间距再增大一埃，$T$ 如何变化？联系扫描隧道显微镜。}
+\kontext{既高又宽的矩形势垒满足 $\kappa d\gg1$。按题目给定的指数近似，略去量级为 1 的前因子后，隧穿透射率写作 $T\simeq\ee^{-2\kappa d}$，其中 $\kappa=\sqrt{2m(V_0-E)}/\hbar$ 为衰减常数，$d$ 为势垒宽度。}
+\frage{i}{间距变化 1 埃对隧穿率的影响}{把电子衰减常数写成以 $\mathrm{eV}$ 和埃（$1\,\text{Å}=0.1\nm$）为单位的速算公式。对 $V_0-E=4\ev$，求 $d=0.5\nm$ 与 $1\nm$ 时的透射率 $T$；间距再拉开 $1\,\text{Å}$ 时 $T$ 怎样变化？说明它与扫描隧道显微镜的联系。}
 \loesung
-令 $u=(V_0-E)/(1\ev)$ 为纯数。取 $1\,\text{Å}=10^{-10}\,\mathrm m$，则
+记无量纲能量差数值 $u=(V_0-E)/(1\ev)$，结合 $1\,\text{Å}=10^{-10}\,\mathrm m$ 代入电子质量换算得
 \[
 \kappa=\frac{\sqrt{2(9.109\times10^{-31})(1.602\times10^{-19})}}{1.055\times10^{-34}}
 \sqrt u\,\mathrm{m}^{-1}\simeq0.512\sqrt u\,\text{Å}^{-1}.
 \]
-代 $u=4$ 得 $\kappa\simeq1.024\,\text{Å}^{-1}$。把宽度换为同一单位后，
+代入 $u=4$ 得 $\kappa\simeq1.024\,\text{Å}^{-1}$。把宽度统一换成埃（$5\,\text{Å}$ 与 $10\,\text{Å}$）代入 $T\simeq\ee^{-2\kappa d}$：
 \[
 \begin{array}{c|cc}
 d& 5\,\text{Å}&10\,\text{Å}\\\hline
@@ -574,10 +574,10 @@ T&3.57\times10^{-5}&1.28\times10^{-9}
 \qquad
 \frac{T(d+1\,\text{Å})}{T(d)}=\ee^{-2.048}\simeq0.129.
 \]
-针尖退远一埃，电流约缩为原来的 $1/7.8$。反向靠近则增大约 $7.8$ 倍。针尖最靠前的原子因此有很大的电流贡献，使扫描隧道显微镜（Rastertunnelmikroskop）具有原子级空间灵敏度。
-\frage{ii}{从矩形分片到任意势垒}{把 $V(x)>E$ 的区域按宽度 $\Delta x$ 切成 $N$ 片，忽略片与片之间的附加反射。把透射率乘积写成指数的和，再令 $\Delta x\to0$，求 Gamow 因子 $G$。}
+针尖往后退 $1\,\text{Å}$，隧穿电流就跌到原来的约 $1/7.8$（往前靠 $1\,\text{Å}$ 则暴涨约 $7.8$ 倍）。因此隧穿电流几乎全由针尖最前端那颗原子贡献，扫描隧道显微镜（Rastertunnelmikroskop）借此获得了分辨单颗原子的空间灵敏度。
+\frage{ii}{把任意连续势垒切成薄片求和}{将 $V(x)>E$ 的禁区按宽度 $\Delta x$ 切成 $N$ 片窄矩形，忽略薄片交界处的附加反射。把总透射率写成各片透射率的连乘并化为指数求和，再取 $\Delta x\to0$ 推出 Gamow 因子 $G$。}
 \loesung
-每片取常数势 $V(x_i)$，衰减指数为 $2\kappa_i\Delta x$。指数相乘时指数相加，故
+第 $i$ 片近似看作高度恒为 $V(x_i)$、宽为 $\Delta x$ 的矩形势垒，单片衰减因子为 $\ee^{-2\kappa_i\Delta x}$。连乘时底数相同、指数相加，再令 $\Delta x\to0$ 把黎曼和变成定积分：
 \[
 \begin{aligned}
 T&\simeq\prod_{i=1}^{N}\ee^{-2\kappa_i\Delta x}
@@ -586,7 +586,7 @@ T&\simeq\ee^{-G},\qquad
 G=\frac2\hbar\int_{x_\ell}^{x_r}\sqrt{2m(V(x)-E)}\,\dd x .
 \end{aligned}
 \]
-\begin{schema}{barrier}{连续势用阶梯近似。虚线为能量 $E$，阴影是取值于 $x_i$ 的一个分片。}
+\begin{schema}{barrier}{用窄矩形阶梯逼近连续势垒 $V(x)$：红虚线为能量 $E$，蓝色阴影是取在 $x_i$ 处的一个薄片。}
 \begin{tikzpicture}[x=1.05cm,y=1.65cm]
 \fill[sky](3.5,0)rectangle(4,{4*3.75*4.25/64});
 \foreach \j in {0,.5,...,7.5}{\draw[lineqm](\j,0) rectangle ({\j+.5},{(\j+.25)*(7.75-\j)/16});}
@@ -596,14 +596,14 @@ G=\frac2\hbar\int_{x_\ell}^{x_r}\sqrt{2m(V(x)-E)}\,\dd x .
 \node[above,lake]at(4,1){$V(x)$};
 \end{tikzpicture}
 \end{schema}
-经典转折点满足 $V=E$。这种分片是 WKB 主指数的直观推导，要求势在局部波长尺度上变化缓慢，转折点附近需另作连接。它不能精确给出透射率的前因子。
+积分上下限 $x_\ell,x_r$ 是满足 $V(x)=E$ 的两个经典转折点。这套切片法给出了 WKB 近似最核心的主指数项，前提是势能在局部波长尺度上变化平缓（转折点处严格讲还需另做连接匹配），它给不出精确的前因子。
 
-\blatt{场发射与三角势垒}
-\kontext{在金属外施加强电场 $F$ 后，费米能级处的电子取 $E_F=0$，表面外 $x>0$ 的势能为 $V(x)=\phi-eFx$，其中 $\phi$ 为逸出功。无场时势垒延伸到无穷远，外场使它倾斜并变为有限宽度。}
-\frage{iii}{钨表面的隧穿}{求经典禁区、Gamow 因子和透射率。钨的 $\phi=4.5\ev$，分别取 $F=2,3,5\,\mathrm{GV/m}$，计算宽度与透射率。}
+\blatt{强电场下的冷场发射与三角形势垒}
+\kontext{在金属表面外施加强电场 $F$，可把真空势垒拉斜。取费米能级处的电子能量为零基准（$E_F=0$），则表面外 $x>0$ 的势能为 $V(x)=\phi-eFx$（$\phi$ 为金属逸出功）。无外场时势垒一直平着延伸到无穷远，加上强电场后势垒被压成有限宽度的三角形，电子就能直接隧穿到真空里。}
+\frage{iii}{钨表面的场发射隧穿率}{写出经典禁区区间、积出 Gamow 因子 $G$ 和透射率 $T$。对钨表面（$\phi=4.5\ev$），分别取场强 $F=2,3,5\,\mathrm{GV/m}$，计算势垒宽度与透射率。}
 \loesung
-从金属表面出发，直到 $V(x_1)=0$ 以前都处于禁区。因此 $0<x<x_1=\phi/(eF)$。
-\begin{schema}{field}{三角势垒。虚线是无场时的真空势能，实线是外场倾斜后的势能，阴影区域满足 $V>E_F$。}
+电子从表面 $x=0$ 出发，在 $V(x)=\phi-eFx>0$ 的区间内都处于经典禁区，直到 $V(x_1)=0$ 穿出势垒，故禁区为 $0<x<x_1=\phi/(eF)$。
+\begin{schema}{field}{强电场拉斜后的三角形势垒：虚线是无外场时的真空势能 $\phi$，蓝色阴影区满足 $V>E_F$。}
 \begin{tikzpicture}[x=1.3cm,y=1.2cm,>=Stealth]
 \fill[sky](0,0)--(0,1.9)--(5,0)--cycle;
 \draw[slate,->](-2,0)--(6.3,0)node[right]{$x$};
@@ -614,13 +614,13 @@ G=\frac2\hbar\int_{x_\ell}^{x_r}\sqrt{2m(V(x)-E)}\,\dd x .
 \node[above,lake]at(3.2,1.05){$\phi-eFx$};
 \end{tikzpicture}
 \end{schema}
-用 $u=\phi-eFx$ 代换，$\dd x=-\dd u/(eF)$，上下限从 $(\phi,0)$ 倒转为 $(0,\phi)$。
+令 $u=\phi-eFx$ 做换元，则 $\dd x=-\dd u/(eF)$，负号正好把积分限从 $(\phi,0)$ 翻回 $(0,\phi)$：
 \[
 G=\frac{2\sqrt{2m}}{\hbar eF}\int_0^\phi u^{1/2}\dd u
 =\frac{4\sqrt{2m}\,\phi^{3/2}}{3\hbar eF},\qquad
 T\simeq\exp\left[-\frac{4\sqrt{2m}\,\phi^{3/2}}{3\hbar eF}\right].
 \]
-用 SI 制时把 $\phi$ 换成焦耳。若 $\phi$ 取 eV 数值而 $F$ 取 $\mathrm{GV/m}$ 数值，可用 $G\simeq6.831\,\phi^{3/2}/F$。由 $1\,\mathrm{GV/m}=1\,\mathrm{V/nm}$ 得
+代国际单位时要把 $\phi$ 换成焦耳；若 $\phi$ 直接填 $\mathrm{eV}$ 数值、$F$ 填 $\mathrm{GV/m}$ 数值，可用速算式 $G\simeq6.831\,\phi^{3/2}/F$。结合 $1\,\mathrm{GV/m}=1\,\mathrm{V/nm}$ 算得：
 \[
 \begin{array}{c|ccc}
 F\ (\mathrm{GV/m})&2&3&5\\\hline
@@ -629,18 +629,18 @@ G&32.6&21.7&13.0\\
 T&6.93\times10^{-15}&3.63\times10^{-10}&2.17\times10^{-6}
 \end{array}
 \]
-场强只增至原来的 $2.5$ 倍，透射率却增大三亿倍以上，所以实验上场发射的出现十分陡峭。
-\frage{iv*}{Fowler–Nordheim 图}{若发射电流密度 $J\propto F^2T$，说明怎样由直线斜率读出样品特性。取 $F\simeq U/(5r)$，半径 $50\nm$ 的针尖产生 $3\,\mathrm{GV/m}$ 需要多高电压？毫米级半径如何？}
+场强只增大到原来的 $2.5$ 倍，因为 $F$ 在指数分母上，透射率竟暴涨了三亿多倍，所以实验上冷场发射电流随电压的开启极其陡峭。
+\frage{iv*}{Fowler–Nordheim 直线图与针尖场增强}{若发射电流密度满足 $J\propto F^2T$，说明怎样画直线从斜率读出样品的逸出功。按针尖表面电场 $F\simeq U/(5r)$ 估算，曲率半径 $50\nm$ 的针尖要产生 $3\,\mathrm{GV/m}$ 需多高电压？换成毫米级半径或平行板呢？}
 \loesung
-写成 $J=CF^2\ee^{-b/F}$，则 $\ln(J/F^2)=\ln C-b/F$。以 $1/F$ 为横轴，斜率为 $-b$，其中 $b=4\sqrt{2m}\,\phi^{3/2}/(3\hbar e)$。因此 $\phi=[3\hbar e b/(4\sqrt{2m})]^{2/3}$。
-代入 $U=5rF$ 得 $750\,\mathrm V$。若沿用针尖公式并取 $r=1\,\mathrm{mm}$，需 $15\,\mathrm{MV}$。原解另举间距 $1\,\mathrm{mm}$ 的平板，按 $U=Fd$ 得 $3\,\mathrm{MV}$。两种几何都说明尖端场增强的重要性。
+写成 $J=CF^2\ee^{-b/F}$，两边除以 $F^2$ 后取自然对数，即拉直为 $\ln(J/F^2)=\ln C-b\cdot(1/F)$。以 $1/F$ 为横轴画图，直线斜率为 $-b$，其中 $b=4\sqrt{2m}\,\phi^{3/2}/(3\hbar e)$，由此可反解出逸出功 $\phi=[3\hbar e b/(4\sqrt{2m})]^{2/3}$。
+算电压时，对 $r=50\nm$ 的细针尖代 $U=5rF$ 只需 $750\,\mathrm V$；若换成 $r=1\,\mathrm{mm}$ 的钝头则高达 $15\,\mathrm{MV}$（德文原解另举间距 $d=1\,\mathrm{mm}$ 的平行板，按 $U=Fd$ 也需 $3\,\mathrm{MV}$）。可见把阴极做成纳米尖端利用几何场增强有多关键。
 
-\blatt{核外库仑势垒与 Gamow 因子}
-\kontext{设 $\alpha$ 粒子能量 $E>0$，核内为恒定吸引势，核外为子核的库仑斥力势 $V_C(r)=\gamma/r$，$\gamma=2Ze^2/(4\pi\varepsilon_0)$。$Z,A$ 是子核的质子数和质量数。接触半径为 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\,\mathrm{fm}$。}
-\frage{v*}{求外转折点并展开}{写出禁区并求 $G$。利用题给积分在 $R/r_c$ 很小时展开，说明为何有 $G\simeq c_1 Z/\sqrt E-c_2\sqrt{Z A^{1/3}}$。对 $^{238}\mathrm U$ 取 $Z=90,A=234,E=4.27\,\mathrm{MeV}$ 计算。}
+\blatt{原子核外的库仑势垒与阿尔法衰变}
+\kontext{设 $\alpha$ 粒子（氦核）携带能量 $E>0$，在核内受恒定强吸引势，越过接触半径 $R$ 后受子核的库仑排斥势 $V_C(r)=\gamma/r$，其中 $\gamma=2Ze^2/(4\pi\varepsilon_0)$，$Z,A$ 为衰变后**子核**的质子数与质量数，接触半径取 $R=r_0(4^{1/3}+A^{1/3})$，$r_0=1.2\,\mathrm{fm}$。}
+\frage{v*}{求库仑外转折点并做小量展开}{写出经典禁区并积分求 $G$。利用题给原函数在 $R/r_c\ll1$ 时展开，说明为何有 $G\simeq c_1 Z/\sqrt E-c_2\sqrt{Z A^{1/3}}$，并代入 $^{238}\mathrm U$（子核 $Z=90,A=234$，$E=4.27\,\mathrm{MeV}$）验算。}
 \loesung
-解 $\gamma/r_c=E$ 得 $r_c=\gamma/E$。从核边界 $R$ 到 $r_c$ 为禁区。令 $u=R/r_c$。
-\begin{schema}{alpha}{核内为吸引势，核外为排斥势。阴影为经典禁区。示意图不按比例。}
+令 $\gamma/r_c=E$ 解得外转折点 $r_c=\gamma/E$，从核边界 $R$ 到 $r_c$ 就是经典禁区。记无量纲小量 $u=R/r_c$。
+\begin{schema}{alpha}{核内为强吸引势阱，核外为库仑排斥势 $\gamma/r$，蓝色阴影区 $R<r<r_c$ 为隧穿禁区（未按真实比例绘制）。}
 \begin{tikzpicture}[x=1.12cm,y=.67cm,>=Stealth]
 \fill[sky](1.5,1)--(1.5,4) --plot[domain=1.5:6,samples=60](\x,{6/\x})--cycle;
 \draw[slate,->](0,0)--(9,0)node[right]{$r$};
@@ -651,28 +651,28 @@ T&6.93\times10^{-15}&3.63\times10^{-10}&2.17\times10^{-6}
 \node[lake]at(3.9,2.85){$V_C=\gamma/r$};\node[lake,left]at(0,-1){$-V_0$};
 \end{tikzpicture}
 \end{schema}
-将势能差改写为 $\gamma(1/r-1/r_c)$。题给积分可用 $r=r_c\sin^2\theta$ 验证，根号与微分相乘变为 $2\sqrt{r_c}\cos^2\theta\,\dd\theta$。积分下限为 $\arcsin\sqrt u$，上限为 $\pi/2$，因而
+利用 $\gamma=Er_c$ 把势能差改写为 $\gamma(1/r-1/r_c)$。题给积分用三角换元 $r=r_c\sin^2\theta$ 即可验证：根号乘微分正好化为 $2\sqrt{r_c}\cos^2\theta\,\dd\theta$，积分限从 $\arcsin\sqrt u$ 到 $\pi/2$，积出
 \[
 G=\frac{2\sqrt{2m_\alpha\gamma}}{\hbar}\int_R^{r_c}\sqrt{\frac1r-\frac1{r_c}}\dd r
 =\frac{2\sqrt{2m_\alpha\gamma r_c}}{\hbar}
 \left(\frac\pi2-\arcsin\sqrt u-\sqrt{u(1-u)}\right).
 \]
-小 $u$ 下，$\arcsin\sqrt u$ 与 $\sqrt{u(1-u)}$ 的最低阶都是 $\sqrt u$。代入并用 $r_c=\gamma/E$ 消去外半径，
+当 $u\ll1$ 时，$\arcsin\sqrt u$ 与 $\sqrt{u(1-u)}$ 的最低阶都是 $\sqrt u$，合起来减去 $2\sqrt u$。代入并用 $r_c=\gamma/E$ 消去 $r_c$：
 \[
 G\simeq\frac{\pi\gamma}{\hbar}\sqrt{\frac{2m_\alpha}E}
 -\frac4\hbar\sqrt{2m_\alpha\gamma R}.
 \]
-再用 $\gamma=gZ$、$g=2e^2/(4\pi\varepsilon_0)$，并在尺度估计中取 $R\simeq r_0A^{1/3}$。得到所求形式，$c_1=\pi g\sqrt{2m_\alpha}/\hbar$，$c_2=4\sqrt{2m_\alpha g r_0}/\hbar$。当 $E$ 取 MeV 数值时系数约为 $3.96$ 和 $3.25$。
-\pruefen{铀的 $R=9.30\,\mathrm{fm}$、$r_c=60.70\,\mathrm{fm}$。仅展开括号并保留完整 $R$ 得 $G\simeq86.5$；同时略去氦核半径的尺度式给出约 $95.8$。数值计算宜用未展开积分得 $G=88.74$，$T\simeq2.89\times10^{-39}$。}
+再把 $\gamma=gZ$（$g=2e^2/(4\pi\varepsilon_0)$）代入，并在尺度估计中略去氦核半径取 $R\simeq r_0A^{1/3}$，即得目标式，其中 $c_1=\pi g\sqrt{2m_\alpha}/\hbar$，$c_2=4\sqrt{2m_\alpha g r_0}/\hbar$（当 $E$ 直接填 $\mathrm{MeV}$ 数值时分别约为 $3.96$ 和 $3.25$）。
+\pruefen{$^{238}\mathrm U$ 的 $R=9.30\,\mathrm{fm}$、$r_c=60.70\,\mathrm{fm}$。保留完整 $R$ 只展开圆括号得 $G\simeq86.5$；同时略去氦核半径的粗略式给出约 $95.8$；直接代未展开的精确积分式得 $G=88.74$，对应 $T\simeq2.89\times10^{-39}$。算寿命时宜采用精确积分值。}
 
-\blatt{半衰期为何能相差二十四个数量级}
-\frage{vi*}{由隧穿率估算寿命}{核内 $\alpha$ 粒子每次碰到势垒都尝试一次。取 $v=\sqrt{2E/m_\alpha}$、$t_{\rm Kern}=2R/v$、$\tau\simeq t_{\rm Kern}/T$。计算 $^{238}\mathrm U$ 与 $^{212}\mathrm{Po}$ 的 $t_{1/2}=\tau\ln2$，并推得 Geiger–Nuttall 定律。钋的子核取 $Z=82,A=208$，$E=8.78\,\mathrm{MeV}$。实验值分别为 $4.5\times10^9$ 年和 $0.3\,\mu\mathrm s$。}
+\blatt{半衰期为什么能横跨二十四个数量级}
+\frage{vi*}{从单次隧穿率估算核素寿命}{设核内 $\alpha$ 粒子以速率 $v=\sqrt{2E/m_\alpha}$ 往返，每隔 $t_{\rm Kern}=2R/v$ 撞击势垒尝试隧穿一次，平均寿命 $\tau\simeq t_{\rm Kern}/T$。计算 $^{238}\mathrm U$ 与 $^{212}\mathrm{Po}$（子核 $Z=82,A=208$，$E=8.78\,\mathrm{MeV}$）的半衰期 $t_{1/2}=\tau\ln2$（实验值分别为 $4.5\times10^9$ 年和 $0.3\,\mu\mathrm s$），并导出 Geiger–Nuttall 定律。}
 \loesung
-每次尝试的成功概率为 $T$。尝试 $N$ 次仍未逃出的概率为 $(1-T)^N$。当 $T\ll1$ 且 $N\simeq t/t_{\rm Kern}$ 时，生存概率近似为 $\ee^{-tT/t_{\rm Kern}}$，令其等于 $1/2$ 就能得到半衰期。
+每次撞墙逃出的概率为 $T$，连撞 $N$ 次仍未逃出的留存概率为 $(1-T)^N$。当 $T\ll1$ 且 $N\simeq t/t_{\rm Kern}$ 时，留存概率近似为 $\ee^{-tT/t_{\rm Kern}}$；令其降到 $1/2$ 即得半衰期公式：
 \[
 t_{1/2}\simeq(\ln2)\frac{2R}{v}\,\ee^G .
 \]
-用 $m_\alpha c^2=3727.38\,\mathrm{MeV}$，$\hbar c=197.327\,\mathrm{MeV\,fm}$，$g=2.880\,\mathrm{MeV\,fm}$。计算 $G$ 时保留上问完整的积分括号，$v/c=\sqrt{2E/(m_\alpha c^2)}$。
+代值时采用核物理常数 $m_\alpha c^2=3727.38\,\mathrm{MeV}$、$\hbar c=197.327\,\mathrm{MeV\,fm}$、$g=2.880\,\mathrm{MeV\,fm}$，速率按 $v/c=\sqrt{2E/(m_\alpha c^2)}$ 算，$G$ 用上一问未展开的精确积分式：
 \[
 \begin{array}{l|cc}
 &{}^{238}\mathrm U&{}^{212}\mathrm{Po}\\\hline
@@ -685,16 +685,16 @@ T&2.89\times10^{-39}&2.64\times10^{-15}\\
 t_{1/2}\ (\mathrm s)&3.11\times10^{17}&2.30\times10^{-7}
 \end{array}
 \]
-铀的计算值约 $9.86\times10^9$ 年，钋约 $0.230\,\mu\mathrm s$。两者的尝试间隔相近，寿命差异几乎全部来自指数。该近似没有细致考虑核内运动和 $\alpha$ 粒子的预形成概率，适合比较数量级。
+换算后 $^{238}\mathrm U$ 约 $9.86\times10^9$ 年，$^{212}\mathrm{Po}$ 约 $0.230\,\mu\mathrm s$！两种核里撞墙周期 $t_{\rm Kern}$ 其实差不多，能量 $E$ 也只差两倍出头，但能量决定了库仑外转折点的宽窄，放到指数 $\ee^G$ 上立刻把寿命拉开了二十四个数量级。该简化模型未计入核内细致结构与 $\alpha$ 粒子预形成概率，用来把握数量级已经非常出色。
 \par
-\textbf{从指数关系得到直线。} 将时间用秒表示后取常用对数，
+\textbf{两边取对数拉直成经验定律。} 把半衰期以秒为单位取常用对数，代入上问的展开式：
 \[
 \log_{10}\frac{t_{1/2}}{\mathrm s}=
 \log_{10}\frac{(\ln2)t_{\rm Kern}}{\mathrm s}+\frac{G}{\ln10}
 \simeq a\frac{Z}{\sqrt E}+b,\qquad a=\frac{c_1}{\ln10}\simeq1.72 .
 \]
-在相近核素中，把变化相对缓慢的尝试间隔与 $G$ 的第二项并入截距 $b$，即得 1911 年经验发现、1928 年由隧穿模型解释的 Geiger–Nuttall 关系。
-\anmerkung{原解给出从 $^{232}\mathrm{Th}$ 到 $^{212}\mathrm{Po}$ 的拟合示例，斜率 $1.49$，截距 $-47.4$，$R^2=0.999$。此处引用该组拟合值。理论斜率偏大的一个原因是第二项也会随 $Z$ 变化。}
+在相近重核区里，把变化平缓的撞墙周期项与 $G$ 的第二项一并归入常数截距 $b$，就得到 1911 年实验发现、1928 年由量子隧穿成功解释的 Geiger–Nuttall 线性定律。
+\anmerkung{德文原解给出从 $^{232}\mathrm{Th}$ 到 $^{212}\mathrm{Po}$ 的实验拟合直线：斜率 $1.49$，截距 $-47.4$，$R^2=0.999$。理论粗算的斜率 $1.72$ 略偏大，主要是因为第二项也会随 $Z$ 缓慢增大，提供了一点负斜率。}
 
 % --- Serie 6 -----------------------------------------------------------
 \serie{6}{偏振、测量与换基}{Polarisation und Messprozess}{28.10.2026}{对应题库 35–47 · 大题重点为题 1、2。计算振幅时取内积，计算概率时取模平方。}

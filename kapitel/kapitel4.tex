@@ -1,47 +1,47 @@
-\chapter{Formalismus 与 Messprozess}
+\chapter{量子形式体系与测量过程（Formalismus und Messprozess）}
 \src{Folien 4，1--36；Skript S.\,94--113；Serie 6，Aufg.\,1--3}
-在 Kapitel 3，能量测量从一组允许的 $E_n$ 中给出一个数。如果改测位置或 Polarisation，同一个制备态又会给出什么？本章把题目拆成三项：制备的 Zustand、所测的 Observable、以及已知测量结果之后的 Zustand。
+前三章都在位置空间里写波函数 $\psi(x)$、求能量本征值 $E_n$。如果实验改测光子偏振（Polarisation）或电子自旋，状态不依赖空间坐标，计算该如何统一？本章用简洁的线性代数语言，把任何量子测量题拆成三个环节：\textbf{系统初始制备在什么态}、\textbf{仪器测的是哪个力学量}、以及\textbf{测出某读数后系统坍缩到了什么新态}。
 
-\section{从 Wellenfunktion 到 Dirac-Notation}
-Ket $|\psi\rangle$ 表示状态。在 Ortsbasis 中读它得到 $\psi(x)=\langle x|\psi\rangle$；在一组离散 Orthonormalbasis $\{|n\rangle\}$ 中读它，得到一列复数。Bra $\langle\psi|$ 是 Ket 的共轭转置。同一 Basis 中有
+\section{从波函数到狄拉克符号（Dirac-Notation）}
+用右矢（Ket）$|\psi\rangle$ 表示抽象量子态：向位置基投影就读出波函数 $\psi(x)=\langle x|\psi\rangle$；向离散正交归一基（Orthonormalbasis）$\{|n\rangle\}$ 投影就得到一列复展开系数（列向量）。左矢（Bra）$\langle\psi|$ 是右矢的\textbf{复共轭转置}。同一正交归一基下的四条核心关系为：
 \[
  c_n=\langle n|\psi\rangle,\quad |\psi\rangle=\sum_n c_n|n\rangle,\quad
  \sum_n|n\rangle\langle n|=\mathbf1,\quad \sum_n|c_n|^2=1 .
 \]
-最后两式分别是 Vollständigkeit 与 Normierung。前一式可以插在任意两个 Operatoren 之间；后一式检验的是一个具体 Zustand。内积 $\langle a|b\rangle$ 是数，外积 $|a\rangle\langle b|$ 作用在 $|v\rangle$ 上会留下 $|a\rangle\langle b|v\rangle$。
+后两式分工不同：第三式是\term{完备性关系（Vollständigkeit）}，求和等于恒等算符 $\mathbf1$，可随时插进任意算符或态矢之间完成换基；第四式是具体量子态的\term{归一化条件（Normierung）}。还要区分两种乘法：内积 $\langle a|b\rangle$ 是一个\textbf{复数}；外积 $|a\rangle\langle b|$ 是一个\textbf{算符}，作用在 $|v\rangle$ 上给出 $\langle b|v\rangle\,|a\rangle$。
 
-\term{Matrixdarstellung。}矩阵元 $A_{mn}=\langle m|\hat A|n\rangle$ 的第 $n$ 列就是 $\hat A|n\rangle$ 的展开系数。Observable 的矩阵满足 $A=A^\dagger$，所以 Eigenwerte 为实数，不同 Eigenwerte 的 Eigenzustände 正交。在同一简并子空间内也可选正交基。若新基为 $\{|b_m\rangle\}$、旧基为 $\{|a_n\rangle\}$，按 Serie 6 取
+\term{矩阵表示与换基。}选定基 $\{|n\rangle\}$ 后，矩阵元 $A_{mn}=\langle m|\hat A|n\rangle$ 的第 $n$ 列就是 $\hat A|n\rangle$ 在该基下的展开系数。可观测量均为厄米算符（hermitesch，$A=A^\dagger$），直接保证本征值必为实数、不同本征值的本征态正交（简并子空间内也可正交化）。从旧基 $\{|a_n\rangle\}$ 换到新基 $\{|b_m\rangle\}$ 时，按 Serie 6 定义幺正变换矩阵：
 \[
  U_{mn}=\langle b_m|a_n\rangle,\qquad c_b=U c_a,\qquad A_b=U A_a U^\dagger .
 \]
-$U^\dagger U=\mathbf 1$ 保证内积不变。若给的是“新基向量作列”的矩阵，它等于这里的 $U^\dagger$。可用 $c_b^\dagger A_b c_b=c_a^\dagger A_a c_a$ 检查方向。
+幺正性 $U^\dagger U=\mathbf 1$ 保证内积与总概率不变。若题面给的是“把新基矢按列拼成的矩阵”，它等于这里的 $U^\dagger$；做题时用期望值不变量 $c_b^\dagger A_b c_b=c_a^\dagger A_a c_a$ 即可一键验算矩阵有没有放反。
 
-\section{一次测量与连续测量}
-对离散谱写 $\hat A=\sum_a aP_a$。非简并时 $P_a=|a\rangle\langle a|$；简并时将该 Eigenwert 的全部正交基向量的外积相加。
-\begin{core}{理想投影测量的三步}
-先求 $p(a)=\langle\psi|P_a|\psi\rangle=\|P_a|\psi\rangle\|^2$。若确实测得 $a$，用 $|\psi_a\rangle=P_a|\psi\rangle/\sqrt{p(a)}$ 更新 Zustand。再测 $\hat B$ 并得到 $b$ 的联合概率为 $\|P_bP_a|\psi\rangle\|^2$。只问第二次结果且第一次已测但读数未知时，对互斥的 $a$ 分支加概率。
+\section{单次投影测量与连续测量（Projektive Messung）}
+分立谱算符可按谱分解写作 $\hat A=\sum_a aP_a$。非简并时投影算符（Projektor）为 $P_a=|a\rangle\langle a|$；简并时把该本征值下全部正交归一基矢的外积相加。
+\begin{core}{理想投影测量的标准三步}
+先算测得 $a$ 的概率 $p(a)=\langle\psi|P_a|\psi\rangle=\|P_a|\psi\rangle\|^2$。若确实测出 $a$，量子态立即坍缩更新为 $|\psi_a\rangle=P_a|\psi\rangle/\sqrt{p(a)}$（简并子空间内部各分量的相对相位原样保留）。紧接着再测 $\hat B$ 并测得 $b$ 的联合概率为 $\|P_bP_a|\psi\rangle\|^2$；若第一次测量已发生但未读取结果，须对各互斥 $a$ 分支直接把概率相加（相干性已被破坏，不能再加振幅）。
 \end{core}
-重复同一理想测量且中间无演化，$P_a^2=P_a$ 保证仍得 $a$。简并测量后保留所选子空间内的相对 Phase。Erwartungswert $\langle A\rangle=\sum_a a\,p(a)$ 是多次同样制备的平均，单次可能取值由谱给出。
+因 $P_a^2=P_a$，中间无演化时立即重测同一量必 $100\%$ 仍得 $a$。期望值 $\langle A\rangle=\sum_a a\,p(a)$ 是大批全同制备态的统计均值，单次读数只能取谱中的某个本征值。
 
-\begin{examplebox}{Serie 6，Aufg.\,1--2：三片 Polarisatoren}
-取 $|H\rangle=(1,0)^T$、$|V\rangle=(0,1)^T$。透振方向 $\theta$ 对应 $|\theta\rangle=(\cos\theta,\sin\theta)^T$，所以从 $\alpha$ 到 $\theta$ 的透过概率为 $\cos^2(\theta-\alpha)$（Gesetz von Malus）。$H$ 后直接放 $V$，概率为零。中间插入 $D$（$45^\circ$），已通过 $D$ 的光子具有新 Polarisation，最后透过 $V$ 的总比例为 $(1/2)(1/2)=1/4$，这里入射态是 $|H\rangle$。更一般地，从 $H$ 到 $V$ 分成 $N$ 次等角转动，存活比例 $\cos^{2N}(\pi/2N)$ 趋于一。
+\begin{examplebox}{Serie 6，Aufg.\,1--2：三片偏振片与马吕斯定律（Gesetz von Malus）}
+取水平 $|H\rangle=(1,0)^T$、竖直 $|V\rangle=(0,1)^T$ 作基，透光角 $\theta$ 对应 $|\theta\rangle=(\cos\theta,\sin\theta)^T$，从 $\alpha$ 到 $\theta$ 的透过概率为 $\cos^2(\theta-\alpha)$。$|H\rangle$ 后直接放正交的 $V$ 片，透过率为 $0$；若在中间插入 $45^\circ$ 的 $D$ 片，第一关有 $1/2$ 光子穿过并被投影刷新为 $|D\rangle$，第二关又有 $1/2$ 穿过 $V$，总透过率反而变成 $(1/2)(1/2)=1/4$。若把 $90^\circ$ 分成 $N$ 次等角小转动，总存活率 $\cos^{2N}(\pi/2N)$ 在 $N\to\infty$ 时趋于 $1$。
 \end{examplebox}
-$P_H$ 的 Eigenwerte 为 $1,0$，其均值就是透过率。$\hat A=P_H-P_V$ 的 Eigenwerte 为 $+1,-1$，其均值变成 $\cos^2\theta-\sin^2\theta$。polarisierender Strahlteiler 可用两个出口分别计数，吸收型 Polarisator 只有透过出口。
+单路投影 $P_H$ 的本征值为 $1,0$，期望值即透过率；双路差分算符 $\hat A=P_H-P_V$（对应偏振分束器两个出口分别记 $+1,-1$）本征值为 $\pm1$，期望值为 $\cos^2\theta-\sin^2\theta$。
 
-\section{Kommutator、Zeitentwicklung 与 Verschränkung}
-Serie 6，Aufg.\,3 用 $|\pm\rangle=(|H\rangle\pm\ii|V\rangle)/\sqrt2$ 作 zirkulare Basis。在 $H,V$ 基，$P_H-P_V$ 对角；在 $+,-$ 基，它交换两向量，矩阵的两个非对角元都是一。取 $A=P_H-P_V$、$B=P_D-P_{A'}$，此处 $A'$ 为 $-45^\circ$ 的 Polarisation。在 $H,V$ 基可直接乘得
+\section{对易子、矩阵含时演化与量子纠缠（Verschränkung）}
+Serie 6，Aufg.\,3 引入圆偏振基 $|\pm\rangle=(|H\rangle\pm\ii|V\rangle)/\sqrt2$。算符 $A=P_H-P_V$ 在 $(H,V)$ 基下对角，在 $(+,-)$ 基下则互换两基矢而呈全非对角形 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$。再取 $\pm45^\circ$ 差分算符 $B=P_D-P_{A'}$，在 $(H,V)$ 基下直接相乘得：
 \[
  [A,B]=\begin{pmatrix}0&2\\-2&0\end{pmatrix},
- \qquad \Delta A\,\Delta B\ge\tfrac12|\langle[A,B]\rangle|.
+ \qquad \Delta A\,\Delta B\ge\tfrac12\big|\langle\psi|[A,B]|\psi\rangle\big|.
 \]
-右端依赖制备态。例如 $|H\rangle$ 中 $\Delta A=0$，同时上式右端为零；换成 zirkulare Polarisation 可得到非零下界。
+注意右端下界依赖所制备的初态：在 $|H\rangle$ 态中 $\Delta A=0$，同时右端期望值也恰好为 $0$，并无矛盾；换到圆偏振态 $|+\rangle$ 则给出非零下界 $1$。
 
-固定基下将 Schrödinger-Gleichung 投影到 $\langle m|$ 得 $\ii\hbar\dot c_m=\sum_n H_{mn}c_n$。若 $H$ 不显含时间且使用 Energiebasis，每项只添因子 $\exp(-\ii E_nt/\hbar)$。对任意 Observable，
+固定基下含时薛定谔方程化为 $\ii\hbar\dot c_m=\sum_n H_{mn}c_n$；当 $H$ 不显含时间且取能量基时，每项仅乘 $\ee^{-\ii E_nt/\hbar}$。任意力学量期望值的变化率为：
 \[
  \frac{\dd}{\dd t}\langle A\rangle=
  \frac{\ii}{\hbar}\langle[H,A]\rangle+
  \left\langle\frac{\partial A}{\partial t}\right\rangle .
 \]
-不显含时间且与 $H$ 对易的 Observable 是 Erhaltungsgröße。$\langle A\rangle$ 在某个特殊态恰好不变，还不足以证明任意制备态中都守恒。
+不显含时间且与 $H$ 对易（$[H,A]=0$）的力学量在一切态下都是\term{守恒量（Erhaltungsgröße）}；仅在某个特殊态下碰巧看到 $\langle A\rangle$ 不变，不足以证明它普遍守恒。
 
-\term{Verschränkung。}两子系统的 Produktzustand 可写成 $|a\rangle\otimes|b\rangle$。例如 $(|HH\rangle+|VV\rangle)/\sqrt2$ 无法写成单个乘积。沿 $H,V$ 测，第一颗光子各半，知道第一颗结果后可确定第二颗。辨别相干叠加和等权混合时可以换基测量；只看这一组相关计数不能确定相干性。
+\term{量子纠缠（Verschränkung）。}能拆成 $|a\rangle\otimes|b\rangle$ 的双体态叫直积态（Produktzustand）；而像 $(|HH\rangle+|VV\rangle)/\sqrt2$ 无法写成单个乘积，即为纠缠态：测第一颗光子得 $H,V$ 各半，一旦读出结果就瞬间确定第二颗必与它相同。注意：只看 $(H,V)$ 这一组基下的同向关联，还区分不了“相干纠缠叠加”与“$|HH\rangle,|VV\rangle$ 各半的经典统计混合”；必须换到旋转基（如 $\pm45^\circ$ 基）再测，纠缠态依然保持完美关联而经典混合态关联消失。

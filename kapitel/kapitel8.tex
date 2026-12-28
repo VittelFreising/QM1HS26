@@ -1,92 +1,92 @@
-\chapter{Mehrelektronensysteme}
+\chapter{多电子体系（Mehrelektronensysteme）}
 \src{Kapitel 8，PDF 1--38；Skript 12 月版 S.\,188--212；Recap 15；Serie 12；题库 77--86}
-\section{为什么从氦开始，氢的办法需要修改}
-固定核、忽略相对论修正。记 $r_{ij}=|\bm r_i-\bm r_j|$，对核电荷数 $Z$、电子数 $N$ 有
+\section{为什么从氦原子开始，氢原子的精确解法需要修改？}
+固定原子核并忽略相对论修正，记电子间距 $r_{ij}=|\bm r_i-\bm r_j|$，核电荷 $Z$、电子数 $N$ 体系的哈密顿算符为：
 \[
  \hat H=\sum_{i=1}^{N}\left(-\frac{\hbar^2}{2m_e}\nabla_i^2
  -\frac{Ze^2}{4\pi\varepsilon_0 r_i}\right)
  +\sum_{i<j}\frac{e^2}{4\pi\varepsilon_0 r_{ij}} .
 \]
-最后一项同时依赖两个坐标。即使只有两个电子，也无法把它拆成各自独立的氢原子方程。若一个电子移近，另一个的分布也会改变。这种关联（Korrelation）在后面的光谱例子中可以直接看出。
+最后一项电子间排斥把两电子坐标耦合在一起，即便只有两颗电子也无法分离成独立的类氢方程。一颗电子移近时另一颗会动态避让，这种超出平均分布的联动称为\term{电子关联（Korrelation）}。
 
-\term{中心场近似（Zentralfeldnäherung）。}先把其他电子的排斥用球对称平均势代替。每个电子在 $V_\mathrm{eff}(r)$ 中运动，再用所得电子密度更新平均势。如此迭代到自洽（selbstkonsistent）。靠近核时感受接近完整核电荷，远离中性原子的其余部分时，外层电子主要看到净电荷 $+e$。由于不同 $l$ 的径向分布不同，同一 $n$ 的电子所受屏蔽也不同，氢原子中按 $n$ 简并的能级通常分开。
+\term{中心场近似（Zentralfeldnäherung）。}先把其余电子的排斥近似成球对称平均有效势 $V_\mathrm{eff}(r)$，解出单电子轨道后再用所得电子密度更新平均势，反复迭代至\term{自洽（selbstkonsistent）}。电子极靠近核时感受近乎完整的核电荷 $+Ze$；远离中性原子其余部分时，内层电子挡住了绝大部分核电荷，外层电子主要看到净电荷 $+e$（\term{屏蔽效应，Abschirmung}）。因为同一壳层 $n$ 下不同 $l$ 的径向钻穿深度不同（$s$ 态无离心势垒、钻得最深、受屏蔽最弱），氢原子按 $n$ 简并的能级在多电子原子中分裂，一般按 $E_{ns}<E_{np}<E_{nd}<E_{nf}$ 依次升高。
 
-\begin{core}{电子不可区分（Ununterscheidbarkeit）与反对称性（Antisymmetrie）}
-用 $1=(\bm r_1,\sigma_1)$、$2=(\bm r_2,\sigma_2)$ 代表位置和自旋。交换粒子不改变可观测量。对费米子，交换全部坐标要求 $\Psi(2,1)=-\Psi(1,2)$。取正交归一的单电子自旋轨道 $\psi_a,\psi_b$，可写成 Slater-Determinante：
+\begin{core}{全同电子不可区分性（Ununterscheidbarkeit）与反对称性（Antisymmetrie）}
+记 $1=(\bm r_1,\sigma_1)$、$2=(\bm r_2,\sigma_2)$ 合并空间与自旋坐标。交换全同粒子不改变任何可观测量；对费米子，同时交换两电子的全部坐标要求波函数变号 $\Psi(2,1)=-\Psi(1,2)$。取两个正交归一的单电子自旋轨道 $\psi_a,\psi_b$，天然反对称的双电子态可写成\textbf{斯莱特行列式（Slater-Determinante）}：
 \[
  \Psi(1,2)=\frac1{\sqrt2}
  \begin{vmatrix}\psi_a(1)&\psi_b(1)\\\psi_a(2)&\psi_b(2)\end{vmatrix}
  =\frac{\psi_a(1)\psi_b(2)-\psi_b(1)\psi_a(2)}{\sqrt2}.
 \]
-交换两行令行列式变号。若 $a=b$，两列相同，得到零函数，无法归一化。这就是 Pauli-Prinzip。推广到 $N$ 个正交自旋轨道时，归一化系数改为 $1/\sqrt{N!}$。
+交换两电子即交换两行，行列式变负号；若两电子占同一自旋轨道（$\psi_a=\psi_b$），两列相同给出零函数，无法归一化——这就是\textbf{泡利不相容原理（Pauli-Prinzip）}（$N$ 电子体系归一化系数改为 $1/\sqrt{N!}$）。
 \end{core}
 
-\begin{pitfall}{一个 $1s$ 轨道为何能放两个电子？}
-$1s\uparrow$ 和 $1s\downarrow$ 的空间部分相同，自旋部分正交。行列式仍非零。提出共同的 $\phi_{1s}(\bm r_1)\phi_{1s}(\bm r_2)$ 后，剩下反对称的自旋组合。若第三个电子也要进入这个空间轨道，就没有第三个线性独立的自旋态。
+\begin{pitfall}{为什么同一个 $1s$ 空间轨道能放两颗电子，却放不进第三颗？}
+$1s\uparrow$ 与 $1s\downarrow$ 的空间部分相同，但自旋部分一上一下彼此正交，属于两个不同的自旋轨道：提出公因式 $\phi_{1s}(\bm r_1)\phi_{1s}(\bm r_2)$ 后留下反对称自旋态 $(|\uparrow\downarrow\rangle-|\downarrow\uparrow\rangle)/\sqrt2\ne0$。若第三颗电子也要挤进 $\phi_{1s}$，二维自旋空间拿不出第三个线性独立的自旋态，$3\times3$ 行列式必然恒等于零。
 \end{pitfall}
 
 \clearpage
-\section{Singulett、Triplett 与 Austauschwechselwirkung}
+\section{单重态（Singulett）、三重态（Triplett）与交换相互作用}
 \src{Kapitel 8，PDF 14--26、35--38；Serie 12 (i--iii)；题库 78--80、82--83}
-两个 $s=1/2$ 的电子有四个独立自旋态。设 $|u\rangle=|\uparrow\downarrow\rangle$、$|v\rangle=|\downarrow\uparrow\rangle$。总波函数若分成空间项和自旋项，两者在交换下的符号必须相反。
-\begin{center}\renewcommand{\arraystretch}{1.35}
+两颗 $s=1/2$ 电子共有四个独立自旋态（记 $|u\rangle=|\uparrow\downarrow\rangle$、$|v\rangle=|\downarrow\uparrow\rangle$）。当总波函数拆成“空间部分 $\times$ 自旋部分”时，要让总态在交换下反对称，空间与自旋两部分的交换对称性必须\textbf{一正一反}配对：
+\begin{center}\renewcommand{\arraystretch}{1.32}
 \begin{tabularx}{\linewidth}{@{}lclYY@{}}\toprule
-系列 & $(S,M_S)$ & 自旋态 & Spinanteil & Ortsanteil\\\midrule
-Triplett & $(1,1)$ & $|\uparrow\uparrow\rangle$ & 对称 & 反对称\\
+自旋谱系 & $(S,M_S)$ & 归一化自旋态 & 自旋交换性 & 配对的空间部分\\\midrule
+三重态（Triplett） & $(1,1)$ & $|\uparrow\uparrow\rangle$ & 对称 & 反对称\\
  & $(1,0)$ & $(|u\rangle+|v\rangle)/\sqrt2$ & 对称 & 反对称\\
  & $(1,-1)$ & $|\downarrow\downarrow\rangle$ & 对称 & 反对称\\
-Singulett & $(0,0)$ & $(|u\rangle-|v\rangle)/\sqrt2$ & 反对称 & 对称\\\bottomrule
+单重态（Singulett） & $(0,0)$ & $(|u\rangle-|v\rangle)/\sqrt2$ & 反对称 & 对称\\\bottomrule
 \end{tabularx}
 \end{center}
-看到 $M_S=0$ 仍有两种可能。单个 $|\uparrow\downarrow\rangle$ 是两个 $M_S=0$ 态的等幅叠加。只知道两次单粒子测量的投影相反，无法据此确定总自旋。
+易错提醒：看到投影 $M_S=0$ 仍有 $S=1$ 和 $S=0$ 两种可能！单独一个直积态 $|\uparrow\downarrow\rangle$ 其实是表中两个 $M_S=0$ 态的等幅叠加，只知道两颗电子自旋投影一正一反，还不能确定总自旋 $S$。
 
-\term{为何与自旋无关的库仑项会造成能量差？}以不同的正交空间轨道 $a,b$ 为例，
+\term{库仑排斥不含自旋，为什么单重态和三重态能量不同？}设两电子分占不同的正交空间轨道 $a,b$：
 \[
- \Phi_\pm=\frac{a(\bm r_1)b(\bm r_2)\pm b(\bm r_1)a(\bm r_2)}{\sqrt2}.
+ \Phi_\pm(\bm r_1,\bm r_2)=\frac{a(\bm r_1)b(\bm r_2)\pm b(\bm r_1)a(\bm r_2)}{\sqrt2}.
 \]
-在 $\bm r_1=\bm r_2$ 处 $\Phi_-=0$。因而 Triplett 的电子在近距离同时出现的概率受到压低。把库仑排斥 $V_{12}$ 夹在 $\Phi_\pm$ 两边，平方展开得到共同的直接项和符号相反的交叉项：
+当两电子靠近同一点（$\bm r_1=\bm r_2$）时，$\Phi_-=0$！即\textbf{三重态（配 $\Phi_-$）的两颗电子在空间上自动互相躲避，近距离相遇概率被压低，承受的静电库仑排斥更小}。计算库仑排斥 $V_{12}$ 在 $\Phi_\pm$ 下的期望值 $\langle\Phi_\pm|V_{12}|\Phi_\pm\rangle$，展开平方即得共同的库仑直接积分 $J_C$ 与正负相反的纯量子\term{交换积分（Austauschintegral）}$K$：
 \[
  J_C=\langle ab|V_{12}|ab\rangle,\qquad K=\langle ab|V_{12}|ba\rangle,\qquad
  E_\mathrm S=E_0+J_C+K,\quad E_\mathrm T=E_0+J_C-K .
 \]
-在这组固定轨道的模型中，交换积分（Austauschintegral）$K>0$ 时三重态较低。轨道几乎不重叠时，$K$ 趋近于零。这个结论依赖所比较的组态，不能据此断言任意原子的基态都是三重态。
+在这组固定轨道（$a\ne b$）模型中，$K>0$ 使三重态能量比单重态低 $2K$；若两轨道空间完全不交叠则 $K\to0$。注意这只针对同组态（如氦激发态 $1s2s$）的比较，不能断言任意原子的基态都是三重态（如氦基态 $1s^2$ 两电子同占 $1s$，空间对称，只能是单重态）。
 
-\begin{examplebox}{Serie 12 (iii)：把能差写成一个有效自旋模型}
-由 $\hat{\bm S}=\hat{\bm S}_1+\hat{\bm S}_2$，每个单自旋的平方为 $3\hbar^2/4$，得到
+\begin{examplebox}{Serie 12 (iii)：用有效自旋哈密顿量改写单/三重态能差}
+由 $\hat{\bm S}=\hat{\bm S}_1+\hat{\bm S}_2$ 及单电子自旋平方 $3\hbar^2/4$，立得：
 \[
  \langle\hat{\bm S}_1\cdot\hat{\bm S}_2\rangle
  =\tfrac{\hbar^2}{2}\big[S(S+1)-\tfrac32\big]
- =\begin{cases}\hbar^2/4 &\text{Triplett},\\-3\hbar^2/4&\text{Singulett}.\end{cases}
+ =\begin{cases}+\hbar^2/4 &\text{三重态 }(S=1),\\-3\hbar^2/4&\text{单重态 }(S=0).\end{cases}
 \]
-取 $\hat H_\mathrm{eff}=C-J_\mathrm{xc}\hat{\bm S}_1\cdot\hat{\bm S}_2$，则 $E_\mathrm S-E_\mathrm T=J_\mathrm{xc}\hbar^2$。按这个约定 $J_\mathrm{xc}>0$ 偏好三重态。若改用无量纲自旋 $\hat{\bm S}/\hbar$，则交换常数本身就有能量单位。
+令 $\hat H_\mathrm{eff}=C-J_\mathrm{xc}\hat{\bm S}_1\cdot\hat{\bm S}_2$，即有 $E_\mathrm S-E_\mathrm T=J_\mathrm{xc}\hbar^2$：在此约定下 $J_\mathrm{xc}>0$ 偏好三重态（铁磁耦合）；若改用无量纲自旋 $\hat{\bm S}/\hbar$，交换常数 $J_\mathrm{xc}$ 直接带能量单位。
 \end{examplebox}
 
 \clearpage
-\section{怎样用磁矩、XPS 和 XAS 检验模型}
+\section{用磁矩测量、XPS 与 XAS 检验多电子模型}
 \src{Kapitel 8，PDF 1--13、27--38；Serie 12 (v--vii)；题库 81、84--86}
-\term{为什么 Fe 电离先失去 $4s$？}要区分沿周期表的填充顺序、一个给定原子的轨道能量、不同组态的总能量。紧凑的 $3d$ 轨道容纳更多电子会增加排斥能。中性铁的基态为 $[\mathrm{Ar}]\,4s^2 3d^6$，在该组态中 $4s$ 电子束缚较弱。移去它们得到 $[\mathrm{Ar}]\,3d^6$，再失去一个电子得到 $3d^5$。用 XPS 比较结合能可以检验这个顺序。
+\term{为什么中性 Fe 电离时先失去 $4s$ 电子？}要区分周期表填充顺序、给定原子内的轨道结合能与不同组态的总能量。紧凑的 $3d$ 轨道塞入过多电子会产生很强的库仑排斥；在中性铁基态 $[\mathrm{Ar}]\,4s^2 3d^6$ 中，外圈伸展的 $4s$ 电子受屏蔽更强、束缚反而更弱，故电离成 $\mathrm{Fe}^{2+}$ 先脱去 $4s^2$ 得 $[\mathrm{Ar}]\,3d^6$，再失一电子得半满 $[\mathrm{Ar}]\,3d^5$（可用 XPS 实测结合能直接验证）。
 
-\begin{examplebox}{Serie 12 (v)：比较自由离子与纯自旋模型}
-从给定 $S,L,J$ 出发，用 $g_J$ 算自由离子的有效磁矩，再用纯 Spin 模型比较。两种公式给的是磁矩大小，不能代成某一个 $m_J$ 的投影。
+\begin{examplebox}{Serie 12 (v)：自由离子对比纯自旋模型——配体场轨道猝灭（Quenching）}
+由给定 $(S,L,J)$ 分别计算自由离子与纯自旋模型的有效磁矩大小（切记代总角动量模长 $\sqrt{J(J+1)}$，绝不能代单个投影 $m_J$！）：
 \[
  \mu_\mathrm{eff}=g_J\sqrt{J(J+1)}\,\mu_B,\qquad
  \mu_\mathrm{spin}=2\sqrt{S(S+1)}\,\mu_B.
 \]
-\begin{center}\renewcommand{\arraystretch}{1.28}
+\begin{center}\renewcommand{\arraystretch}{1.26}
 \begin{tabular}{@{}lccccr@{}}\toprule
-离子 & $(S,L,J)$ & $g_J$ & 自由离子 & 纯自旋 & 实测（均以 $\mu_B$ 计）\\\midrule
-$\mathrm{Fe}^{3+}$ & $(5/2,0,5/2)$ & 2 & 5.92 & 5.92 & 5.9\\
-$\mathrm{Fe}^{2+}$ & $(2,2,4)$ & $3/2$ & 6.71 & 4.90 & 5.4\\
-$\mathrm{Ni}^{2+}$ & $(1,3,4)$ & $5/4$ & 5.59 & 2.83 & 3.2\\\bottomrule
+离子 & $(S,L,J)$ & $g_J$ & 自由离子 & 纯自旋 & 实测（单位均为 $\mu_B$）\\\midrule
+$\mathrm{Fe}^{3+}$ & $(5/2,0,5/2)$ & $2$ & $5.92$ & $5.92$ & $5.9$\\
+$\mathrm{Fe}^{2+}$ & $(2,2,4)$ & $3/2$ & $6.71$ & $4.90$ & $5.4$\\
+$\mathrm{Ni}^{2+}$ & $(1,3,4)$ & $5/4$ & $5.59$ & $2.83$ & $3.2$\\\bottomrule
 \end{tabular}
 \end{center}
-对后两者，纯自旋值离数据更近。配体场（Ligandenfeld）破坏球对称性，部分抑制轨道磁矩，这称为 Quenching。数据仍偏离纯自旋值，不能断言轨道贡献严格为零。$\mathrm{Fe}^{3+}$ 本来就有 $L=0$，两模型的预言相同，测量无法把它们区分开。
+对 $\mathrm{Fe}^{2+}$ 和 $\mathrm{Ni}^{2+}$，实测值远比自由离子值更贴近纯自旋值：固体中的\textbf{配体场（Ligandenfeld）}打破了球对称性，大幅压制了自由轨道磁矩，称为\textbf{轨道猝灭（Quenching）}；实测值仍略偏离纯自旋值，故不能断言轨道贡献严格为零。而 $\mathrm{Fe}^{3+}$ 本来就有 $L=0$，两模型预言完全相同，单靠该数据无法区分两套模型。
 \end{examplebox}
 
-\term{XPS 如何看见成键？}测量光电子动能，由 $E_\mathrm B=h\nu-E_\mathrm{kin}-\Phi$ 换算结合能，$\Phi$ 为相应能标下的功函数。电负性强的邻原子吸走部分价电荷，碳原子的内层屏蔽减弱，$1s$ 结合能上升。同一入射光下，光电子动能相应降低。这种化学位移（chemischer Shift）可由有效势变化定性理解。
+\term{XPS 如何看见化学键？}测出光电子动能后由 $E_\mathrm B=h\nu-E_\mathrm{kin}-\Phi$ 换算结合能（$\Phi$ 为谱仪功函数）。若碳原子旁连了电负性强的氟或氧，价电子云被拉走一部分，碳核内层屏蔽减弱，$1s$ 芯电子束缚变紧、结合能 $E_\mathrm B$ 上升；同一入射光下飞出的光电子动能相应降低。这种\term{化学位移（chemischer Shift）}用有效中心势变化即可定性说明。
 
-\term{XAS 为何能出现多重峰？}在 $2p\to3d$ 吸收后，终态同时有内层空穴（Rumpfloch）和额外的 $3d$ 电子。二者相互作用，不同耦合方式对应不同终态能量。单纯的一对独立轨道能量差无法说明这种多重结构（Multiplettstruktur）。
+\term{XAS 为何裂出多重峰？}过渡金属 $2p\to3d$ 吸收后电子并未飞离原子，终态同时存在内层 $2p$ \term{空穴（Rumpfloch）}与未满的 $3d$ 电子；两者强烈耦合产生多种不同能量的终态，形成复杂的\term{多重态结构（Multiplettstruktur）}，超出了单粒子固定轨道能量差的平均场图像。
 
-\begin{core}{本章考到哪一步}
-题纲把本章列在理解栏。优先能从反对称性讲到 Pauli 和交换，再用屏蔽解释实验。Serie 12 (iv) 中用 Hundsche Regeln 构造 Termsymbole 的步骤已排除。上表用于读懂材料数据，给定量子数算 $g_J$ 仍属于第七章题型。
+\begin{core}{本章考纲边界提示}
+题库将本章列在物理理解栏：重点把“反对称性 $\to$ 斯莱特行列式 $\to$ 泡利原理 $\to$ 单/三重态与交换能差”讲通，并用屏蔽、猝灭与空穴关联解释实验。Serie 12 (iv) 用洪特规则推求光谱项符号已明确排除；由给定 $(S,L,J)$ 算 $g_J$ 仍属第七章必会题型。
 \end{core}

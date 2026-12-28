@@ -2,7 +2,7 @@
 
 **[打开学习网站 · GitHub Pages](https://vittelfreising.github.io/QM1HS26/)**　·　[下载离线版](https://raw.githubusercontent.com/VittelFreising/QM1HS26/main/QM1_Lernseite_HS26.zip)　·　[习题全解 PDF](docs/material/QM1_Serien_0-12_ZH.pdf)　·　[单文件 TeX](docs/material/QM1_Serien_0-12_ZH.tex)
 
-[阅读备考总结（51 页）](QM1_Zusammenfassung.pdf) · [编辑 LaTeX 正文](QM1_Zusammenfassung.tex) · [编译和续写说明](README_备考总结.md)
+[阅读备考总结（58 页）](QM1_Zusammenfassung.pdf) · [编辑 LaTeX 正文](QM1_Zusammenfassung.tex) · [编译和续写说明](README_备考总结.md)
 
 本版依据文件夹中的 HS26 课件、Recap、Fragenkatalog、新版公式表及 Serie 0–12 整理。读过上一版的同学可直接从 PDF 第 38 页接着读。
 
@@ -52,15 +52,14 @@
 
 | PDF 页码 | 内容 |
 | --- | --- |
-| 28–29 | Serie 5，势垒宽度对 Transmission 的影响 |
-| 30–31 | Kapitel 4，Formalismus 与 Messprozess · Serie 6 |
-| 32–33 | Kapitel 5，Zentralfeld 与 Drehimpuls · Serie 7 |
-| 34–35 | Kapitel 6，Wasserstoffatom 与 Atomorbitale · Serie 8 |
-| 36–37 | Kapitel 7，Elektron im Magnetfeld · Serie 9 |
-| 38–39 | Kapitel 7 续篇，钠 D 线、共振和自旋的时间演化 · Serie 10–11 |
-| 40–42 | Kapitel 8，Mehrelektronensysteme、交换、磁矩与谱学 · Serie 12 |
-| 43–48 | Formelübersicht、Übung 索引与三组 Selbsttest |
-| 49–51 | 原始文件定位、易错点和后续接口 |
+| 33 | Serie 5，势垒加宽后隧穿概率的变化 |
+| 34–35 | Kapitel 4，形式体系与测量 · Serie 6 |
+| 36–37 | Kapitel 5，中心势场与角动量 · Serie 7 |
+| 38–39 | Kapitel 6，氢原子与原子轨道 · Serie 8 |
+| 40–43 | Kapitel 7，磁场中的电子、钠 D 线、共振与自旋时间演化 · Serie 9–11 |
+| 44–46 | Kapitel 8，多电子体系、交换、磁矩与谱学 · Serie 12 |
+| 47–54 | 公式速查、Übung 索引与自测 |
+| 55–58 | 资料定位、易错点与后续接口 |
 
 ## 原始资料
 

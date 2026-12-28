@@ -5,14 +5,14 @@ const sheetCount=s=>s.tasks.flatMap(t=>itemList(t).filter(q=>state.exercises.inc
 function agenda() {
   return `<section class="exam-info">
     <div class="section-head">${sectionTitle("大题范围","Teil B")}</div>
-    <p>HS26 笔试 150 分钟，可用计算器和随卷公式表。第一部分是理解性短题，第二部分共三道大题，其中一道考时间演化，其余两道从下列另外五个专题中选取。</p>
-    <p>大题还可能穿插光子能量、德布罗意波长、算符作用及期望值计算。可用 Serie 1、2 打基础。</p>
+    <p>HS26 期末笔试 150 分钟，可带计算器，考卷附带官方公式表（Formelblatt）。试卷分两部分：Teil A 是理解与概念短题（不少原题或改编题直接出自题库）；Teil B 共三道计算与解释大题——其中<strong>必有一道考时间演化</strong>，另外两道从其余五个专题里抽考。</p>
+    <p>各道大题的小问里还常顺带考光子能量、德布罗意波长、对波函数求导作用算符、或套已知积分算期望值，先把 Serie 1 和 Serie 2 的基本功练熟最稳妥。</p>
     <div class="topic-list">${PART_B.map(([title,de,hint,refs,page],i)=>`<section>
       <h3>${title}<small lang="de">${de}</small></h3>
       <p>${hint}</p>
       <div class="actions">${refs.map(([n,t,f,end])=>`<a href="#series/${n}${t?"/"+t:""}${f?"/"+f:""}" class="text-link">Serie ${n}${t?" · "+t:""}${f?" ("+f+(end?"–"+end:"")+")":""} ${icon("arrow",16)}</a>`).join("")}
       ${pdf(EXAM,"专项第 "+page+" 页",page)}</div></section>`).join("")}</div>
-    <p class="notice">题纲排除第 9 章（Störungstheorie）、推导（Herleitungen）、Serie 5 从 (ii) 起的内容、光谱项符号（Termsymbole）和洪特规则（Hundsche Regeln）。给定 S、L、J 计算塞曼分裂仍在范围内。习题合订本保留全部题目及选做题。</p>
+    <p class="notice">明确不考范围：第 9 章微扰论（Störungstheorie）、纯公式推导（Herleitungen）、Serie 5 从第 (ii) 问起的内容、自己推光谱项符号（Termsymbole）以及洪特规则（Hundsche Regeln）。注意：题目直接给出 S、L、J 让你算朗德因子并画塞曼分裂图仍在必考范围内！本站习题全解保留了全部原题与选做题供查阅。</p>
   </section>`;
 }
 function seriesIndex(tab) {
@@ -20,7 +20,7 @@ function seriesIndex(tab) {
   return `<div class="wrap page directory">
     ${crumbs([["习题详解"]])}
     <div class="title-row">
-      ${heading("习题详解","Übungen und Lösungen","Serie 0–12 共 13 套、21 道大题、116 个小问。先独立作答，再展开中文解析。")}
+      ${heading("习题详解","Übungen und Lösungen","完整覆盖 Serie 0–12 共 13 套、21 道大题、116 个小问。建议先看题面自己列第一行式子，再点开看一步步的中文推导和防坑提示。")}
       <div class="actions">${pdf(BOOK+".pdf",icon("file",19)+" 合订本 PDF",null,"btn primary")}
         <a class="btn outline" href="${BOOK}.tex" download>${icon("download",18)} TeX 源码</a></div>
     </div>
@@ -127,7 +127,7 @@ function referencePage(tab,termId) {
   return `<div class="wrap page directory reference">
     ${crumbs([["公式与术语"]])}
     <div class="title-row">
-      ${heading("公式与术语","Formeln und Fachbegriffe",glossary?"点击德语词条，可以继续查找相关章节、题目和习题。":"对照适用条件选公式，点击章节标题回到笔记。")}
+      ${heading("公式与术语","Formeln und Fachbegriffe",glossary?"遇到不眼熟的德语词直接搜，点一下词条还能反查站内所有相关的章节、题库和习题。":"记公式一定要连着下面的“适用条件和防坑提示”一起记，点章节标题可跳回正文。")}
       ${glossary ? pdf(PROJECT+"/blob/main/Skript_QM_20261127.pdf","德文讲义",null,"btn outline") :pdf(FORMULAS,"打开考试公式表",null,"btn outline")}
     </div>
     <nav class="chips" aria-label="资料类别">${chip("#reference",`常用公式 <small>${formulaCount}</small>`,!glossary)}${chip("#reference/terms",`德中术语 <small>${terms.length}</small>`,glossary)}</nav>

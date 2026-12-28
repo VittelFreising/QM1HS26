@@ -68,7 +68,7 @@ function quizPage(group) {
   return `<div class="wrap page directory">
     ${crumbs([["题库练习"]])}
     <div class="title-row">
-      ${heading("题库练习","Fragenkatalog · Teil A","43 道选择题即时判分，43 道问答题对照解析自评。")}
+      ${heading("题库练习","Fragenkatalog · Teil A","收录官方题库全部 86 道题：43 道课堂选择题点选即判分，43 道概念问答题可先写思路再翻答案自评。")}
       ${q?`<div class="actions"><a class="btn primary" href="#q/${q.id}/${group}">${group==="review"?"重练错题":"开始练习"} ${icon("arrow",19)}</a>
         <button class="btn outline" type="button" data-shuffle="${group}">${icon("shuffle",18)} 随机练习</button></div>`:""}
     </div>
@@ -138,8 +138,8 @@ function finiteWell() {
   return `<figure class="well-figure">${plot({
     label:["x","ψ₁, V"],x:[-2.6,2.6],y:[0,1.3],xmarks:[-2,-1,0,1,2],ymarks:[0,.5,1],
     lines:[[x=>Math.abs(x)>1?1.2:0,GRAY],[wave,BLUE]],
-    alt:"实线为基态波函数，阱内无节点，两侧平滑接指数衰减尾部"
-  })}<figcaption>灰线是势能轮廓，蓝线为无节点的基态波函数。两者纵轴分别缩放。</figcaption></figure>`;
+    alt:"实线为有限深势阱的基态波函数：阱内像拱起的余弦曲线、无节点，穿过两侧阱壁后平滑接上指数衰减尾巴"
+  })}<figcaption>灰线是势阱轮廓，蓝线是无节点的基态波函数（纵轴各自按比例缩放）：注意波函数在墙根处不为零，而是平滑渗入两侧墙内按指数衰减。</figcaption></figure>`;
 }
 function gradeQuestion(q,good) {
   state.grades[q.id]=good?"yes":"no";
