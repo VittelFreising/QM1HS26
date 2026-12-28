@@ -1,5 +1,6 @@
 # Local extraction, rendering, verification and compilation cache
 /tmp/
+/output/playwright/
 
 # LaTeX build intermediates; source PDFs and the final summary PDF stay tracked
 *.aux
